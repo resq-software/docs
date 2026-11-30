@@ -1,0 +1,7 @@
+# GitHub's HTML blob view intermittently answers automated requests with
+# 503 "Unicorn" pages under load. The files themselves are fine -- the same
+# paths return 200 from raw.githubusercontent.com -- so this is throttling,
+# not link rot. Generated SDK pages and repository policy links point into
+# our own repos, where the pinned paths are stable; exclude the blob view
+# rather than fail the scheduled check on GitHub flakiness.
+^https://github\.com/resq-software/[^/]+/blob/
