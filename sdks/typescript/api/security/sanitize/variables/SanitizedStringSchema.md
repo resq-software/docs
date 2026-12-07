@@ -6,7 +6,3 @@ Defined in: [sanitize.ts:112](https://github.com/resq-software/npm/blob/a23b0e86
 
 Schema for a sanitized HTML-safe string — validates the value is a string; the
 actual escaping is applied at runtime by the sanitization helpers.
-
-## Compliance
-
-NIST 800-53 SI-10 (Information Input Validation)

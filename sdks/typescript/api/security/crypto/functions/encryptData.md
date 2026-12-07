@@ -47,11 +47,6 @@ a pure function and its output is non-deterministic. There is no
 `AbortSignal` hook — once awaited the scrypt work runs to completion.
 Independent calls share no state and are safe to run concurrently.
 
-## Compliance
-
-NIST 800-53 SC-28 (Protection of Information at Rest),
-  SC-13 (Cryptographic Protection).
-
 ## Example
 
 ```ts

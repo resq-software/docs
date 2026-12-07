@@ -27,10 +27,6 @@ The JSON string to sanitize and parse.
 
 The parsed value (as `unknown`) if valid, or `null` if invalid.
 
-## Compliance
-
-NIST 800-53 SI-10 (Information Input Validation)
-
 ## Example
 
 ```typescript

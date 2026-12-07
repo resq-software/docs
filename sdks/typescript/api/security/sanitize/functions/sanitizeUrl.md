@@ -27,10 +27,6 @@ Array of allowed URL protocols.
 
 The sanitized URL if valid, or an empty string if unsafe.
 
-## Compliance
-
-NIST 800-53 SI-10 (Information Input Validation)
-
 ## Example
 
 ```typescript

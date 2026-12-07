@@ -40,10 +40,6 @@ JSON indentation (default: 2).
 A JSON string with sensitive values redacted, or the sentinel
   `"[Unable to stringify object]"` when serialization fails.
 
-## Compliance
-
-NIST 800-53 AU-3 (Content of Audit Records)
-
 ## Example
 
 ```typescript

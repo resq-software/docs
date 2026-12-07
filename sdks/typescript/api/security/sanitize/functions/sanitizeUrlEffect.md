@@ -32,10 +32,6 @@ Allowed URL protocols; a root-relative path
 An Exit.Exit: success carries the accepted URL string,
   failure carries a S.SchemaError.
 
-## Compliance
-
-NIST 800-53 SI-10 (Information Input Validation)
-
 ## Example
 
 ```typescript

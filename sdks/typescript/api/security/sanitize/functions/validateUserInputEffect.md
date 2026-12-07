@@ -47,7 +47,3 @@ Validation options. Defaults: `maxLength` 500, `allowHtml`
 
 An Exit.Exit: success carries the sanitized string truncated
   to `maxLength`; failure carries a S.SchemaError.
-
-## Compliance
-
-NIST 800-53 SI-10 (Information Input Validation)

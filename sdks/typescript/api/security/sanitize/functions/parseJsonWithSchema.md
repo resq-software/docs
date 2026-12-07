@@ -43,10 +43,6 @@ Effect Schema to validate against; its decode must require no
 Option.some with the parsed, validated value, or
   Option.none on any parse or validation failure.
 
-## Compliance
-
-NIST 800-53 SI-10 (Information Input Validation)
-
 ## Example
 
 ```typescript

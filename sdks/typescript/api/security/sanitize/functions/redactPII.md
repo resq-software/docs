@@ -36,10 +36,6 @@ The text with PII patterns replaced with redaction markers, or `""`
 If any `customPatterns` entry uses a non-global RegExp —
   `String.prototype.replaceAll` rejects non-global patterns.
 
-## Compliance
-
-NIST 800-53 AU-3 (Content of Audit Records)
-
 ## Example
 
 ```typescript

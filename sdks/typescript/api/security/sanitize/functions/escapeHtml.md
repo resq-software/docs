@@ -21,10 +21,6 @@ The plain text to escape.
 
 The escaped string safe for HTML rendering.
 
-## Compliance
-
-NIST 800-53 SI-10 (Information Input Validation)
-
 ## Example
 
 ```typescript

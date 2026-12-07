@@ -53,7 +53,3 @@ Configuration options for redaction.
 
 An Exit.Exit: success carries the redacted text, failure
   carries a S.SchemaError from invalid `options`.
-
-## Compliance
-
-NIST 800-53 AU-3 (Content of Audit Records)

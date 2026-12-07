@@ -61,10 +61,6 @@ If a redirect is required (production/non-test and
   passed to the `URL` constructor to derive the target. Not thrown on
   the `null` paths, which never parse `url`.
 
-## Compliance
-
-NIST 800-53 SC-8 (Transmission Confidentiality).
-
 ## Example
 
 ```ts

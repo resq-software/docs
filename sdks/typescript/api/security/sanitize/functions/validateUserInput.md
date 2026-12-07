@@ -33,10 +33,6 @@ If true, HTML tags are preserved; otherwise, all tags are stripped.
 
 Sanitized input string with length at most `maxLength`.
 
-## Compliance
-
-NIST 800-53 SI-10 (Information Input Validation)
-
 ## Example
 
 ```typescript
