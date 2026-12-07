@@ -55,10 +55,8 @@ jobs:
       # sync with <IsPackable>true</IsPackable> in the .csproj
       # files; tests and internal helpers should NOT be listed.
       PUBLIC_PROJECTS: >-
-        ResQ.Clients
         ResQ.Core
         ResQ.Protocols
-        ResQ.Blockchain
         ResQ.Storage
         ResQ.Simulation
 
