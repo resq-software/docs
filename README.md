@@ -5,17 +5,17 @@
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](LICENSE)
 [![i18n](https://img.shields.io/badge/i18n-en%20%C2%B7%20es%20%C2%B7%20zh%20%C2%B7%20ar%20%C2%B7%20hi-7c3aed?style=flat-square)](docs.json)
 
-> Official documentation for **ResQ Tactical OS** — the decentralized kinetic operating system for autonomous disaster response. Mesh-networked coordination when infrastructure fails. Built with Mintlify, MDX, OpenAPI, and a cross-repo auto-doc pipeline that pulls API references from five SDK source repos.
+> Official documentation for **ResQ**'s open-source SDKs and developer tools. ResQ Systems builds coordination software to help public-safety agencies manage several drones in one disaster response. Built with Mintlify, MDX, and a cross-repo auto-doc pipeline that pulls API references from five SDK source repos.
 
 This repository is **two things at once**:
 
-1. **A Mintlify docs site** — hand-written prose, OpenAPI references, design assets, all five locales.
+1. **A Mintlify docs site** — hand-written prose, design assets, all five locales.
 2. **An auto-doc orchestrator** — workflow templates that live here, deploy to each SDK repo, and open PRs back here whenever a release tag fires.
 
 ```mermaid
 flowchart LR
     subgraph SDK Repos
-      NPM["resq-software/npm<br/>15 TS packages"]
+      NPM["resq-software/npm<br/>16 TS packages"]
       PYPI["resq-software/pypi<br/>2 Python packages"]
       DOTNET["resq-software/dotnet-sdk<br/>6 .NET projects"]
       CRATES["resq-software/crates<br/>Rust workspace"]
@@ -27,8 +27,7 @@ flowchart LR
       TPL["automation/<br/>source-repo-templates/"]
       SPLICE["scripts/<br/>splice-sdk-nav.py"]
       CLGEN["scripts/build_changelog.py<br/>+ automation/changelog-notes.md"]
-      MDX["index.mdx · sdks/*.mdx<br/>quickstart · auth · errors"]
-      OPENAPI["specs/*.json"]
+      MDX["index.mdx · sdks/*.mdx"]
       CHANGELOG["changelog.mdx"]
       DOCSJSON["docs.json (nav)"]
     end
@@ -52,7 +51,6 @@ flowchart LR
 
     AUTOPR -- merge --> DOCSJSON
     MDX --> PROD
-    OPENAPI --> PROD
     CHANGELOG --> PROD
     DOCSJSON --> PROD
 ```
@@ -61,11 +59,9 @@ flowchart LR
 
 | Path | What lives here |
 | :--- | :--- |
-| `index.mdx`, `quickstart.mdx`, `authentication.mdx`, `errors.mdx`, `concepts.mdx` | Hand-written entry-point pages |
+| `index.mdx` | Hand-written landing page |
 | `sdks/<lang>.mdx` | One landing page per SDK (TS, Python, Rust, .NET, C++) |
 | `sdks/<lang>/api/` | **Auto-generated** SDK API references — do not edit by hand |
-| `api-reference/` | OpenAPI-driven REST API reference pages |
-| `specs/*.json` | OpenAPI 3.x specs for ResQ services |
 | `automation/source-repo-templates/` | Canonical workflow YAML for each SDK pipeline |
 | `automation/sync-templates.sh` | Pushes the canonical templates into every SDK repo |
 | `scripts/splice-sdk-nav.py` | Local helper to rebuild `docs.json`'s SDK nav from `_pages.json` artifacts |

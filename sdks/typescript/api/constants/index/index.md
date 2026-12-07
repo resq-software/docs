@@ -2,12 +2,6 @@
 
 ## References
 
-### brand
-
-Re-exports [brand](../brand/variables/brand)
-
-***
-
 ### ColorRole
 
 Re-exports [ColorRole](../tokens/type-aliases/ColorRole)

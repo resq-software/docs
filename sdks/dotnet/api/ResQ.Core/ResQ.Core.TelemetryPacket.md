@@ -42,7 +42,7 @@ progress\. It is used for real\-time monitoring and logging\.
 | [BatteryVoltage](./ResQ.Core.TelemetryPacket.BatteryVoltage.md 'ResQ\.Core\.TelemetryPacket\.BatteryVoltage') | Battery voltage in volts\. |
 | [CameraOk](./ResQ.Core.TelemetryPacket.CameraOk.md 'ResQ\.Core\.TelemetryPacket\.CameraOk') | True if camera is functioning normally\. |
 | [CurrentMissionId](./ResQ.Core.TelemetryPacket.CurrentMissionId.md 'ResQ\.Core\.TelemetryPacket\.CurrentMissionId') | ID of the current mission, if any\. |
-| [Detections](./ResQ.Core.TelemetryPacket.Detections.md 'ResQ\.Core\.TelemetryPacket\.Detections') | List of AI detections from this telemetry packet\. |
+| [Detections](./ResQ.Core.TelemetryPacket.Detections.md 'ResQ\.Core\.TelemetryPacket\.Detections') | List of detections from this telemetry packet\. |
 | [DroneId](./ResQ.Core.TelemetryPacket.DroneId.md 'ResQ\.Core\.TelemetryPacket\.DroneId') | Unique identifier for the drone\. |
 | [GpsOk](./ResQ.Core.TelemetryPacket.GpsOk.md 'ResQ\.Core\.TelemetryPacket\.GpsOk') | True if GPS is functioning normally\. |
 | [ImuOk](./ResQ.Core.TelemetryPacket.ImuOk.md 'ResQ\.Core\.TelemetryPacket\.ImuOk') | True if IMU is functioning normally\. |
@@ -50,7 +50,7 @@ progress\. It is used for real\-time monitoring and logging\.
 | [Position](./ResQ.Core.TelemetryPacket.Position.md 'ResQ\.Core\.TelemetryPacket\.Position') | Current geographic position of the drone\. |
 | [SequenceNumber](./ResQ.Core.TelemetryPacket.SequenceNumber.md 'ResQ\.Core\.TelemetryPacket\.SequenceNumber') | Sequence number for ordering telemetry packets\. |
 | [Status](./ResQ.Core.TelemetryPacket.Status.md 'ResQ\.Core\.TelemetryPacket\.Status') | Current operational status\. |
-| [SwarmId](./ResQ.Core.TelemetryPacket.SwarmId.md 'ResQ\.Core\.TelemetryPacket\.SwarmId') | Optional swarm identifier if the drone is part of a swarm\. |
+| [SwarmId](./ResQ.Core.TelemetryPacket.SwarmId.md 'ResQ\.Core\.TelemetryPacket\.SwarmId') | Optional fleet\-group identifier for the drone\. |
 | [ThermalOk](./ResQ.Core.TelemetryPacket.ThermalOk.md 'ResQ\.Core\.TelemetryPacket\.ThermalOk') | True if thermal sensor is functioning normally\. |
 | [Timestamp](./ResQ.Core.TelemetryPacket.Timestamp.md 'ResQ\.Core\.TelemetryPacket\.Timestamp') | UTC timestamp when the telemetry was recorded\. |
 | [Velocity](./ResQ.Core.TelemetryPacket.Velocity.md 'ResQ\.Core\.TelemetryPacket\.Velocity') | Current velocity vector in NED frame\. |

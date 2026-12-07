@@ -7,7 +7,7 @@ sidebarTitle: 'RunSingleDroneSurveyAsync()'
 ## ScenarioRunner\.RunSingleDroneSurveyAsync\(\) Method
 
 Scenario 1: Single drone survey mission \(2 minutes\)\.
-Tests basic telemetry, detection, and blockchain recording\.
+Tests basic telemetry and detection\.
 
 ```csharp
 public System.Threading.Tasks.Task RunSingleDroneSurveyAsync();

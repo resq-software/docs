@@ -6,7 +6,7 @@ sidebarTitle: 'DetectionType'
 
 ## DetectionType Enum
 
-Defines types of detections that can be identified by drone sensors and AI systems\.
+Defines types of detections\.
 
 ```csharp
 public enum DetectionType
@@ -75,7 +75,3 @@ else if (detection.Type == DetectionType.Fire)
 }
 ```
 
-### Remarks
-These detection types represent the various objects, phenomena, and situations
-that the ResQ AI detection system can identify from drone sensor data including
-visual, thermal, and multi\-spectral imagery\.

@@ -25,7 +25,7 @@ steps. `@resq-systems/math` and `@resq-systems/types` are new packages with no
 
 ## 2026-04
 
-**Rust CLI tools renamed.** The seven CLI tools were renamed on 3 April 2026.
+**Rust CLI tools renamed.** Four CLI tools were renamed on 3 April 2026.
 The old crate names stopped at `0.1.9` and are no longer published; the new
 names continue the version series.
 
@@ -33,10 +33,7 @@ names continue the version series.
 |-----|-----|
 | `resq-bin-explorer` | `resq-bin` |
 | `resq-cleanup` | `resq-clean` |
-| `resq-deploy-cli` | `resq-deploy` |
 | `resq-flamegraph` | `resq-flame` |
-| `resq-health-checker` | `resq-health` |
-| `resq-log-viewer` | `resq-logs` |
 | `resq-perf-monitor` | `resq-perf` |
 
 ## 2026-03

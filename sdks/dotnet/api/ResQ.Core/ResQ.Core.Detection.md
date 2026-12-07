@@ -6,7 +6,7 @@ sidebarTitle: 'Detection'
 
 ## Detection Class
 
-Represents an AI detection result from drone sensors\.
+Represents a detection result from drone sensors\.
 
 ```csharp
 public record Detection : System.IEquatable<ResQ.Core.Detection>
@@ -30,12 +30,12 @@ var detection = new Detection
 ```
 
 ### Remarks
-Detection records contain information about objects or phenomena identified
-by the AI vision system, including location, confidence, and evidence links\.
+Detection records contain information about a detected object or phenomenon,
+including location, confidence, and evidence links\.
 
 | Properties | |
 | :--- | :--- |
-| [Confidence](./ResQ.Core.Detection.Confidence.md 'ResQ\.Core\.Detection\.Confidence') | AI confidence score \(0\.0 to 1\.0\)\. |
+| [Confidence](./ResQ.Core.Detection.Confidence.md 'ResQ\.Core\.Detection\.Confidence') | Confidence score \(0\.0 to 1\.0\)\. |
 | [DetectedAt](./ResQ.Core.Detection.DetectedAt.md 'ResQ\.Core\.Detection\.DetectedAt') | UTC timestamp when the detection was made\. |
 | [DetectionId](./ResQ.Core.Detection.DetectionId.md 'ResQ\.Core\.Detection\.DetectionId') | Unique identifier for this detection\. |
 | [EvidenceCid](./ResQ.Core.Detection.EvidenceCid.md 'ResQ\.Core\.Detection\.EvidenceCid') | IPFS CID of the evidence file, if uploaded\. |

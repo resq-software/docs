@@ -16,7 +16,7 @@ http://www.apache.org/licenses/LICENSE-2.0
 
 Geographic utilities for drone navigation
 
-Provides geospatial calculations for drone swarm coordination, including distance calculations and coordinate validation.
+Provides geospatial calculations for drone coordination, including distance calculations and coordinate validation.
 
 :::note
 All coordinates use WGS84 coordinate system 
@@ -43,8 +43,6 @@ Provides geofencing primitives for checking positions and flight paths against n
 * Point-in-polygon checking
 
 * Path/line segment intersection detection
-
-This module implements AV-03 (Geofencing) control from the compliance catalog. Used by strategic-dtsop to reject flight plans intersecting NFZ polygons.
 
 :::note
 All coordinates use WGS84 coordinate system 

@@ -6,7 +6,7 @@
 
 **Modules**
 
-- [`audit`](#audit) - Blockchain event auditing.
+- [`audit`](#audit) - Security and quality audit.
 - [`commit`](#commit) - AI-powered commit message generation.
 - [`completions`](#completions) - Shell-completion emitter (`resq completions <shell>`).
 - [`copyright`](#copyright) - Copyright header management.
@@ -24,11 +24,7 @@
 
 ## Module: audit
 
-Blockchain event auditing.
-Blockchain audit command.
-
-Queries Neo N3 and Solana blockchains for ResQ event records,
-providing audit trails for incident response and delivery verification.
+Security and quality audit.
 
 
 

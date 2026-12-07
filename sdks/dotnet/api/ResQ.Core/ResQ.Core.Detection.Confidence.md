@@ -6,7 +6,7 @@ sidebarTitle: 'Confidence'
 
 ## Detection\.Confidence Property
 
-AI confidence score \(0\.0 to 1\.0\)\.
+Confidence score \(0\.0 to 1\.0\)\.
 
 ```csharp
 public float Confidence { get; init; }

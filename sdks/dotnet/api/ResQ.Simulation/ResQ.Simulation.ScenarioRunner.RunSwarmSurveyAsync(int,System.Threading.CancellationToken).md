@@ -6,7 +6,7 @@ sidebarTitle: 'RunSwarmSurveyAsync(int, CancellationToken)'
 
 ## ScenarioRunner\.RunSwarmSurveyAsync\(int, CancellationToken\) Method
 
-Scenario 2: Swarm of N drones coordinated search \(5 minutes\)\.
+Scenario 2: N simulated drones running a coordinated search \(5 minutes\)\.
 Tests coordination and concurrent telemetry\.
 
 ```csharp

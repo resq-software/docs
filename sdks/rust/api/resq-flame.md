@@ -114,7 +114,7 @@ resq-flame --open hce --duration 3000
 |--------|--------|-------------|
 | Coordination HCE | `hce` | Node.js/Bun service via HTTP metrics |
 | Infrastructure API | `api` | Rust backend via pprof |
-| Intelligence PDIE | `python` | Python AI engine via py-spy |
+| PDIE | `python` | Python service via py-spy |
 | Linux Perf | `perf` | System-wide profiling via `perf record` |
 
 ## TUI Keybindings

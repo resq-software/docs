@@ -37,8 +37,6 @@
   "analytics/resq/variables/GA4_ID_PATTERN",
   "analytics/resq/variables/RESQ_SUBDOMAIN_ALLOWLIST",
   "analytics/resq/variables/isCookieDomain",
-  "constants/brand/index",
-  "constants/brand/variables/brand",
   "constants/index",
   "constants/index/index",
   "constants/tokens/index",

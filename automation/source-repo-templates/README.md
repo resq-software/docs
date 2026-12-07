@@ -5,9 +5,8 @@ runs its own native API-doc generator and opens a PR against this docs repo
 with the rendered MDX. This folder holds the canonical workflow YAML for
 each language so the pattern stays uniform across the org.
 
-This is distinct from the OpenAPI-driven `api-reference/` group, which is
-generated from `specs/*.json` at Mintlify build time. These templates
-cover per-language SDK reference docs (TypeDoc, DocFX, etc.).
+These templates cover per-language SDK reference docs (TypeDoc, DocFX,
+etc.).
 
 ## Pattern
 

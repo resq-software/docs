@@ -2,6 +2,5 @@
 
 ## Modules
 
-- [brand](./brand)
 - [index](./index)
 - [tokens](./tokens)

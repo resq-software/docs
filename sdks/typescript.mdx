@@ -1,18 +1,18 @@
 ---
 title: "TypeScript SDK"
-description: "Install @resq-systems packages and call the ResQ APIs from Node.js, the browser, or Bun."
+description: "Install @resq-systems packages for Node.js, the browser, or Bun."
 ---
 
 The ResQ TypeScript SDK lives in the
 [`resq-software/npm`](https://github.com/resq-software/npm) workspace. It
-publishes a UI component library plus seven standalone utility packages
-under the `@resq-systems/*` scope. The packages are Effect-based, with zero or
+publishes a UI component library plus standalone utility packages under
+the `@resq-systems/*` scope. Some packages are Effect-based, with zero or
 peer dependencies where it matters.
 
 | Package | Purpose |
 |---------|---------|
 | `@resq-systems/http` | HTTP client utilities |
-| `@resq-systems/security` | Auth and crypto helpers |
+| `@resq-systems/security` | Encryption, input validation, and PII sanitization |
 | `@resq-systems/dsa` | Zero-dependency data structures |
 | `@resq-systems/logger` | Structured logging |
 | `@resq-systems/rate-limiting` | Rate-limiting primitives |
@@ -23,8 +23,7 @@ peer dependencies where it matters.
   **Moving from `@resq-sw/*`?** These packages were previously published under
   the `@resq-sw` scope. That scope stopped receiving updates on 2026-07-09 and
   is not deprecated on npm, so installs still resolve — silently, to a stale
-  version. `@resq-sw/http` is pinned at `0.2.0` while `@resq-systems/http` is
-  at `2.0.1`.
+  version. `@resq-sw/http`, for example, stopped at `0.2.0`.
 
   Replace the scope in your `package.json` and reinstall:
 
@@ -64,74 +63,26 @@ peer dependencies where it matters.
   ```
 </CodeGroup>
 
-## Authenticate
+## Retries and rate limits
 
-You can call `POST /login` directly with `fetch` while you're getting set
-up. The packages provide higher-level wrappers — see the package READMEs
-for their current API.
-
-```ts
-const res = await fetch("https://api.resq.software/login", {
-  method: "POST",
-  headers: { "Content-Type": "application/json" },
-  body: JSON.stringify({
-    username: process.env.RESQ_USERNAME,
-    password: process.env.RESQ_PASSWORD,
-  }),
-});
-
-if (!res.ok) {
-  throw new Error(`login failed: ${res.status}`);
-}
-
-const { token, expires_at } = (await res.json()) as {
-  token: string;
-  expires_at: number;
-};
-```
-
-Treat `expires_at` (Unix seconds) as authoritative — refresh proactively
-when fewer than 60 seconds remain. See [Authentication](/authentication)
-for rotation guidance.
-
-## First call
-
-```ts
-const res = await fetch("https://api.resq.software/evidence", {
-  headers: { Authorization: `Bearer ${token}` },
-});
-
-if (!res.ok) {
-  throw new Error(`evidence list failed: ${res.status}`);
-}
-
-const evidence = await res.json();
-```
-
-## Errors
-
-The API rejects with HTTP status codes; bodies follow the envelope at
-[Errors](/errors). For retry/backoff, the `@resq-systems/rate-limiting` and
-`@resq-systems/http` packages provide ready-made primitives — refer to the
+`@resq-systems/http` provides retries, timeouts, and schema validation, and
+`@resq-systems/rate-limiting` provides rate-limiting and throttling
+primitives — refer to the
 [`resq-software/npm`](https://github.com/resq-software/npm) README for
 their current shape.
 
 ## Browser
 
-The packages ship native ESM and tree-shake cleanly. In the browser:
-
-- Never embed long-lived credentials in client JavaScript.
-- Issue short-lived operator tokens server-side and hand them to the page.
-- Use a same-site, HTTP-only cookie or `sessionStorage` (memory only) to
-  hold the token; clear on logout.
+The packages ship as native ES modules. Never embed long-lived credentials
+in client JavaScript.
 
 ## Next
 
 <CardGroup cols={2}>
-  <Card title="API reference" icon="code" href="/api-reference/introduction">
-    Full endpoint catalog for both APIs.
-  </Card>
   <Card title="Other SDKs" icon="rocket" href="/sdks">
     Python, Rust, .NET, and more.
+  </Card>
+  <Card title="SDK changelog" icon="list" href="/changelog">
+    Released versions, newest first.
   </Card>
 </CardGroup>

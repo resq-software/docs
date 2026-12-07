@@ -8,7 +8,6 @@ augmentation to get type-safe `track()` calls:
 ```ts
 declare module "@resq-systems/analytics" {
   interface AnalyticsEvents {
-    "briefing_requested": { tier: "civilian" | "defense" };
     "cta_clicked": { id: string; section: string };
   }
 }

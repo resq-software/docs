@@ -1,14 +1,11 @@
 ---
 title: "C++ SDK"
-description: "Install ResQ C++ libraries via vcpkg or build them from source for high-performance integration paths."
+description: "Add the ResQ C++ library resq-common with CMake FetchContent or build it from source."
 ---
 
-The ResQ C++ libraries at
-[`resq-software/vcpkg`](https://github.com/resq-software/vcpkg) ship as
-header-only and static-library packages installable through the
-[vcpkg](https://vcpkg.io) package manager. They are intended for
-performance-sensitive components that integrate with the ResQ platform
-from native code.
+The ResQ C++ library at
+[`resq-software/vcpkg`](https://github.com/resq-software/vcpkg) ships as a
+header-only C++17 package.
 
 | Package | Role |
 |---------|------|
@@ -20,16 +17,16 @@ from native code.
   Doxygen comments and lives under Generated Package References → C++.
 </Note>
 
-## Install via vcpkg
-
-```bash
-vcpkg install resq-common
-```
-
-Then in your `CMakeLists.txt`:
+## Add with CMake FetchContent
 
 ```cmake
-find_package(resq-common CONFIG REQUIRED)
+include(FetchContent)
+FetchContent_Declare(
+  resq-common
+  GIT_REPOSITORY https://github.com/resq-software/vcpkg
+  GIT_TAG        resq-common@v0.1.0
+)
+FetchContent_MakeAvailable(resq-common)
 target_link_libraries(your_target PRIVATE resq::common)
 ```
 
@@ -42,7 +39,6 @@ cmake -S . -B build
 cmake --build build
 ```
 
-The build emits static libraries; headers are in
-`packages/<pkg>/include/`. See the
-[README](https://github.com/resq-software/vcpkg#readme) for the
+The library is header-only; headers are in `packages/<pkg>/include/`. See
+the [README](https://github.com/resq-software/vcpkg#readme) for the
 authoritative integration guide.
