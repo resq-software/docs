@@ -4,14 +4,14 @@ sidebarTitle: 'ResQ Perf'
 
 # resq-perf
 
-> **Version:** `v0.1.18` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-perf) · **API docs:** [docs.rs](https://docs.rs/resq-perf/0.1.18)
+> **Version:** `v0.1.28` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-perf) · **API docs:** [docs.rs](https://docs.rs/resq-perf/0.1.28)
 
 Real-time CPU and memory performance TUI for ResQ platform
 
 ## Overview
 
 [![Crates.io](https://img.shields.io/crates/v/resq-perf.svg)](https://crates.io/crates/resq-perf)
-[![License](https://img.shields.io/crates/l/resq-perf.svg)](https://github.com/resq-software/crates/blob/master/LICENSE)
+[![License](https://img.shields.io/crates/l/resq-perf.svg)](LICENSE)
 
 Real-time performance monitoring dashboard for ResQ services. Polls a service's `/status` endpoint and displays live memory usage, response latency, and heap object breakdowns in a three-column Ratatui TUI with sparkline history charts.
 
@@ -220,11 +220,11 @@ Response time in the header is color-coded:
 
 ## Related Tools
 
-- [`resq-flame`](https://github.com/resq-software/crates/blob/master/crates/resq-flame/README.md) -- CPU flame graph profiler
+- [`resq-flame`](https://github.com/resq-software/crates/blob/resq-cli-v0.5.5/crates/resq-flame/README.md) -- CPU flame graph profiler
 
-For comprehensive profiling workflows see the [`resq-flame` README](https://github.com/resq-software/crates/blob/master/crates/resq-flame/README.md).
+For comprehensive profiling workflows see [`docs/PROFILING_FLAMEGRAPH_GUIDE.md`](https://github.com/resq-software/crates/blob/resq-cli-v0.5.5/docs/PROFILING_FLAMEGRAPH_GUIDE.md).
 
 ## License
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/master/LICENSE) for details.
+Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/resq-cli-v0.5.5/LICENSE) for details.
 

@@ -1,9 +1,9 @@
 # resq-cli
 
-> **Version:** `v0.3.2` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-cli) · **API docs:** [docs.rs](https://docs.rs/resq-cli/0.3.2)
+> **Version:** `v0.5.5` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-cli) · **API docs:** [docs.rs](https://docs.rs/resq-cli/0.5.5)
 
 [![Crates.io](https://img.shields.io/crates/v/resq-cli.svg)](https://crates.io/crates/resq-cli)
-[![License](https://img.shields.io/crates/l/resq-cli.svg)](https://github.com/resq-software/crates/blob/master/LICENSE)
+[![License](https://img.shields.io/crates/l/resq-cli.svg)](LICENSE)
 
 Unified developer CLI for the ResQ platform. Provides commands for license header management, security auditing, secret scanning, dependency cost analysis, image placeholder generation, documentation export, monorepo versioning, and launching a suite of interactive TUI tools.
 
@@ -94,12 +94,14 @@ The following workspace aliases are defined in `.cargo/config.toml`:
 
 Adds or checks copyright/license headers across all source files in the repository. Supports multiple comment styles (C-style block, XML/HTML, hash-line, double-dash, Elisp, AsciiDoc). Shebangs (`#!/...`) are always preserved at line 0.
 
+Rewriting a header replaces only the header itself: other comments around it are kept. A header is reported and left as it is when it carries another licence (see `--relicense`), names more than one copyright holder, or cannot be told apart from the text around it.
+
 #### Arguments
 
 | Flag / Option | Type | Default | Description |
 | --- | --- | --- | --- |
 | `-l, --license <LICENSE>` | `String` | `apache-2.0` | License type: `apache-2.0`, `mit`, `gpl-3.0`, `bsd-3-clause` |
-| `-a, --author <AUTHOR>` | `String` | `ResQ` | Copyright holder name |
+| `-a, --author <AUTHOR>` | `String` | `ResQ Systems, Inc.` | Copyright holder name |
 | `-y, --year <YEAR>` | `String` | current year | Copyright year |
 | `--force` | `bool` | `false` | Overwrite existing headers |
 | `--dry-run` | `bool` | `false` | Preview changes without writing files |
@@ -540,7 +542,7 @@ The `pre-commit` and `audit` commands shell out to external tools (`osv-scanner`
 
 ## License
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/master/LICENSE) for the full text.
+Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/resq-cli-v0.5.5/LICENSE) for the full text.
 
 ## Modules
 

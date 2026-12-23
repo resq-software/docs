@@ -29,14 +29,14 @@ Detected terminal color capability.
 - `Light` - Light terminal background.
 - `None` - No color support — plain text only.
 
-**Traits:** Eq, Copy
+**Traits:** Copy, Eq
 
 **Trait Implementations:**
 
 - **PartialEq**
-  - `fn eq(self: &Self, other: &ColorMode) -> bool`
+  - `fn eq(self: &Self, other: &Self) -> bool`
 - **Clone**
-  - `fn clone(self: &Self) -> ColorMode`
+  - `fn clone(self: &Self) -> Self`
 - **Debug**
   - `fn fmt(self: &Self, f: & mut $crate::fmt::Formatter) -> $crate::fmt::Result`
 

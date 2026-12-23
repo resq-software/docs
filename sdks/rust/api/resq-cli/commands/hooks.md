@@ -32,9 +32,6 @@ Arguments for the `hooks` command.
 
 **Trait Implementations:**
 
-- **CommandFactory**
-  - `fn command<'b>() -> clap::Command`
-  - `fn command_for_update<'b>() -> clap::Command`
 - **Debug**
   - `fn fmt(self: &Self, f: & mut $crate::fmt::Formatter) -> $crate::fmt::Result`
 - **Args**
@@ -46,6 +43,9 @@ Arguments for the `hooks` command.
   - `fn from_arg_matches_mut(__clap_arg_matches: & mut clap::ArgMatches) -> ::std::result::Result<Self, clap::Error>`
   - `fn update_from_arg_matches(self: & mut Self, __clap_arg_matches: &clap::ArgMatches) -> ::std::result::Result<(), clap::Error>`
   - `fn update_from_arg_matches_mut(self: & mut Self, __clap_arg_matches: & mut clap::ArgMatches) -> ::std::result::Result<(), clap::Error>`
+- **CommandFactory**
+  - `fn command<'b>() -> clap::Command`
+  - `fn command_for_update<'b>() -> clap::Command`
 
 
 

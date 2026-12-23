@@ -23,7 +23,7 @@ CLI arguments for the secrets scanning command.
 **Fields:**
 - `root: std::path::PathBuf` - Root directory to scan (defaults to project root)
 - `git_only: bool` - Only scan git-tracked files
-- `verbose: bool` - Show verbose output (print matched content)
+- `verbose: bool` - Report progress, and a redacted excerpt of each history finding.
 - `allowlist: Option<std::path::PathBuf>` - Path to allowlist file (one pattern per line)
 - `staged: bool` - Scan staged changes only (for pre-commit hook integration)
 - `history: bool` - Also scan git history (all commits reachable from HEAD)

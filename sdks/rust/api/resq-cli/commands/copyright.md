@@ -27,10 +27,12 @@ CLI arguments for the copyright header management command.
 - `force: bool` - Overwrite existing headers
 - `dry_run: bool` - Preview changes without writing files
 - `check: bool` - Check for missing headers (CI mode, exits non-zero if any missing)
-- `verbose: bool` - Print detailed processing info
+- `relicense: bool` - Replace a header that carries a different licence from `--license`.
+- `verbose: bool` - Print detailed processing info.
 - `glob: Vec<String>` - Glob patterns to match files (e.g. "src/**/*.rs")
 - `ext: Vec<String>` - File extensions to include (e.g. --ext rs,js,py)
 - `exclude: Vec<String>` - Patterns to exclude from processing
+- `paths: Vec<std::path::PathBuf>` - Files to process. Without these, every tracked file in the repository is
 
 **Trait Implementations:**
 
