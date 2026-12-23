@@ -23,11 +23,11 @@ CLI arguments for the secrets scanning command.
 **Fields:**
 - `root: std::path::PathBuf` - Root directory to scan (defaults to project root)
 - `git_only: bool` - Only scan git-tracked files
-- `verbose: bool` - Show verbose output (print matched content)
-- `allowlist: Option<std::path::PathBuf>` - Path to allowlist file (one pattern per line)
+- `verbose: bool` - Report progress, and a redacted excerpt of each history finding.
+- `allowlist: Option<std::path::PathBuf>` - Path to allowlist file, one entry per line: `pattern` matches the line or
 - `staged: bool` - Scan staged changes only (for pre-commit hook integration)
-- `history: bool` - Also scan git history (all commits reachable from HEAD)
-- `since: Option<String>` - Limit history scan to commits after this rev/date (e.g. "30 days ago", "v1.0.0")
+- `history: bool` - Also scan git history (every commit on any ref); a finding fails the scan
+- `since: Option<String>` - Limit history to commits after a commit (up to HEAD) or a date on any ref (e.g. "v1.0.0", "30 days ago")
 
 **Trait Implementations:**
 

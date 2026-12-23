@@ -4,14 +4,14 @@ sidebarTitle: 'ResQ Flame'
 
 # resq-flame
 
-> **Version:** `v0.1.18` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-flame) · **API docs:** [docs.rs](https://docs.rs/resq-flame/0.1.18)
+> **Version:** `v0.1.28` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-flame) · **API docs:** [docs.rs](https://docs.rs/resq-flame/0.1.28)
 
 SVG CPU flame graph profiler for ResQ services
 
 ## Overview
 
 [![Crates.io](https://img.shields.io/crates/v/resq-flame.svg)](https://crates.io/crates/resq-flame)
-[![License](https://img.shields.io/crates/l/resq-flame.svg)](https://github.com/resq-software/crates/blob/master/LICENSE)
+[![License](https://img.shields.io/crates/l/resq-flame.svg)](LICENSE)
 
 Interactive CPU profiler and SVG flame graph generator for ResQ services. Provides a TUI for selecting profiling targets and a subcommand interface for scripted profiling, piping output through `inferno-flamegraph`.
 
@@ -183,5 +183,5 @@ resq-flame --output after.svg hce --duration 30000
 
 ## License
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/master/LICENSE) for details.
+Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/resq-cli-v0.5.6/LICENSE) for details.
 

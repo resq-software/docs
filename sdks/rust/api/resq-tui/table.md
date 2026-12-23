@@ -28,14 +28,14 @@ Column alignment.
 - `Left` - Left-aligned (default).
 - `Right` - Right-aligned.
 
-**Traits:** Eq, Copy
+**Traits:** Copy, Eq
 
 **Trait Implementations:**
 
 - **PartialEq**
-  - `fn eq(self: &Self, other: &Align) -> bool`
+  - `fn eq(self: &Self, other: &Self) -> bool`
 - **Clone**
-  - `fn clone(self: &Self) -> Align`
+  - `fn clone(self: &Self) -> Self`
 - **Debug**
   - `fn fmt(self: &Self, f: & mut $crate::fmt::Formatter) -> $crate::fmt::Result`
 
