@@ -2,7 +2,7 @@
 
 > `const` **validateResponse**: \<`T`\>(...`args`) =&gt; `Effect`\<`T`, [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `never`\>
 
-Defined in: [packages/http/src/response.ts:67](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response.ts#L67)
+Defined in: packages/http/src/response.ts:67
 
 **`Internal`**
 

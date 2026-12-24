@@ -2,7 +2,7 @@
 
 > **BaseUrl** = `string` \| (() =&gt; `string` \| `undefined`)
 
-Defined in: [packages/http/src/url.ts:60](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/url.ts#L60)
+Defined in: packages/http/src/url.ts:60
 
 Where relative request paths are resolved: an absolute `http(s)` URL, or a
 function evaluated each time a request runs (never when the effect is built).

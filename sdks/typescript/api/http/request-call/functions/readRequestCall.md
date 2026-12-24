@@ -2,7 +2,7 @@
 
 > **readRequestCall**(`init`, `redactedQueryNames`): \{ `_tag`: `"Rejected"`; `error`: [`FetcherError`](../../errors/classes/FetcherError); `terminalOnError`: `boolean`; \} \| [`RequestCall`](../interfaces/RequestCall)
 
-Defined in: [packages/http/src/request-call.ts:120](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request-call.ts#L120)
+Defined in: packages/http/src/request-call.ts:120
 
 **`Internal`**
 

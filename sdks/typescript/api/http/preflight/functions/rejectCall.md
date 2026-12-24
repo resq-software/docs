@@ -2,7 +2,7 @@
 
 > **rejectCall**(`options`, `message`, `url`, `reason`): `object`
 
-Defined in: [packages/http/src/preflight.ts:235](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/preflight.ts#L235)
+Defined in: packages/http/src/preflight.ts:235
 
 **`Internal`**
 

@@ -2,7 +2,7 @@
 
 > **unfollowedRedirect**(`response`, `mode`, `maxRedirects`, `hop?`): [`UnfollowedRedirect`](../interfaces/UnfollowedRedirect) \| `undefined`
 
-Defined in: [packages/http/src/redirect-policy.ts:218](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect-policy.ts#L218)
+Defined in: packages/http/src/redirect-policy.ts:218
 
 **`Internal`**
 

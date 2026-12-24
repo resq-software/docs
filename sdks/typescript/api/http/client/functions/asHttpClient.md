@@ -2,7 +2,7 @@
 
 > **asHttpClient**\<`E`\>(`client`): `HttpClient`
 
-Defined in: [packages/http/src/client.ts:308](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/client.ts#L308)
+Defined in: packages/http/src/client.ts:308
 
 Turns `client` into an `HttpClient` service value, so a client built with
 `HttpClient.withCircuitBreaker` or `HttpClient.withRateLimiter` can be provided

@@ -2,7 +2,7 @@
 
 > **encodeRequest**(`method`, `url`, `body`, `bodyType`, `strict?`): [`EncodedRequest`](../type-aliases/EncodedRequest)
 
-Defined in: [packages/http/src/request-body.ts:88](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request-body.ts#L88)
+Defined in: packages/http/src/request-body.ts:88
 
 **`Internal`**
 

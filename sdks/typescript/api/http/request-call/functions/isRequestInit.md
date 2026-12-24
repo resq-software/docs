@@ -2,7 +2,7 @@
 
 > **isRequestInit**(`init`): `init is object`
 
-Defined in: [packages/http/src/request-call.ts:82](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request-call.ts#L82)
+Defined in: packages/http/src/request-call.ts:82
 
 **`Internal`**
 

@@ -2,7 +2,7 @@
 
 > **ResolvedFuture** = `{ readonly [Flag in keyof Required<FutureOptions>]: boolean }`
 
-Defined in: [packages/http/src/options.ts:412](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L412)
+Defined in: packages/http/src/options.ts:412
 
 **`Internal`**
 

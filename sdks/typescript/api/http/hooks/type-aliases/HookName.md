@@ -2,7 +2,7 @@
 
 > **HookName** = [`ObserverName`](./ObserverName) \| `"retryOn"`
 
-Defined in: [packages/http/src/hooks.ts:49](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/hooks.ts#L49)
+Defined in: packages/http/src/hooks.ts:49
 
 **`Internal`**
 

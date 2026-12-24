@@ -2,7 +2,7 @@
 
 > **BodyOptions** = \{ `body?`: [`RequestBody`](./RequestBody); `bodyType?`: `"json"` \| `"text"` \| `"form"`; \} \| \{ `body?`: [`RawBody`](./RawBody); `bodyType`: `"raw"`; \} \| \{ `body?`: [`UrlEncodedBody`](./UrlEncodedBody); `bodyType`: `"urlencoded"`; \}
 
-Defined in: [packages/http/src/types.ts:1109](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L1109)
+Defined in: packages/http/src/types.ts:1109
 
 A body given in the options, as `request()` takes it and `del()` and
 `options()` take it as `options.body`, tied to the `bodyType` that sends it:

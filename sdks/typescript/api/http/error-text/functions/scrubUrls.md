@@ -2,7 +2,7 @@
 
 > **scrubUrls**(`message`, `replacements`, `names`): `string`
 
-Defined in: [packages/http/src/error-text.ts:80](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/error-text.ts#L80)
+Defined in: packages/http/src/error-text.ts:80
 
 **`Internal`**
 

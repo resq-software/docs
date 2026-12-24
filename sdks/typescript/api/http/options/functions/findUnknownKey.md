@@ -2,7 +2,7 @@
 
 > **findUnknownKey**(`value`, `allowed`): \{ `key`: `string`; \} \| `"unreadable"` \| `undefined`
 
-Defined in: [packages/http/src/options.ts:329](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L329)
+Defined in: packages/http/src/options.ts:329
 
 **`Internal`**
 

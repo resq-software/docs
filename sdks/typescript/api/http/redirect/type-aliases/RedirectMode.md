@@ -2,7 +2,7 @@
 
 > **RedirectMode** = `"transport"` \| `"follow"` \| `"refuse"`
 
-Defined in: [packages/http/src/redirect.ts:59](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect.ts#L59)
+Defined in: packages/http/src/redirect.ts:59
 
 How one request treats redirects.
 

@@ -2,7 +2,7 @@
 
 > **sanitizeRequestId**(`raw`): [`RequestId`](../type-aliases/RequestId)
 
-Defined in: [packages/http/src/security.ts:175](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/security.ts#L175)
+Defined in: packages/http/src/security.ts:175
 
 Sanitize a raw, untrusted correlation ID into a [RequestId](../type-aliases/RequestId) — the ONLY
 safe minting path for a caller-supplied value.

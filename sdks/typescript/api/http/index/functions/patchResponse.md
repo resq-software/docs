@@ -6,7 +6,7 @@ Issue an HTTP PATCH, as [patch](../../fetcher/functions/patch) does, and resolve
 
 > **patchResponse**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:263](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L263)
+Defined in: packages/http/src/response-verbs.ts:263
 
 ### Type Parameters
 
@@ -44,7 +44,7 @@ Defined in: [packages/http/src/response-verbs.ts:263](https://github.com/resq-so
 
 > **patchResponse**\<`T`\>(`url`, `body?`, `options?`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`T`\>
 
-Defined in: [packages/http/src/response-verbs.ts:273](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L273)
+Defined in: packages/http/src/response-verbs.ts:273
 
 ### Type Parameters
 
@@ -78,7 +78,7 @@ Defined in: [packages/http/src/response-verbs.ts:273](https://github.com/resq-so
 
 > **patchResponse**\<`S`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`Type`\<`S`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:280](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L280)
+Defined in: packages/http/src/response-verbs.ts:280
 
 ### Type Parameters
 
@@ -112,7 +112,7 @@ Defined in: [packages/http/src/response-verbs.ts:280](https://github.com/resq-so
 
 > **patchResponse**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:287](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L287)
+Defined in: packages/http/src/response-verbs.ts:287
 
 ### Type Parameters
 
@@ -150,7 +150,7 @@ Defined in: [packages/http/src/response-verbs.ts:287](https://github.com/resq-so
 
 > **patchResponse**\<`T`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`T`\>
 
-Defined in: [packages/http/src/response-verbs.ts:298](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L298)
+Defined in: packages/http/src/response-verbs.ts:298
 
 ### Type Parameters
 
@@ -184,7 +184,7 @@ Defined in: [packages/http/src/response-verbs.ts:298](https://github.com/resq-so
 
 > **patchResponse**\<`S`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`Type`\<`S`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:305](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L305)
+Defined in: packages/http/src/response-verbs.ts:305
 
 ### Type Parameters
 
@@ -218,7 +218,7 @@ Defined in: [packages/http/src/response-verbs.ts:305](https://github.com/resq-so
 
 > **patchResponse**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:312](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L312)
+Defined in: packages/http/src/response-verbs.ts:312
 
 ### Type Parameters
 
@@ -256,7 +256,7 @@ Defined in: [packages/http/src/response-verbs.ts:312](https://github.com/resq-so
 
 > **patchResponse**\<`T`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`T`\>
 
-Defined in: [packages/http/src/response-verbs.ts:323](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L323)
+Defined in: packages/http/src/response-verbs.ts:323
 
 ### Type Parameters
 
@@ -290,7 +290,7 @@ Defined in: [packages/http/src/response-verbs.ts:323](https://github.com/resq-so
 
 > **patchResponse**\<`S`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`Type`\<`S`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:330](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L330)
+Defined in: packages/http/src/response-verbs.ts:330
 
 ### Type Parameters
 

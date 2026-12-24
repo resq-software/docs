@@ -1,6 +1,6 @@
 # Interface: FutureOptions
 
-Defined in: [packages/http/src/types.ts:243](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L243)
+Defined in: packages/http/src/types.ts:243
 
 Opt-ins to behaviour that becomes the default in 4.0; see
 [FetcherOptions.future](./FetcherOptions#future). Each flag is `false` by default, which keeps
@@ -13,7 +13,7 @@ flag were on.
 
 > `readonly` `optional` **bodyFreeMessages?**: `boolean`
 
-Defined in: [packages/http/src/types.ts:355](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L355)
+Defined in: packages/http/src/types.ts:355
 
 Applies 4.0's error text: the `message`, `String(error)`, stack,
 `Cause.pretty` and `JSON.stringify` of every error the call produces hold
@@ -53,7 +53,7 @@ changed.
 
 > `readonly` `optional` **boundedDefaults?**: `boolean`
 
-Defined in: [packages/http/src/types.ts:405](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L405)
+Defined in: packages/http/src/types.ts:405
 
 Applies 4.0's defaults, so a call is bounded unless a bound is lifted on
 purpose. Each applies only to an option left unset; any value set,
@@ -77,7 +77,7 @@ purpose. Each applies only to an option left unset; any value set,
 
 > `readonly` `optional` **checkedRedirects?**: `boolean`
 
-Defined in: [packages/http/src/types.ts:441](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L441)
+Defined in: packages/http/src/types.ts:441
 
 Applies 4.0's redirect handling. Outside browser pages and workers (where
 neither `window` nor `location` exists) the fetcher follows every redirect
@@ -119,7 +119,7 @@ there, and the browser sets the limit.
 
 > `readonly` `optional` **strictBody?**: `boolean`
 
-Defined in: [packages/http/src/types.ts:387](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L387)
+Defined in: packages/http/src/types.ts:387
 
 Applies 4.0's request-body rules: a body is sent as written, or the call
 fails before anything is sent (`rejected`, attempt 1, passed to `onError`,
@@ -157,7 +157,7 @@ time. A body `request()` sends, or `del()` and `options()` take as
 
 > `readonly` `optional` **strictRetry?**: `boolean`
 
-Defined in: [packages/http/src/types.ts:283](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L283)
+Defined in: packages/http/src/types.ts:283
 
 Applies 4.0's retry rule. By default only failures that can recover are
 retried: transport failures (a `2xx` body that could not be read included),
@@ -203,7 +203,7 @@ provided with a cast) cannot be told apart from one and stays a retried
 
 > `readonly` `optional` **strictUrls?**: `boolean`
 
-Defined in: [packages/http/src/types.ts:459](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L459)
+Defined in: packages/http/src/types.ts:459
 
 Applies 4.0's input rule: an input that names a scheme other than `http` or
 `https` (`file:`, `data:`, `blob:`, `javascript:`, ...) fails pre-flight as
@@ -227,7 +227,7 @@ checked first.
 
 > `readonly` `optional` **terminalOnError?**: `boolean`
 
-Defined in: [packages/http/src/types.ts:321](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L321)
+Defined in: packages/http/src/types.ts:321
 
 Applies 4.0's [FetcherOptions.onError](./FetcherOptions#onerror): it fires exactly once for a
 call that fails with a `FetcherError` or `FetcherValidationError`, with the

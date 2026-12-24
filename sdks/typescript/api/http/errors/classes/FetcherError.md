@@ -1,6 +1,6 @@
 # Class: FetcherError
 
-Defined in: [packages/http/src/errors.ts:620](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L620)
+Defined in: packages/http/src/errors.ts:620
 
 Thrown for every fetcher failure other than a schema rejection: non-2xx
 responses, timeouts, deadlines, transport failures, JSON-parse failures, and
@@ -24,7 +24,7 @@ Tell the failures apart by [FetcherError.kind](#kind) and, for `rejected` and
 
 > **new FetcherError**(`message`, `url`, `status?`, `responseData?`, `attempt?`, `metadata?`): `FetcherError`
 
-Defined in: [packages/http/src/errors.ts:645](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L645)
+Defined in: packages/http/src/errors.ts:645
 
 #### Parameters
 
@@ -66,7 +66,7 @@ Defined in: [packages/http/src/errors.ts:645](https://github.com/resq-software/n
 
 > `readonly` **\_tag**: `"FetcherError"`
 
-Defined in: [packages/http/src/errors.ts:621](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L621)
+Defined in: packages/http/src/errors.ts:621
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [packages/http/src/errors.ts:621](https://github.com/resq-software/n
 
 > `readonly` **\[toStringTag\]**: `"FetcherError"` = `"FetcherError"`
 
-Defined in: [packages/http/src/errors.ts:622](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L622)
+Defined in: packages/http/src/errors.ts:622
 
 ***
 
@@ -172,7 +172,7 @@ Defined in: node\_modules/effect/dist/Runtime.d.ts:248
 
 > `readonly` `optional` **abortReason?**: `unknown`
 
-Defined in: [packages/http/src/errors.ts:629](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L629)
+Defined in: packages/http/src/errors.ts:629
 
 On an `aborted` failure, the signal's `reason` (by
   default the runtime's `AbortError`), of any type. It is the caller's own
@@ -184,7 +184,7 @@ On an `aborted` failure, the signal's `reason` (by
 
 > `readonly` `optional` **attempt?**: `number`
 
-Defined in: [packages/http/src/errors.ts:650](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L650)
+Defined in: packages/http/src/errors.ts:650
 
 Attempt number (1-indexed) at which the failure
   occurred. Pre-flight and body-encoding failures report `1`.
@@ -195,7 +195,7 @@ Attempt number (1-indexed) at which the failure
 
 > `readonly` `optional` **bodyExcerpt?**: `string`
 
-Defined in: [packages/http/src/errors.ts:631](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L631)
+Defined in: packages/http/src/errors.ts:631
 
 On a `status` or `parse` failure, the response body as
   text, cleaned of control characters and capped at `maxErrorBodyChars`, for
@@ -226,7 +226,7 @@ On a deadline error, the last attempt's failure; on a
 
 > `readonly` `optional` **contentType?**: `string`
 
-Defined in: [packages/http/src/errors.ts:630](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L630)
+Defined in: packages/http/src/errors.ts:630
 
 On a `parse` failure, the response's `Content-Type`
   (cleaned of control characters and capped), when it had one.
@@ -237,7 +237,7 @@ On a `parse` failure, the response's `Content-Type`
 
 > `readonly` `optional` **deadlineMs?**: `number`
 
-Defined in: [packages/http/src/errors.ts:628](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L628)
+Defined in: packages/http/src/errors.ts:628
 
 On a `deadline` failure, the `deadline` that elapsed.
 
@@ -247,7 +247,7 @@ On a `deadline` failure, the `deadline` that elapsed.
 
 > `readonly` `optional` **headers?**: [`FetcherErrorHeaders`](../type-aliases/FetcherErrorHeaders)
 
-Defined in: [packages/http/src/errors.ts:643](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L643)
+Defined in: packages/http/src/errors.ts:643
 
 On a `status` failure the fetcher builds: the response's headers named in
 [STATUS\_ERROR\_HEADERS](../variables/STATUS_ERROR_HEADERS), frozen, and an empty object when it carried
@@ -261,7 +261,7 @@ none of them. A `304` answering a conditional request keeps its `etag` and
 
 > `readonly` **kind**: [`FetcherErrorKind`](../type-aliases/FetcherErrorKind)
 
-Defined in: [packages/http/src/errors.ts:623](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L623)
+Defined in: packages/http/src/errors.ts:623
 
 What kind of failure this is (see [FetcherErrorKind](../type-aliases/FetcherErrorKind)).
 
@@ -271,7 +271,7 @@ What kind of failure this is (see [FetcherErrorKind](../type-aliases/FetcherErro
 
 > `readonly` `optional` **limit?**: `number`
 
-Defined in: [packages/http/src/errors.ts:632](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L632)
+Defined in: packages/http/src/errors.ts:632
 
 On a `too-large` failure, the `maxResponseBytes` the body
   went over.
@@ -282,7 +282,7 @@ On a `too-large` failure, the `maxResponseBytes` the body
 
 > `readonly` `optional` **location?**: `string`
 
-Defined in: [packages/http/src/errors.ts:635](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L635)
+Defined in: packages/http/src/errors.ts:635
 
 Under `future.checkedRedirects`, on a `redirect-limit`
   failure: where the redirect the fetcher did not follow pointed, resolved
@@ -323,7 +323,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1074
 
 > `readonly` `optional` **reason?**: [`FetcherErrorReason`](../type-aliases/FetcherErrorReason)
 
-Defined in: [packages/http/src/errors.ts:624](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L624)
+Defined in: packages/http/src/errors.ts:624
 
 Why a `rejected` or `transport` failure happened (see
   [FetcherErrorReason](../type-aliases/FetcherErrorReason)); absent for the other kinds.
@@ -334,7 +334,7 @@ Why a `rejected` or `transport` failure happened (see
 
 > `readonly` `optional` **received?**: `number`
 
-Defined in: [packages/http/src/errors.ts:633](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L633)
+Defined in: packages/http/src/errors.ts:633
 
 On a `too-large` failure, the declared `Content-Length`
   when `source` is `content-length` (no byte was read), or the bytes read when
@@ -346,7 +346,7 @@ On a `too-large` failure, the declared `Content-Length`
 
 > `readonly` `optional` **responseData?**: `unknown`
 
-Defined in: [packages/http/src/errors.ts:649](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L649)
+Defined in: packages/http/src/errors.ts:649
 
 Best-effort capture of the response body
   (parsed when possible, otherwise the raw text). **May contain sensitive
@@ -360,7 +360,7 @@ Best-effort capture of the response body
 
 > `readonly` `optional` **retryAfterMs?**: `number`
 
-Defined in: [packages/http/src/errors.ts:626](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L626)
+Defined in: packages/http/src/errors.ts:626
 
 Parsed `Retry-After` delay in milliseconds on `429`/`503` responses.
 
@@ -370,7 +370,7 @@ Parsed `Retry-After` delay in milliseconds on `429`/`503` responses.
 
 > `readonly` `optional` **source?**: [`FetcherErrorSizeSource`](../type-aliases/FetcherErrorSizeSource)
 
-Defined in: [packages/http/src/errors.ts:634](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L634)
+Defined in: packages/http/src/errors.ts:634
 
 On a `too-large` failure, where `received` came from.
 
@@ -392,7 +392,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 
 > `readonly` `optional` **status?**: `number`
 
-Defined in: [packages/http/src/errors.ts:648](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L648)
+Defined in: packages/http/src/errors.ts:648
 
 HTTP status code, when one was received: on a `status`
   failure, on a `parse`, `body-read` or `too-large` failure (the `2xx` whose
@@ -409,7 +409,7 @@ HTTP status code, when one was received: on a `status`
 
 > `readonly` `optional` **timeoutMs?**: `number`
 
-Defined in: [packages/http/src/errors.ts:627](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L627)
+Defined in: packages/http/src/errors.ts:627
 
 On a `timeout` failure, the `timeout` that elapsed.
 
@@ -419,7 +419,7 @@ On a `timeout` failure, the `timeout` that elapsed.
 
 > `readonly` `optional` **traceId?**: `string`
 
-Defined in: [packages/http/src/errors.ts:625](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L625)
+Defined in: packages/http/src/errors.ts:625
 
 Active trace ID or upstream `traceparent` trace ID when available.
 
@@ -429,7 +429,7 @@ Active trace ID or upstream `traceparent` trace ID when available.
 
 > `readonly` **url**: `string`
 
-Defined in: [packages/http/src/errors.ts:647](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L647)
+Defined in: packages/http/src/errors.ts:647
 
 The (redacted) request URL: userinfo, sensitive query values and
   sensitive fragment values are replaced with `REDACTED`.
@@ -462,7 +462,7 @@ not capture any frames.
 
 > **toSafeJSON**(): [`FetcherErrorSafeJSON`](../interfaces/FetcherErrorSafeJSON)
 
-Defined in: [packages/http/src/errors.ts:712](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L712)
+Defined in: packages/http/src/errors.ts:712
 
 The failure as a plain object for logging, without any response body text.
 `responseData`, `bodyExcerpt`, `cause` (which can be another failure with a
@@ -487,7 +487,7 @@ A new object on each call; fields the error does not have are left out.
 
 > **toString**(): `string`
 
-Defined in: [packages/http/src/errors.ts:738](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L738)
+Defined in: packages/http/src/errors.ts:738
 
 Render a single-line diagnostic including the URL and, when known, the HTTP
 status, retry attempt, and trace ID — suited for log lines where a full stack

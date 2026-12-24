@@ -2,7 +2,7 @@
 
 > **headResponse**(`url`, `options?`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`void`\>
 
-Defined in: [packages/http/src/response-verbs.ts:429](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L429)
+Defined in: packages/http/src/response-verbs.ts:429
 
 Issue an HTTP HEAD and resolve to the [FetcherResponse](../../types/interfaces/FetcherResponse) with no data: its
 `status`, `headers` (`Content-Length`, `ETag`, ...), URLs and attempts. A

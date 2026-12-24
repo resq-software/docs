@@ -2,7 +2,7 @@
 
 > `const` **DEFAULT\_REDACTED\_QUERY\_PARAMS**: `ReadonlyArray`\<`string` \| `RegExp`\>
 
-Defined in: [packages/http/src/observability.ts:82](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/observability.ts#L82)
+Defined in: packages/http/src/observability.ts:82
 
 Default query-parameter (and URL-fragment parameter) redaction rules, applied in
 error URLs, span attributes, and [httpRedactionLayer](./httpRedactionLayer).

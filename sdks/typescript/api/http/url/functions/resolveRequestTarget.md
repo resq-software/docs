@@ -2,7 +2,7 @@
 
 > **resolveRequestTarget**(`url`, `base`, `absoluteInput`): [`RequestTarget`](../interfaces/RequestTarget) \| `undefined`
 
-Defined in: [packages/http/src/url.ts:302](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/url.ts#L302)
+Defined in: packages/http/src/url.ts:302
 
 Parses the built request URL and decides whether the host lists apply.
 

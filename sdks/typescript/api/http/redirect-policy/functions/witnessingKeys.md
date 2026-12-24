@@ -2,7 +2,7 @@
 
 > **witnessingKeys**(`prepare`, `witness`): [`PrepareRequest`](../../redirect/type-aliases/PrepareRequest)
 
-Defined in: [packages/http/src/redirect-policy.ts:318](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect-policy.ts#L318)
+Defined in: packages/http/src/redirect-policy.ts:318
 
 **`Internal`**
 

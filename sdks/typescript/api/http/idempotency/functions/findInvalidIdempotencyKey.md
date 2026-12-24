@@ -2,7 +2,7 @@
 
 > **findInvalidIdempotencyKey**(`option`, `headers`, `originHeaders`): `string` \| `undefined`
 
-Defined in: [packages/http/src/idempotency.ts:121](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/idempotency.ts#L121)
+Defined in: packages/http/src/idempotency.ts:121
 
 **`Internal`**
 

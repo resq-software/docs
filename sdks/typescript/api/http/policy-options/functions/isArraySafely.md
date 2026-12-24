@@ -2,7 +2,7 @@
 
 > **isArraySafely**(`value`): `boolean`
 
-Defined in: [packages/http/src/policy-options.ts:33](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/policy-options.ts#L33)
+Defined in: packages/http/src/policy-options.ts:33
 
 `Array.isArray`, without the throw a revoked `Proxy` gives.
 

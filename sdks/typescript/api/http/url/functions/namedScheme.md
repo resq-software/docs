@@ -2,7 +2,7 @@
 
 > **namedScheme**(`input`): `string` \| `undefined`
 
-Defined in: [packages/http/src/url.ts:139](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/url.ts#L139)
+Defined in: packages/http/src/url.ts:139
 
 **`Internal`**
 

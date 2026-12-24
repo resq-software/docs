@@ -3405,6 +3405,129 @@
                             ]
                           },
                           {
+                            "group": "Testing",
+                            "pages": [
+                              "sdks/typescript/api/http/testing",
+                              {
+                                "group": "Handler",
+                                "pages": [
+                                  "sdks/typescript/api/http/testing/handler",
+                                  {
+                                    "group": "Functions",
+                                    "pages": [
+                                      "sdks/typescript/api/http/testing/handler/functions/enter",
+                                      "sdks/typescript/api/http/testing/handler/functions/readTestDoubleOptions",
+                                      "sdks/typescript/api/http/testing/handler/functions/recordRequest",
+                                      "sdks/typescript/api/http/testing/handler/functions/toAnswerer"
+                                    ]
+                                  },
+                                  {
+                                    "group": "Interfaces",
+                                    "pages": [
+                                      "sdks/typescript/api/http/testing/handler/interfaces/CheckedOptions",
+                                      "sdks/typescript/api/http/testing/handler/interfaces/InFlight",
+                                      "sdks/typescript/api/http/testing/handler/interfaces/RecordedRequest",
+                                      "sdks/typescript/api/http/testing/handler/interfaces/RequestParts",
+                                      "sdks/typescript/api/http/testing/handler/interfaces/TestDoubleOptions"
+                                    ]
+                                  },
+                                  {
+                                    "group": "Type Aliases",
+                                    "pages": [
+                                      "sdks/typescript/api/http/testing/handler/type-aliases/Answerer",
+                                      "sdks/typescript/api/http/testing/handler/type-aliases/MockAnswer",
+                                      "sdks/typescript/api/http/testing/handler/type-aliases/MockHandler"
+                                    ]
+                                  },
+                                  {
+                                    "group": "Variables",
+                                    "pages": [
+                                      "sdks/typescript/api/http/testing/handler/variables/DEFAULT_MAX_REQUEST_BODY_BYTES"
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "group": "Loopback",
+                                "pages": [
+                                  "sdks/typescript/api/http/testing/loopback",
+                                  {
+                                    "group": "Functions",
+                                    "pages": [
+                                      "sdks/typescript/api/http/testing/loopback/functions/loopbackServer",
+                                      "sdks/typescript/api/http/testing/loopback/functions/startLoopbackServer"
+                                    ]
+                                  },
+                                  {
+                                    "group": "Interfaces",
+                                    "pages": [
+                                      "sdks/typescript/api/http/testing/loopback/interfaces/LoopbackServer"
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "group": "Mock Client",
+                                "pages": [
+                                  "sdks/typescript/api/http/testing/mock-client",
+                                  {
+                                    "group": "Functions",
+                                    "pages": [
+                                      "sdks/typescript/api/http/testing/mock-client/functions/mockHttpClient"
+                                    ]
+                                  },
+                                  {
+                                    "group": "Interfaces",
+                                    "pages": [
+                                      "sdks/typescript/api/http/testing/mock-client/interfaces/MockHttpClient"
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "group": "Reply",
+                                "pages": [
+                                  "sdks/typescript/api/http/testing/reply",
+                                  {
+                                    "group": "Functions",
+                                    "pages": [
+                                      "sdks/typescript/api/http/testing/reply/functions/bytes",
+                                      "sdks/typescript/api/http/testing/reply/functions/copyBytes",
+                                      "sdks/typescript/api/http/testing/reply/functions/empty",
+                                      "sdks/typescript/api/http/testing/reply/functions/fromWebResponse",
+                                      "sdks/typescript/api/http/testing/reply/functions/hang",
+                                      "sdks/typescript/api/http/testing/reply/functions/isMockReply",
+                                      "sdks/typescript/api/http/testing/reply/functions/json",
+                                      "sdks/typescript/api/http/testing/reply/functions/makeResponse",
+                                      "sdks/typescript/api/http/testing/reply/functions/networkError",
+                                      "sdks/typescript/api/http/testing/reply/functions/redirect",
+                                      "sdks/typescript/api/http/testing/reply/functions/statusAllowsBody",
+                                      "sdks/typescript/api/http/testing/reply/functions/text"
+                                    ]
+                                  },
+                                  {
+                                    "group": "Interfaces",
+                                    "pages": [
+                                      "sdks/typescript/api/http/testing/reply/interfaces/MockHang",
+                                      "sdks/typescript/api/http/testing/reply/interfaces/MockNetworkError",
+                                      "sdks/typescript/api/http/testing/reply/interfaces/MockNetworkErrorInit",
+                                      "sdks/typescript/api/http/testing/reply/interfaces/MockReplyInit",
+                                      "sdks/typescript/api/http/testing/reply/interfaces/MockResponse"
+                                    ]
+                                  },
+                                  {
+                                    "group": "Type Aliases",
+                                    "pages": [
+                                      "sdks/typescript/api/http/testing/reply/type-aliases/MockBodyEnding",
+                                      "sdks/typescript/api/http/testing/reply/type-aliases/MockHeadersInit",
+                                      "sdks/typescript/api/http/testing/reply/type-aliases/MockReply"
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
                             "group": "Tracing",
                             "pages": [
                               "sdks/typescript/api/http/tracing",

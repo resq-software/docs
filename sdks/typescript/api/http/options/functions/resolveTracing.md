@@ -2,7 +2,7 @@
 
 > **resolveTracing**(`options`): \{ `clientSpan`: `boolean`; `ok`: `true`; \} \| \{ `message`: `string`; `ok`: `false`; \}
 
-Defined in: [packages/http/src/options.ts:369](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L369)
+Defined in: packages/http/src/options.ts:369
 
 Checks the `tracing` option and reads `clientSpan` once, inside a guard: a
 getter that throws (on the option or on `clientSpan`) or a revoked `Proxy` is

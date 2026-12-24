@@ -7,7 +7,7 @@ resolve to the [FetcherResponse](../../types/interfaces/FetcherResponse).
 
 > **delResponse**\<`R`, `_Mode`\>(`url`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:349](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L349)
+Defined in: packages/http/src/response-verbs.ts:349
 
 ### Type Parameters
 
@@ -41,7 +41,7 @@ Defined in: [packages/http/src/response-verbs.ts:349](https://github.com/resq-so
 
 > **delResponse**\<`T`\>(`url`, `options?`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`T`\>
 
-Defined in: [packages/http/src/response-verbs.ts:359](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L359)
+Defined in: packages/http/src/response-verbs.ts:359
 
 ### Type Parameters
 
@@ -71,7 +71,7 @@ FetcherOptions\<T\> & BodyOptions
 
 > **delResponse**\<`S`\>(`url`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`Type`\<`S`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:365](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L365)
+Defined in: packages/http/src/response-verbs.ts:365
 
 ### Type Parameters
 

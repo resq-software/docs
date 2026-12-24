@@ -2,7 +2,7 @@
 
 > **appendQueryString**(`url`, `queryString`): `string`
 
-Defined in: [packages/http/src/url.ts:174](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/url.ts#L174)
+Defined in: packages/http/src/url.ts:174
 
 Appends an already-serialised query string to `url`: before any fragment, and
 joined with `&` when the URL already carries a query.

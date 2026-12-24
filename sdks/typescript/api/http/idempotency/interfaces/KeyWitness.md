@@ -1,6 +1,6 @@
 # Interface: KeyWitness
 
-Defined in: [packages/http/src/idempotency.ts:185](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/idempotency.ts#L185)
+Defined in: packages/http/src/idempotency.ts:185
 
 **`Internal`**
 
@@ -19,4 +19,4 @@ retry rule once the attempt failed.
 
 > **keyed**: `boolean` \| `undefined`
 
-Defined in: [packages/http/src/idempotency.ts:186](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/idempotency.ts#L186)
+Defined in: packages/http/src/idempotency.ts:186

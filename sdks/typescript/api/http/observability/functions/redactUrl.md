@@ -2,7 +2,7 @@
 
 > **redactUrl**(`url`, `extraPatterns?`): `string`
 
-Defined in: [packages/http/src/observability.ts:241](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/observability.ts#L241)
+Defined in: packages/http/src/observability.ts:241
 
 Redact userinfo (`user:pass@`) and sensitive query-parameter values from a
 URL string for safe inclusion in error messages, logs, and trace attributes.

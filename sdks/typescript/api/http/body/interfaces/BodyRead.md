@@ -1,6 +1,6 @@
 # Interface: BodyRead
 
-Defined in: [packages/http/src/body.ts:74](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/body.ts#L74)
+Defined in: packages/http/src/body.ts:74
 
 A body read within its limit.
 
@@ -10,7 +10,7 @@ A body read within its limit.
 
 > `readonly` **bytes**: `Uint8Array`
 
-Defined in: [packages/http/src/body.ts:76](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/body.ts#L76)
+Defined in: packages/http/src/body.ts:76
 
 The whole body, or its first `maxBytes` bytes when truncated.
 
@@ -20,6 +20,6 @@ The whole body, or its first `maxBytes` bytes when truncated.
 
 > `readonly` **truncated**: `boolean`
 
-Defined in: [packages/http/src/body.ts:78](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/body.ts#L78)
+Defined in: packages/http/src/body.ts:78
 
 Whether the body went on past the bytes kept (`truncate` only).

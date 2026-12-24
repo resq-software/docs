@@ -1,6 +1,6 @@
 # Class: HeldResponse
 
-Defined in: [packages/http/src/redirect.ts:84](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect.ts#L84)
+Defined in: packages/http/src/redirect.ts:84
 
 Carries a `3xx` response that is not a redirect (300, 304, ...) past
 `HttpClient.followRedirects`, which would otherwise follow any `3xx` with a
@@ -16,7 +16,7 @@ Carries a `3xx` response that is not a redirect (300, 304, ...) past
 
 > **new HeldResponse**(`response`): `HeldResponse`
 
-Defined in: [packages/http/src/redirect.ts:87](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect.ts#L87)
+Defined in: packages/http/src/redirect.ts:87
 
 #### Parameters
 
@@ -164,7 +164,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1074
 
 > `readonly` **response**: `HttpClientResponse`
 
-Defined in: [packages/http/src/redirect.ts:85](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect.ts#L85)
+Defined in: packages/http/src/redirect.ts:85
 
 ***
 

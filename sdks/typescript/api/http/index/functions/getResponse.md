@@ -13,7 +13,7 @@ const etag = headers.etag;
 
 > **getResponse**\<`R`, `_Mode`\>(`url`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:47](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L47)
+Defined in: packages/http/src/response-verbs.ts:47
 
 ### Type Parameters
 
@@ -47,7 +47,7 @@ Defined in: [packages/http/src/response-verbs.ts:47](https://github.com/resq-sof
 
 > **getResponse**\<`T`\>(`url`, `options?`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`T`\>
 
-Defined in: [packages/http/src/response-verbs.ts:56](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L56)
+Defined in: packages/http/src/response-verbs.ts:56
 
 ### Type Parameters
 
@@ -77,7 +77,7 @@ Defined in: [packages/http/src/response-verbs.ts:56](https://github.com/resq-sof
 
 > **getResponse**\<`S`\>(`url`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`Type`\<`S`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:62](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L62)
+Defined in: packages/http/src/response-verbs.ts:62
 
 ### Type Parameters
 

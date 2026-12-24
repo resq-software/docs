@@ -2,7 +2,7 @@
 
 > **preparingEachRequest**(`client`, `prepare`, `holdNonRedirects`, `finish?`): `HttpClient`
 
-Defined in: [packages/http/src/redirect.ts:186](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect.ts#L186)
+Defined in: packages/http/src/redirect.ts:186
 
 Wraps `client` so that every request it sends passes through `prepare` right
 before the transport sees it, and, with `holdNonRedirects`, so that a `3xx`

@@ -2,7 +2,7 @@
 
 > **currentQueryRedactionNames**(`perCall`, `client?`): `Effect`\<readonly (`string` \| `RegExp`)[]\>
 
-Defined in: [packages/http/src/preflight.ts:186](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/preflight.ts#L186)
+Defined in: packages/http/src/preflight.ts:186
 
 **`Internal`**
 

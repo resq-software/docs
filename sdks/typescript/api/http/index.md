@@ -1,6 +1,6 @@
 # @resq-systems/http
 
-> **Version:** `v3.7.0` · **Ref:** `@resq-systems/http@3.7.0` · **Source:** [`resq-software/npm`](https://github.com/resq-software/npm)
+> **Version:** `v3.8.0` · **Ref:** `@resq-systems/http@3.8.0` · **Source:** [`@resq-systems/http@3.8.0`](https://github.com/@resq-systems/http@3.8.0)
 
 ## Modules
 
@@ -34,6 +34,11 @@
 - [runtime](./runtime)
 - [schemas](./schemas)
 - [security](./security)
+- [testing](./testing)
+- [testing/handler](./testing/handler)
+- [testing/loopback](./testing/loopback)
+- [testing/mock-client](./testing/mock-client)
+- [testing/reply](./testing/reply)
 - [tracing](./tracing)
 - [types](./types)
 - [url](./url)

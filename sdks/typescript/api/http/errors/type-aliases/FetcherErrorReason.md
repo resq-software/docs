@@ -2,7 +2,7 @@
 
 > **FetcherErrorReason** = `"invalid-option"` \| `"invalid-url"` \| `"invalid-base-url"` \| `"host-blocked"` \| `"host-not-allowed"` \| `"scheme-not-allowed"` \| `"body-encoding"` \| `"body-type-mismatch"` \| `"body-not-allowed"` \| `"redirect-refused"` \| `"redirect-unfollowable"` \| `"redirect-invalid-location"` \| `"redirect-limit"` \| `"network"` \| `"body-read"` \| `"client-error"` \| `"circuit-open"` \| `"rate-limited"` \| `"concurrency-limited"`
 
-Defined in: [packages/http/src/errors.ts:117](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L117)
+Defined in: packages/http/src/errors.ts:117
 
 Why a `rejected` or `transport` failure happened. More reasons may be added in
 minor releases, so treat an unknown one like its kind.

@@ -2,7 +2,7 @@
 
 > **parseRetryAfterMs**(`response`, `strictRetry`): `Effect`\<`number` \| `undefined`\>
 
-Defined in: [packages/http/src/retry.ts:279](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L279)
+Defined in: packages/http/src/retry.ts:279
 
 **`Internal`**
 

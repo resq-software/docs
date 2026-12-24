@@ -2,7 +2,7 @@
 
 > `const` **DEFAULT\_RETRY\_STATUSES**: `ReadonlyArray`\<`number`\>
 
-Defined in: [packages/http/src/retry.ts:242](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L242)
+Defined in: packages/http/src/retry.ts:242
 
 The statuses that 4.0's built-in rule retries: `408`, `429`, `500`, `502`,
 `503` and `504`. Any other error status will fail on its first attempt unless

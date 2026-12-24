@@ -2,7 +2,7 @@
 
 > **OriginLimit** = `Brand`\<[`OriginLimitFields`](../interfaces/OriginLimitFields), `"OriginLimit"`\>
 
-Defined in: [packages/http/src/origin-limit.ts:89](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/origin-limit.ts#L89)
+Defined in: packages/http/src/origin-limit.ts:89
 
 A per-origin limit made by [originLimit](../functions/originLimit). Give it as the `originLimit`
 option of every call that should share it, or once as a `makeFetcher`

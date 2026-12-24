@@ -2,7 +2,7 @@
 
 > **withOriginPermit**\<`A`, `E`, `R`, `E2`\>(`limit`, `origin`, `refused`, `effect`): `Effect`\<`A`, `E` \| `E2`, `R`\>
 
-Defined in: [packages/http/src/origin-limit.ts:211](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/origin-limit.ts#L211)
+Defined in: packages/http/src/origin-limit.ts:211
 
 **`Internal`**
 

@@ -7,7 +7,7 @@ around [fetcher](./fetcher).
 
 > **put**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): `Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:410](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L410)
+Defined in: packages/http/src/fetcher.ts:410
 
 ### Type Parameters
 
@@ -45,7 +45,7 @@ Defined in: [packages/http/src/fetcher.ts:410](https://github.com/resq-software/
 
 > **put**\<`T`\>(`url`, `body?`, `options?`, `params?`): `Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:420](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L420)
+Defined in: packages/http/src/fetcher.ts:420
 
 ### Type Parameters
 
@@ -79,7 +79,7 @@ Defined in: [packages/http/src/fetcher.ts:420](https://github.com/resq-software/
 
 > **put**\<`S`\>(`url`, `body`, `options`, `params?`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:427](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L427)
+Defined in: packages/http/src/fetcher.ts:427
 
 ### Type Parameters
 
@@ -113,7 +113,7 @@ Defined in: [packages/http/src/fetcher.ts:427](https://github.com/resq-software/
 
 > **put**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): `Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:438](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L438)
+Defined in: packages/http/src/fetcher.ts:438
 
 ### Type Parameters
 
@@ -151,7 +151,7 @@ Defined in: [packages/http/src/fetcher.ts:438](https://github.com/resq-software/
 
 > **put**\<`T`\>(`url`, `body`, `options`, `params?`): `Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:449](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L449)
+Defined in: packages/http/src/fetcher.ts:449
 
 ### Type Parameters
 
@@ -185,7 +185,7 @@ Defined in: [packages/http/src/fetcher.ts:449](https://github.com/resq-software/
 
 > **put**\<`S`\>(`url`, `body`, `options`, `params?`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:456](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L456)
+Defined in: packages/http/src/fetcher.ts:456
 
 ### Type Parameters
 
@@ -219,7 +219,7 @@ Defined in: [packages/http/src/fetcher.ts:456](https://github.com/resq-software/
 
 > **put**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): `Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:467](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L467)
+Defined in: packages/http/src/fetcher.ts:467
 
 ### Type Parameters
 
@@ -257,7 +257,7 @@ Defined in: [packages/http/src/fetcher.ts:467](https://github.com/resq-software/
 
 > **put**\<`T`\>(`url`, `body`, `options`, `params?`): `Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:478](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L478)
+Defined in: packages/http/src/fetcher.ts:478
 
 ### Type Parameters
 
@@ -291,7 +291,7 @@ Defined in: [packages/http/src/fetcher.ts:478](https://github.com/resq-software/
 
 > **put**\<`S`\>(`url`, `body`, `options`, `params?`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:485](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L485)
+Defined in: packages/http/src/fetcher.ts:485
 
 ### Type Parameters
 

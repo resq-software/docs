@@ -2,7 +2,7 @@
 
 > **readNumericOptions**(`options`): [`NumericRead`](../type-aliases/NumericRead)
 
-Defined in: [packages/http/src/options.ts:222](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L222)
+Defined in: packages/http/src/options.ts:222
 
 **`Internal`**
 

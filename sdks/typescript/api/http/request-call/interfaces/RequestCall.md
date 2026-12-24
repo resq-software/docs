@@ -1,6 +1,6 @@
 # Interface: RequestCall
 
-Defined in: [packages/http/src/request-call.ts:44](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request-call.ts#L44)
+Defined in: packages/http/src/request-call.ts:44
 
 **`Internal`**
 
@@ -12,7 +12,7 @@ What a `request()` call sends, read once from its object.
 
 > `readonly` **\_tag**: `"Call"`
 
-Defined in: [packages/http/src/request-call.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request-call.ts#L45)
+Defined in: packages/http/src/request-call.ts:45
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [packages/http/src/request-call.ts:45](https://github.com/resq-softw
 
 > `readonly` **body**: [`CallBody`](../../request-body/interfaces/CallBody)
 
-Defined in: [packages/http/src/request-call.ts:49](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request-call.ts#L49)
+Defined in: packages/http/src/request-call.ts:49
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [packages/http/src/request-call.ts:49](https://github.com/resq-softw
 
 > `readonly` **input**: `string`
 
-Defined in: [packages/http/src/request-call.ts:46](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request-call.ts#L46)
+Defined in: packages/http/src/request-call.ts:46
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [packages/http/src/request-call.ts:46](https://github.com/resq-softw
 
 > `readonly` **method**: `"GET"` \| `"POST"` \| `"PUT"` \| `"PATCH"` \| `"DELETE"` \| `"OPTIONS"` \| `"HEAD"`
 
-Defined in: [packages/http/src/request-call.ts:47](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request-call.ts#L47)
+Defined in: packages/http/src/request-call.ts:47
 
 ***
 
@@ -44,4 +44,4 @@ Defined in: [packages/http/src/request-call.ts:47](https://github.com/resq-softw
 
 > `readonly` **params**: \{\[`key`: `string`\]: `string` \| `number` \| `boolean` \| readonly (`string` \| `number` \| `boolean`)[] \| `null` \| `undefined`; \} \| `undefined`
 
-Defined in: [packages/http/src/request-call.ts:48](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request-call.ts#L48)
+Defined in: packages/http/src/request-call.ts:48

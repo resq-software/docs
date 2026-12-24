@@ -10,7 +10,7 @@ A body goes in `options.body`, typed and sent as [del](./del) sends one.
 
 > **options**\<`R`, `_Mode`\>(`url`, `options`, `params?`): `Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:656](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L656)
+Defined in: packages/http/src/fetcher.ts:656
 
 ### Type Parameters
 
@@ -44,7 +44,7 @@ Defined in: [packages/http/src/fetcher.ts:656](https://github.com/resq-software/
 
 > **options**\<`T`\>(`url`, `options?`, `params?`): `Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:666](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L666)
+Defined in: packages/http/src/fetcher.ts:666
 
 ### Type Parameters
 
@@ -74,7 +74,7 @@ FetcherOptions\<T\> & BodyOptions
 
 > **options**\<`S`\>(`url`, `options`, `params?`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:672](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L672)
+Defined in: packages/http/src/fetcher.ts:672
 
 ### Type Parameters
 

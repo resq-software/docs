@@ -1,6 +1,6 @@
 # Class: ClientRejection
 
-Defined in: [packages/http/src/client.ts:55](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/client.ts#L55)
+Defined in: packages/http/src/client.ts:55
 
 **`Internal`**
 
@@ -19,7 +19,7 @@ happened, and `cause` holds the client's original error for code that uses the
 
 > **new ClientRejection**(`reason`, `description`, `original`): `ClientRejection`
 
-Defined in: [packages/http/src/client.ts:65](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/client.ts#L65)
+Defined in: packages/http/src/client.ts:65
 
 #### Parameters
 
@@ -175,7 +175,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1074
 
 > `readonly` **nested**: [`FetcherError`](../../errors/classes/FetcherError) \| `undefined`
 
-Defined in: [packages/http/src/client.ts:63](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/client.ts#L63)
+Defined in: packages/http/src/client.ts:63
 
 The `FetcherError` of a fetcher call the client made itself, which the
 fetcher hands on unchanged, as it does without the helper. Decided once
@@ -188,7 +188,7 @@ throws on `instanceof`).
 
 > `readonly` **reason**: [`ClientRejectionReason`](../type-aliases/ClientRejectionReason)
 
-Defined in: [packages/http/src/client.ts:56](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/client.ts#L56)
+Defined in: packages/http/src/client.ts:56
 
 ***
 

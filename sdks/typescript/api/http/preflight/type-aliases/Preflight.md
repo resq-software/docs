@@ -2,7 +2,7 @@
 
 > **Preflight** = \{ `_tag`: `"Ready"`; `bodyType`: [`BodyType`](../../options/type-aliases/BodyType); `clientSpan`: `boolean`; `future`: [`ResolvedFuture`](../../options/type-aliases/ResolvedFuture); `idempotencyKey`: `string` \| `undefined`; `numbers`: [`NumericOptions`](../../options/type-aliases/NumericOptions); `originEntries`: [`CompiledOriginHeaders`](../../url/type-aliases/CompiledOriginHeaders); `responseType`: [`ResponseType`](../../types/type-aliases/ResponseType); `retryJitter`: [`FetcherOptions`](../../types/interfaces/FetcherOptions)\[`"retryJitter"`\]; `target`: [`RequestTarget`](../../url/interfaces/RequestTarget); `validationErrors`: [`ValidationMode`](../../options/type-aliases/ValidationMode); \} \| \{ `_tag`: `"Rejected"`; `error`: [`FetcherError`](../../errors/classes/FetcherError); `terminalOnError`: `boolean`; \}
 
-Defined in: [packages/http/src/preflight.ts:120](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/preflight.ts#L120)
+Defined in: packages/http/src/preflight.ts:120
 
 **`Internal`**
 

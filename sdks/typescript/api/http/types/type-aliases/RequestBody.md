@@ -2,7 +2,7 @@
 
 > **RequestBody** = [`JsonValue`](./JsonValue) \| `FormData`
 
-Defined in: [packages/http/src/types.ts:1077](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L1077)
+Defined in: packages/http/src/types.ts:1077
 
 Represents a type-safe request body for HTTP methods that support a body.
 

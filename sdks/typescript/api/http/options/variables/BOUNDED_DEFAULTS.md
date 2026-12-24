@@ -2,7 +2,7 @@
 
 > `const` **BOUNDED\_DEFAULTS**: `Readonly`\<\{ `maxErrorBodyBytes`: `number`; `maxResponseBytes`: `number`; `maxRetryDelay`: `30000`; `retryJitter`: `"full"`; \}\>
 
-Defined in: [packages/http/src/options.ts:421](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L421)
+Defined in: packages/http/src/options.ts:421
 
 **`Internal`**
 

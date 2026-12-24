@@ -1,6 +1,6 @@
 # Interface: AttemptSuccess\<T\>
 
-Defined in: [packages/http/src/attempt.ts:141](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L141)
+Defined in: packages/http/src/attempt.ts:141
 
 **`Internal`**
 
@@ -19,7 +19,7 @@ came from. Execution turns it into the call's `FetcherResponse`.
 
 > `readonly` **attempt**: `number`
 
-Defined in: [packages/http/src/attempt.ts:150](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L150)
+Defined in: packages/http/src/attempt.ts:150
 
 This attempt's number, so the call's attempt count.
 
@@ -29,7 +29,7 @@ This attempt's number, so the call's attempt count.
 
 > `readonly` **data**: `T`
 
-Defined in: [packages/http/src/attempt.ts:142](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L142)
+Defined in: packages/http/src/attempt.ts:142
 
 ***
 
@@ -37,7 +37,7 @@ Defined in: [packages/http/src/attempt.ts:142](https://github.com/resq-software/
 
 > `readonly` **finalUrl**: `string`
 
-Defined in: [packages/http/src/attempt.ts:146](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L146)
+Defined in: packages/http/src/attempt.ts:146
 
 The URL the data came from (see responseOrigin), not yet redacted.
 
@@ -47,7 +47,7 @@ The URL the data came from (see responseOrigin), not yet redacted.
 
 > `readonly` **headers**: `Headers`
 
-Defined in: [packages/http/src/attempt.ts:144](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L144)
+Defined in: packages/http/src/attempt.ts:144
 
 ***
 
@@ -55,7 +55,7 @@ Defined in: [packages/http/src/attempt.ts:144](https://github.com/resq-software/
 
 > `readonly` **redirected**: `boolean`
 
-Defined in: [packages/http/src/attempt.ts:147](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L147)
+Defined in: packages/http/src/attempt.ts:147
 
 ***
 
@@ -63,7 +63,7 @@ Defined in: [packages/http/src/attempt.ts:147](https://github.com/resq-software/
 
 > `readonly` **status**: `number`
 
-Defined in: [packages/http/src/attempt.ts:143](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L143)
+Defined in: packages/http/src/attempt.ts:143
 
 ***
 
@@ -71,4 +71,4 @@ Defined in: [packages/http/src/attempt.ts:143](https://github.com/resq-software/
 
 > `readonly` **traceId**: `string` \| `undefined`
 
-Defined in: [packages/http/src/attempt.ts:148](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L148)
+Defined in: packages/http/src/attempt.ts:148

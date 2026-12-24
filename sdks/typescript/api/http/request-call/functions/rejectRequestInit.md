@@ -2,7 +2,7 @@
 
 > **rejectRequestInit**(`init`, `options`): `object`
 
-Defined in: [packages/http/src/request-call.ts:100](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request-call.ts#L100)
+Defined in: packages/http/src/request-call.ts:100
 
 **`Internal`**
 

@@ -2,7 +2,7 @@
 
 > **FetcherHookResult** = `void` \| `PromiseLike`\<`unknown`\> \| `Effect.Effect`\<`unknown`, `unknown`\>
 
-Defined in: [packages/http/src/types.ts:192](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L192)
+Defined in: packages/http/src/types.ts:192
 
 What [FetcherOptions.onAttemptError](../interfaces/FetcherOptions#onattempterror), [FetcherOptions.onRetry](../interfaces/FetcherOptions#onretry),
 [FetcherOptions.onAttempt](../interfaces/FetcherOptions#onattempt) and [FetcherOptions.onSettled](../interfaces/FetcherOptions#onsettled)

@@ -15,7 +15,7 @@ const { data, headers } = yield* requestResponse<Page>({ url: "/api/items", para
 
 > **requestResponse**(`init`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`void`\>
 
-Defined in: [packages/http/src/request.ts:97](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request.ts#L97)
+Defined in: packages/http/src/request.ts:97
 
 ### Parameters
 
@@ -31,7 +31,7 @@ Defined in: [packages/http/src/request.ts:97](https://github.com/resq-software/n
 
 > **requestResponse**\<`R`, `_Mode`\>(`init`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\>
 
-Defined in: [packages/http/src/request.ts:101](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request.ts#L101)
+Defined in: packages/http/src/request.ts:101
 
 ### Type Parameters
 
@@ -57,7 +57,7 @@ Defined in: [packages/http/src/request.ts:101](https://github.com/resq-software/
 
 > **requestResponse**\<`T`\>(`init`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`T`\>
 
-Defined in: [packages/http/src/request.ts:108](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request.ts#L108)
+Defined in: packages/http/src/request.ts:108
 
 ### Type Parameters
 
@@ -79,7 +79,7 @@ Defined in: [packages/http/src/request.ts:108](https://github.com/resq-software/
 
 > **requestResponse**\<`S`\>(`init`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`Type`\<`S`\>\>
 
-Defined in: [packages/http/src/request.ts:110](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request.ts#L110)
+Defined in: packages/http/src/request.ts:110
 
 ### Type Parameters
 

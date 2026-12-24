@@ -4,7 +4,7 @@
 
 > **createPaginatedSchema**\<`S`\>(`itemSchema`): `Struct`\<\{ `data`: `$Array`\<`S`\>; `pagination`: `Struct`\<\{ `page`: `Number`; `pageSize`: `Number`; `total`: `Number`; `totalPages`: `Number`; \}\>; \}\>
 
-Defined in: [packages/http/src/schemas.ts:51](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/schemas.ts#L51)
+Defined in: packages/http/src/schemas.ts:51
 
 Build a paginated-list schema:
 
@@ -49,7 +49,7 @@ const page = yield* get("/api/users?page=1", { schema: Page });
 
 > **createPaginatedSchema**\<`T`\>(`itemSchema`): `Struct`\<\{ `data`: `$Array`\<`Schema`\<`T`\>\>; `pagination`: `Struct`\<\{ `page`: `Number`; `pageSize`: `Number`; `total`: `Number`; `totalPages`: `Number`; \}\>; \}\>
 
-Defined in: [packages/http/src/schemas.ts:52](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/schemas.ts#L52)
+Defined in: packages/http/src/schemas.ts:52
 
 Build a paginated-list schema:
 

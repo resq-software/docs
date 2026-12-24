@@ -2,7 +2,7 @@
 
 > **propagateTraceContext**(`override`, `callerDisabledWhen`): (`request`) =&gt; `Effect`\<`HttpClientRequest`\>
 
-Defined in: [packages/http/src/tracing.ts:124](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/tracing.ts#L124)
+Defined in: packages/http/src/tracing.ts:124
 
 **`Internal`**
 

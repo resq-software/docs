@@ -2,7 +2,7 @@
 
 > **HostPattern** = `Lowercase`\<`string`\> \| `` `*.${string}` ``
 
-Defined in: [packages/http/src/url.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/url.ts#L45)
+Defined in: packages/http/src/url.ts:45
 
 A host-matching pattern for the SSRF allow/block lists
 (`FetcherOptions.allowedHosts`, `FetcherOptions.blockedHosts`).

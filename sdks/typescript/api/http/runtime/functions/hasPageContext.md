@@ -2,7 +2,7 @@
 
 > **hasPageContext**(): `boolean`
 
-Defined in: [packages/http/src/runtime.ts:40](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/runtime.ts#L40)
+Defined in: packages/http/src/runtime.ts:40
 
 **`Internal`**
 

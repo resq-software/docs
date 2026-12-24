@@ -2,7 +2,7 @@
 
 > **recordHookFailure**(`name`): `Effect`\<`void`\>
 
-Defined in: [packages/http/src/hooks.ts:232](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/hooks.ts#L232)
+Defined in: packages/http/src/hooks.ts:232
 
 **`Internal`**
 

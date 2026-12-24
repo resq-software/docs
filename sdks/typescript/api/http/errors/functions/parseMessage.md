@@ -2,7 +2,7 @@
 
 > **parseMessage**(`status`, `contentType`): `string`
 
-Defined in: [packages/http/src/errors.ts:329](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L329)
+Defined in: packages/http/src/errors.ts:329
 
 **`Internal`**
 

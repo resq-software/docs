@@ -2,7 +2,7 @@
 
 > **runRequest**\<`T`\>(`init`, `client`, `headWithoutData`): [`ResponseEffect`](../type-aliases/ResponseEffect)\<`T`\>
 
-Defined in: [packages/http/src/run-fetch.ts:127](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/run-fetch.ts#L127)
+Defined in: packages/http/src/run-fetch.ts:127
 
 **`Internal`**
 

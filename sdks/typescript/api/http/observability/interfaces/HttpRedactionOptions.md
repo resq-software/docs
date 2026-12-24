@@ -1,6 +1,6 @@
 # Interface: HttpRedactionOptions
 
-Defined in: [packages/http/src/observability.ts:38](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/observability.ts#L38)
+Defined in: packages/http/src/observability.ts:38
 
 Configuration for [createHttpRedactionLayer](../functions/createHttpRedactionLayer).
 
@@ -14,7 +14,7 @@ than replacing them, so standard secrets (`authorization`, `cookie`,
 
 > `readonly` `optional` **headers?**: readonly (`string` \| `RegExp`)[]
 
-Defined in: [packages/http/src/observability.ts:40](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/observability.ts#L40)
+Defined in: packages/http/src/observability.ts:40
 
 Additional header names or regexes to redact in Effect HTTP inspection and spans.
 
@@ -24,6 +24,6 @@ Additional header names or regexes to redact in Effect HTTP inspection and spans
 
 > `readonly` `optional` **queryParams?**: readonly (`string` \| `RegExp`)[]
 
-Defined in: [packages/http/src/observability.ts:42](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/observability.ts#L42)
+Defined in: packages/http/src/observability.ts:42
 
 Additional query-parameter names or regexes to redact in URLs, spans, and errors.

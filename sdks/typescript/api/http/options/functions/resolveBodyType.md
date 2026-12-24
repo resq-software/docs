@@ -2,7 +2,7 @@
 
 > **resolveBodyType**(`options`): \{ `bodyType`: [`BodyType`](../type-aliases/BodyType); `ok`: `true`; \} \| \{ `message`: `string`; `ok`: `false`; \}
 
-Defined in: [packages/http/src/options.ts:709](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L709)
+Defined in: packages/http/src/options.ts:709
 
 Checks the `bodyType` option and reads it once, inside a guard: a getter that
 throws is an invalid option rather than a defect, and one that answers

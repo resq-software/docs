@@ -2,7 +2,7 @@
 
 > **compileOriginHeaders**(`originHeaders`): \{ `entries`: [`CompiledOriginHeaders`](../type-aliases/CompiledOriginHeaders); `ok`: `true`; \} \| \{ `key`: `string`; `ok`: `false`; \}
 
-Defined in: [packages/http/src/url.ts:423](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/url.ts#L423)
+Defined in: packages/http/src/url.ts:423
 
 Validates and normalises [OriginHeaders](../type-aliases/OriginHeaders).
 

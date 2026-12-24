@@ -2,7 +2,7 @@
 
 > **mergeDefaults**\<`O`\>(`call`, `client`): [`MergedOptions`](../interfaces/MergedOptions)\<`O`\>
 
-Defined in: [packages/http/src/defaults.ts:571](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/defaults.ts#L571)
+Defined in: packages/http/src/defaults.ts:571
 
 **`Internal`**
 

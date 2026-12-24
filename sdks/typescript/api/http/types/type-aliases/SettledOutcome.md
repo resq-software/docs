@@ -2,7 +2,7 @@
 
 > **SettledOutcome** = `"success"` \| `"failure"` \| `"interrupted"`
 
-Defined in: [packages/http/src/types.ts:142](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L142)
+Defined in: packages/http/src/types.ts:142
 
 How a call ended, as [FetcherOptions.onSettled](../interfaces/FetcherOptions#onsettled) reports it:
 - `"success"`: it resolved;

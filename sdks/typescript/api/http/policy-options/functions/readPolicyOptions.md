@@ -2,7 +2,7 @@
 
 > **readPolicyOptions**\<`Field`\>(`policy`, `options`, `fields`): (`name`) =&gt; `unknown`
 
-Defined in: [packages/http/src/policy-options.ts:75](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/policy-options.ts#L75)
+Defined in: packages/http/src/policy-options.ts:75
 
 Checks a policy constructor's options and returns a reader for its fields.
 

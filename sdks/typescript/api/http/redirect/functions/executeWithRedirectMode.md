@@ -2,7 +2,7 @@
 
 > **executeWithRedirectMode**\<`E`, `R`\>(`client`, `request`, `mode`): `Effect`\<`HttpClientResponse`, `E`, `R`\>
 
-Defined in: [packages/http/src/redirect.ts:277](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect.ts#L277)
+Defined in: packages/http/src/redirect.ts:277
 
 Sends `request` through `client` under `mode`.
 

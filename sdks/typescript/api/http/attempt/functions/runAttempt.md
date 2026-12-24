@@ -2,7 +2,7 @@
 
 > **runAttempt**\<`T`\>(`plan`, `attempt`): `Effect`\<[`AttemptSuccess`](../interfaces/AttemptSuccess)\<`T`\>, [`AttemptFailure`](../../retry/type-aliases/AttemptFailure)\>
 
-Defined in: [packages/http/src/attempt.ts:173](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L173)
+Defined in: packages/http/src/attempt.ts:173
 
 **`Internal`**
 

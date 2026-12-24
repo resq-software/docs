@@ -2,7 +2,7 @@
 
 > **RetryBudget** = `Brand`\<[`RetryBudgetFields`](../interfaces/RetryBudgetFields), `"RetryBudget"`\>
 
-Defined in: [packages/http/src/retry-budget.ts:104](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry-budget.ts#L104)
+Defined in: packages/http/src/retry-budget.ts:104
 
 A retry budget made by [retryBudget](../functions/retryBudget). Give it as the `retryBudget`
 option of every call that should share it, or once as a `makeFetcher`

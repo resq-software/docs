@@ -2,7 +2,7 @@
 
 > **FetcherErrorKind** = `"status"` \| `"timeout"` \| `"deadline"` \| `"transport"` \| `"parse"` \| `"too-large"` \| `"aborted"` \| `"rejected"`
 
-Defined in: [packages/http/src/errors.ts:47](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L47)
+Defined in: packages/http/src/errors.ts:47
 
 What kind of failure a [FetcherError](../classes/FetcherError) is.
 

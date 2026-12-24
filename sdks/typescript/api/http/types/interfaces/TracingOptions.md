@@ -1,6 +1,6 @@
 # Interface: TracingOptions
 
-Defined in: [packages/http/src/types.ts:209](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L209)
+Defined in: packages/http/src/types.ts:209
 
 How a call is traced; see [FetcherOptions.tracing](./FetcherOptions#tracing).
 
@@ -10,7 +10,7 @@ How a call is traced; see [FetcherOptions.tracing](./FetcherOptions#tracing).
 
 > `readonly` `optional` **clientSpan?**: `boolean`
 
-Defined in: [packages/http/src/types.ts:234](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L234)
+Defined in: packages/http/src/types.ts:234
 
 Whether Effect's own `HttpClient` span is made for each request the call
 sends (default `true`). That span's exit holds the raw `HttpClientResponse`,

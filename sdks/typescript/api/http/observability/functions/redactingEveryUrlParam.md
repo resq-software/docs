@@ -2,7 +2,7 @@
 
 > **redactingEveryUrlParam**\<`A`, `E`, `R`\>(`effect`): `Effect`\<`A`, `E`, `R`\>
 
-Defined in: [packages/http/src/observability.ts:279](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/observability.ts#L279)
+Defined in: packages/http/src/observability.ts:279
 
 Provide `UrlParams.CurrentRedactedNames` matching every query parameter for
 the duration of an Effect, ensuring every query value in outgoing requests,

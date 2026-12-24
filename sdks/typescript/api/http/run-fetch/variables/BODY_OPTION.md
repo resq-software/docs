@@ -2,7 +2,7 @@
 
 > `const` **BODY\_OPTION**: unique `symbol`
 
-Defined in: [packages/http/src/run-fetch.ts:72](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/run-fetch.ts#L72)
+Defined in: packages/http/src/run-fetch.ts:72
 
 **`Internal`**
 

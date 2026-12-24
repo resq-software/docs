@@ -2,7 +2,7 @@
 
 > **copyRedactedName**(`entry`): \{ `name`: `string` \| `RegExp`; `ok`: `true`; \} \| \{ `ok`: `false`; `unreadable`: `boolean`; \}
 
-Defined in: [packages/http/src/options.ts:516](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L516)
+Defined in: packages/http/src/options.ts:516
 
 **`Internal`**
 

@@ -2,7 +2,7 @@
 
 > **resolveTraceId**(`responseHeaders?`): `Effect`\<`string` \| `undefined`\>
 
-Defined in: [packages/http/src/tracing.ts:52](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/tracing.ts#L52)
+Defined in: packages/http/src/tracing.ts:52
 
 **`Internal`**
 

@@ -2,7 +2,7 @@
 
 > **RequestId** = `Brand`\<`string`, `"RequestId"`\>
 
-Defined in: [packages/http/src/security.ts:136](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/security.ts#L136)
+Defined in: packages/http/src/security.ts:136
 
 A correlation ID that is safe to write into log lines, response headers, and
 downstream service hops.

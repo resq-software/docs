@@ -1,6 +1,6 @@
 # Interface: RetryBudgetOptions
 
-Defined in: [packages/http/src/retry-budget.ts:40](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry-budget.ts#L40)
+Defined in: packages/http/src/retry-budget.ts:40
 
 What [retryBudget](../functions/retryBudget) accepts. Every field is optional; each must be a
 finite, non-negative number, and `initial` may not exceed `max`.
@@ -11,7 +11,7 @@ finite, non-negative number, and `initial` may not exceed `max`.
 
 > `readonly` `optional` **initial?**: `number`
 
-Defined in: [packages/http/src/retry-budget.ts:52](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry-budget.ts#L52)
+Defined in: packages/http/src/retry-budget.ts:52
 
 Tokens the budget starts with, so a burst of failures right after start-up
 can still retry.
@@ -28,7 +28,7 @@ can still retry.
 
 > `readonly` `optional` **max?**: `number`
 
-Defined in: [packages/http/src/retry-budget.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry-budget.ts#L57)
+Defined in: packages/http/src/retry-budget.ts:57
 
 The most tokens the budget holds, however many calls succeed.
 
@@ -44,7 +44,7 @@ The most tokens the budget holds, however many calls succeed.
 
 > `readonly` `optional` **ratio?**: `number`
 
-Defined in: [packages/http/src/retry-budget.ts:46](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry-budget.ts#L46)
+Defined in: packages/http/src/retry-budget.ts:46
 
 Tokens a call earns when it ends with an answer the service gave
 properly (see [RetryBudget](../type-aliases/RetryBudget)).

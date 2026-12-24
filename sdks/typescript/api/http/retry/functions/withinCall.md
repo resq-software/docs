@@ -2,7 +2,7 @@
 
 > **withinCall**(`deadlineAt`, `signal`): (`wait`) =&gt; `Effect`\<`void`\>
 
-Defined in: [packages/http/src/retry.ts:829](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L829)
+Defined in: packages/http/src/retry.ts:829
 
 **`Internal`**
 

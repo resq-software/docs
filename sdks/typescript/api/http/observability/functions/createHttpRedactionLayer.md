@@ -2,7 +2,7 @@
 
 > **createHttpRedactionLayer**(`options?`): `Layer`\<`never`\>
 
-Defined in: [packages/http/src/observability.ts:307](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/observability.ts#L307)
+Defined in: packages/http/src/observability.ts:307
 
 Build an Effect `Layer` that extends `Headers.CurrentRedactedNames` and
 `UrlParams.CurrentRedactedNames` with [DEFAULT\_REDACTED\_HEADER\_NAMES](../variables/DEFAULT_REDACTED_HEADER_NAMES),

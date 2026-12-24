@@ -2,7 +2,7 @@
 
 > **checkHostPolicies**(`hostname`, `client`, `allowedHosts`, `blockedHosts`): `"not-allowed"` \| `"blocked"` \| `undefined`
 
-Defined in: [packages/http/src/preflight.ts:469](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/preflight.ts#L469)
+Defined in: packages/http/src/preflight.ts:469
 
 **`Internal`**
 

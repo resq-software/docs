@@ -1,6 +1,6 @@
 # Interface: FetcherOptions\<T\>
 
-Defined in: [packages/http/src/types.ts:470](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L470)
+Defined in: packages/http/src/types.ts:470
 
 Configuration for a single [fetcher](../../fetcher/functions/fetcher) call (and the verb helpers built on
 it). Every field is optional; the defaults listed per member apply when it is
@@ -21,7 +21,7 @@ The decoded response type. Bound to [schema](#schema) when one is
 
 > `optional` **allowedHosts?**: readonly [`HostPattern`](../../url/type-aliases/HostPattern)[]
 
-Defined in: [packages/http/src/types.ts:958](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L958)
+Defined in: packages/http/src/types.ts:958
 
 Optional list of allowed hosts (e.g. `['api.example.com']` or `['*.example.com']`).
 If provided, requests to other hosts fail with FetcherError.
@@ -44,7 +44,7 @@ unless such filtering is enabled at the lower network transport or HttpClient la
 
 > `optional` **baseUrl?**: [`BaseUrl`](../../url/type-aliases/BaseUrl)
 
-Defined in: [packages/http/src/types.ts:822](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L822)
+Defined in: packages/http/src/types.ts:822
 
 Where relative paths resolve: an absolute `http(s)` URL, or a function called
 each time the request runs. Replaces the default (no prefix in a browser or
@@ -61,7 +61,7 @@ the options affects the next run, not the current one.
 
 > `optional` **blockedHosts?**: readonly [`HostPattern`](../../url/type-aliases/HostPattern)[]
 
-Defined in: [packages/http/src/types.ts:968](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L968)
+Defined in: packages/http/src/types.ts:968
 
 Optional list of blocked hosts (e.g. `['localhost', '127.0.0.1']`).
 If provided, requests to these hosts fail with FetcherError. Checked in the
@@ -77,7 +77,7 @@ unless such filtering is enabled at the lower network transport or HttpClient la
 
 > `optional` **bodyType?**: `"json"` \| `"text"` \| `"form"` \| `"raw"` \| `"urlencoded"`
 
-Defined in: [packages/http/src/types.ts:917](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L917)
+Defined in: packages/http/src/types.ts:917
 
 Encoding for a request body on `POST`/`PUT`/`PATCH` (and on
 `DELETE`/`OPTIONS` under [FutureOptions.strictBody](./FutureOptions#strictbody)). Without that
@@ -114,7 +114,7 @@ multipart boundary. For every other body, a `Content-Type` from
 
 > `optional` **deadline?**: `number`
 
-Defined in: [packages/http/src/types.ts:694](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L694)
+Defined in: packages/http/src/types.ts:694
 
 Optional end-to-end request deadline in **milliseconds** spanning the initial
 attempt plus all retries and backoff waits. Unlike [timeout](#timeout) (which
@@ -132,7 +132,7 @@ or `Infinity` for none.
 
 > `optional` **future?**: [`FutureOptions`](./FutureOptions)
 
-Defined in: [packages/http/src/types.ts:875](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L875)
+Defined in: packages/http/src/types.ts:875
 
 Opt-ins to 4.0 behaviour, each `false` by default. `strictRetry` applies
 4.0's retry rule, `terminalOnError` 4.0's `onError` (once per failed
@@ -155,7 +155,7 @@ one. The option is removed in 4.0.
 
 > `optional` **headers?**: `Record`\<`string`, `string`\>
 
-Defined in: [packages/http/src/types.ts:764](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L764)
+Defined in: packages/http/src/types.ts:764
 
 Extra request headers, merged onto the built request. Later duplicate keys win over defaults.
 
@@ -165,7 +165,7 @@ Extra request headers, merged onto the built request. Later duplicate keys win o
 
 > `optional` **idempotencyKey?**: `string` \| `true`
 
-Defined in: [packages/http/src/types.ts:811](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L811)
+Defined in: packages/http/src/types.ts:811
 
 Sends an `Idempotency-Key` header so a server can tell a retried request
 from a new one and apply it once. A string is sent as given; `true` makes a
@@ -205,7 +205,7 @@ the UUID made for `true` is sent unquoted.
 
 > `optional` **maxErrorBodyBytes?**: `number`
 
-Defined in: [packages/http/src/types.ts:746](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L746)
+Defined in: packages/http/src/types.ts:746
 
 Most bytes of a non-2xx body the fetcher reads for the error. The reader
 stops there and cancels the rest; the call still fails as the status
@@ -222,7 +222,7 @@ kept.
 
 > `optional` **maxErrorBodyChars?**: `number`
 
-Defined in: [packages/http/src/types.ts:721](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L721)
+Defined in: packages/http/src/types.ts:721
 
 Most characters of an upstream response body kept on a [FetcherError](../../errors/classes/FetcherError):
 in a non-2xx error's `message`, and as `responseData.responseText` when a
@@ -236,7 +236,7 @@ Parsed JSON in `responseData` is never cut.
 
 > `optional` **maxRedirects?**: `number`
 
-Defined in: [packages/http/src/types.ts:831](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L831)
+Defined in: packages/http/src/types.ts:831
 
 Most redirects followed when the fetcher follows them itself (see
 [originHeaders](#originheaders), [allowedHosts](#allowedhosts), and
@@ -251,7 +251,7 @@ fails on any redirect.
 
 > `optional` **maxResponseBytes?**: `number`
 
-Defined in: [packages/http/src/types.ts:735](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L735)
+Defined in: packages/http/src/types.ts:735
 
 Most bytes of a `2xx` body the fetcher reads. Going over it cancels the
 body, which releases the connection, and fails the call with a final
@@ -271,7 +271,7 @@ non-negative integer, or `Infinity` (the default, or 10 MiB under
 
 > `optional` **maxRetryAfter?**: `number`
 
-Defined in: [packages/http/src/types.ts:713](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L713)
+Defined in: packages/http/src/types.ts:713
 
 Longest `Retry-After` in **milliseconds** the fetcher will wait out when
 [respectRetryAfter](#respectretryafter) is enabled; anything longer fails fast instead of
@@ -285,7 +285,7 @@ indefinitely. A non-negative number, or `Infinity` for no limit; defaults to
 
 > `optional` **maxRetryDelay?**: `number`
 
-Defined in: [packages/http/src/types.ts:508](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L508)
+Defined in: packages/http/src/types.ts:508
 
 Most milliseconds the computed backoff may reach. The doubled
 [retryDelay](#retrydelay) is capped first and then jittered (see
@@ -300,7 +300,7 @@ default, or `30000` under `future.boundedDefaults`) for no cap.
 
 > `optional` **onAttempt?**: (`event`) =&gt; [`FetcherHookResult`](../type-aliases/FetcherHookResult)
 
-Defined in: [packages/http/src/types.ts:647](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L647)
+Defined in: packages/http/src/types.ts:647
 
 Called before every attempt is sent, with [AttemptEvent](./AttemptEvent): the
 attempt, the method and the redacted URL. The attempt starts once it has
@@ -332,7 +332,7 @@ limit, or none.
 
 > `optional` **onAttemptError?**: (`error`, `context`) =&gt; [`FetcherHookResult`](../type-aliases/FetcherHookResult)
 
-Defined in: [packages/http/src/types.ts:619](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L619)
+Defined in: packages/http/src/types.ts:619
 
 Called after every attempt that fails, with its failure and
 [AttemptErrorContext](./AttemptErrorContext) (the attempt, the retries left and whether the
@@ -388,7 +388,7 @@ a validation error's `problems` keep it.
 
 > `optional` **onError?**: (`error`) =&gt; `void`
 
-Defined in: [packages/http/src/types.ts:583](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L583)
+Defined in: packages/http/src/types.ts:583
 
 Callback fired with the failing error. May be invoked **more than once** for
 a single call: once per rejected schema decode inside the retry cycle (see
@@ -425,7 +425,7 @@ a failure of it is recorded by name and dropped (see
 
 > `optional` **onRetry?**: (`event`) =&gt; [`FetcherHookResult`](../type-aliases/FetcherHookResult)
 
-Defined in: [packages/http/src/types.ts:631](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L631)
+Defined in: packages/http/src/types.ts:631
 
 Called before every wait between attempts, with [RetryEvent](./RetryEvent): the
 attempt that failed, the one that follows, the wait in milliseconds and the
@@ -450,7 +450,7 @@ how its failures are handled, are [onAttemptError](#onattempterror)'s.
 
 > `optional` **onSettled?**: (`event`) =&gt; [`FetcherHookResult`](../type-aliases/FetcherHookResult)
 
-Defined in: [packages/http/src/types.ts:670](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L670)
+Defined in: packages/http/src/types.ts:670
 
 Called exactly once per call, when it has ended, with [SettledEvent](./SettledEvent):
 the outcome (`"success"`, `"failure"` or `"interrupted"`), the attempts,
@@ -489,7 +489,7 @@ event already given is not replaced.
 
 > `optional` **originHeaders?**: `Readonly`\<`Record`\<`string`, `Readonly`\<`Record`\<`string`, `string`\>\>\>\>
 
-Defined in: [packages/http/src/types.ts:777](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L777)
+Defined in: packages/http/src/types.ts:777
 
 Headers sent only to one exact origin, for values such as a deployment
 bypass token that must never reach another host. Keyed by origin
@@ -508,7 +508,7 @@ with origin headers fails on any redirect instead of following it.
 
 > `optional` **originLimit?**: [`OriginLimit`](../../origin-limit/type-aliases/OriginLimit)
 
-Defined in: [packages/http/src/types.ts:532](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L532)
+Defined in: packages/http/src/types.ts:532
 
 A per-origin limit from [originLimit](../../origin-limit/functions/originLimit), shared by every call given
 it: at most its `concurrency` attempts in flight to one origin at a time.
@@ -527,7 +527,7 @@ as `invalid-option`. No limit by default.
 
 > `optional` **redactedQueryParams?**: readonly (`string` \| `RegExp`)[]
 
-Defined in: [packages/http/src/types.ts:762](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L762)
+Defined in: packages/http/src/types.ts:762
 
 Additional query-parameter names or regular expressions whose values should be
 redacted in error messages, [FetcherError.url](../../errors/classes/FetcherError#url), and trace span attributes
@@ -549,7 +549,7 @@ is refused, and one whose `exec` was replaced matches as a plain one.
 
 > `optional` **respectRetryAfter?**: `boolean`
 
-Defined in: [packages/http/src/types.ts:705](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L705)
+Defined in: packages/http/src/types.ts:705
 
 When `true` (default), retries on `429` and `503` responses (on every status
 the rule retries under `future.strictRetry`) wait at least the
@@ -566,7 +566,7 @@ immediately and the call fails with the real HTTP error (status,
 
 > `optional` **responseType?**: [`ResponseType`](../type-aliases/ResponseType)
 
-Defined in: [packages/http/src/types.ts:941](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L941)
+Defined in: packages/http/src/types.ts:941
 
 How a `2xx` body is read; a status failure's body is read as before,
 whatever this says.
@@ -596,7 +596,7 @@ as the schema's type. Any other value fails pre-flight (`invalid-option`).
 
 > `optional` **retries?**: `number`
 
-Defined in: [packages/http/src/types.ts:481](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L481)
+Defined in: packages/http/src/types.ts:481
 
 Number of **additional** attempts after the first; total attempts are
 `retries + 1`. A non-negative integer, or `Infinity` (stopped only by
@@ -613,7 +613,7 @@ replaces either.
 
 > `optional` **retryBudget?**: [`RetryBudget`](../../retry-budget/type-aliases/RetryBudget)
 
-Defined in: [packages/http/src/types.ts:519](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L519)
+Defined in: packages/http/src/types.ts:519
 
 A retry budget from [retryBudget](../../retry-budget/functions/retryBudget), shared by every call given it, so
 many calls failing together cannot multiply the load on a struggling
@@ -630,7 +630,7 @@ as `invalid-option`. No budget by default.
 
 > `optional` **retryDelay?**: `number`
 
-Defined in: [packages/http/src/types.ts:488](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L488)
+Defined in: packages/http/src/types.ts:488
 
 Base delay in **milliseconds** for the exponential backoff — the wait
 doubles per retry (`retryDelay`, `2 × retryDelay`, ...), not a fixed gap.
@@ -643,7 +643,7 @@ A finite, non-negative number; defaults to `1000`. Ignored when
 
 > `optional` **retryJitter?**: `"none"` \| `"full"`
 
-Defined in: [packages/http/src/types.ts:499](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L499)
+Defined in: packages/http/src/types.ts:499
 
 How much of the computed backoff to wait. `"none"` (the default, except
 under `future.boundedDefaults`, where it is `"full"`) waits all of it. `"full"` waits a random share of it, from `0` up to the capped
@@ -660,7 +660,7 @@ A server's `Retry-After` is never jittered: the wait is at least that long.
 
 > `optional` **retryOn?**: (`context`) =&gt; `boolean`
 
-Defined in: [packages/http/src/types.ts:562](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L562)
+Defined in: packages/http/src/types.ts:562
 
 Decides whether a failed attempt is retried, replacing the built-in rule
 (whose verdict it receives as `retryableByDefault`, so it can narrow or widen
@@ -706,7 +706,7 @@ recover. A failure of the client itself is then final and never reaches it
 
 > `optional` **schema?**: [`SyncSchema`](../type-aliases/SyncSchema)\<`T`\>
 
-Defined in: [packages/http/src/types.ts:838](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L838)
+Defined in: packages/http/src/types.ts:838
 
 Effect Schema used to decode and validate the response body. When present,
 the resolved value is the schema's output type and a decode failure fails
@@ -719,7 +719,7 @@ body is returned unchecked as `T`.
 
 > `optional` **signal?**: `AbortSignal`
 
-Defined in: [packages/http/src/types.ts:886](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L886)
+Defined in: packages/http/src/types.ts:886
 
 Cancels the call when it fires, wherever the call is: before the first
 send (nothing is sent), with the headers pending, while the body arrives,
@@ -736,7 +736,7 @@ interruption. A value that is not an `AbortSignal` fails pre-flight
 
 > `optional` **timeout?**: `number`
 
-Defined in: [packages/http/src/types.ts:682](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L682)
+Defined in: packages/http/src/types.ts:682
 
 Per-attempt timeout in **milliseconds** — applied to each retry attempt
 independently, not to the call as a whole. The budget covers the whole
@@ -754,7 +754,7 @@ still waits as the server asked.
 
 > `optional` **tracing?**: [`TracingOptions`](./TracingOptions)
 
-Defined in: [packages/http/src/types.ts:858](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L858)
+Defined in: packages/http/src/types.ts:858
 
 How the call is traced. `{ clientSpan: false }` turns off Effect's own
 `HttpClient` span, whose exit holds the raw response, and makes the package
@@ -769,7 +769,7 @@ with `invalid-option`. See [TracingOptions](./TracingOptions).
 
 > `optional` **validation?**: [`ValidationOptions`](./ValidationOptions)
 
-Defined in: [packages/http/src/types.ts:849](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L849)
+Defined in: packages/http/src/types.ts:849
 
 How [schema](#schema) reports a body it rejects. With `errors: "first"` (the
 default) decoding stops at the first problem, so a large failing body costs

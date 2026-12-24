@@ -2,7 +2,7 @@
 
 > **collectValidationIssues**(`root`): [`CollectedValidationIssues`](../interfaces/CollectedValidationIssues)
 
-Defined in: [packages/http/src/validation-issues.ts:438](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/validation-issues.ts#L438)
+Defined in: packages/http/src/validation-issues.ts:438
 
 **`Internal`**
 

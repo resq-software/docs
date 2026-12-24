@@ -2,7 +2,7 @@
 
 > **readRedactedQueryParams**(`options`): \{ `names`: readonly (`string` \| `RegExp`)[] \| `undefined`; `ok`: `true`; \} \| \{ `message`: `string`; `ok`: `false`; \}
 
-Defined in: [packages/http/src/options.ts:541](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L541)
+Defined in: packages/http/src/options.ts:541
 
 **`Internal`**
 

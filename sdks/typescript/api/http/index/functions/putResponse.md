@@ -6,7 +6,7 @@ Issue an HTTP PUT, as [put](../../fetcher/functions/put) does, and resolve to th
 
 > **putResponse**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:177](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L177)
+Defined in: packages/http/src/response-verbs.ts:177
 
 ### Type Parameters
 
@@ -44,7 +44,7 @@ Defined in: [packages/http/src/response-verbs.ts:177](https://github.com/resq-so
 
 > **putResponse**\<`T`\>(`url`, `body?`, `options?`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`T`\>
 
-Defined in: [packages/http/src/response-verbs.ts:187](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L187)
+Defined in: packages/http/src/response-verbs.ts:187
 
 ### Type Parameters
 
@@ -78,7 +78,7 @@ Defined in: [packages/http/src/response-verbs.ts:187](https://github.com/resq-so
 
 > **putResponse**\<`S`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`Type`\<`S`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:194](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L194)
+Defined in: packages/http/src/response-verbs.ts:194
 
 ### Type Parameters
 
@@ -112,7 +112,7 @@ Defined in: [packages/http/src/response-verbs.ts:194](https://github.com/resq-so
 
 > **putResponse**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:201](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L201)
+Defined in: packages/http/src/response-verbs.ts:201
 
 ### Type Parameters
 
@@ -150,7 +150,7 @@ Defined in: [packages/http/src/response-verbs.ts:201](https://github.com/resq-so
 
 > **putResponse**\<`T`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`T`\>
 
-Defined in: [packages/http/src/response-verbs.ts:212](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L212)
+Defined in: packages/http/src/response-verbs.ts:212
 
 ### Type Parameters
 
@@ -184,7 +184,7 @@ Defined in: [packages/http/src/response-verbs.ts:212](https://github.com/resq-so
 
 > **putResponse**\<`S`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`Type`\<`S`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:219](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L219)
+Defined in: packages/http/src/response-verbs.ts:219
 
 ### Type Parameters
 
@@ -218,7 +218,7 @@ Defined in: [packages/http/src/response-verbs.ts:219](https://github.com/resq-so
 
 > **putResponse**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:226](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L226)
+Defined in: packages/http/src/response-verbs.ts:226
 
 ### Type Parameters
 
@@ -256,7 +256,7 @@ Defined in: [packages/http/src/response-verbs.ts:226](https://github.com/resq-so
 
 > **putResponse**\<`T`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`T`\>
 
-Defined in: [packages/http/src/response-verbs.ts:237](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L237)
+Defined in: packages/http/src/response-verbs.ts:237
 
 ### Type Parameters
 
@@ -290,7 +290,7 @@ Defined in: [packages/http/src/response-verbs.ts:237](https://github.com/resq-so
 
 > **putResponse**\<`S`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`Type`\<`S`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:244](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L244)
+Defined in: packages/http/src/response-verbs.ts:244
 
 ### Type Parameters
 

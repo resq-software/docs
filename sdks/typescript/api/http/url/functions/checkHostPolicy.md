@@ -2,7 +2,7 @@
 
 > **checkHostPolicy**(`hostname`, `allowedHosts`, `blockedHosts`): `"not-allowed"` \| `"blocked"` \| `undefined`
 
-Defined in: [packages/http/src/url.ts:365](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/url.ts#L365)
+Defined in: packages/http/src/url.ts:365
 
 Applies the allow and block lists to a hostname.
 

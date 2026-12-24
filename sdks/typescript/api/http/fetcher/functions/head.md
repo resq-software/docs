@@ -12,7 +12,7 @@ not to read `Content-Length`, `ETag` or other headers.
 
 > **head**\<`R`, `_Mode`\>(`url`, `options`, `params?`): `Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:697](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L697)
+Defined in: packages/http/src/fetcher.ts:697
 
 ### Type Parameters
 
@@ -46,7 +46,7 @@ Defined in: [packages/http/src/fetcher.ts:697](https://github.com/resq-software/
 
 > **head**\<`T`\>(`url`, `options?`, `params?`): `Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:706](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L706)
+Defined in: packages/http/src/fetcher.ts:706
 
 ### Type Parameters
 
@@ -76,7 +76,7 @@ Defined in: [packages/http/src/fetcher.ts:706](https://github.com/resq-software/
 
 > **head**\<`S`\>(`url`, `options`, `params?`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:712](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L712)
+Defined in: packages/http/src/fetcher.ts:712
 
 ### Type Parameters
 

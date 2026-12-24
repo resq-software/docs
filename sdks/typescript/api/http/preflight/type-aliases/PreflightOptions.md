@@ -2,7 +2,7 @@
 
 > **PreflightOptions** = `Pick`\<[`FetcherOptions`](../../types/interfaces/FetcherOptions), `"retries"` \| `"retryDelay"` \| `"retryJitter"` \| `"maxRetryDelay"` \| `"retryBudget"` \| `"originLimit"` \| `"timeout"` \| `"deadline"` \| `"maxRetryAfter"` \| `"maxErrorBodyChars"` \| `"maxResponseBytes"` \| `"maxErrorBodyBytes"` \| `"maxRedirects"` \| `"redactedQueryParams"` \| `"baseUrl"` \| `"originHeaders"` \| `"allowedHosts"` \| `"blockedHosts"` \| `"signal"` \| `"onAttemptError"` \| `"onRetry"` \| `"onAttempt"` \| `"onSettled"` \| `"onError"` \| `"retryOn"` \| `"headers"` \| `"validation"` \| `"bodyType"` \| `"responseType"` \| `"tracing"` \| `"idempotencyKey"` \| `"future"`\> & `object`
 
-Defined in: [packages/http/src/preflight.ts:76](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/preflight.ts#L76)
+Defined in: packages/http/src/preflight.ts:76
 
 **`Internal`**
 

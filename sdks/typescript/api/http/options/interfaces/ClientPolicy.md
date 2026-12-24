@@ -1,6 +1,6 @@
 # Interface: ClientPolicy
 
-Defined in: [packages/http/src/options.ts:86](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L86)
+Defined in: packages/http/src/options.ts:86
 
 **`Internal`**
 
@@ -16,7 +16,7 @@ empty one or one that is not a list, still gets the defaults' checks.
 
 > `readonly` **allowedHosts**: readonly [`HostPattern`](../../url/type-aliases/HostPattern)[]
 
-Defined in: [packages/http/src/options.ts:87](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L87)
+Defined in: packages/http/src/options.ts:87
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [packages/http/src/options.ts:87](https://github.com/resq-software/n
 
 > `readonly` **blockedHosts**: readonly [`HostPattern`](../../url/type-aliases/HostPattern)[]
 
-Defined in: [packages/http/src/options.ts:88](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L88)
+Defined in: packages/http/src/options.ts:88
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [packages/http/src/options.ts:88](https://github.com/resq-software/n
 
 > `readonly` **redactedQueryParams**: readonly (`string` \| `RegExp`)[]
 
-Defined in: [packages/http/src/options.ts:89](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L89)
+Defined in: packages/http/src/options.ts:89

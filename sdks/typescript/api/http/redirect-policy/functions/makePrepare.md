@@ -2,7 +2,7 @@
 
 > **makePrepare**(`target`, `originEntries`, `options`, `idempotencyKey?`, `checked?`): [`PrepareRequest`](../../redirect/type-aliases/PrepareRequest) \| `undefined`
 
-Defined in: [packages/http/src/redirect-policy.ts:103](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect-policy.ts#L103)
+Defined in: packages/http/src/redirect-policy.ts:103
 
 **`Internal`**
 

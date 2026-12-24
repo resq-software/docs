@@ -2,7 +2,7 @@
 
 > **redirectModeFor**(`originEntries`, `hostLists`, `idempotencyKey?`, `checked?`): [`RedirectMode`](../../redirect/type-aliases/RedirectMode)
 
-Defined in: [packages/http/src/redirect-policy.ts:65](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect-policy.ts#L65)
+Defined in: packages/http/src/redirect-policy.ts:65
 
 **`Internal`**
 

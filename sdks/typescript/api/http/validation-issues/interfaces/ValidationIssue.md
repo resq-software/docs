@@ -1,6 +1,6 @@
 # Interface: ValidationIssue
 
-Defined in: [packages/http/src/validation-issues.ts:71](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/validation-issues.ts#L71)
+Defined in: packages/http/src/validation-issues.ts:71
 
 One problem a schema found in a response body, safe to log: it carries no
 part of the body.
@@ -11,7 +11,7 @@ part of the body.
 
 > `readonly` **code**: [`ValidationIssueCode`](../type-aliases/ValidationIssueCode)
 
-Defined in: [packages/http/src/validation-issues.ts:80](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/validation-issues.ts#L80)
+Defined in: packages/http/src/validation-issues.ts:80
 
 ***
 
@@ -19,7 +19,7 @@ Defined in: [packages/http/src/validation-issues.ts:80](https://github.com/resq-
 
 > `readonly` `optional` **expected?**: `string`
 
-Defined in: [packages/http/src/validation-issues.ts:88](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/validation-issues.ts#L88)
+Defined in: packages/http/src/validation-issues.ts:88
 
 What the schema expected, from the schema itself: its `identifier`
 annotation, a type name such as `number`, a union's members, or a check's
@@ -33,7 +33,7 @@ characters.
 
 > `readonly` **path**: readonly (`string` \| `number`)[]
 
-Defined in: [packages/http/src/validation-issues.ts:79](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/validation-issues.ts#L79)
+Defined in: packages/http/src/validation-issues.ts:79
 
 Where the problem is: property names the schema declares, indexes the
 decoder reported into array and tuple schemas, and `"[key]"` for any other
@@ -47,6 +47,6 @@ segments.
 
 > `readonly` **summary**: `string`
 
-Defined in: [packages/http/src/validation-issues.ts:90](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/validation-issues.ts#L90)
+Defined in: packages/http/src/validation-issues.ts:90
 
 A fixed sentence for [code](#code).

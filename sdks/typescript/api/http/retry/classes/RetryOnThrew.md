@@ -1,6 +1,6 @@
 # Class: RetryOnThrew
 
-Defined in: [packages/http/src/retry.ts:479](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L479)
+Defined in: packages/http/src/retry.ts:479
 
 **`Internal`**
 
@@ -14,7 +14,7 @@ sampler. The run unwraps it, so it never reaches a caller.
 
 > **new RetryOnThrew**(`thrown`): `RetryOnThrew`
 
-Defined in: [packages/http/src/retry.ts:480](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L480)
+Defined in: packages/http/src/retry.ts:480
 
 #### Parameters
 
@@ -32,4 +32,4 @@ Defined in: [packages/http/src/retry.ts:480](https://github.com/resq-software/np
 
 > `readonly` **thrown**: `unknown`
 
-Defined in: [packages/http/src/retry.ts:480](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L480)
+Defined in: packages/http/src/retry.ts:480

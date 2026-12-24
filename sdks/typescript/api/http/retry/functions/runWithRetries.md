@@ -2,7 +2,7 @@
 
 > **runWithRetries**\<`T`\>(`runAttempt`, `policy`, `deadlineMs`, `deadlineFailure`, `abort?`, `hooks?`): `Effect`\<`T`, [`AttemptFailure`](../type-aliases/AttemptFailure)\>
 
-Defined in: [packages/http/src/retry.ts:592](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L592)
+Defined in: packages/http/src/retry.ts:592
 
 **`Internal`**
 

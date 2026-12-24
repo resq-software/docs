@@ -18,7 +18,7 @@ yield* del("/api/sessions", { body: { ids: [1, 2] } });
 
 > **del**\<`R`, `_Mode`\>(`url`, `options`, `params?`): `Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:608](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L608)
+Defined in: packages/http/src/fetcher.ts:608
 
 ### Type Parameters
 
@@ -52,7 +52,7 @@ Defined in: [packages/http/src/fetcher.ts:608](https://github.com/resq-software/
 
 > **del**\<`T`\>(`url`, `options?`, `params?`): `Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:618](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L618)
+Defined in: packages/http/src/fetcher.ts:618
 
 ### Type Parameters
 
@@ -82,7 +82,7 @@ FetcherOptions\<T\> & BodyOptions
 
 > **del**\<`S`\>(`url`, `options`, `params?`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:624](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L624)
+Defined in: packages/http/src/fetcher.ts:624
 
 ### Type Parameters
 

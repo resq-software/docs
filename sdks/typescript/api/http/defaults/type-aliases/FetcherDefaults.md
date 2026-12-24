@@ -2,7 +2,7 @@
 
 > **FetcherDefaults** = `Omit`\<[`FetcherOptions`](../../types/interfaces/FetcherOptions), `PerCallOption` \| `"idempotencyKey"`\> & `object`
 
-Defined in: [packages/http/src/defaults.ts:71](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/defaults.ts#L71)
+Defined in: packages/http/src/defaults.ts:71
 
 What `makeFetcher` takes: every option of [FetcherOptions](../../types/interfaces/FetcherOptions) except
 `schema`, `responseType` and `bodyType`, which type one call's result or body,

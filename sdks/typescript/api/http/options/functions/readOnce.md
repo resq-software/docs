@@ -2,7 +2,7 @@
 
 > **readOnce**\<`O`\>(`options`): [`OptionsReadOnce`](../interfaces/OptionsReadOnce)\<`O`\>
 
-Defined in: [packages/http/src/options.ts:125](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L125)
+Defined in: packages/http/src/options.ts:125
 
 **`Internal`**
 

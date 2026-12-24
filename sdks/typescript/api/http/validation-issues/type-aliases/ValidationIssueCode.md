@@ -2,7 +2,7 @@
 
 > **ValidationIssueCode** = `"invalid_type"` \| `"invalid_value"` \| `"check_failed"` \| `"missing_key"` \| `"unexpected_key"` \| `"forbidden"` \| `"one_of"` \| `"truncated"`
 
-Defined in: [packages/http/src/validation-issues.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/validation-issues.ts#L57)
+Defined in: packages/http/src/validation-issues.ts:57
 
 What kind of problem a [ValidationIssue](../interfaces/ValidationIssue) reports. A closed set:
 

@@ -37,7 +37,7 @@ yield* request({ method: "DELETE", url: "/api/sessions", body: { ids: [1, 2] } }
 
 > **request**\<`R`, `_Mode`\>(`init`): `Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/request.ts:40](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request.ts#L40)
+Defined in: packages/http/src/request.ts:40
 
 ### Type Parameters
 
@@ -63,7 +63,7 @@ Defined in: [packages/http/src/request.ts:40](https://github.com/resq-software/n
 
 > **request**\<`T`\>(`init`): `Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/request.ts:47](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request.ts#L47)
+Defined in: packages/http/src/request.ts:47
 
 ### Type Parameters
 
@@ -85,7 +85,7 @@ Defined in: [packages/http/src/request.ts:47](https://github.com/resq-software/n
 
 > **request**\<`S`\>(`init`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/request.ts:51](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request.ts#L51)
+Defined in: packages/http/src/request.ts:51
 
 ### Type Parameters
 

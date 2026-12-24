@@ -1,6 +1,6 @@
 # Interface: AbortWatch
 
-Defined in: [packages/http/src/retry.ts:128](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L128)
+Defined in: packages/http/src/retry.ts:128
 
 **`Internal`**
 
@@ -12,7 +12,7 @@ The caller's `signal` and the failure to end with once it fires.
 
 > `readonly` **failure**: (`state`) =&gt; `Effect`\<`never`, [`AttemptFailure`](../type-aliases/AttemptFailure)\>
 
-Defined in: [packages/http/src/retry.ts:130](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L130)
+Defined in: packages/http/src/retry.ts:130
 
 #### Parameters
 
@@ -30,4 +30,4 @@ Defined in: [packages/http/src/retry.ts:130](https://github.com/resq-software/np
 
 > `readonly` **signal**: `AbortSignal`
 
-Defined in: [packages/http/src/retry.ts:129](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L129)
+Defined in: packages/http/src/retry.ts:129

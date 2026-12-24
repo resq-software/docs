@@ -2,7 +2,7 @@
 
 > **originLimit**(`options`): [`OriginLimit`](../type-aliases/OriginLimit)
 
-Defined in: [packages/http/src/origin-limit.ts:133](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/origin-limit.ts#L133)
+Defined in: packages/http/src/origin-limit.ts:133
 
 Makes a per-origin limit that calls share to cap how many attempts they have
 in flight to each origin. See [OriginLimit](../type-aliases/OriginLimit) for what a permit covers.

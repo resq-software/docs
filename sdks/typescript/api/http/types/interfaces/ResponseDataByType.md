@@ -1,6 +1,6 @@
 # Interface: ResponseDataByType
 
-Defined in: [packages/http/src/types.ts:1022](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L1022)
+Defined in: packages/http/src/types.ts:1022
 
 What each [ResponseType](../type-aliases/ResponseType) other than `"json"` reads a body as.
 
@@ -10,7 +10,7 @@ What each [ResponseType](../type-aliases/ResponseType) other than `"json"` reads
 
 > `readonly` **bytes**: `Uint8Array`\<`ArrayBuffer`\>
 
-Defined in: [packages/http/src/types.ts:1024](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L1024)
+Defined in: packages/http/src/types.ts:1024
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/http/src/types.ts:1024](https://github.com/resq-software/n
 
 > `readonly` **text**: `string`
 
-Defined in: [packages/http/src/types.ts:1023](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L1023)
+Defined in: packages/http/src/types.ts:1023
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [packages/http/src/types.ts:1023](https://github.com/resq-software/n
 
 > `readonly` **void**: `void`
 
-Defined in: [packages/http/src/types.ts:1026](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L1026)
+Defined in: packages/http/src/types.ts:1026

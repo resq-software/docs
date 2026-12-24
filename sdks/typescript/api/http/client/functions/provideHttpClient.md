@@ -2,7 +2,7 @@
 
 > **provideHttpClient**\<`E`\>(`client`): \<`A`, `E2`, `R`\>(`self`) =&gt; `Effect`\<`A`, `E2`, `Exclude`\<`R`, `HttpClient`\>\>
 
-Defined in: [packages/http/src/client.ts:371](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/client.ts#L371)
+Defined in: packages/http/src/client.ts:371
 
 Provides `client` as the `HttpClient` service to `self`, through
 [asHttpClient](./asHttpClient):

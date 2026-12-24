@@ -1,6 +1,6 @@
 # Interface: RetryContext
 
-Defined in: [packages/http/src/types.ts:53](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L53)
+Defined in: packages/http/src/types.ts:53
 
 What [FetcherOptions.retryOn](./FetcherOptions#retryon) receives after a failed attempt.
 
@@ -10,7 +10,7 @@ What [FetcherOptions.retryOn](./FetcherOptions#retryon) receives after a failed 
 
 > `readonly` **attempt**: `number`
 
-Defined in: [packages/http/src/types.ts:61](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L61)
+Defined in: packages/http/src/types.ts:61
 
 The attempt that just failed, counting from `1`.
 
@@ -20,7 +20,7 @@ The attempt that just failed, counting from `1`.
 
 > `readonly` **error**: [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError)
 
-Defined in: [packages/http/src/types.ts:55](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L55)
+Defined in: packages/http/src/types.ts:55
 
 The attempt's failure.
 
@@ -30,7 +30,7 @@ The attempt's failure.
 
 > `readonly` **isBrowser**: `boolean`
 
-Defined in: [packages/http/src/types.ts:73](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L73)
+Defined in: packages/http/src/types.ts:73
 
 Whether the request runs in a browser (a `window` global exists).
 
@@ -40,7 +40,7 @@ Whether the request runs in a browser (a `window` global exists).
 
 > `readonly` **method**: `"GET"` \| `"POST"` \| `"PUT"` \| `"PATCH"` \| `"DELETE"` \| `"OPTIONS"` \| `"HEAD"`
 
-Defined in: [packages/http/src/types.ts:59](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L59)
+Defined in: packages/http/src/types.ts:59
 
 The request's method.
 
@@ -50,7 +50,7 @@ The request's method.
 
 > `readonly` **retryableByDefault**: `boolean`
 
-Defined in: [packages/http/src/types.ts:71](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L71)
+Defined in: packages/http/src/types.ts:71
 
 The built-in decision: `true` for network errors, timeouts, `429`, `5xx` and
 unparseable `2xx` bodies; `false` for `3xx`, other `4xx` and schema failures.
@@ -66,6 +66,6 @@ idempotent) sent without an idempotency key.
 
 > `readonly` **status**: `number` \| `undefined`
 
-Defined in: [packages/http/src/types.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L57)
+Defined in: packages/http/src/types.ts:57
 
 HTTP status of the failure, when a response (or its headers) arrived.

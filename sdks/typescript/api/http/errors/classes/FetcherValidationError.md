@@ -1,6 +1,6 @@
 # Class: FetcherValidationError
 
-Defined in: [packages/http/src/errors.ts:460](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L460)
+Defined in: packages/http/src/errors.ts:460
 
 Thrown when a response payload fails Effect Schema validation.
 
@@ -18,7 +18,7 @@ structured diagnostic without a second decode pass.
 
 > **new FetcherValidationError**(`message`, `url`, `problems`, `responseData`, `attempt?`, `metadata?`): `FetcherValidationError`
 
-Defined in: [packages/http/src/errors.ts:489](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L489)
+Defined in: packages/http/src/errors.ts:489
 
 #### Parameters
 
@@ -60,7 +60,7 @@ Defined in: [packages/http/src/errors.ts:489](https://github.com/resq-software/n
 
 > `readonly` **\_tag**: `"FetcherValidationError"`
 
-Defined in: [packages/http/src/errors.ts:461](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L461)
+Defined in: packages/http/src/errors.ts:461
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [packages/http/src/errors.ts:461](https://github.com/resq-software/n
 
 > `readonly` **\[toStringTag\]**: `"FetcherValidationError"` = `"FetcherValidationError"`
 
-Defined in: [packages/http/src/errors.ts:463](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L463)
+Defined in: packages/http/src/errors.ts:463
 
 ***
 
@@ -166,7 +166,7 @@ Defined in: node\_modules/effect/dist/Runtime.d.ts:248
 
 > `readonly` `optional` **attempt?**: `number`
 
-Defined in: [packages/http/src/errors.ts:494](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L494)
+Defined in: packages/http/src/errors.ts:494
 
 Retry attempt number (1-indexed) at which the
   failure occurred. Useful for distinguishing transient parse
@@ -190,7 +190,7 @@ Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 
 > `readonly` **issues**: readonly [`ValidationIssue`](../../validation-issues/interfaces/ValidationIssue)[]
 
-Defined in: [packages/http/src/errors.ts:480](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L480)
+Defined in: packages/http/src/errors.ts:480
 
 What the schema rejected, as a list that is safe to log: each issue's
 `path`, `code` (a closed set), `expected` (from the schema) and a fixed
@@ -212,7 +212,7 @@ sentence, `expected` capped at 200 characters, at most 64 path segments and
 
 > `readonly` **issuesTruncated**: `boolean`
 
-Defined in: [packages/http/src/errors.ts:487](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L487)
+Defined in: packages/http/src/errors.ts:487
 
 Whether [issues](#issues) stopped at a limit (64 issues, 32 issue-tree nodes
 deep, 8,192 nodes, 64 path segments) and left part of the schema's report
@@ -225,7 +225,7 @@ or drop (more than 64, a longer path, an entry that is not an issue).
 
 > `readonly` **kind**: `"validation"`
 
-Defined in: [packages/http/src/errors.ts:462](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L462)
+Defined in: packages/http/src/errors.ts:462
 
 Always `validation`, so code that handles both error classes
   can switch on `kind` alone.
@@ -260,7 +260,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1074
 
 > `readonly` **problems**: `string`
 
-Defined in: [packages/http/src/errors.ts:492](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L492)
+Defined in: packages/http/src/errors.ts:492
 
 Effect's own text for the failure. It can quote keys from
   the body and custom filter messages, so log `issues` instead. Capped at
@@ -272,7 +272,7 @@ Effect's own text for the failure. It can quote keys from
 
 > `readonly` **responseData**: `unknown`
 
-Defined in: [packages/http/src/errors.ts:493](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L493)
+Defined in: packages/http/src/errors.ts:493
 
 The raw value that failed validation.
 
@@ -294,7 +294,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 
 > `readonly` `optional` **traceId?**: `string`
 
-Defined in: [packages/http/src/errors.ts:464](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L464)
+Defined in: packages/http/src/errors.ts:464
 
 ***
 
@@ -302,7 +302,7 @@ Defined in: [packages/http/src/errors.ts:464](https://github.com/resq-software/n
 
 > `readonly` **url**: `string`
 
-Defined in: [packages/http/src/errors.ts:491](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L491)
+Defined in: packages/http/src/errors.ts:491
 
 The request URL.
 
@@ -334,7 +334,7 @@ not capture any frames.
 
 > **getProblemsString**(): `string`
 
-Defined in: [packages/http/src/errors.ts:526](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L526)
+Defined in: packages/http/src/errors.ts:526
 
 Return the schema's raw problem description, for callers that want the parse
 errors without the surrounding [toString](#tostring) formatting.
@@ -351,7 +351,7 @@ The schema parse-error messages captured at construction.
 
 > **toSafeJSON**(): [`FetcherValidationErrorSafeJSON`](../interfaces/FetcherValidationErrorSafeJSON) & `Required`\<`Pick`\<[`FetcherValidationErrorSafeJSON`](../interfaces/FetcherValidationErrorSafeJSON), `"issues"` \| `"issuesTruncated"`\>\>
 
-Defined in: [packages/http/src/errors.ts:539](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L539)
+Defined in: packages/http/src/errors.ts:539
 
 The failure as a plain object for logging, without the decoded body
 (`responseData`) or the schema's problem text (`problems`), either of which
@@ -371,7 +371,7 @@ A new object on each call; fields the error does not have are left out.
 
 > **toString**(): `string`
 
-Defined in: [packages/http/src/errors.ts:514](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L514)
+Defined in: packages/http/src/errors.ts:514
 
 Render a single-line diagnostic including the URL and, when known, the retry
 attempt and trace ID — suited for log lines where a full stack trace is noise.

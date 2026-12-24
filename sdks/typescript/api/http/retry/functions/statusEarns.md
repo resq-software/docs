@@ -2,7 +2,7 @@
 
 > **statusEarns**(`status`, `strictRetry`): `boolean`
 
-Defined in: [packages/http/src/retry.ts:408](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L408)
+Defined in: packages/http/src/retry.ts:408
 
 **`Internal`**
 

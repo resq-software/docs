@@ -2,7 +2,7 @@
 
 > **returnRetryToken**(`budget`): `Effect`\<`void`\>
 
-Defined in: [packages/http/src/retry-budget.ts:228](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry-budget.ts#L228)
+Defined in: packages/http/src/retry-budget.ts:228
 
 **`Internal`**
 

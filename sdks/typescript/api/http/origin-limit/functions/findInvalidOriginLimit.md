@@ -2,7 +2,7 @@
 
 > **findInvalidOriginLimit**(`value`): `string` \| `undefined`
 
-Defined in: [packages/http/src/origin-limit.ts:176](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/origin-limit.ts#L176)
+Defined in: packages/http/src/origin-limit.ts:176
 
 **`Internal`**
 

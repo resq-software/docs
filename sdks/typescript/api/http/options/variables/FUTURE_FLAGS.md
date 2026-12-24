@@ -2,7 +2,7 @@
 
 > `const` **FUTURE\_FLAGS**: `ReadonlyArray`\<keyof [`ResolvedFuture`](../type-aliases/ResolvedFuture)\>
 
-Defined in: [packages/http/src/options.ts:463](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L463)
+Defined in: packages/http/src/options.ts:463
 
 **`Internal`**
 

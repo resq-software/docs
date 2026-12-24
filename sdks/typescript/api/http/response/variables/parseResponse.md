@@ -2,7 +2,7 @@
 
 > `const` **parseResponse**: (...`args`) =&gt; `Effect`\<`unknown`, [`FetcherError`](../../errors/classes/FetcherError), `never`\>
 
-Defined in: [packages/http/src/response.ts:237](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response.ts#L237)
+Defined in: packages/http/src/response.ts:237
 
 **`Internal`**
 

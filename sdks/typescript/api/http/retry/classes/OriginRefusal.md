@@ -1,6 +1,6 @@
 # Class: OriginRefusal
 
-Defined in: [packages/http/src/retry.ts:162](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L162)
+Defined in: packages/http/src/retry.ts:162
 
 **`Internal`**
 
@@ -14,7 +14,7 @@ a retry decision, since nothing was sent.
 
 > **new OriginRefusal**(`error`): `OriginRefusal`
 
-Defined in: [packages/http/src/retry.ts:164](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L164)
+Defined in: packages/http/src/retry.ts:164
 
 #### Parameters
 
@@ -32,4 +32,4 @@ Defined in: [packages/http/src/retry.ts:164](https://github.com/resq-software/np
 
 > `readonly` **error**: [`AttemptFailure`](../type-aliases/AttemptFailure)
 
-Defined in: [packages/http/src/retry.ts:163](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L163)
+Defined in: packages/http/src/retry.ts:163

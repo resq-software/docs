@@ -1,6 +1,6 @@
 # Interface: RetryPolicy
 
-Defined in: [packages/http/src/retry.ts:49](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L49)
+Defined in: packages/http/src/retry.ts:49
 
 **`Internal`**
 
@@ -12,7 +12,7 @@ Retry policy resolved from [FetcherOptions](../../types/interfaces/FetcherOption
 
 > `readonly` **keyedSend**: `boolean` \| `undefined`
 
-Defined in: [packages/http/src/retry.ts:69](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L69)
+Defined in: packages/http/src/retry.ts:69
 
 What the failed attempt sent, for 4.0's rule (see `KeyWitness`): `true`
 when every request it sent with a method that is not idempotent carried a
@@ -26,7 +26,7 @@ case [method](#method) decides.
 
 > `readonly` **maxRetryAfter**: `number`
 
-Defined in: [packages/http/src/retry.ts:53](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L53)
+Defined in: packages/http/src/retry.ts:53
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [packages/http/src/retry.ts:53](https://github.com/resq-software/npm
 
 > `readonly` **maxRetryDelay**: `number`
 
-Defined in: [packages/http/src/retry.ts:59](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L59)
+Defined in: packages/http/src/retry.ts:59
 
 Most milliseconds of computed backoff; never applied to `Retry-After`.
 
@@ -44,7 +44,7 @@ Most milliseconds of computed backoff; never applied to `Retry-After`.
 
 > `readonly` **method**: `"GET"` \| `"POST"` \| `"PUT"` \| `"PATCH"` \| `"DELETE"` \| `"OPTIONS"` \| `"HEAD"`
 
-Defined in: [packages/http/src/retry.ts:55](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L55)
+Defined in: packages/http/src/retry.ts:55
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [packages/http/src/retry.ts:55](https://github.com/resq-software/npm
 
 > `readonly` **respectRetryAfter**: `boolean`
 
-Defined in: [packages/http/src/retry.ts:52](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L52)
+Defined in: packages/http/src/retry.ts:52
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [packages/http/src/retry.ts:52](https://github.com/resq-software/npm
 
 > `readonly` **retries**: `number`
 
-Defined in: [packages/http/src/retry.ts:50](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L50)
+Defined in: packages/http/src/retry.ts:50
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [packages/http/src/retry.ts:50](https://github.com/resq-software/npm
 
 > `readonly` **retryDelay**: `number`
 
-Defined in: [packages/http/src/retry.ts:51](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L51)
+Defined in: packages/http/src/retry.ts:51
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [packages/http/src/retry.ts:51](https://github.com/resq-software/npm
 
 > `readonly` **retryJitter**: `"none"` \| `"full"`
 
-Defined in: [packages/http/src/retry.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L57)
+Defined in: packages/http/src/retry.ts:57
 
 `full` waits a random share of the capped backoff; `none` waits all of it.
 
@@ -86,7 +86,7 @@ Defined in: [packages/http/src/retry.ts:57](https://github.com/resq-software/npm
 
 > `readonly` **retryOn**: ((`context`) =&gt; `boolean`) \| `undefined`
 
-Defined in: [packages/http/src/retry.ts:54](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L54)
+Defined in: packages/http/src/retry.ts:54
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [packages/http/src/retry.ts:54](https://github.com/resq-software/npm
 
 > `readonly` **strictRetry**: `boolean`
 
-Defined in: [packages/http/src/retry.ts:61](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L61)
+Defined in: packages/http/src/retry.ts:61
 
 `future.strictRetry`: 4.0's rule instead of today's (see defaultVerdict).
 
@@ -104,7 +104,7 @@ Defined in: [packages/http/src/retry.ts:61](https://github.com/resq-software/npm
 
 > `readonly` **terminalOnError**: `boolean`
 
-Defined in: [packages/http/src/retry.ts:75](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L75)
+Defined in: packages/http/src/retry.ts:75
 
 `future.terminalOnError`: a throw from [retryOn](#retryon) is isolated like a
 hook's failure (the attempt is not retried and the call fails with its own

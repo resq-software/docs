@@ -2,7 +2,7 @@
 
 > **executeFetch**\<`T`\>(`preflight`, `method`, `options`, `body`, `redactedQueryNames`, `progress?`): `Effect`\<[`FetcherResponse`](../../types/interfaces/FetcherResponse)\<`T`, `number`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/execute.ts:81](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/execute.ts#L81)
+Defined in: packages/http/src/execute.ts:81
 
 **`Internal`**
 

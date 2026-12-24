@@ -2,7 +2,7 @@
 
 > **makeFetcher**(`defaults?`): [`Fetcher`](../interfaces/Fetcher)
 
-Defined in: [packages/http/src/make-fetcher.ts:116](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/make-fetcher.ts#L116)
+Defined in: packages/http/src/make-fetcher.ts:116
 
 Makes a client: the verbs with `defaults` merged into every call's options,
 before pre-flight. The merge is per option, and a call cannot take away a

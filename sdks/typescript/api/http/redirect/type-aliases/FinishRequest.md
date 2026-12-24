@@ -2,7 +2,7 @@
 
 > **FinishRequest** = (`request`) =&gt; `Effect.Effect`\<`HttpClientRequest.HttpClientRequest`\>
 
-Defined in: [packages/http/src/redirect.ts:170](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect.ts#L170)
+Defined in: packages/http/src/redirect.ts:170
 
 **`Internal`**
 

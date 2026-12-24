@@ -1,6 +1,6 @@
 # Interface: AttemptEvent
 
-Defined in: [packages/http/src/types.ts:121](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L121)
+Defined in: packages/http/src/types.ts:121
 
 What [FetcherOptions.onAttempt](./FetcherOptions#onattempt) receives before each attempt is sent.
 
@@ -10,7 +10,7 @@ What [FetcherOptions.onAttempt](./FetcherOptions#onattempt) receives before each
 
 > `readonly` **attempt**: `number`
 
-Defined in: [packages/http/src/types.ts:123](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L123)
+Defined in: packages/http/src/types.ts:123
 
 The attempt about to start, counting from `1`.
 
@@ -20,7 +20,7 @@ The attempt about to start, counting from `1`.
 
 > `readonly` **method**: `"GET"` \| `"POST"` \| `"PUT"` \| `"PATCH"` \| `"DELETE"` \| `"OPTIONS"` \| `"HEAD"`
 
-Defined in: [packages/http/src/types.ts:125](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L125)
+Defined in: packages/http/src/types.ts:125
 
 The request's method.
 
@@ -30,7 +30,7 @@ The request's method.
 
 > `readonly` **url**: `string`
 
-Defined in: [packages/http/src/types.ts:131](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L131)
+Defined in: packages/http/src/types.ts:131
 
 The request URL, absolute and redacted as [FetcherError.url](../../errors/classes/FetcherError#url) is
 (userinfo, and the values of sensitive and `redactedQueryParams` names).

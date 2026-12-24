@@ -1,6 +1,6 @@
 # Class: RedirectRefusal
 
-Defined in: [packages/http/src/redirect.ts:66](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect.ts#L66)
+Defined in: packages/http/src/redirect.ts:66
 
 Why a hop was refused. Carried as the `cause` of an HttpClient transport error
 so it can cross the client's error channel; the fetcher recognises it and turns
@@ -16,7 +16,7 @@ it into a `rejected` (never retried) `FetcherError` with this `reason`.
 
 > **new RedirectRefusal**(`message`, `reason`): `RedirectRefusal`
 
-Defined in: [packages/http/src/redirect.ts:67](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect.ts#L67)
+Defined in: packages/http/src/redirect.ts:67
 
 #### Parameters
 
@@ -168,7 +168,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1074
 
 > `readonly` **reason**: `"host-blocked"` \| `"host-not-allowed"` \| `"scheme-not-allowed"` \| `"redirect-refused"`
 
-Defined in: [packages/http/src/redirect.ts:69](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect.ts#L69)
+Defined in: packages/http/src/redirect.ts:69
 
 ***
 

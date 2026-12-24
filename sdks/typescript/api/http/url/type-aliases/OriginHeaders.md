@@ -2,7 +2,7 @@
 
 > **OriginHeaders** = `Readonly`\<`Record`\<`string`, `Readonly`\<`Record`\<`string`, `string`\>\>\>\>
 
-Defined in: [packages/http/src/url.ts:72](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/url.ts#L72)
+Defined in: packages/http/src/url.ts:72
 
 Request headers attached only when the request's origin equals the key.
 

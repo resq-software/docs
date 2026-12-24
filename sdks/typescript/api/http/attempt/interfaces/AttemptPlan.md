@@ -1,6 +1,6 @@
 # Interface: AttemptPlan\<T\>
 
-Defined in: [packages/http/src/attempt.ts:73](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L73)
+Defined in: packages/http/src/attempt.ts:73
 
 **`Internal`**
 
@@ -18,7 +18,7 @@ Everything an attempt needs, fixed for the whole call.
 
 > `readonly` **bodyFreeMessages**: `boolean`
 
-Defined in: [packages/http/src/attempt.ts:114](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L114)
+Defined in: packages/http/src/attempt.ts:114
 
 `future.bodyFreeMessages`: status and parse messages quote no body, and
 every failure of the attempt serialises as its `toSafeJSON()`.
@@ -29,7 +29,7 @@ every failure of the attempt serialises as its `toSafeJSON()`.
 
 > `readonly` **checkedRedirects**: `boolean`
 
-Defined in: [packages/http/src/attempt.ts:119](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L119)
+Defined in: packages/http/src/attempt.ts:119
 
 `future.checkedRedirects`: every hop the fetcher follows is checked, and a
 `redirect-limit` failure carries the redacted `location`.
@@ -40,7 +40,7 @@ Defined in: [packages/http/src/attempt.ts:119](https://github.com/resq-software/
 
 > `readonly` **client**: `HttpClient`
 
-Defined in: [packages/http/src/attempt.ts:75](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L75)
+Defined in: packages/http/src/attempt.ts:75
 
 The HttpClient from the context.
 
@@ -50,7 +50,7 @@ The HttpClient from the context.
 
 > `readonly` **clientSpan**: `boolean`
 
-Defined in: [packages/http/src/attempt.ts:102](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L102)
+Defined in: packages/http/src/attempt.ts:102
 
 Whether Effect's own client span is made. With `false` the attempt runs
 with `TracerDisabledWhen` set to skip every request, and the package writes
@@ -62,7 +62,7 @@ the trace headers from its own span.
 
 > `readonly` **idempotencyKey**: `string` \| `undefined`
 
-Defined in: [packages/http/src/attempt.ts:81](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L81)
+Defined in: packages/http/src/attempt.ts:81
 
 The call's `Idempotency-Key`, sent on each request to the first request's origin.
 
@@ -72,7 +72,7 @@ The call's `Idempotency-Key`, sent on each request to the first request's origin
 
 > `readonly` **keyWitness**: [`KeyWitness`](../../idempotency/interfaces/KeyWitness)
 
-Defined in: [packages/http/src/attempt.ts:109](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L109)
+Defined in: packages/http/src/attempt.ts:109
 
 Where, under [strictRetry](#strictretry), the attempt records whether it sent its key.
 
@@ -82,7 +82,7 @@ Where, under [strictRetry](#strictretry), the attempt records whether it sent it
 
 > `readonly` **maxErrorBodyBytes**: `number`
 
-Defined in: [packages/http/src/attempt.ts:91](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L91)
+Defined in: packages/http/src/attempt.ts:91
 
 Most bytes of a non-2xx body to read for the error; the rest is cancelled.
 
@@ -92,7 +92,7 @@ Most bytes of a non-2xx body to read for the error; the rest is cancelled.
 
 > `readonly` **maxErrorBodyChars**: `number`
 
-Defined in: [packages/http/src/attempt.ts:87](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L87)
+Defined in: packages/http/src/attempt.ts:87
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: [packages/http/src/attempt.ts:87](https://github.com/resq-software/n
 
 > `readonly` **maxRedirects**: `number`
 
-Defined in: [packages/http/src/attempt.ts:85](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L85)
+Defined in: packages/http/src/attempt.ts:85
 
 ***
 
@@ -108,7 +108,7 @@ Defined in: [packages/http/src/attempt.ts:85](https://github.com/resq-software/n
 
 > `readonly` **maxResponseBytes**: `number`
 
-Defined in: [packages/http/src/attempt.ts:89](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L89)
+Defined in: packages/http/src/attempt.ts:89
 
 Most bytes of a `2xx` body to read; past it the call fails as `too-large`.
 
@@ -118,7 +118,7 @@ Most bytes of a `2xx` body to read; past it the call fails as `too-large`.
 
 > `readonly` **onError**: ((`error`) =&gt; `void`) \| `undefined`
 
-Defined in: [packages/http/src/attempt.ts:120](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L120)
+Defined in: packages/http/src/attempt.ts:120
 
 ***
 
@@ -126,7 +126,7 @@ Defined in: [packages/http/src/attempt.ts:120](https://github.com/resq-software/
 
 > `readonly` **options**: [`PreflightOptions`](../../preflight/type-aliases/PreflightOptions)
 
-Defined in: [packages/http/src/attempt.ts:83](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L83)
+Defined in: packages/http/src/attempt.ts:83
 
 The call's options, for the per-hop host and origin-header checks.
 
@@ -136,7 +136,7 @@ The call's options, for the per-hop host and origin-header checks.
 
 > `readonly` **originEntries**: [`CompiledOriginHeaders`](../../url/type-aliases/CompiledOriginHeaders)
 
-Defined in: [packages/http/src/attempt.ts:79](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L79)
+Defined in: packages/http/src/attempt.ts:79
 
 ***
 
@@ -144,7 +144,7 @@ Defined in: [packages/http/src/attempt.ts:79](https://github.com/resq-software/n
 
 > `readonly` **redactedHeaderNames**: readonly (`string` \| `RegExp`)[]
 
-Defined in: [packages/http/src/attempt.ts:126](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L126)
+Defined in: packages/http/src/attempt.ts:126
 
 ***
 
@@ -152,7 +152,7 @@ Defined in: [packages/http/src/attempt.ts:126](https://github.com/resq-software/
 
 > `readonly` **redactedQueryNames**: readonly (`string` \| `RegExp`)[]
 
-Defined in: [packages/http/src/attempt.ts:125](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L125)
+Defined in: packages/http/src/attempt.ts:125
 
 ***
 
@@ -160,7 +160,7 @@ Defined in: [packages/http/src/attempt.ts:125](https://github.com/resq-software/
 
 > `readonly` **redirectMode**: [`RedirectMode`](../../redirect/type-aliases/RedirectMode)
 
-Defined in: [packages/http/src/attempt.ts:84](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L84)
+Defined in: packages/http/src/attempt.ts:84
 
 ***
 
@@ -168,7 +168,7 @@ Defined in: [packages/http/src/attempt.ts:84](https://github.com/resq-software/n
 
 > `readonly` **request**: `HttpClientRequest`
 
-Defined in: [packages/http/src/attempt.ts:77](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L77)
+Defined in: packages/http/src/attempt.ts:77
 
 The request to send, body and caller headers attached.
 
@@ -178,7 +178,7 @@ The request to send, body and caller headers attached.
 
 > `readonly` **responseType**: [`ResponseType`](../../types/type-aliases/ResponseType)
 
-Defined in: [packages/http/src/attempt.ts:93](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L93)
+Defined in: packages/http/src/attempt.ts:93
 
 How a `2xx` body is read: `responseType`, read once in pre-flight.
 
@@ -188,7 +188,7 @@ How a `2xx` body is read: `responseType`, read once in pre-flight.
 
 > `readonly` **safeUrl**: `string`
 
-Defined in: [packages/http/src/attempt.ts:122](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L122)
+Defined in: packages/http/src/attempt.ts:122
 
 The redacted request URL every error reports.
 
@@ -198,7 +198,7 @@ The redacted request URL every error reports.
 
 > `readonly` **schema**: [`SyncSchema`](../../types/type-aliases/SyncSchema)\<`T`\> \| `undefined`
 
-Defined in: [packages/http/src/attempt.ts:94](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L94)
+Defined in: packages/http/src/attempt.ts:94
 
 ***
 
@@ -206,7 +206,7 @@ Defined in: [packages/http/src/attempt.ts:94](https://github.com/resq-software/n
 
 > `readonly` **scrub**: (`message`) =&gt; `string`
 
-Defined in: [packages/http/src/attempt.ts:124](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L124)
+Defined in: packages/http/src/attempt.ts:124
 
 Redacts the request URL wherever a transport message quotes it.
 
@@ -226,7 +226,7 @@ Redacts the request URL wherever a transport message quotes it.
 
 > `readonly` **strictRetry**: `boolean`
 
-Defined in: [packages/http/src/attempt.ts:107](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L107)
+Defined in: packages/http/src/attempt.ts:107
 
 `future.strictRetry`: a failure of the client itself is reported as
 `rejected`, and `Retry-After` is read on every status 4.0's rule retries.
@@ -237,7 +237,7 @@ Defined in: [packages/http/src/attempt.ts:107](https://github.com/resq-software/
 
 > `readonly` **target**: [`RequestTarget`](../../url/interfaces/RequestTarget)
 
-Defined in: [packages/http/src/attempt.ts:78](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L78)
+Defined in: packages/http/src/attempt.ts:78
 
 ***
 
@@ -245,7 +245,7 @@ Defined in: [packages/http/src/attempt.ts:78](https://github.com/resq-software/n
 
 > `readonly` **timeout**: `number`
 
-Defined in: [packages/http/src/attempt.ts:86](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L86)
+Defined in: packages/http/src/attempt.ts:86
 
 ***
 
@@ -253,6 +253,6 @@ Defined in: [packages/http/src/attempt.ts:86](https://github.com/resq-software/n
 
 > `readonly` **validationErrors**: [`ValidationMode`](../../options/type-aliases/ValidationMode)
 
-Defined in: [packages/http/src/attempt.ts:96](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/attempt.ts#L96)
+Defined in: packages/http/src/attempt.ts:96
 
 How the schema reports a rejected body: the first issue, or all of them.

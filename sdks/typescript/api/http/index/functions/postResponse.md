@@ -13,7 +13,7 @@ const { data, status } = yield* postResponse<User>("/api/users", { name: "Alice"
 
 > **postResponse**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:85](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L85)
+Defined in: packages/http/src/response-verbs.ts:85
 
 ### Type Parameters
 
@@ -51,7 +51,7 @@ Defined in: [packages/http/src/response-verbs.ts:85](https://github.com/resq-sof
 
 > **postResponse**\<`T`\>(`url`, `body?`, `options?`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`T`\>
 
-Defined in: [packages/http/src/response-verbs.ts:95](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L95)
+Defined in: packages/http/src/response-verbs.ts:95
 
 ### Type Parameters
 
@@ -85,7 +85,7 @@ Defined in: [packages/http/src/response-verbs.ts:95](https://github.com/resq-sof
 
 > **postResponse**\<`S`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`Type`\<`S`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:102](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L102)
+Defined in: packages/http/src/response-verbs.ts:102
 
 ### Type Parameters
 
@@ -119,7 +119,7 @@ Defined in: [packages/http/src/response-verbs.ts:102](https://github.com/resq-so
 
 > **postResponse**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:109](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L109)
+Defined in: packages/http/src/response-verbs.ts:109
 
 ### Type Parameters
 
@@ -157,7 +157,7 @@ Defined in: [packages/http/src/response-verbs.ts:109](https://github.com/resq-so
 
 > **postResponse**\<`T`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`T`\>
 
-Defined in: [packages/http/src/response-verbs.ts:120](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L120)
+Defined in: packages/http/src/response-verbs.ts:120
 
 ### Type Parameters
 
@@ -191,7 +191,7 @@ Defined in: [packages/http/src/response-verbs.ts:120](https://github.com/resq-so
 
 > **postResponse**\<`S`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`Type`\<`S`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:127](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L127)
+Defined in: packages/http/src/response-verbs.ts:127
 
 ### Type Parameters
 
@@ -225,7 +225,7 @@ Defined in: [packages/http/src/response-verbs.ts:127](https://github.com/resq-so
 
 > **postResponse**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:134](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L134)
+Defined in: packages/http/src/response-verbs.ts:134
 
 ### Type Parameters
 
@@ -263,7 +263,7 @@ Defined in: [packages/http/src/response-verbs.ts:134](https://github.com/resq-so
 
 > **postResponse**\<`T`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`T`\>
 
-Defined in: [packages/http/src/response-verbs.ts:145](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L145)
+Defined in: packages/http/src/response-verbs.ts:145
 
 ### Type Parameters
 
@@ -297,7 +297,7 @@ Defined in: [packages/http/src/response-verbs.ts:145](https://github.com/resq-so
 
 > **postResponse**\<`S`\>(`url`, `body`, `options`, `params?`): [`ResponseEffect`](../../run-fetch/type-aliases/ResponseEffect)\<`Type`\<`S`\>\>
 
-Defined in: [packages/http/src/response-verbs.ts:152](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response-verbs.ts#L152)
+Defined in: packages/http/src/response-verbs.ts:152
 
 ### Type Parameters
 

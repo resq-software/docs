@@ -2,7 +2,7 @@
 
 > **clientForMode**(`client`, `mode`, `maxRedirects`, `prepare`, `finish?`): `HttpClient`
 
-Defined in: [packages/http/src/redirect.ts:220](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect.ts#L220)
+Defined in: packages/http/src/redirect.ts:220
 
 Builds the client that sends one request under `mode`: `follow` adds
 `HttpClient.followRedirects` on top of the prepared client. The client is

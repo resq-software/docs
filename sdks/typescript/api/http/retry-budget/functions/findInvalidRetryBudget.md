@@ -2,7 +2,7 @@
 
 > **findInvalidRetryBudget**(`value`): `string` \| `undefined`
 
-Defined in: [packages/http/src/retry-budget.ts:198](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry-budget.ts#L198)
+Defined in: packages/http/src/retry-budget.ts:198
 
 **`Internal`**
 

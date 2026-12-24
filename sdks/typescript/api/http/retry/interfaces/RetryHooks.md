@@ -1,6 +1,6 @@
 # Interface: RetryHooks
 
-Defined in: [packages/http/src/retry.ts:174](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L174)
+Defined in: packages/http/src/retry.ts:174
 
 **`Internal`**
 
@@ -12,7 +12,7 @@ The hooks that observe the retry loop, taken from [FetcherOptions](../../types/i
 
 > `readonly` `optional` **budget?**: [`RetryBudget`](../../retry-budget/type-aliases/RetryBudget)
 
-Defined in: [packages/http/src/retry.ts:188](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L188)
+Defined in: packages/http/src/retry.ts:188
 
 The call's `retryBudget`, as pre-flight accepted it. Not a hook: asked
 once a retry is decided, before `onAttemptError` (see [RetryBudget](../../retry-budget/type-aliases/RetryBudget)).
@@ -23,7 +23,7 @@ once a retry is decided, before `onAttemptError` (see [RetryBudget](../../retry-
 
 > `readonly` `optional` **onAttempt?**: (`attempt`) =&gt; `unknown`
 
-Defined in: [packages/http/src/retry.ts:179](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L179)
+Defined in: packages/http/src/retry.ts:179
 
 The call's `onAttempt`, given the attempt that is about to start: run as a
 hook before each attempt, inside the deadline and the signal race.
@@ -44,7 +44,7 @@ hook before each attempt, inside the deadline and the signal race.
 
 > `readonly` `optional` **onAttemptError?**: (`error`, `context`) =&gt; [`FetcherHookResult`](../../types/type-aliases/FetcherHookResult)
 
-Defined in: [packages/http/src/retry.ts:180](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L180)
+Defined in: packages/http/src/retry.ts:180
 
 #### Parameters
 
@@ -66,7 +66,7 @@ Defined in: [packages/http/src/retry.ts:180](https://github.com/resq-software/np
 
 > `readonly` `optional` **onError?**: (`error`) =&gt; `unknown`
 
-Defined in: [packages/http/src/retry.ts:203](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L203)
+Defined in: packages/http/src/retry.ts:203
 
 The call's `onError`, set only under `future.terminalOnError`: run once,
 as a hook, with the failure the run ends with. Its wait counts against the
@@ -88,7 +88,7 @@ deadline and ends with the signal, like the hooks between attempts.
 
 > `readonly` `optional` **onRetry?**: (`event`) =&gt; [`FetcherHookResult`](../../types/type-aliases/FetcherHookResult)
 
-Defined in: [packages/http/src/retry.ts:181](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L181)
+Defined in: packages/http/src/retry.ts:181
 
 #### Parameters
 
@@ -106,7 +106,7 @@ Defined in: [packages/http/src/retry.ts:181](https://github.com/resq-software/np
 
 > `readonly` `optional` **originPermit?**: \<`A`\>(`attempt`, `effect`) =&gt; `Effect`\<`A`, [`AttemptFailure`](../type-aliases/AttemptFailure) \| [`OriginRefusal`](../classes/OriginRefusal)\>
 
-Defined in: [packages/http/src/retry.ts:194](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L194)
+Defined in: packages/http/src/retry.ts:194
 
 Runs one attempt (its `onAttempt` and its send) under the call's
 `originLimit` permit. Not a hook: it fails with an [OriginRefusal](../classes/OriginRefusal)
@@ -138,6 +138,6 @@ when the limit refuses the call, which the loop unwraps.
 
 > `readonly` `optional` **progress?**: [`CallProgress`](./CallProgress)
 
-Defined in: [packages/http/src/retry.ts:183](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry.ts#L183)
+Defined in: packages/http/src/retry.ts:183
 
 Where the loop records its attempts and its deadline for `onSettled`.

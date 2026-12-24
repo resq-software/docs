@@ -1,6 +1,6 @@
 # Interface: AttemptErrorContext
 
-Defined in: [packages/http/src/types.ts:79](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L79)
+Defined in: packages/http/src/types.ts:79
 
 What [FetcherOptions.onAttemptError](./FetcherOptions#onattempterror) receives with the attempt's failure.
 
@@ -10,7 +10,7 @@ What [FetcherOptions.onAttemptError](./FetcherOptions#onattempterror) receives w
 
 > `readonly` **attempt**: `number`
 
-Defined in: [packages/http/src/types.ts:81](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L81)
+Defined in: packages/http/src/types.ts:81
 
 The attempt that failed, counting from `1`.
 
@@ -20,7 +20,7 @@ The attempt that failed, counting from `1`.
 
 > `readonly` **retriesLeft**: `number`
 
-Defined in: [packages/http/src/types.ts:88](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L88)
+Defined in: packages/http/src/types.ts:88
 
 How many retries [FetcherOptions.retries](./FetcherOptions#retries) still allows: `retries`
 minus the retries already made, so `0` on the last attempt it allows and
@@ -33,7 +33,7 @@ was.
 
 > `readonly` **willRetry**: `boolean`
 
-Defined in: [packages/http/src/types.ts:98](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L98)
+Defined in: packages/http/src/types.ts:98
 
 The retry decision, made before the hook runs: `false` when the failure is
 not retried (by the built-in rule or [FetcherOptions.retryOn](./FetcherOptions#retryon), or

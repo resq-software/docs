@@ -2,7 +2,7 @@
 
 > **redactAllUrlParams**(`url`): `string`
 
-Defined in: [packages/http/src/observability.ts:264](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/observability.ts#L264)
+Defined in: packages/http/src/observability.ts:264
 
 Redact userinfo and **every** query-parameter value in a URL string, regardless
 of parameter name.

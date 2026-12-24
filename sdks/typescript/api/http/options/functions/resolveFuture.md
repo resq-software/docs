@@ -2,7 +2,7 @@
 
 > **resolveFuture**(`options`): \{ `future`: [`ResolvedFuture`](../type-aliases/ResolvedFuture); `ok`: `true`; \} \| \{ `message`: `string`; `ok`: `false`; \}
 
-Defined in: [packages/http/src/options.ts:604](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L604)
+Defined in: packages/http/src/options.ts:604
 
 Checks the `future` option and reads each flag once, inside a guard, as
 [resolveTracing](./resolveTracing) does for `tracing`: a getter that throws (on the option

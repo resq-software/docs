@@ -20,7 +20,7 @@ const users = yield* get("/api/users", { schema: UserListSchema });
 
 > **get**\<`R`, `_Mode`\>(`url`, `options`, `params?`): `Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:264](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L264)
+Defined in: packages/http/src/fetcher.ts:264
 
 ### Type Parameters
 
@@ -54,7 +54,7 @@ Defined in: [packages/http/src/fetcher.ts:264](https://github.com/resq-software/
 
 > **get**\<`T`\>(`url`, `options?`, `params?`): `Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:273](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L273)
+Defined in: packages/http/src/fetcher.ts:273
 
 ### Type Parameters
 
@@ -84,7 +84,7 @@ Defined in: [packages/http/src/fetcher.ts:273](https://github.com/resq-software/
 
 > **get**\<`S`\>(`url`, `options`, `params?`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:279](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L279)
+Defined in: packages/http/src/fetcher.ts:279
 
 ### Type Parameters
 

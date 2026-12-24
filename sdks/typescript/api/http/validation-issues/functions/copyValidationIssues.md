@@ -2,7 +2,7 @@
 
 > **copyValidationIssues**(`given`, `givenTruncated`): [`CollectedValidationIssues`](../interfaces/CollectedValidationIssues)
 
-Defined in: [packages/http/src/validation-issues.ts:615](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/validation-issues.ts#L615)
+Defined in: packages/http/src/validation-issues.ts:615
 
 **`Internal`**
 

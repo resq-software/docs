@@ -2,7 +2,7 @@
 
 > **shouldRedirectToHttps**(`protocol`, `url`, `headers`, `nodeEnv?`): `string` \| `null`
 
-Defined in: [packages/http/src/security.ts:84](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/security.ts#L84)
+Defined in: packages/http/src/security.ts:84
 
 Decide whether an inbound HTTP request must be redirected to HTTPS,
 accounting for reverse-proxy and load-balancer hops that terminate

@@ -2,7 +2,7 @@
 
 > **runPreflight**(`input`, `options`, `params`, `redactedQueryNames`, `readAll`): [`Preflight`](../type-aliases/Preflight)
 
-Defined in: [packages/http/src/preflight.ts:210](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/preflight.ts#L210)
+Defined in: packages/http/src/preflight.ts:210
 
 **`Internal`**
 

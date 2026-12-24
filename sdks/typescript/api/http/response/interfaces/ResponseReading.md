@@ -1,6 +1,6 @@
 # Interface: ResponseReading
 
-Defined in: [packages/http/src/response.ts:121](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response.ts#L121)
+Defined in: packages/http/src/response.ts:121
 
 **`Internal`**
 
@@ -12,7 +12,7 @@ How much of a body to read, from the call's options.
 
 > `readonly` **bodyFreeMessages**: `boolean`
 
-Defined in: [packages/http/src/response.ts:132](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response.ts#L132)
+Defined in: packages/http/src/response.ts:132
 
 `future.bodyFreeMessages`: a status or parse failure's message names what
 happened instead of quoting the body.
@@ -23,7 +23,7 @@ happened instead of quoting the body.
 
 > `readonly` **maxBodyChars**: `number`
 
-Defined in: [packages/http/src/response.ts:123](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response.ts#L123)
+Defined in: packages/http/src/response.ts:123
 
 `maxErrorBodyChars`: cap for upstream text kept on an error.
 
@@ -33,7 +33,7 @@ Defined in: [packages/http/src/response.ts:123](https://github.com/resq-software
 
 > `readonly` **maxErrorBodyBytes**: `number`
 
-Defined in: [packages/http/src/response.ts:127](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response.ts#L127)
+Defined in: packages/http/src/response.ts:127
 
 `maxErrorBodyBytes`: a non-2xx body is read up to this many bytes.
 
@@ -43,7 +43,7 @@ Defined in: [packages/http/src/response.ts:127](https://github.com/resq-software
 
 > `readonly` **maxResponseBytes**: `number`
 
-Defined in: [packages/http/src/response.ts:125](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response.ts#L125)
+Defined in: packages/http/src/response.ts:125
 
 `maxResponseBytes`: a larger `2xx` body fails as `too-large`.
 
@@ -53,7 +53,7 @@ Defined in: [packages/http/src/response.ts:125](https://github.com/resq-software
 
 > `readonly` **redactedQueryNames**: readonly (`string` \| `RegExp`)[]
 
-Defined in: [packages/http/src/response.ts:136](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response.ts#L136)
+Defined in: packages/http/src/response.ts:136
 
 The call's redacted query names, for the URLs a status failure's headers hold.
 
@@ -63,6 +63,6 @@ The call's redacted query names, for the URLs a status failure's headers hold.
 
 > `readonly` **responseType**: [`ResponseType`](../../types/type-aliases/ResponseType)
 
-Defined in: [packages/http/src/response.ts:134](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/response.ts#L134)
+Defined in: packages/http/src/response.ts:134
 
 `responseType`: how a `2xx` body is read; a non-2xx body is read as before.

@@ -1,6 +1,6 @@
 # Interface: RetryEvent
 
-Defined in: [packages/http/src/types.ts:104](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L104)
+Defined in: packages/http/src/types.ts:104
 
 What [FetcherOptions.onRetry](./FetcherOptions#onretry) receives before the fetcher waits to retry.
 
@@ -10,7 +10,7 @@ What [FetcherOptions.onRetry](./FetcherOptions#onretry) receives before the fetc
 
 > `readonly` **attempt**: `number`
 
-Defined in: [packages/http/src/types.ts:106](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L106)
+Defined in: packages/http/src/types.ts:106
 
 The attempt that failed, counting from `1`.
 
@@ -20,7 +20,7 @@ The attempt that failed, counting from `1`.
 
 > `readonly` **delayMs**: `number`
 
-Defined in: [packages/http/src/types.ts:113](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L113)
+Defined in: packages/http/src/types.ts:113
 
 The wait before the next attempt, in milliseconds: the shaped backoff, or a
 longer `Retry-After` (see [FetcherOptions.retryJitter](./FetcherOptions#retryjitter)).
@@ -31,7 +31,7 @@ longer `Retry-After` (see [FetcherOptions.retryJitter](./FetcherOptions#retryjit
 
 > `readonly` **error**: [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError)
 
-Defined in: [packages/http/src/types.ts:115](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L115)
+Defined in: packages/http/src/types.ts:115
 
 The failure that is retried.
 
@@ -41,6 +41,6 @@ The failure that is retried.
 
 > `readonly` **nextAttempt**: `number`
 
-Defined in: [packages/http/src/types.ts:108](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L108)
+Defined in: packages/http/src/types.ts:108
 
 The attempt that follows the wait: `attempt + 1`.

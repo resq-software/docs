@@ -2,7 +2,7 @@
 
 > **resolveBaseUrl**(`option`): \{ `base`: `string`; `ok`: `true`; \} \| \{ `ok`: `false`; `reason`: `string`; \}
 
-Defined in: [packages/http/src/url.ts:232](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/url.ts#L232)
+Defined in: packages/http/src/url.ts:232
 
 Resolves the `baseUrl` option (or the default) to a string without trailing
 slashes.

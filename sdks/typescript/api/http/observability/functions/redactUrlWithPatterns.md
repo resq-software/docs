@@ -2,7 +2,7 @@
 
 > **redactUrlWithPatterns**(`url`, `patterns`): `string`
 
-Defined in: [packages/http/src/observability.ts:155](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/observability.ts#L155)
+Defined in: packages/http/src/observability.ts:155
 
 **`Internal`**
 

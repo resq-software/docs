@@ -2,7 +2,7 @@
 
 > **asBodyFree**\<`E`\>(`error`): `E`
 
-Defined in: [packages/http/src/errors.ts:367](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/errors.ts#L367)
+Defined in: packages/http/src/errors.ts:367
 
 **`Internal`**
 

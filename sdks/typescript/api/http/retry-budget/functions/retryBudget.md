@@ -2,7 +2,7 @@
 
 > **retryBudget**(`options?`): [`RetryBudget`](../type-aliases/RetryBudget)
 
-Defined in: [packages/http/src/retry-budget.ts:145](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/retry-budget.ts#L145)
+Defined in: packages/http/src/retry-budget.ts:145
 
 Makes a retry budget: a token bucket that calls share to limit how many
 retries they make together. See [RetryBudget](../type-aliases/RetryBudget) for how it takes and

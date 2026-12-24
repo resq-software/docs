@@ -2,7 +2,7 @@
 
 > **resolveValidationMode**(`options`): \{ `mode`: [`ValidationMode`](../type-aliases/ValidationMode); `ok`: `true`; \} \| \{ `message`: `string`; `ok`: `false`; \}
 
-Defined in: [packages/http/src/options.ts:276](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/options.ts#L276)
+Defined in: packages/http/src/options.ts:276
 
 Checks the `validation` option and reads its mode once, so a getter that
 throws or answers differently later cannot change the mode after the check.

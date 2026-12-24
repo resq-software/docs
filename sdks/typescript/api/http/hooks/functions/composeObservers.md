@@ -2,7 +2,7 @@
 
 > **composeObservers**\<`Args`\>(`first`, `second`): (...`args`) =&gt; `Effect`\<`void`, `unknown`\>
 
-Defined in: [packages/http/src/hooks.ts:246](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/hooks.ts#L246)
+Defined in: packages/http/src/hooks.ts:246
 
 **`Internal`**
 

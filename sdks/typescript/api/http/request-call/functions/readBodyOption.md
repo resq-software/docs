@@ -2,7 +2,7 @@
 
 > **readBodyOption**(`options`, `input`, `redactedQueryNames`): \{ `_tag`: `"Rejected"`; `error`: [`FetcherError`](../../errors/classes/FetcherError); `terminalOnError`: `boolean`; \} \| [`CallBody`](../../request-body/interfaces/CallBody)
 
-Defined in: [packages/http/src/request-call.ts:179](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/request-call.ts#L179)
+Defined in: packages/http/src/request-call.ts:179
 
 **`Internal`**
 

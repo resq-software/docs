@@ -2,7 +2,7 @@
 
 > **FetcherRequest**\<`T`\> = [`FetcherOptions`](../interfaces/FetcherOptions)\<`T`\> & `object` & (\{ `body?`: `undefined`; `method?`: `"GET"`; \} \| \{ `body?`: `undefined`; `method`: `"HEAD"`; `schema?`: `undefined`; \} \| `object` & [`BodyOptions`](./BodyOptions))
 
-Defined in: [packages/http/src/types.ts:1127](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/types.ts#L1127)
+Defined in: packages/http/src/types.ts:1127
 
 What `request()` takes: the URL, the method, the query parameters and the
 body, beside every [option](../interfaces/FetcherOptions).

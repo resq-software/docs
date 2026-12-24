@@ -1,6 +1,6 @@
 # Class: BodyTooLarge
 
-Defined in: [packages/http/src/body.ts:58](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/body.ts#L58)
+Defined in: packages/http/src/body.ts:58
 
 A body that went over a `fail` limit.
 
@@ -10,7 +10,7 @@ A body that went over a `fail` limit.
 
 > **new BodyTooLarge**(`limit`, `received`, `source`): `BodyTooLarge`
 
-Defined in: [packages/http/src/body.ts:66](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/body.ts#L66)
+Defined in: packages/http/src/body.ts:66
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Whether `received` is the declared length or a count.
 
 > `readonly` **\_tag**: `"BodyTooLarge"` = `"BodyTooLarge"`
 
-Defined in: [packages/http/src/body.ts:59](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/body.ts#L59)
+Defined in: packages/http/src/body.ts:59
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [packages/http/src/body.ts:59](https://github.com/resq-software/npm/
 
 > `readonly` **limit**: `number`
 
-Defined in: [packages/http/src/body.ts:67](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/body.ts#L67)
+Defined in: packages/http/src/body.ts:67
 
 The limit it went over.
 
@@ -60,7 +60,7 @@ The limit it went over.
 
 > `readonly` **received**: `number`
 
-Defined in: [packages/http/src/body.ts:68](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/body.ts#L68)
+Defined in: packages/http/src/body.ts:68
 
 The declared length, or the bytes read when reading stopped.
 
@@ -70,6 +70,6 @@ The declared length, or the bytes read when reading stopped.
 
 > `readonly` **source**: [`FetcherErrorSizeSource`](../../errors/type-aliases/FetcherErrorSizeSource)
 
-Defined in: [packages/http/src/body.ts:69](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/body.ts#L69)
+Defined in: packages/http/src/body.ts:69
 
 Whether `received` is the declared length or a count.

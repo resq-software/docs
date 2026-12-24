@@ -2,7 +2,7 @@
 
 > **withMultipartBoundary**(`request`): `HttpClientRequest`
 
-Defined in: [packages/http/src/redirect-policy.ts:165](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/redirect-policy.ts#L165)
+Defined in: packages/http/src/redirect-policy.ts:165
 
 **`Internal`**
 
