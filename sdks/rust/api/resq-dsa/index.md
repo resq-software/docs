@@ -1,10 +1,10 @@
 # resq-dsa
 
-> **Version:** `v0.1.3` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-dsa) · **API docs:** [docs.rs](https://docs.rs/resq-dsa/0.1.3)
+> **Version:** `v0.1.6` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-dsa) · **API docs:** [docs.rs](https://docs.rs/resq-dsa/0.1.6)
 
 [![Crates.io](https://img.shields.io/crates/v/resq-dsa.svg)](https://crates.io/crates/resq-dsa)
 [![docs.rs](https://img.shields.io/docsrs/resq-dsa)](https://docs.rs/resq-dsa)
-[![License](https://img.shields.io/crates/l/resq-dsa.svg)](https://github.com/resq-software/crates/blob/master/LICENSE)
+[![License](https://img.shields.io/crates/l/resq-dsa.svg)](https://github.com/wombocombo/wrk/blob/master/LICENSE)
 
 Production-grade data structures and algorithms with **zero external dependencies**. Designed for `no_std` environments and embedded systems while remaining ergonomic in standard Rust applications. The crate provides space-efficient probabilistic data structures (Bloom filter, Count-Min sketch), graph algorithms (BFS, Dijkstra, A\*), a bounded heap for K-nearest-neighbor tracking, a trie for prefix-based search, and Rabin-Karp rolling-hash string matching.
 
@@ -441,7 +441,7 @@ assert_eq!(unicode, vec![0, 6]);
 
 ## License
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/master/LICENSE) for details.
+Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/resq-cli-v0.5.7/crates/LICENSE) for details.
 
 ## Modules
 

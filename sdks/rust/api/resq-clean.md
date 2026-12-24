@@ -4,14 +4,14 @@ sidebarTitle: 'ResQ Clean'
 
 # resq-clean
 
-> **Version:** `v0.1.18` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-clean) · **API docs:** [docs.rs](https://docs.rs/resq-clean/0.1.18)
+> **Version:** `v0.1.28` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-clean) · **API docs:** [docs.rs](https://docs.rs/resq-clean/0.1.28)
 
 .gitignore-aware workspace cleaner for ResQ development
 
 ## Overview
 
 [![Crates.io](https://img.shields.io/crates/v/resq-clean.svg)](https://crates.io/crates/resq-clean)
-[![License](https://img.shields.io/crates/l/resq-clean.svg)](https://github.com/resq-software/crates/blob/master/LICENSE)
+[![License](https://img.shields.io/crates/l/resq-clean.svg)](LICENSE)
 
 Interactive, `.gitignore`-aware workspace cleaner for ResQ development. Provides a TUI that scans for build artifacts and gitignored files, lets you select what to remove, and reclaims disk space safely.
 
@@ -172,5 +172,5 @@ find . -type d -name __pycache__ -exec rm -rf {} +       # Python only
 
 ## License
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/master/LICENSE) for details.
+Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/resq-cli-v0.5.7/LICENSE) for details.
 
