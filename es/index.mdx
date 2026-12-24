@@ -1,11 +1,11 @@
 ---
 title: "Documentación de ResQ"
-description: "Documentación de los SDKs y herramientas para desarrolladores de código abierto de ResQ. ResQ Systems desarrolla software de coordinación para ayudar a las agencias de seguridad pública a gestionar varios drones en una misma respuesta ante desastres."
+description: "Documentación de los SDKs y las herramientas de desarrollo de código abierto de ResQ. ResQ Systems desarrolla software de coordinación para ayudar a las agencias de seguridad pública a gestionar varios drones en una misma respuesta ante desastres."
 mode: "wide"
 ---
 
 <div className="resq-hero">
-  <h1>SDKs y herramientas para desarrolladores de código abierto de ResQ.</h1>
+  <h1>SDKs y herramientas de desarrollo de código abierto de ResQ.</h1>
   <p>
     ResQ Systems desarrolla software de coordinación para ayudar a las
     agencias de seguridad pública a gestionar varios drones en una misma
@@ -24,43 +24,39 @@ mode: "wide"
   </div>
 </div>
 
-## SDKs y herramientas para desarrolladores
+## SDKs y herramientas de desarrollo
 
-SDKs y herramientas para desarrolladores de código abierto de ResQ —
+SDKs y herramientas de desarrollo de código abierto de ResQ —
 instala solo lo que necesites. Todo bajo Apache-2.0.
 
 <CardGroup cols={2}>
-  <Card title=".NET · dotnet-sdk" icon="hashtag" href="https://github.com/resq-software/dotnet-sdk">
-    Bibliotecas para .NET 9 — contratos Protobuf y entornos de
-    simulación.
+  <Card title="TypeScript · npm" icon="js" href="/sdks/typescript">
+    Paquetes bajo `@resq-systems/*`: componentes de React, mapas, un cliente
+    HTTP, utilidades de seguridad, estructuras de datos y más.
   </Card>
-  <Card title="Python · pypi" icon="python" href="https://github.com/resq-software/pypi">
-    Workspace de PyPI. `resq-mcp` (un servidor MCP para clientes como
-    Claude Desktop y Cursor; de forma predeterminada sus herramientas
-    devuelven datos simulados) y `resq-dsa` (estructuras de datos sin dependencias).
+  <Card title="Python · pypi" icon="python" href="/sdks/python">
+    `resq-dsa`, estructuras de datos sin dependencias de terceros, y
+    `resq-mcp`, un servidor MCP cuyas herramientas devuelven datos simulados.
   </Card>
-  <Card title="Rust · crates" icon="rust" href="https://github.com/resq-software/crates">
-    Workspace de Rust. CLI unificada `resq` más herramientas TUI (`perf`,
-    `flame`, `bin`, `clean`), una librería TUI compartida y `resq-dsa`
-    (`no_std`).
+  <Card title="Rust · crates" icon="rust" href="/sdks/rust">
+    La herramienta de línea de comandos `resq`, herramientas de terminal para
+    desarrolladores y la biblioteca `resq-dsa`.
   </Card>
-  <Card title="TypeScript · npm" icon="js" href="https://github.com/resq-software/npm">
-    Scope `@resq-systems/*`. Librería de componentes UI más utilidades
-    independientes — `dsa`, `http`, `logger`, `security`, `rate-limiting`,
-    `decorators`, `helpers`.
+  <Card title=".NET · nuget" icon="hashtag" href="/sdks/dotnet">
+    Bibliotecas de modelos de dominio, almacenamiento y simulación, además de
+    los paquetes `ResQ.BuildingBlocks` para servicios .NET.
   </Card>
-  <Card title="C++ · vcpkg" icon="code" href="https://github.com/resq-software/vcpkg">
-    Biblioteca C++ `resq-common` — DSA compartida, utilidades geo, tipos
-    de resultado.
+  <Card title="C++ · vcpkg" icon="code" href="/sdks/cpp">
+    `resq-common`, una biblioteca de solo encabezados con tipos de resultado,
+    estructuras de datos y utilidades de distancia geográfica.
   </Card>
   <Card title="Visualización 3D · viz" icon="cubes" href="https://github.com/resq-software/viz">
     Visor 3D de simulación de drones en el navegador.
   </Card>
 </CardGroup>
 
-<Card title="Explora todas las herramientas" icon="rocket" href="https://get.resq.software" horizontal>
-  Bootstrap en cualquier lenguaje con `curl -sf https://get.resq.software | sh`
-  — o salta directamente a un registro arriba.
+<Card title="Código fuente en GitHub" icon="github" href="https://github.com/resq-software" horizontal>
+  Explora los repositorios públicos de ResQ o abre un issue.
 </Card>
 
 ## El ecosistema ResQ

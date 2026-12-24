@@ -11,41 +11,49 @@ mode: "wide"
     عدة طائرات مسيّرة في استجابة واحدة للكوارث. ما يعمل اليوم هو محاكاة في
     المتصفح. تغطي هذه الوثائق الحزم مفتوحة المصدر التي تنشرها ResQ.
   </p>
+
+  <div className="resq-cta-row">
+    <a className="resq-cta resq-cta--primary" href="/sdks">
+      تصفّح حزم SDK
+    </a>
+    <a className="resq-cta resq-cta--secondary" href="/changelog">
+      سجل تغييرات SDK
+    </a>
+  </div>
 </div>
 
-## SDKs وأدوات المطوّرين
+## حزم SDK وأدوات المطوّرين
 
 حزم SDK وأدوات مطوّرين مفتوحة المصدر من ResQ — ثبّت ما تحتاج إليه فقط.
 كل شيء مفتوح المصدر تحت ترخيص Apache-2.0.
 
 <CardGroup cols={2}>
-  <Card title=".NET · dotnet-sdk" icon="hashtag" href="https://github.com/resq-software/dotnet-sdk">
-    مكتبات لـ .NET 9 — عقود Protobuf وبيئات محاكاة.
+  <Card title="TypeScript · npm" icon="js" href="/sdks/typescript">
+    حزم ضمن النطاق `@resq-systems/*`: مكونات React وخرائط وعميل HTTP
+    وأدوات أمان وهياكل بيانات وغيرها.
   </Card>
-  <Card title="Python · pypi" icon="python" href="https://github.com/resq-software/pypi">
-    ورشة عمل PyPI. `resq-mcp` (خادم MCP لعملاء مثل Claude Desktop وCursor؛
-    تعيد أدواته افتراضيًا بيانات محاكاة) و `resq-dsa` (هياكل بيانات بدون تبعيات).
+  <Card title="Python · pypi" icon="python" href="/sdks/python">
+    `resq-dsa`، هياكل بيانات بدون تبعيات خارجية، و`resq-mcp`، خادم MCP
+    تعيد أدواته بيانات محاكاة.
   </Card>
-  <Card title="Rust · crates" icon="rust" href="https://github.com/resq-software/crates">
-    ورشة عمل Rust. واجهة `resq` CLI الموحدة، بالإضافة إلى أدوات TUI
-    (`perf`، `flame`، `bin`، `clean`)، ومكتبة TUI مشتركة و `resq-dsa` (`no_std`).
+  <Card title="Rust · crates" icon="rust" href="/sdks/rust">
+    أداة سطر الأوامر `resq`، وأدوات طرفية للمطوّرين، ومكتبة `resq-dsa`.
   </Card>
-  <Card title="TypeScript · npm" icon="js" href="https://github.com/resq-software/npm">
-    نطاق `@resq-systems/*`. مكتبة مكونات واجهة المستخدم بالإضافة إلى أدوات
-    مستقلة — `dsa`، `http`، `logger`، `security`، `rate-limiting`،
-    `decorators`، `helpers`.
+  <Card title=".NET · nuget" icon="hashtag" href="/sdks/dotnet">
+    مكتبات لنماذج المجال والتخزين والمحاكاة، بالإضافة إلى حزم
+    `ResQ.BuildingBlocks` لخدمات .NET.
   </Card>
-  <Card title="C++ · vcpkg" icon="code" href="https://github.com/resq-software/vcpkg">
-    مكتبة C++ باسم `resq-common` — DSA مشتركة، أدوات جغرافية، أنواع نتائج.
+  <Card title="C++ · vcpkg" icon="code" href="/sdks/cpp">
+    `resq-common`، مكتبة من ملفات ترويسة فقط تضم أنواع نتائج وهياكل بيانات
+    وأدوات لحساب المسافات الجغرافية.
   </Card>
   <Card title="3D viz · viz" icon="cubes" href="https://github.com/resq-software/viz">
     عارض محاكاة ثلاثي الأبعاد للطائرات المسيّرة يعمل في المتصفح.
   </Card>
 </CardGroup>
 
-<Card title="استكشف جميع أدوات المطورين" icon="rocket" href="https://get.resq.software" horizontal>
-  ابدأ بأي لغة عبر `curl -sf https://get.resq.software | sh` —
-  أو انتقل مباشرة إلى أحد السجلات أعلاه.
+<Card title="الشيفرة المصدرية على GitHub" icon="github" href="https://github.com/resq-software" horizontal>
+  تصفّح مستودعات ResQ العامة، أو افتح issue.
 </Card>
 
 ## منظومة ResQ

@@ -1,15 +1,23 @@
 ---
 title: "ResQ 文档"
-description: "ResQ 开源 SDK 与开发者工具的文档。ResQ Systems 开发协调软件,帮助公共安全机构在同一次灾难响应中管理多架无人机。"
+description: "ResQ 开源 SDK 与开发者工具的文档。ResQ Systems 开发协调软件，帮助公共安全机构在同一次灾难响应中管理多架无人机。"
 mode: "wide"
 ---
 
 <div className="resq-hero">
   <h1>ResQ 的开源 SDK 与开发者工具。</h1>
   <p>
-    ResQ Systems 开发协调软件,帮助公共安全机构在同一次灾难响应中管理多架无人机。
-    目前运行的是基于浏览器的仿真。这份文档介绍 ResQ 发布的开源软件包。
+    ResQ Systems 开发协调软件，帮助公共安全机构在同一次灾难响应中管理多架无人机。目前运行的是基于浏览器的仿真。这份文档介绍 ResQ 发布的开源软件包。
   </p>
+
+  <div className="resq-cta-row">
+    <a className="resq-cta resq-cta--primary" href="/sdks">
+      浏览 SDK
+    </a>
+    <a className="resq-cta resq-cta--secondary" href="/changelog">
+      SDK 更新日志
+    </a>
+  </div>
 </div>
 
 ## SDK 与开发者工具
@@ -17,32 +25,30 @@ mode: "wide"
 ResQ 的开源 SDK 与开发者工具 —— 按需安装。全部基于 Apache-2.0 开源。
 
 <CardGroup cols={2}>
-  <Card title=".NET · dotnet-sdk" icon="hashtag" href="https://github.com/resq-software/dotnet-sdk">
-    .NET 9 库 —— Protobuf 协议契约,以及仿真测试套件。
+  <Card title="TypeScript · npm" icon="js" href="/sdks/typescript">
+    `@resq-systems/*` 作用域下的软件包：React 组件、地图、HTTP 客户端、安全工具、数据结构等。
   </Card>
-  <Card title="Python · pypi" icon="python" href="https://github.com/resq-software/pypi">
-    PyPI 工作区。`resq-mcp`(适用于 Claude Desktop 与 Cursor 等客户端的
-    MCP 服务器;其工具默认返回模拟数据)和 `resq-dsa`(零依赖数据结构)。
+  <Card title="Python · pypi" icon="python" href="/sdks/python">
+    `resq-dsa`（无第三方依赖的数据结构）和 `resq-mcp`
+    （其工具返回模拟数据的 MCP 服务器）。
   </Card>
-  <Card title="Rust · crates" icon="rust" href="https://github.com/resq-software/crates">
-    Rust 工作区。统一的 `resq` CLI,加上 TUI 工具
-    (`perf`、`flame`、`bin`、`clean`),共享 TUI 库,以及 `resq-dsa`(`no_std`)。
+  <Card title="Rust · crates" icon="rust" href="/sdks/rust">
+    `resq` 命令行工具、面向开发者的终端工具，以及 `resq-dsa` 库。
   </Card>
-  <Card title="TypeScript · npm" icon="js" href="https://github.com/resq-software/npm">
-    `@resq-systems/*` 作用域。UI 组件库,加上独立工具 ——
-    `dsa`、`http`、`logger`、`security`、`rate-limiting`、`decorators`、`helpers`。
+  <Card title=".NET · nuget" icon="hashtag" href="/sdks/dotnet">
+    领域模型、存储与仿真库，以及用于 .NET 服务的
+    `ResQ.BuildingBlocks` 软件包。
   </Card>
-  <Card title="C++ · vcpkg" icon="code" href="https://github.com/resq-software/vcpkg">
-    C++ 库 `resq-common` —— 共享 DSA、地理工具、结果类型。
+  <Card title="C++ · vcpkg" icon="code" href="/sdks/cpp">
+    `resq-common`：仅头文件的库，提供结果类型、数据结构和地理距离工具。
   </Card>
   <Card title="3D 可视化 · viz" icon="cubes" href="https://github.com/resq-software/viz">
     基于浏览器的 3D 无人机仿真查看器。
   </Card>
 </CardGroup>
 
-<Card title="浏览所有开发者工具" icon="rocket" href="https://get.resq.software" horizontal>
-  使用 `curl -sf https://get.resq.software | sh` 引导任何语言 ——
-  或直接跳转到上方任一注册中心。
+<Card title="GitHub 上的源代码" icon="github" href="https://github.com/resq-software" horizontal>
+  浏览 ResQ 的公开仓库，或提交 issue。
 </Card>
 
 ## ResQ 生态
@@ -61,7 +67,7 @@ ResQ 的开源 SDK 与开发者工具 —— 按需安装。全部基于 Apache-
     来自 ResQ 的文章。
   </Card>
   <Card title="状态" icon="signal-bars" href="https://status.resq.software">
-    实时服务健康。
+    实时服务健康状况。
   </Card>
   <Card title="联系" icon="envelope" href="mailto:contact@resq.software">
     联系 ResQ。

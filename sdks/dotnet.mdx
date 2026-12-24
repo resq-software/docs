@@ -1,40 +1,259 @@
 ---
 title: ".NET SDK"
-description: "Use the ResQ .NET 9 libraries — Protobuf protocol contracts and simulation harnesses."
+description: "Install the ResQ .NET libraries and the ResQ.BuildingBlocks packages from NuGet."
 ---
 
-The ResQ .NET workspace lives at
-[`resq-software/dotnet-sdk`](https://github.com/resq-software/dotnet-sdk).
-It targets .NET 9 and ships:
+ResQ publishes two sets of .NET packages to NuGet:
 
-- Protobuf protocol contracts for telemetry and mission state
-- Simulation harnesses for integration tests
-
-<Note>
-  Package names and exact symbol surfaces are documented in the
-  [README](https://github.com/resq-software/dotnet-sdk#readme).
-</Note>
+- **ResQ .NET SDK** from [`resq-software/dotnet-sdk`](https://github.com/resq-software/dotnet-sdk): domain models, helpers, a storage client, and a simulation harness.
+- **ResQ.BuildingBlocks** from [`resq-software/dotnet`](https://github.com/resq-software/dotnet): general-purpose libraries for .NET services with a ports and adapters layout.
 
 ## Requirements
 
-- .NET 9 SDK
+- The `ResQ.*` SDK packages target `net9.0`. Your project must target .NET 9 or later.
+- Most `ResQ.BuildingBlocks.*` packages target `net8.0` and `net9.0`. `Adapters.Web` and `Testing.Integration` target `net9.0` only.
 
-## Install
+The examples on this page use `net9.0` projects, built with the .NET 10 SDK. To run them without the .NET 9 runtime, set `DOTNET_ROLL_FORWARD=Major`.
 
-Once you've identified the package(s) you need from the
-[README](https://github.com/resq-software/dotnet-sdk#readme):
+## ResQ .NET SDK
+
+| Package | What you get |
+|---------|--------------|
+| `ResQ.Core` | Domain models such as `Location`, shared enums, and extension methods |
+| `ResQ.Protocols` | Unix millisecond timestamp helpers and the `AlertSeverity`, `DetectionType`, and `MissionType` enums |
+| `ResQ.Storage` | An IPFS storage client that uses Pinata, with a mock mode |
+| `ResQ.Simulation` | A virtual drone and scenario runner |
 
 ```bash
-dotnet add package <package-name>
+dotnet add package ResQ.Core
+dotnet add package ResQ.Protocols
+dotnet add package ResQ.Storage
+dotnet add package ResQ.Simulation
 ```
 
-(Substitute the actual package name from the README — workspace publishing
-is in flux.)
+<Note>
+  The published `ResQ.Protocols` package does not contain Protobuf message types.
+</Note>
 
-## Protocol contracts
+`ResQ.Simulation` sends its traffic to backend services that are not publicly
+available. You cannot run it on its own, so this page has no example for it.
 
-The `dotnet-sdk` workspace ships Protobuf-generated record types for
-telemetry and mission state.
+### Measure a distance
+
+`DistanceTo` returns the great-circle distance in kilometers. Add `ResQ.Core`,
+then replace `Program.cs`:
+
+```csharp
+using ResQ.Core;
+
+var sanFrancisco = new Location(37.7749, -122.4194);
+var losAngeles = new Location(34.0522, -118.2437);
+
+Console.WriteLine($"{sanFrancisco.DistanceTo(losAngeles):F1} km");
+Console.WriteLine(0.8.ToSeverity());
+```
+
+```text
+559.1 km
+High
+```
+
+### Convert timestamps
+
+Add `ResQ.Protocols`:
+
+```csharp
+using ResQ.Protocols;
+
+var time = 1_767_225_600_000L.FromUnixMs();
+
+Console.WriteLine(time.ToString("u"));
+Console.WriteLine(time.ToUnixMs());
+Console.WriteLine($"{DetectionType.Person}, {AlertSeverity.High}, {MissionType.Search}");
+```
+
+```text
+2026-01-01 00:00:00Z
+1767225600000
+Person, High, Search
+```
+
+`ResQ.Core` also defines `AlertSeverity` and `DetectionType`. If you import both
+namespaces, add a `using` alias.
+
+### Try storage without an account
+
+Mock mode makes no calls to Pinata. It returns a placeholder identifier, not a
+real IPFS CID. Add `ResQ.Storage`:
+
+```csharp
+using System.Text;
+using Microsoft.Extensions.Logging.Abstractions;
+using Microsoft.Extensions.Options;
+using ResQ.Storage;
+
+var storage = new PinataClient(
+    new HttpClient(),
+    Options.Create(new PinataOptions { MockMode = true }),
+    NullLogger<PinataClient>.Instance);
+
+var upload = await storage.UploadAsync(
+    Encoding.UTF8.GetBytes("hello"), "hello.txt", "text/plain");
+
+Console.WriteLine($"{upload.FileName}: {upload.SizeBytes} bytes");
+Console.WriteLine($"Pinned: {await storage.IsPinnedAsync(upload.Cid)}");
+```
+
+```text
+hello.txt: 5 bytes
+Pinned: True
+```
+
+With `MockMode` off, set `JwtToken`, or both `ApiKey` and `ApiSecret`, in
+`PinataOptions`. Without them the constructor throws
+`InvalidOperationException`.
+
+## ResQ.BuildingBlocks
+
+These libraries give a .NET service a clean (hexagonal) structure. They contain
+no domain logic, so you can use them in any service.
+
+| Package | Use it for |
+|---------|------------|
+| `ResQ.BuildingBlocks.Domain` | `Entity`, `AggregateRoot`, `ValueObject`, domain events, `Result` and `Error`, guard clauses. No dependencies. |
+| `ResQ.BuildingBlocks.Application` | Command and query contracts, ports such as `IUnitOfWork` and `IClock`, validation and logging behaviors |
+| `ResQ.BuildingBlocks.Adapters.Web` | Minimal API endpoints, `Result` to Problem Details mapping, versioning, OpenAPI |
+| `ResQ.BuildingBlocks.Adapters.Persistence` | EF Core repositories, unit of work, transactional outbox, inbox idempotency |
+| `ResQ.BuildingBlocks.Adapters.Messaging` | Integration events over an in-memory transport, with retry and dead-lettering. It ships no broker client. |
+| `ResQ.BuildingBlocks.ServiceDefaults` | OpenTelemetry, health checks, service discovery, HTTP resilience |
+| `ResQ.BuildingBlocks.Testing` | Test doubles such as a fake clock and unit of work fakes |
+| `ResQ.BuildingBlocks.Testing.Integration` | A PostgreSQL Testcontainers fixture and a `WebApplicationFactory` (needs Docker) |
+| `ResQ.BuildingBlocks.Templates` | The `dotnet new resq-service` template |
+
+### How the layers fit
+
+Dependencies point inward. `Domain` depends on nothing. `Application` depends on
+`Domain`. The adapters, `ServiceDefaults`, and the testing packages build on those
+two.
+
+```mermaid
+flowchart LR
+    Web["Adapters.Web"] --> Application
+    Persistence["Adapters.Persistence"] --> Application
+    Messaging["Adapters.Messaging"] --> Application
+    Defaults["ServiceDefaults"] --> Application
+    Application --> Domain
+```
+
+<Warning>
+  If you use the outbox, run one relay per outbox table. The relay does not claim
+  rows before it publishes them, so two instances publish each pending row twice.
+</Warning>
+
+### Install
+
+```bash
+dotnet add package ResQ.BuildingBlocks.Domain
+dotnet add package ResQ.BuildingBlocks.Application
+dotnet add package Microsoft.Extensions.DependencyInjection --version "9.*"
+```
+
+Add the other packages from the table as you need them. The third line adds the
+dependency injection container that the example uses.
+
+### Send a command
+
+This program defines an aggregate, a command, a validator, and a handler. The
+validation behavior turns a validator failure into a failed `Result`, so the
+handler does not run.
+
+```csharp
+using FluentValidation;
+using Microsoft.Extensions.DependencyInjection;
+using ResQ.BuildingBlocks.Application;
+using ResQ.BuildingBlocks.Domain;
+
+var services = new ServiceCollection();
+services.AddResqApplication(typeof(Program).Assembly)
+    .AddValidatorsFrom(typeof(Program).Assembly)
+    .AddValidationPipeline();
+
+await using var provider = services.BuildServiceProvider();
+await using var scope = provider.CreateAsyncScope();
+var sender = scope.ServiceProvider.GetRequiredService<ISender>();
+
+var ok = await sender.Send(new CreateNote("First note"));
+Console.WriteLine($"{ok.IsSuccess}: {ok.Value.Title}, events: {ok.Value.DomainEvents.Count}");
+
+var bad = await sender.Send(new CreateNote(""));
+Console.WriteLine($"{bad.IsSuccess}: {bad.Error.Type} {bad.Error.Code}");
+Console.WriteLine(bad.Error.Message);
+
+// Domain: an aggregate that raises an event and returns Result instead of throwing.
+public sealed record NoteCreated(Guid NoteId, DateTimeOffset OccurredOnUtc) : IDomainEvent;
+
+public sealed class Note : AggregateRoot<Guid>
+{
+    private Note(Guid id, string title) : base(id) => Title = title;
+
+    public string Title { get; }
+
+    public static Result<Note> Create(string title)
+    {
+        var note = new Note(Guid.NewGuid(), title);
+        note.Raise(new NoteCreated(note.Id, DateTimeOffset.UtcNow));
+        return note;
+    }
+}
+
+// Application: a command, its validator, and its handler.
+public sealed record CreateNote(string Title) : ICommand<Note>;
+
+public sealed class CreateNoteValidator : AbstractValidator<CreateNote>
+{
+    public CreateNoteValidator() => RuleFor(c => c.Title).NotEmpty();
+}
+
+public sealed class CreateNoteHandler : ICommandHandler<CreateNote, Note>
+{
+    public Task<Result<Note>> Handle(CreateNote command, CancellationToken cancellationToken) =>
+        Task.FromResult(Note.Create(command.Title));
+}
+```
+
+```text
+True: First note, events: 1
+False: Validation validation.failed
+Title: 'Title' must not be empty.
+```
+
+### Scaffold a service
+
+The template creates `Domain`, `Application`, `Infrastructure`, and `Api`
+projects, plus unit, architecture, and integration tests.
+
+```bash
+dotnet new install ResQ.BuildingBlocks.Templates
+dotnet new resq-service -n Acme.Notes -D sqlite
+cd Acme.Notes
+dotnet test --filter Category!=Integration
+dotnet run --project src/Acme.Notes.Api --urls http://127.0.0.1:5187
+```
+
+The test command runs the unit and architecture tests. The integration tests need
+Docker.
+
+| Option | Default | Effect |
+|--------|---------|--------|
+| `-D`, `--DatabaseProvider` | `postgres` | `postgres` or `sqlite` |
+| `-I`, `--IncludeMessaging` | `true` | Include the integration event slice |
+| `-In`, `--IncludeOutbox` | `false` | Enable the transactional outbox |
+| `-O`, `--OrgName` | `ResQ` | Organization name in the generated README and metadata |
+
+<Note>
+  The template does not create the database schema. Create it, for example with
+  an EF Core migration, before you call the sample endpoints.
+</Note>
 
 ## Next
 

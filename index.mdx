@@ -2,6 +2,7 @@
 title: "ResQ Docs"
 description: "Documentation for ResQ's open-source SDKs and developer tools. ResQ Systems builds coordination software to help public-safety agencies manage several drones in one disaster response."
 mode: "wide"
+"og:title": "ResQ Docs — Open-source SDKs and developer tools"
 ---
 
 <div className="resq-hero">
@@ -29,66 +30,33 @@ Open-source SDKs and developer tools from ResQ — install only what you
 need. All under Apache-2.0.
 
 <CardGroup cols={2}>
-  <Card
-    title=".NET · dotnet-sdk"
-    icon="hashtag"
-    href="/sdks/dotnet"
-  >
-    .NET 9 libraries — Protobuf protocol contracts and simulation
-    harnesses.
+  <Card title="TypeScript · npm" icon="js" href="/sdks/typescript">
+    Packages under `@resq-systems/*`: React components, maps, an HTTP client,
+    security helpers, data structures, and more.
   </Card>
-  <Card
-    title="Python · pypi"
-    icon="python"
-    href="/sdks/python"
-  >
-    PyPI workspace. `resq-mcp` (an MCP server for clients such as Claude
-    Desktop and Cursor; by default its tools return simulated data) and
-    `resq-dsa` (zero-dependency data structures).
+  <Card title="Python · pypi" icon="python" href="/sdks/python">
+    `resq-dsa`, data structures with no third-party dependencies, and
+    `resq-mcp`, an MCP server whose tools return simulated data.
   </Card>
-  <Card
-    title="Rust · crates"
-    icon="rust"
-    href="/sdks/rust"
-  >
-    Rust workspace. Unified `resq` CLI plus TUI tools (`perf`, `flame`,
-    `bin`, `clean`), a shared TUI library, and `resq-dsa` (`no_std`).
+  <Card title="Rust · crates" icon="rust" href="/sdks/rust">
+    The `resq` command-line tool, terminal tools for developers, and the
+    `resq-dsa` library.
   </Card>
-  <Card
-    title="TypeScript · npm"
-    icon="js"
-    href="/sdks/typescript"
-  >
-    `@resq-systems/*` scope. UI component library plus standalone
-    utilities — `dsa`, `http`, `logger`, `security`, `rate-limiting`,
-    `decorators`, `helpers`. Some are Effect-based; zero/peer deps where
-    it matters.
+  <Card title=".NET · nuget" icon="hashtag" href="/sdks/dotnet">
+    Domain models, storage, and simulation libraries, plus the
+    `ResQ.BuildingBlocks` packages for .NET services.
   </Card>
-  <Card
-    title="C++ · vcpkg"
-    icon="code"
-    href="https://github.com/resq-software/vcpkg"
-  >
-    C++ library `resq-common` — shared DSA, geo utilities, result types.
-    Consume via CMake FetchContent.
+  <Card title="C++ · vcpkg" icon="code" href="/sdks/cpp">
+    `resq-common`, a header-only library with result types, data structures,
+    and geographic distance helpers.
   </Card>
-  <Card
-    title="3D viz · viz"
-    icon="cubes"
-    href="https://github.com/resq-software/viz"
-  >
+  <Card title="3D viz · viz" icon="cubes" href="https://github.com/resq-software/viz">
     Browser-based 3D drone simulation viewer.
   </Card>
 </CardGroup>
 
-<Card
-  title="Browse all developer tools"
-  icon="rocket"
-  href="https://get.resq.software"
-  horizontal
->
-  Bootstrap any language with `curl -sf https://get.resq.software | sh`
-  — or jump straight to a registry above.
+<Card title="Source on GitHub" icon="github" href="https://github.com/resq-software" horizontal>
+  Browse the public ResQ repositories, or open an issue.
 </Card>
 
 ## The ResQ ecosystem

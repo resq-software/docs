@@ -12,42 +12,49 @@ mode: "wide"
     आज जो चलता है, वह ब्राउज़र-आधारित सिमुलेशन है। यह दस्तावेज़ ResQ
     द्वारा प्रकाशित ओपन-सोर्स पैकेजों को कवर करता है।
   </p>
+
+  <div className="resq-cta-row">
+    <a className="resq-cta resq-cta--primary" href="/sdks">
+      SDKs देखें
+    </a>
+    <a className="resq-cta resq-cta--secondary" href="/changelog">
+      SDK चेंजलॉग
+    </a>
+  </div>
 </div>
 
 ## SDKs और डेवलपर टूल्स
 
-ResQ के ओपन-सोर्स SDKs और डेवलपर टूल्स — केवल जो आपको चाहिए वह
+ResQ के ओपन-सोर्स SDKs और डेवलपर टूल्स — जो आपको चाहिए, केवल वही
 इंस्टॉल करें। सब कुछ Apache-2.0 के तहत ओपन सोर्स है।
 
 <CardGroup cols={2}>
-  <Card title=".NET · dotnet-sdk" icon="hashtag" href="https://github.com/resq-software/dotnet-sdk">
-    .NET 9 लाइब्रेरीज़ — Protobuf कॉन्ट्रैक्ट और सिमुलेशन हार्नेस।
+  <Card title="TypeScript · npm" icon="js" href="/sdks/typescript">
+    `@resq-systems/*` स्कोप के पैकेज: React कंपोनेंट, मैप, HTTP क्लाइंट,
+    सुरक्षा यूटिलिटीज़, डेटा संरचनाएँ और अन्य।
   </Card>
-  <Card title="Python · pypi" icon="python" href="https://github.com/resq-software/pypi">
-    PyPI वर्कस्पेस। `resq-mcp` (Claude Desktop व Cursor जैसे क्लाइंट्स के लिए
-    MCP सर्वर; इसके टूल्स डिफ़ॉल्ट रूप से सिमुलेटेड डेटा लौटाते हैं) और `resq-dsa`
-    (शून्य-निर्भरता डेटा संरचनाएँ)।
+  <Card title="Python · pypi" icon="python" href="/sdks/python">
+    `resq-dsa`, बिना तृतीय-पक्ष निर्भरता वाली डेटा संरचनाएँ, और `resq-mcp`,
+    एक MCP सर्वर जिसके टूल्स सिमुलेटेड डेटा लौटाते हैं।
   </Card>
-  <Card title="Rust · crates" icon="rust" href="https://github.com/resq-software/crates">
-    Rust वर्कस्पेस। एकीकृत `resq` CLI और TUI टूल्स (`perf`, `flame`, `bin`,
-    `clean`), साझा TUI लाइब्रेरी और `resq-dsa` (`no_std`)।
+  <Card title="Rust · crates" icon="rust" href="/sdks/rust">
+    `resq` कमांड-लाइन टूल, डेवलपर्स के लिए टर्मिनल टूल्स और `resq-dsa` लाइब्रेरी।
   </Card>
-  <Card title="TypeScript · npm" icon="js" href="https://github.com/resq-software/npm">
-    `@resq-systems/*` स्कोप। UI कंपोनेंट लाइब्रेरी और स्टैंडअलोन यूटिलिटीज़ —
-    `dsa`, `http`, `logger`, `security`, `rate-limiting`, `decorators`,
-    `helpers`।
+  <Card title=".NET · nuget" icon="hashtag" href="/sdks/dotnet">
+    डोमेन मॉडल, स्टोरेज और सिमुलेशन लाइब्रेरीज़, साथ ही .NET सेवाओं के लिए
+    `ResQ.BuildingBlocks` पैकेज।
   </Card>
-  <Card title="C++ · vcpkg" icon="code" href="https://github.com/resq-software/vcpkg">
-    C++ लाइब्रेरी `resq-common` — साझा DSA, जियो यूटिलिटीज़, रिज़ल्ट टाइप्स।
+  <Card title="C++ · vcpkg" icon="code" href="/sdks/cpp">
+    `resq-common`, केवल हेडर वाली लाइब्रेरी, जिसमें रिज़ल्ट टाइप्स, डेटा संरचनाएँ
+    और भौगोलिक दूरी की यूटिलिटीज़ हैं।
   </Card>
   <Card title="3D Visualization · viz" icon="cubes" href="https://github.com/resq-software/viz">
     ब्राउज़र-आधारित 3D ड्रोन सिमुलेशन व्यूअर।
   </Card>
 </CardGroup>
 
-<Card title="सभी डेवलपर टूल्स देखें" icon="rocket" href="https://get.resq.software" horizontal>
-  किसी भी भाषा में बूटस्ट्रैप करें — `curl -sf https://get.resq.software | sh` —
-  या ऊपर सीधे एक रजिस्ट्री पर जाएं।
+<Card title="GitHub पर सोर्स कोड" icon="github" href="https://github.com/resq-software" horizontal>
+  ResQ की सार्वजनिक रिपॉज़िटरीज़ देखें, या issue खोलें।
 </Card>
 
 ## ResQ इकोसिस्टम

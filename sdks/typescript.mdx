@@ -1,88 +1,462 @@
 ---
 title: "TypeScript SDK"
-description: "Install @resq-systems packages for Node.js, the browser, or Bun."
+description: "Choose, install, and use the @resq-systems packages in Node.js, Bun, and React."
 ---
 
-The ResQ TypeScript SDK lives in the
-[`resq-software/npm`](https://github.com/resq-software/npm) workspace. It
-publishes a UI component library plus standalone utility packages under
-the `@resq-systems/*` scope. Some packages are Effect-based, with zero or
-peer dependencies where it matters.
-
-| Package | Purpose |
-|---------|---------|
-| `@resq-systems/http` | HTTP client utilities |
-| `@resq-systems/security` | Encryption, input validation, and PII sanitization |
-| `@resq-systems/dsa` | Zero-dependency data structures |
-| `@resq-systems/logger` | Structured logging |
-| `@resq-systems/rate-limiting` | Rate-limiting primitives |
-| `@resq-systems/decorators` | Method decorators |
-| `@resq-systems/helpers` | Cross-cutting utilities |
+ResQ publishes 16 TypeScript packages on npm under the `@resq-systems/*`
+scope. All of them use the Apache-2.0 license and ship as ES modules.
+Install only the ones you need: each package is versioned on its own.
 
 <Warning>
   **Moving from `@resq-sw/*`?** These packages were previously published under
-  the `@resq-sw` scope. That scope stopped receiving updates on 2026-07-09 and
-  is not deprecated on npm, so installs still resolve — silently, to a stale
-  version. `@resq-sw/http`, for example, stopped at `0.2.0`.
+  the `@resq-sw` scope. That scope has had no new releases since July 2026 and
+  is not deprecated on npm, so installs still resolve, silently, to an old
+  version.
 
-  Replace the scope in your `package.json` and reinstall:
+  Replace the scope in your `package.json` and in your imports, then reinstall:
 
   ```bash
   npm uninstall @resq-sw/http @resq-sw/security
-  npm install @resq-systems/http @resq-systems/security
+  npm install @resq-systems/http @resq-systems/security effect
   ```
 
-  Version numbers restart under the new scope, so pin against
-  `@resq-systems` versions rather than carrying the old ranges over.
+  Version numbers do not line up between the two scopes, so choose new version
+  ranges instead of carrying the old ones over. Check the
+  [changelog](/changelog) for breaking changes before you upgrade.
 </Warning>
 
+## Choose a package
+
+The **Also install** column lists what you need next to the package for its
+main import to load. The name links to the generated reference.
+
+### Core utilities
+
+| Package | What it does | Also install |
+|---------|--------------|--------------|
+| [`types`](/sdks/typescript/api/types) | Branded types, runtime type guards, and type-level utilities | Nothing |
+| [`helpers`](/sdks/typescript/api/helpers) | Result types, formatting, browser detection, and async task helpers | `effect` (not needed for `/formatting` and `/browser`) |
+| [`decorators`](/sdks/typescript/api/decorators) | Method and class decorators for caching, throttling, and timing | Nothing |
+| [`dsa`](/sdks/typescript/api/dsa) | Graphs, queues, tries, caches, probabilistic structures, and distance math | `effect` |
+| [`math`](/sdks/typescript/api/math) | Parser, checker, and evaluator for mathematical expressions | Nothing |
+| [`constants`](/sdks/typescript/api/constants) | ResQ design tokens and brand values | Nothing |
+
+### Networking, security, and observability
+
+| Package | What it does | Also install |
+|---------|--------------|--------------|
+| [`http`](/sdks/typescript/api/http) | HTTP client with retries, timeouts, and schema validation | `effect` (`@effect/platform-bun` is optional) |
+| [`security`](/sdks/typescript/api/security) | Encryption, input validation, threat scanning, and PII redaction | `effect` for the main import and `/sanitize` |
+| [`rate-limiting`](/sdks/typescript/api/rate-limiting) | Rate limiters, throttle, and debounce | `effect`, `@upstash/ratelimit`, `@upstash/redis` |
+| [`logger`](/sdks/typescript/api/logger) | Structured logging with levels and transports | Nothing |
+| [`analytics`](/sdks/typescript/api/analytics) | PostHog and Google Analytics 4 client that waits for consent | `posthog-js` for PostHog; `react` and `react-dom` for `/react` |
+
+### React, maps, and messaging
+
+| Package | What it does | Also install |
+|---------|--------------|--------------|
+| [`ui`](/sdks/typescript/api/ui) | React components styled with Tailwind CSS | `react`, `react-dom`, `tailwindcss` (plus `react-is` if you use Yarn and import from the package root) |
+| [`map`](/sdks/typescript/api/map) | Map component, markers, and track lines on MapLibre | `react`, `react-dom`, `maplibre-gl`, `react-map-gl`, `@resq-systems/telemetry` |
+| [`telemetry`](/sdks/typescript/api/telemetry) | Reconnecting WebSocket client with React bindings | `react` for `/react` only |
+| [`nav`](/sdks/typescript/api/nav) | Geometry and unit conversions for map displays (not a navigation aid) | Nothing |
+| [`email-templates`](/sdks/typescript/api/email-templates) | Transactional email templates built with React Email | `effect`, `react`, `react-dom`; `resend` for `/send` |
+
 <Note>
-  Install only what you need — every package is independently versioned and
-  tree-shakable. See the
-  [README](https://github.com/resq-software/npm#readme) for the canonical
-  per-package API.
+  Some of these show up as optional peer dependencies in package metadata, so
+  your package manager may not install or warn about them. If an import fails
+  with `Cannot find package`, add the package named in the error.
 </Note>
+
+The packages that use `effect` require Effect v4.
 
 ## Install
 
+Put the package and its peer dependencies in the same command. This example
+installs the HTTP client:
+
 <CodeGroup>
   ```bash npm
-  npm install @resq-systems/http @resq-systems/security
+  npm install @resq-systems/http effect
   ```
 
   ```bash pnpm
-  pnpm add @resq-systems/http @resq-systems/security
+  pnpm add @resq-systems/http effect
   ```
 
   ```bash yarn
-  yarn add @resq-systems/http @resq-systems/security
+  yarn add @resq-systems/http effect
   ```
 
   ```bash bun
-  bun add @resq-systems/http @resq-systems/security
+  bun add @resq-systems/http effect
   ```
 </CodeGroup>
 
-## Retries and rate limits
+## Examples
 
-`@resq-systems/http` provides retries, timeouts, and schema validation, and
-`@resq-systems/rate-limiting` provides rate-limiting and throttling
-primitives — refer to the
-[`resq-software/npm`](https://github.com/resq-software/npm) README for
-their current shape.
+Set `"type": "module"` in your `package.json`, save an example as a `.ts`
+file, and run it with `bun file.ts` or with a Node.js release that runs
+TypeScript directly (`node file.ts`). For type checking, install `typescript`
+and `@types/node`.
 
-## Browser
+### Fetch with retries and validation
 
-The packages ship as native ES modules. Never embed long-lived credentials
-in client JavaScript.
+```bash
+npm install @resq-systems/http effect
+```
+
+The request returns an Effect. You run it with an HTTP client layer. Retries
+are off until you set `retries`.
+
+```ts http.ts
+import { createServer } from "node:http";
+import { get } from "@resq-systems/http";
+import { Effect, Schema } from "effect";
+import { FetchHttpClient } from "effect/http";
+
+// A local server that fails once, so you can watch the retry.
+let hits = 0;
+const server = createServer((_req, res) => {
+  hits += 1;
+  res.writeHead(hits === 1 ? 503 : 200, { "content-type": "application/json" });
+  res.end(JSON.stringify({ id: 1, name: "Ada" }));
+});
+await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
+const { port } = server.address() as { port: number };
+
+const User = Schema.Struct({ id: Schema.Number, name: Schema.String });
+
+const program = get(`http://127.0.0.1:${port}/users/1`, {
+  schema: User,
+  retries: 2,
+  retryDelay: 100,
+  timeout: 5_000,
+});
+
+const user = await Effect.runPromise(program.pipe(Effect.provide(FetchHttpClient.layer)));
+
+console.log(user.name, `after ${hits} attempts`);
+server.close();
+```
+
+The server answers `503` once, then succeeds:
+
+```text
+Ada after 2 attempts
+```
+
+A `POST` is retried like any other method once you set `retries`. Add the
+`idempotencyKey` option when your server needs to recognize a repeated request.
+
+### Encrypt, redact, and scan input
+
+```bash
+npm install @resq-systems/security effect
+```
+
+```ts security.ts
+import {
+  decryptData,
+  encryptData,
+  escapeHtml,
+  redactPII,
+  toEncryptionKey,
+} from "@resq-systems/security";
+import { scanForThreats } from "@resq-systems/security/threats";
+
+// In your app, read the key from a secret manager or environment variable.
+const key = toEncryptionKey(process.env.ENCRYPTION_KEY ?? "local-demo-key");
+
+const encrypted = await encryptData("sensitive value", key);
+console.log(await decryptData(encrypted, key));
+
+console.log(escapeHtml("<b>hi</b>"));
+console.log(redactPII("Email: john@example.com, SSN: 123-45-6789"));
+
+const result = scanForThreats("../../etc/passwd", { contexts: ["filesystem"] });
+console.log(result.verdict, result.types);
+```
+
+Output from Node.js (Bun formats the array with double quotes):
+
+```text
+sensitive value
+&lt;b&gt;hi&lt;/b&gt;
+Email: [EMAIL], SSN: [SSN]
+block [ 'path_traversal' ]
+```
+
+<Warning>
+  Threat scanning is only a signal. Keep using parameterized queries,
+  output encoding, and safe path handling. Never ship an encryption key in
+  client JavaScript.
+</Warning>
+
+### Graphs, priority queues, and caches
+
+```bash
+npm install @resq-systems/dsa effect
+```
+
+```ts dsa.ts
+import { Graph, LRUCache, PriorityQueue } from "@resq-systems/dsa";
+
+const graph = new Graph<string>({ directed: false });
+graph.addEdge("a", "b", 10);
+graph.addEdge("b", "c", 6);
+graph.addEdge("a", "c", 18);
+
+// The last argument is the heuristic. Zero gives plain shortest-path search.
+const route = graph.astar("a", "c", () => 0);
+console.log(route?.path, route?.cost);
+
+// A negative result from compareFn means the first argument comes out first.
+const queue = new PriorityQueue<{ id: string; level: number }>({
+  compareFn: (a, b) => b.level - a.level,
+});
+queue.enqueue({ id: "low", level: 1 }).enqueue({ id: "high", level: 5 });
+console.log(queue.dequeue()?.id);
+
+const cache = new LRUCache<string, number>({ maxSize: 2 });
+cache.set("one", 1);
+cache.set("two", 2);
+cache.set("three", 3);
+console.log(cache.get("one"), cache.get("three"));
+```
+
+You get the shortest route and its cost, the highest-priority item, and a cache
+that has evicted its oldest entry:
+
+```text
+[ 'a', 'b', 'c' ] 16
+high
+undefined 3
+```
+
+### Limit requests and debounce calls
+
+```bash
+npm install @resq-systems/rate-limiting @resq-systems/types effect @upstash/ratelimit @upstash/redis
+```
+
+This limiter keeps its counts in memory, so you do not need a Redis server to
+run it.
+
+```ts rate.ts
+import { debounce, SlidingWindowCounter } from "@resq-systems/rate-limiting";
+import { toPositiveInt, toPositiveMillis } from "@resq-systems/types";
+
+// Allow 2 requests per minute for each key.
+const limiter = new SlidingWindowCounter(toPositiveMillis(60_000), toPositiveInt(2));
+
+for (let attempt = 1; attempt <= 3; attempt++) {
+  const { allowed, remaining } = limiter.check("user:123");
+  console.log(attempt, allowed, remaining);
+}
+limiter.dispose();
+
+const save = debounce((value: string) => console.log("saved", value), 100);
+save("a");
+save("ab");
+save("abc");
+```
+
+The third request is refused, and only the last debounced value is saved:
+
+```text
+1 true 1
+2 true 0
+3 false 0
+saved abc
+```
+
+<Note>
+  The in-memory counts are per process. The sliding window is an approximation,
+  so a burst across a window boundary can exceed the limit for a short time.
+</Note>
+
+### Write structured logs
+
+```bash
+npm install @resq-systems/logger
+```
+
+```ts logger.ts
+import { Logger, LogLevel, MemoryTransport } from "@resq-systems/logger";
+
+const log = Logger.getLogger("[orders]", { minLevel: LogLevel.INFO });
+
+const memory = new MemoryTransport();
+const unsubscribe = Logger.addTransport(memory);
+
+log.info("Order received", { orderId: "A1" });
+log.debug("This is below the minimum level");
+log.error("Payment failed", new Error("timeout"), { orderId: "A1" });
+
+console.log(memory.entries.map((entry) => `${entry.level}: ${entry.message}`));
+unsubscribe();
+```
+
+The logger prints one timestamped line for the `info` call and one for the
+`error` call, with the data and error serialized as JSON. It drops the `debug`
+call. The final line shows what the transport received:
+
+```text
+[ 'info: Order received', 'error: Payment failed' ]
+```
+
+### Validate unknown data
+
+```bash
+npm install @resq-systems/types
+```
+
+```ts types.ts
+import { brandRefiner, type Brand } from "@resq-systems/types";
+import { isFiniteNumber, isString } from "@resq-systems/types/guards";
+import { arrayOf, structOf } from "@resq-systems/types/predicate";
+
+const isDevice = structOf({
+  id: isString,
+  readings: arrayOf(isFiniteNumber),
+});
+
+const payload: unknown = JSON.parse('{"id":"d-1","readings":[1,2,3]}');
+if (isDevice(payload)) {
+  console.log(payload.id, payload.readings.length);
+}
+
+type Email = Brand<string, "Email">;
+const email = brandRefiner<string, "Email">((value) => value.includes("@"), "email");
+
+const send = (to: Email) => console.log("sending to", to);
+send(email.from("ada@example.com"));
+console.log(email.is("nope"));
+```
+
+```text
+d-1 3
+sending to ada@example.com
+false
+```
+
+## React
+
+### UI components
+
+```bash
+npm install @resq-systems/ui react react-dom tailwindcss
+```
+
+Set up Tailwind CSS for your bundler first. Then add two lines to your global
+stylesheet. This example assumes the stylesheet is at `src/app.css`:
+
+```css src/app.css
+@import "@resq-systems/ui/styles/globals.css";
+@source "../node_modules/@resq-systems/ui/lib";
+```
+
+- The imported stylesheet already imports Tailwind CSS and defines the colors.
+- The `@source` line is required. Without it, Tailwind generates no component
+  styles. The path is relative to your stylesheet, so adjust it to reach
+  `node_modules`.
+- The theme is dark by default. Add the `light` class to the `html` element for
+  the light theme.
+- Fonts are not bundled. Load DM Sans, DM Mono, and Syne yourself if you want
+  the intended typography.
+
+Import each component from its own subpath to keep your bundle small:
+
+```tsx app.tsx
+import { Button } from "@resq-systems/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@resq-systems/ui/card";
+
+export function Welcome() {
+  return (
+    <Card>
+      <CardHeader>
+        <CardTitle>Hello</CardTitle>
+      </CardHeader>
+      <CardContent>
+        <Button>Continue</Button>
+      </CardContent>
+    </Card>
+  );
+}
+```
+
+### Maps
+
+```bash
+npm install @resq-systems/map @resq-systems/telemetry maplibre-gl react-map-gl react react-dom
+```
+
+Render this in the browser. Give the map's container a height.
+
+```tsx map.tsx
+import "maplibre-gl/dist/maplibre-gl.css";
+import { AssetMarker, TelemetryMap } from "@resq-systems/map";
+
+export function SiteMap() {
+  return (
+    <div style={{ height: 480 }}>
+      <TelemetryMap initialViewState={{ longitude: -98.5, latitude: 39.8, zoom: 3.6 }}>
+        <AssetMarker asset={{ id: "demo", longitude: -98.5, latitude: 39.8, heading: 90 }} />
+      </TelemetryMap>
+    </div>
+  );
+}
+```
+
+The default base map loads from CARTO's public style URL. Check that provider's
+terms, or pass your own style with the `mapStyle` prop.
+
+### WebSocket client
+
+```bash
+npm install @resq-systems/telemetry
+```
+
+`TelemetrySocket` works without React. It reconnects with exponential backoff
+after an unexpected close and lets many subscribers share one connection.
+
+```ts socket.ts
+import { TelemetrySocket } from "@resq-systems/telemetry";
+
+// Point this at your own WebSocket server.
+const socket = new TelemetrySocket({ url: "ws://localhost:8787" });
+
+const unsubscribe = socket.subscribe({
+  onOpen: () => socket.send("hello"),
+  onMessage: (raw) => {
+    console.log("received", raw);
+    unsubscribe();
+    socket.close();
+  },
+});
+
+socket.connect();
+```
+
+Against a server that echoes each message with an `echo ` prefix, this prints:
+
+```text
+received echo hello
+```
+
+In React, wrap your app in `TelemetryProvider` and read the shared connection
+with `useTelemetryChannel`, both from `@resq-systems/telemetry/react`.
 
 ## Next
 
 <CardGroup cols={2}>
-  <Card title="Other SDKs" icon="rocket" href="/sdks">
-    Python, Rust, .NET, and more.
+  <Card title="TypeScript reference" icon="book" href="/sdks/typescript/api/README">
+    Generated API pages for each package.
   </Card>
   <Card title="SDK changelog" icon="list" href="/changelog">
-    Released versions, newest first.
+    Released versions and breaking changes.
+  </Card>
+  <Card title="Other SDKs" icon="rocket" href="/sdks">
+    Python, Rust, .NET, and C++.
   </Card>
 </CardGroup>
