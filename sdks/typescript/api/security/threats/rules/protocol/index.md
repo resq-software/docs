@@ -1,0 +1,8 @@
+# threats/rules/protocol
+
+## Variables
+
+- [CREDENTIAL\_EXPOSURE\_RULES](./variables/CREDENTIAL_EXPOSURE_RULES)
+- [DOUBLE\_ENCODING\_RULES](./variables/DOUBLE_ENCODING_RULES)
+- [JWT\_RULES](./variables/JWT_RULES)
+- [PARAMETER\_POLLUTION\_RULES](./variables/PARAMETER_POLLUTION_RULES)

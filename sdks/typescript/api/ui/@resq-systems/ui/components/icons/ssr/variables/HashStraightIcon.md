@@ -1,6 +1,6 @@
 # Variable: HashStraightIcon
 
-&gt; `const` **HashStraightIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HashStraightIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HashStraight.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: BinaryIcon
 
-&gt; `const` **BinaryIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BinaryIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Binary.d.ts:10
 

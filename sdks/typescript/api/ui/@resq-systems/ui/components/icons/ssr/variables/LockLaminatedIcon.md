@@ -1,6 +1,6 @@
 # Variable: LockLaminatedIcon
 
-&gt; `const` **LockLaminatedIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LockLaminatedIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/LockLaminated.d.ts:10
 

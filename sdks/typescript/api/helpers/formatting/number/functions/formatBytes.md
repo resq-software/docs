@@ -1,8 +1,8 @@
 # Function: formatBytes()
 
-&gt; **formatBytes**(`bytes`): `string`
+> **formatBytes**(`bytes`): `string`
 
-Defined in: [packages/helpers/src/formatting/number.ts:73](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/formatting/number.ts#L73)
+Defined in: [packages/helpers/src/formatting/number.ts:76](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/formatting/number.ts#L76)
 
 Format a byte count as a binary-prefixed human-readable string
 (Bytes / KB / MB / GB / TB), where one KB = 1024 Bytes.
@@ -25,7 +25,9 @@ Byte count. `0`, negative, `NaN`, and non-finite inputs
 
 `string`
 
-Human-readable size to two decimal places, e.g. `"1.50 MB"`.
+Human-readable size to two decimal places, e.g. `"1.5 MB"`. A value
+  that rounds up to 1024 of a unit is promoted to the next unit
+  (`formatBytes(1048575)` → `"1 MB"`).
 
 ## Example
 

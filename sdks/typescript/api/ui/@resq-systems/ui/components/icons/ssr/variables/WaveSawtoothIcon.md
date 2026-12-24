@@ -1,6 +1,6 @@
 # Variable: WaveSawtoothIcon
 
-&gt; `const` **WaveSawtoothIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WaveSawtoothIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/WaveSawtooth.d.ts:10
 

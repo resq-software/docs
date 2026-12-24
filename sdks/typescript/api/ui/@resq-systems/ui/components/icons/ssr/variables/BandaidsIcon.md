@@ -1,6 +1,6 @@
 # Variable: BandaidsIcon
 
-&gt; `const` **BandaidsIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BandaidsIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Bandaids.d.ts:10
 

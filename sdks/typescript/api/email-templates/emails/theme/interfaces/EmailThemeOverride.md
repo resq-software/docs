@@ -1,6 +1,6 @@
 # Interface: EmailThemeOverride
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:93](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L93)
+Defined in: [packages/email-templates/src/emails/theme.tsx:113](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L113)
 
 A partial theme a consumer supplies to rebrand; unset keys fall back to the
 base. All object fields are **shallow**-merged over the base one level deep (see
@@ -11,19 +11,29 @@ tokens, not the whole palette.
 
 ### colors?
 
-&gt; `optional` **colors?**: `Record`\<`string`, `string`\>
+> `optional` **colors?**: `Record`\<`string`, `string`\>
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:95](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L95)
+Defined in: [packages/email-templates/src/emails/theme.tsx:115](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L115)
 
 Color tokens to override (email-safe hex); merged over the base palette.
 
 ***
 
+### darkColors?
+
+> `optional` **darkColors?**: `Partial`\<[`EmailShellColors`](./EmailShellColors)\>
+
+Defined in: [packages/email-templates/src/emails/theme.tsx:117](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L117)
+
+Dark-mode shell color overrides, merged independently over the base mode.
+
+***
+
 ### fonts?
 
-&gt; `optional` **fonts?**: `Partial`\<[`EmailThemeFonts`](./EmailThemeFonts)\>
+> `optional` **fonts?**: `Partial`\<[`EmailThemeFonts`](./EmailThemeFonts)\>
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:97](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L97)
+Defined in: [packages/email-templates/src/emails/theme.tsx:119](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L119)
 
 Font stacks to override; unspecified stacks keep the base.
 
@@ -31,9 +41,9 @@ Font stacks to override; unspecified stacks keep the base.
 
 ### fontsHref?
 
-&gt; `optional` **fontsHref?**: `string` \| `null`
+> `optional` **fontsHref?**: `string` \| `null`
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:101](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L101)
+Defined in: [packages/email-templates/src/emails/theme.tsx:123](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L123)
 
 Replace the webfont `<link>` href, or pass `null` to drop it entirely.
 
@@ -41,8 +51,8 @@ Replace the webfont `<link>` href, or pass `null` to drop it entirely.
 
 ### org?
 
-&gt; `optional` **org?**: `Partial`\<[`EmailOrgIdentity`](./EmailOrgIdentity)\>
+> `optional` **org?**: `Partial`\<[`EmailOrgIdentity`](./EmailOrgIdentity)\>
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:99](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L99)
+Defined in: [packages/email-templates/src/emails/theme.tsx:121](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L121)
 
 Override organization identity fields (shallow-merged over the base).

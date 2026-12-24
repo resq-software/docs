@@ -1,7 +1,7 @@
 # Type Alias: GraphEdge
 
-&gt; **GraphEdge** = `S.Schema.Type`\<*typeof* [`GraphEdgeSchema`](../variables/GraphEdgeSchema)\>
+> **GraphEdge** = `S.Schema.Type`\<*typeof* [`GraphEdgeSchema`](../variables/GraphEdgeSchema)\>
 
-Defined in: [schemas.ts:141](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/schemas.ts#L141)
+Defined in: [schemas.ts:142](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/schemas.ts#L142)
 
 Inferred TS type for [GraphEdgeSchema](../variables/GraphEdgeSchema).

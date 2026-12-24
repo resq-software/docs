@@ -1,6 +1,6 @@
 # Variable: VinylRecordIcon
 
-&gt; `const` **VinylRecordIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **VinylRecordIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/VinylRecord.d.ts:10
 

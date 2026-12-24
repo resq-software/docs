@@ -5,9 +5,47 @@ Issue an HTTP PATCH (partial update). Convenience wrapper around
 
 ## Call Signature
 
-&gt; **patch**\<`T`\>(`url`, `body?`, `options?`, `params?`): `Effect`\<`T`, [`FetcherError`](../classes/FetcherError) \| [`FetcherValidationError`](../classes/FetcherValidationError), `HttpClient`\>
+> **patch**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): `Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:939](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/http/src/fetcher.ts#L939)
+Defined in: [packages/http/src/fetcher.ts:509](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L509)
+
+### Type Parameters
+
+#### R
+
+`R` *extends* keyof [`ResponseDataByType`](../../types/interfaces/ResponseDataByType)
+
+#### _Mode
+
+`_Mode` *extends* `"from-options"`
+
+### Parameters
+
+#### url
+
+`string`
+
+#### body
+
+[`RequestBody`](../../types/type-aliases/RequestBody) \| `undefined`
+
+#### options
+
+[`FetcherOptions`](../../types/interfaces/FetcherOptions)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\> & `object`
+
+#### params?
+
+\{\[`key`: `string`\]: `string` \| `number` \| `boolean` \| readonly (`string` \| `number` \| `boolean`)[] \| `null` \| `undefined`; \}
+
+### Returns
+
+`Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+## Call Signature
+
+> **patch**\<`T`\>(`url`, `body?`, `options?`, `params?`): `Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+Defined in: [packages/http/src/fetcher.ts:519](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L519)
 
 ### Type Parameters
 
@@ -23,29 +61,31 @@ Defined in: [packages/http/src/fetcher.ts:939](https://github.com/resq-software/
 
 #### body?
 
-[`RequestBody`](../type-aliases/RequestBody)
+[`RequestBody`](../../types/type-aliases/RequestBody)
 
 #### options?
 
-[`FetcherOptions`](../interfaces/FetcherOptions)\<`T`\>
+[`FetcherOptions`](../../types/interfaces/FetcherOptions)\<`T`\>
 
 #### params?
 
+\{\[`key`: `string`\]: `string` \| `number` \| `boolean` \| readonly (`string` \| `number` \| `boolean`)[] \| `null` \| `undefined`; \}
+
 ### Returns
 
-`Effect`\<`T`, [`FetcherError`](../classes/FetcherError) \| [`FetcherValidationError`](../classes/FetcherValidationError), `HttpClient`\>
+`Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
 ## Call Signature
 
-&gt; **patch**\<`S`\>(`url`, `body`, `options`, `params?`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../classes/FetcherError) \| [`FetcherValidationError`](../classes/FetcherValidationError), `HttpClient`\>
+> **patch**\<`S`\>(`url`, `body`, `options`, `params?`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:946](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/http/src/fetcher.ts#L946)
+Defined in: [packages/http/src/fetcher.ts:526](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L526)
 
 ### Type Parameters
 
 #### S
 
-`S` *extends* `SyncSchema`\<`Type`\<`S`\>\>
+`S` *extends* [`SyncSchema`](../../types/type-aliases/SyncSchema)\<`Type`\<`S`\>\>
 
 ### Parameters
 
@@ -55,14 +95,228 @@ Defined in: [packages/http/src/fetcher.ts:946](https://github.com/resq-software/
 
 #### body
 
-[`RequestBody`](../type-aliases/RequestBody)
+[`RequestBody`](../../types/type-aliases/RequestBody)
 
 #### options
 
-[`FetcherOptions`](../interfaces/FetcherOptions)\<`Type`\<`S`\>\> & `object`
+[`FetcherOptions`](../../types/interfaces/FetcherOptions)\<`Type`\<`S`\>\> & `object`
 
 #### params?
 
+\{\[`key`: `string`\]: `string` \| `number` \| `boolean` \| readonly (`string` \| `number` \| `boolean`)[] \| `null` \| `undefined`; \}
+
 ### Returns
 
-`Effect`\<`Type`\<`S`\>, [`FetcherError`](../classes/FetcherError) \| [`FetcherValidationError`](../classes/FetcherValidationError), `HttpClient`\>
+`Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+## Call Signature
+
+> **patch**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): `Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+Defined in: [packages/http/src/fetcher.ts:537](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L537)
+
+### Type Parameters
+
+#### R
+
+`R` *extends* keyof [`ResponseDataByType`](../../types/interfaces/ResponseDataByType)
+
+#### _Mode
+
+`_Mode` *extends* `"from-options"`
+
+### Parameters
+
+#### url
+
+`string`
+
+#### body
+
+[`RawBody`](../../types/type-aliases/RawBody)
+
+#### options
+
+[`FetcherOptions`](../../types/interfaces/FetcherOptions)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\> & `object`
+
+#### params?
+
+\{\[`key`: `string`\]: `string` \| `number` \| `boolean` \| readonly (`string` \| `number` \| `boolean`)[] \| `null` \| `undefined`; \}
+
+### Returns
+
+`Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+## Call Signature
+
+> **patch**\<`T`\>(`url`, `body`, `options`, `params?`): `Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+Defined in: [packages/http/src/fetcher.ts:548](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L548)
+
+### Type Parameters
+
+#### T
+
+`T` = `unknown`
+
+### Parameters
+
+#### url
+
+`string`
+
+#### body
+
+[`RawBody`](../../types/type-aliases/RawBody)
+
+#### options
+
+[`FetcherOptions`](../../types/interfaces/FetcherOptions)\<`T`\> & `object`
+
+#### params?
+
+\{\[`key`: `string`\]: `string` \| `number` \| `boolean` \| readonly (`string` \| `number` \| `boolean`)[] \| `null` \| `undefined`; \}
+
+### Returns
+
+`Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+## Call Signature
+
+> **patch**\<`S`\>(`url`, `body`, `options`, `params?`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+Defined in: [packages/http/src/fetcher.ts:555](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L555)
+
+### Type Parameters
+
+#### S
+
+`S` *extends* [`SyncSchema`](../../types/type-aliases/SyncSchema)\<`Type`\<`S`\>\>
+
+### Parameters
+
+#### url
+
+`string`
+
+#### body
+
+[`RawBody`](../../types/type-aliases/RawBody)
+
+#### options
+
+[`FetcherOptions`](../../types/interfaces/FetcherOptions)\<`Type`\<`S`\>\> & `object`
+
+#### params?
+
+\{\[`key`: `string`\]: `string` \| `number` \| `boolean` \| readonly (`string` \| `number` \| `boolean`)[] \| `null` \| `undefined`; \}
+
+### Returns
+
+`Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+## Call Signature
+
+> **patch**\<`R`, `_Mode`\>(`url`, `body`, `options`, `params?`): `Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+Defined in: [packages/http/src/fetcher.ts:566](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L566)
+
+### Type Parameters
+
+#### R
+
+`R` *extends* keyof [`ResponseDataByType`](../../types/interfaces/ResponseDataByType)
+
+#### _Mode
+
+`_Mode` *extends* `"from-options"`
+
+### Parameters
+
+#### url
+
+`string`
+
+#### body
+
+[`UrlEncodedBody`](../../types/type-aliases/UrlEncodedBody)
+
+#### options
+
+[`FetcherOptions`](../../types/interfaces/FetcherOptions)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\> & `object`
+
+#### params?
+
+\{\[`key`: `string`\]: `string` \| `number` \| `boolean` \| readonly (`string` \| `number` \| `boolean`)[] \| `null` \| `undefined`; \}
+
+### Returns
+
+`Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+## Call Signature
+
+> **patch**\<`T`\>(`url`, `body`, `options`, `params?`): `Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+Defined in: [packages/http/src/fetcher.ts:577](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L577)
+
+### Type Parameters
+
+#### T
+
+`T` = `unknown`
+
+### Parameters
+
+#### url
+
+`string`
+
+#### body
+
+[`UrlEncodedBody`](../../types/type-aliases/UrlEncodedBody)
+
+#### options
+
+[`FetcherOptions`](../../types/interfaces/FetcherOptions)\<`T`\> & `object`
+
+#### params?
+
+\{\[`key`: `string`\]: `string` \| `number` \| `boolean` \| readonly (`string` \| `number` \| `boolean`)[] \| `null` \| `undefined`; \}
+
+### Returns
+
+`Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+## Call Signature
+
+> **patch**\<`S`\>(`url`, `body`, `options`, `params?`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+Defined in: [packages/http/src/fetcher.ts:584](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/fetcher.ts#L584)
+
+### Type Parameters
+
+#### S
+
+`S` *extends* [`SyncSchema`](../../types/type-aliases/SyncSchema)\<`Type`\<`S`\>\>
+
+### Parameters
+
+#### url
+
+`string`
+
+#### body
+
+[`UrlEncodedBody`](../../types/type-aliases/UrlEncodedBody)
+
+#### options
+
+[`FetcherOptions`](../../types/interfaces/FetcherOptions)\<`Type`\<`S`\>\> & `object`
+
+#### params?
+
+\{\[`key`: `string`\]: `string` \| `number` \| `boolean` \| readonly (`string` \| `number` \| `boolean`)[] \| `null` \| `undefined`; \}
+
+### Returns
+
+`Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>

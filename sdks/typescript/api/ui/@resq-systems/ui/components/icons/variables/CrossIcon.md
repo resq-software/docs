@@ -1,6 +1,6 @@
 # Variable: CrossIcon
 
-&gt; `const` **CrossIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CrossIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Cross.d.ts:10
 

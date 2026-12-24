@@ -1,6 +1,6 @@
 # Variable: BagSimpleIcon
 
-&gt; `const` **BagSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BagSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/BagSimple.d.ts:10
 

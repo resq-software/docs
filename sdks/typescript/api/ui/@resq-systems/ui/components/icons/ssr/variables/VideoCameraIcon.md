@@ -1,6 +1,6 @@
 # Variable: VideoCameraIcon
 
-&gt; `const` **VideoCameraIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **VideoCameraIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/VideoCamera.d.ts:10
 

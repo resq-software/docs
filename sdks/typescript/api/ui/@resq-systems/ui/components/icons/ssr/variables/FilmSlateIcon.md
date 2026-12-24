@@ -1,6 +1,6 @@
 # Variable: FilmSlateIcon
 
-&gt; `const` **FilmSlateIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FilmSlateIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FilmSlate.d.ts:10
 

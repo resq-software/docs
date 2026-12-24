@@ -1,6 +1,6 @@
 # Variable: GithubLogoIcon
 
-&gt; `const` **GithubLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GithubLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GithubLogo.d.ts:10
 

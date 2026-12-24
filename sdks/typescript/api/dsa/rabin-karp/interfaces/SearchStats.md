@@ -1,6 +1,6 @@
 # Interface: SearchStats
 
-Defined in: [rabin-karp.ts:66](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L66)
+Defined in: [rabin-karp.ts:67](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L67)
 
 Statistics gathered during a single search operation.
 
@@ -8,9 +8,9 @@ Statistics gathered during a single search operation.
 
 ### charactersProcessed
 
-&gt; **charactersProcessed**: `number`
+> **charactersProcessed**: `number`
 
-Defined in: [rabin-karp.ts:68](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L68)
+Defined in: [rabin-karp.ts:69](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L69)
 
 Total characters processed
 
@@ -18,9 +18,9 @@ Total characters processed
 
 ### hashCollisions
 
-&gt; **hashCollisions**: `number`
+> **hashCollisions**: `number`
 
-Defined in: [rabin-karp.ts:70](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L70)
+Defined in: [rabin-karp.ts:71](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L71)
 
 Number of hash collisions (false positives checked)
 
@@ -28,9 +28,9 @@ Number of hash collisions (false positives checked)
 
 ### matchesFound
 
-&gt; **matchesFound**: `number`
+> **matchesFound**: `number`
 
-Defined in: [rabin-karp.ts:72](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L72)
+Defined in: [rabin-karp.ts:73](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L73)
 
 Number of matches found
 
@@ -38,8 +38,8 @@ Number of matches found
 
 ### timeTakenMs
 
-&gt; **timeTakenMs**: `number`
+> **timeTakenMs**: `number`
 
-Defined in: [rabin-karp.ts:74](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L74)
+Defined in: [rabin-karp.ts:75](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L75)
 
 Time taken in milliseconds

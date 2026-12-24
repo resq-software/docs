@@ -1,8 +1,8 @@
 # Function: parseJsonWithSchema()
 
-&gt; **parseJsonWithSchema**\<`A`\>(`jsonString`, `schema`): `Option`\<`A`\>
+> **parseJsonWithSchema**\<`A`\>(`jsonString`, `schema`): `Option`\<`A`\>
 
-Defined in: [sanitize.ts:529](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L529)
+Defined in: [sanitize.ts:652](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L652)
 
 Safely parses JSON with Effect Schema validation and prototype pollution protection.
 

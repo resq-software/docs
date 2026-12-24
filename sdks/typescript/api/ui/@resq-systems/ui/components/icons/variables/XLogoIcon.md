@@ -1,6 +1,6 @@
 # Variable: XLogoIcon
 
-&gt; `const` **XLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **XLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/XLogo.d.ts:10
 

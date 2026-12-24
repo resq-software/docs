@@ -1,6 +1,6 @@
 # Variable: MonitorPlayIcon
 
-&gt; `const` **MonitorPlayIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MonitorPlayIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/MonitorPlay.d.ts:10
 

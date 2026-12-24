@@ -1,6 +1,6 @@
 # Variable: FileRsIcon
 
-&gt; `const` **FileRsIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FileRsIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FileRs.d.ts:10
 

@@ -1,8 +1,8 @@
 # Variable: DEFAULT\_SUPPORTED\_MEDIA\_TYPES
 
-&gt; `const` **DEFAULT\_SUPPORTED\_MEDIA\_TYPES**: readonly (`"image/svg+xml"` \| `"image/jpeg"` \| `"image/png"` \| `"image/webp"` \| `"image/gif"` \| `"image/apng"` \| `"image/avif"` \| `"video/mp4"` \| `"video/webm"` \| `"video/quicktime"`)[]
+> `const` **DEFAULT\_SUPPORTED\_MEDIA\_TYPES**: readonly (`"image/svg+xml"` \| `"image/jpeg"` \| `"image/png"` \| `"image/webp"` \| `"image/gif"` \| `"image/apng"` \| `"image/avif"` \| `"video/mp4"` \| `"video/webm"` \| `"video/quicktime"`)[]
 
-Defined in: [packages/helpers/src/browser/media/media.ts:129](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L129)
+Defined in: [packages/helpers/src/browser/media/media.ts:130](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L130)
 
 Array of all supported media MIME types, combining images and videos.
 

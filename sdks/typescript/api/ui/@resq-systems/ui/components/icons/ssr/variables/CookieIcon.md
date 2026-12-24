@@ -1,6 +1,6 @@
 # Variable: CookieIcon
 
-&gt; `const` **CookieIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CookieIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Cookie.d.ts:10
 

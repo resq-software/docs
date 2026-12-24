@@ -1,6 +1,6 @@
 # Variable: NeedleIcon
 
-&gt; `const` **NeedleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **NeedleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Needle.d.ts:10
 

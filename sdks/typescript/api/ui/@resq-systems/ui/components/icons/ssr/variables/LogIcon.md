@@ -1,6 +1,6 @@
 # Variable: LogIcon
 
-&gt; `const` **LogIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LogIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Log.d.ts:10
 

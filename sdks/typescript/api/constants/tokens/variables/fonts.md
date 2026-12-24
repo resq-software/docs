@@ -1,8 +1,8 @@
 # Variable: fonts
 
-&gt; `const` **fonts**: `object`
+> `const` **fonts**: `object`
 
-Defined in: [tokens.ts:138](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/constants/src/tokens.ts#L138)
+Defined in: [tokens.ts:138](https://github.com/resq-software/npm/blob/@resq-systems/constants@0.7.0/packages/constants/src/tokens.ts#L138)
 
 Brand typefaces, ready-to-use CSS font stacks, and the webfont stylesheet.
 
@@ -17,32 +17,32 @@ weight used in the app but missing from the href won't load.
 
 ### body
 
-&gt; `readonly` **body**: `"DM Sans"` = `"DM Sans"`
+> `readonly` **body**: `"DM Sans"` = `"DM Sans"`
 
 ### display
 
-&gt; `readonly` **display**: `"Syne"` = `"Syne"`
+> `readonly` **display**: `"Syne"` = `"Syne"`
 
 ### googleFontsHref
 
-&gt; `readonly` **googleFontsHref**: `"https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&family=DM+Mono:wght@500&display=swap"` = `"https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&family=DM+Mono:wght@500&display=swap"`
+> `readonly` **googleFontsHref**: `"https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&family=DM+Mono:wght@500&display=swap"` = `"https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&family=DM+Mono:wght@500&display=swap"`
 
 ### mono
 
-&gt; `readonly` **mono**: `"DM Mono"` = `"DM Mono"`
+> `readonly` **mono**: `"DM Mono"` = `"DM Mono"`
 
 ### stacks
 
-&gt; `readonly` **stacks**: `object`
+> `readonly` **stacks**: `object`
 
 #### stacks.body
 
-&gt; `readonly` **body**: readonly \[`"'DM Sans'"`, `"-apple-system"`, `"BlinkMacSystemFont"`, `"'Segoe UI'"`, `"Roboto"`, `"Helvetica"`, `"Arial"`, `"sans-serif"`\]
+> `readonly` **body**: readonly \[`"'DM Sans'"`, `"-apple-system"`, `"BlinkMacSystemFont"`, `"'Segoe UI'"`, `"Roboto"`, `"Helvetica"`, `"Arial"`, `"sans-serif"`\]
 
 #### stacks.display
 
-&gt; `readonly` **display**: readonly \[`"Syne"`, `"'Helvetica Neue'"`, `"Arial"`, `"sans-serif"`\]
+> `readonly` **display**: readonly \[`"Syne"`, `"'Helvetica Neue'"`, `"Arial"`, `"sans-serif"`\]
 
 #### stacks.mono
 
-&gt; `readonly` **mono**: readonly \[`"'DM Mono'"`, `"ui-monospace"`, `"'SF Mono'"`, `"Menlo"`, `"Consolas"`, `"monospace"`\]
+> `readonly` **mono**: readonly \[`"'DM Mono'"`, `"ui-monospace"`, `"'SF Mono'"`, `"Menlo"`, `"Consolas"`, `"monospace"`\]

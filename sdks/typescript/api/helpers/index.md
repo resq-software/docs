@@ -1,5 +1,7 @@
 # @resq-systems/helpers
 
+> **Version:** `v0.6.2` · **Ref:** `@resq-systems/helpers@0.6.2` · **Source:** [`resq-software/npm`](https://github.com/resq-software/npm)
+
 ## Modules
 
 - [browser](./browser)
@@ -25,6 +27,7 @@
 - [parse-code-path](./parse-code-path)
 - [task-exec](./task-exec)
 - [task-exec.types](./task-exec.types)
+- [utils/\_fifo](./utils/_fifo)
 - [utils/array](./utils/array)
 - [utils/control](./utils/control)
 - [utils/debounce](./utils/debounce)

@@ -1,16 +1,20 @@
 # brand
 
-## Interfaces
+## combining
+
+- [refineAll](./functions/refineAll)
+
+## Other
 
 - [BrandRefiner](./interfaces/BrandRefiner)
 - [Tag](./interfaces/Tag)
-
-## Type Aliases
-
 - [Brand](./type-aliases/Brand)
 - [Opaque](./type-aliases/Opaque)
-
-## Functions
-
 - [brandRefiner](./functions/brandRefiner)
 - [unsafeBrand](./functions/unsafeBrand)
+
+## utility types
+
+- [BrandsOf](./type-aliases/BrandsOf)
+- [HasBrand](./type-aliases/HasBrand)
+- [Unbrand](./type-aliases/Unbrand)

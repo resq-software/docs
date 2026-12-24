@@ -1,6 +1,6 @@
 # Variable: NoteIcon
 
-&gt; `const` **NoteIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **NoteIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Note.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: RadioactiveIcon
 
-&gt; `const` **RadioactiveIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **RadioactiveIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Radioactive.d.ts:10
 

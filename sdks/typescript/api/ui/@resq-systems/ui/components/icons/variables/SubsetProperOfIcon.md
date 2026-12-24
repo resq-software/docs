@@ -1,6 +1,6 @@
 # Variable: SubsetProperOfIcon
 
-&gt; `const` **SubsetProperOfIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SubsetProperOfIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SubsetProperOf.d.ts:10
 

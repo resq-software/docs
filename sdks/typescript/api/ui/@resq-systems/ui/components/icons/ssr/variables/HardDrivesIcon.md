@@ -1,6 +1,6 @@
 # Variable: HardDrivesIcon
 
-&gt; `const` **HardDrivesIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HardDrivesIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HardDrives.d.ts:10
 

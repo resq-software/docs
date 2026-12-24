@@ -1,8 +1,8 @@
 # Function: TelemetryMap()
 
-&gt; **TelemetryMap**(`__namedParameters`): `Element`
+> **TelemetryMap**(`__namedParameters`): `Element`
 
-Defined in: [telemetry-map.tsx:64](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/telemetry-map.tsx#L64)
+Defined in: [telemetry-map.tsx:65](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/telemetry-map.tsx#L65)
 
 Dark telemetry basemap shell.
 

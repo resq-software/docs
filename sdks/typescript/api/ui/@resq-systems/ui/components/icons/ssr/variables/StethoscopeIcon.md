@@ -1,6 +1,6 @@
 # Variable: StethoscopeIcon
 
-&gt; `const` **StethoscopeIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **StethoscopeIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Stethoscope.d.ts:10
 

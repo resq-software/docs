@@ -1,6 +1,6 @@
 # Variable: DeskIcon
 
-&gt; `const` **DeskIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DeskIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Desk.d.ts:10
 

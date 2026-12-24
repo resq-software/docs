@@ -1,6 +1,6 @@
 # Variable: OrangeIcon
 
-&gt; `const` **OrangeIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **OrangeIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Orange.d.ts:10
 

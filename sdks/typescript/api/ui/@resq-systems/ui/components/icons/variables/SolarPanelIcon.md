@@ -1,6 +1,6 @@
 # Variable: SolarPanelIcon
 
-&gt; `const` **SolarPanelIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SolarPanelIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SolarPanel.d.ts:10
 

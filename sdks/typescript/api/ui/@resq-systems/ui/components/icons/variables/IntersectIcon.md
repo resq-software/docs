@@ -1,6 +1,6 @@
 # Variable: IntersectIcon
 
-&gt; `const` **IntersectIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **IntersectIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Intersect.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: SpeakerHighIcon
 
-&gt; `const` **SpeakerHighIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SpeakerHighIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SpeakerHigh.d.ts:10
 

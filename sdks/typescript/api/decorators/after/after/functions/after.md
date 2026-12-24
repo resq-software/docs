@@ -1,8 +1,8 @@
 # Function: after()
 
-&gt; **after**\<`T`, `D`\>(`config`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
+> **after**\<`T`, `D`\>(`config`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
 
-Defined in: [after/after.ts:77](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/after/after.ts#L77)
+Defined in: [after/after.ts:78](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/after/after.ts#L78)
 
 Decorator that executes a function after the decorated method completes.
 The after function receives the method's arguments and return value.

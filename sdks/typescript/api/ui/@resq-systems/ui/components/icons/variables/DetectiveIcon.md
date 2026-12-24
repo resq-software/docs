@@ -1,6 +1,6 @@
 # Variable: DetectiveIcon
 
-&gt; `const` **DetectiveIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **DetectiveIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Detective.d.ts:10
 

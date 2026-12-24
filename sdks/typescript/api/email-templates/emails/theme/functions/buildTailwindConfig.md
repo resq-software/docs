@@ -1,8 +1,8 @@
 # Function: buildTailwindConfig()
 
-&gt; **buildTailwindConfig**(`theme`): `object`
+> **buildTailwindConfig**(`theme`): `object`
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:166](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L166)
+Defined in: [packages/email-templates/src/emails/theme.tsx:248](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L248)
 
 Build the `<Tailwind config>` object from a resolved theme.
 
@@ -26,19 +26,19 @@ The config object to pass to react-email's `<Tailwind>`.
 
 ### presets
 
-&gt; **presets**: `TailwindConfig`[]
+> **presets**: `TailwindConfig`[]
 
 ### theme
 
-&gt; **theme**: `object`
+> **theme**: `object`
 
 #### theme.extend
 
-&gt; **extend**: `object`
+> **extend**: `object`
 
 #### theme.extend.colors
 
-&gt; **colors**: `object`
+> **colors**: `object`
 
 ##### Index Signature
 
@@ -46,16 +46,16 @@ The config object to pass to react-email's `<Tailwind>`.
 
 #### theme.extend.fontFamily
 
-&gt; **fontFamily**: `object`
+> **fontFamily**: `object`
 
 #### theme.extend.fontFamily.display
 
-&gt; **display**: `string`[]
+> **display**: `string`[]
 
 #### theme.extend.fontFamily.mono
 
-&gt; **mono**: `string`[]
+> **mono**: `string`[]
 
 #### theme.extend.fontFamily.sans
 
-&gt; **sans**: `string`[]
+> **sans**: `string`[]

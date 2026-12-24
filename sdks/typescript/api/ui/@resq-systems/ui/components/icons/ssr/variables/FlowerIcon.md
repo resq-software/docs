@@ -1,6 +1,6 @@
 # Variable: FlowerIcon
 
-&gt; `const` **FlowerIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FlowerIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Flower.d.ts:10
 

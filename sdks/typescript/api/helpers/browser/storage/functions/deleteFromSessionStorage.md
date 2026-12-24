@@ -1,8 +1,8 @@
 # Function: deleteFromSessionStorage()
 
-&gt; **deleteFromSessionStorage**(`key`): `void`
+> **deleteFromSessionStorage**(`key`): `void`
 
-Defined in: [packages/helpers/src/browser/storage.ts:167](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/storage.ts#L167)
+Defined in: [packages/helpers/src/browser/storage.ts:168](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/storage.ts#L168)
 
 **`Internal`**
 

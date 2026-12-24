@@ -1,6 +1,6 @@
 # Variable: PathIcon
 
-&gt; `const` **PathIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PathIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Path.d.ts:10
 

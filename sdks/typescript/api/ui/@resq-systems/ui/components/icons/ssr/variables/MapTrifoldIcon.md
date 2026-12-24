@@ -1,6 +1,6 @@
 # Variable: MapTrifoldIcon
 
-&gt; `const` **MapTrifoldIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MapTrifoldIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/MapTrifold.d.ts:10
 

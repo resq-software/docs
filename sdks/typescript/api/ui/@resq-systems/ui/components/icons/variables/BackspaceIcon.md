@@ -1,6 +1,6 @@
 # Variable: BackspaceIcon
 
-&gt; `const` **BackspaceIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BackspaceIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Backspace.d.ts:10
 

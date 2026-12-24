@@ -1,6 +1,6 @@
 # Variable: ButterflyIcon
 
-&gt; `const` **ButterflyIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ButterflyIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Butterfly.d.ts:10
 

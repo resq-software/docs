@@ -1,8 +1,8 @@
 # Type Alias: Method\<D, A\>
 
-&gt; **Method**\<`D`, `A`\> = (...`args`) =&gt; `D`
+> **Method**\<`D`, `A`\> = (...`args`) =&gt; `D`
 
-Defined in: [types.ts:44](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/types.ts#L44)
+Defined in: [types.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/types.ts#L45)
 
 A generic method type used throughout decorators.
 

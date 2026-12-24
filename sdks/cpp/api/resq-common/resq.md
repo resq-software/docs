@@ -18,15 +18,15 @@ Geographic utilities for drone navigation
 
 Provides geospatial calculations for drone coordination, including distance calculations and coordinate validation.
 
-:::note
+<Note>
 All coordinates use WGS84 coordinate system 
 
-:::
+</Note>
 
-:::note
+<Note>
 Distances are calculated in meters
 
-:::
+</Note>
 
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at 
 ```
@@ -44,10 +44,10 @@ Provides geofencing primitives for checking positions and flight paths against n
 
 * Path/line segment intersection detection
 
-:::note
+<Note>
 All coordinates use WGS84 coordinate system 
 
-:::
+</Note>
 
 ### Classes
 

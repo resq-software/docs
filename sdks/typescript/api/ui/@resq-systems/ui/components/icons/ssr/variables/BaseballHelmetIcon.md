@@ -1,6 +1,6 @@
 # Variable: BaseballHelmetIcon
 
-&gt; `const` **BaseballHelmetIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BaseballHelmetIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/BaseballHelmet.d.ts:10
 

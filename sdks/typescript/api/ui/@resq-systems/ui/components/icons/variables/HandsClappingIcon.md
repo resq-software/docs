@@ -1,6 +1,6 @@
 # Variable: HandsClappingIcon
 
-&gt; `const` **HandsClappingIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HandsClappingIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/HandsClapping.d.ts:10
 

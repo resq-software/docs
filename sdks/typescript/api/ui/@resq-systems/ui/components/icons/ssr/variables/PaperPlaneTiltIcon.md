@@ -1,6 +1,6 @@
 # Variable: PaperPlaneTiltIcon
 
-&gt; `const` **PaperPlaneTiltIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PaperPlaneTiltIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PaperPlaneTilt.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: FileSvgIcon
 
-&gt; `const` **FileSvgIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FileSvgIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FileSvg.d.ts:10
 

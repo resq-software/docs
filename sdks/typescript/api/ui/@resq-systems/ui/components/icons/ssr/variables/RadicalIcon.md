@@ -1,6 +1,6 @@
 # Variable: RadicalIcon
 
-&gt; `const` **RadicalIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **RadicalIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Radical.d.ts:10
 

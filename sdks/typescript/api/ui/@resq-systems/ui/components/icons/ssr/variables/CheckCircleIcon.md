@@ -1,6 +1,6 @@
 # Variable: CheckCircleIcon
 
-&gt; `const` **CheckCircleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CheckCircleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CheckCircle.d.ts:10
 

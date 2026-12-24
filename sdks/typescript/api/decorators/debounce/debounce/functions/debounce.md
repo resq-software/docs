@@ -1,8 +1,8 @@
 # Function: debounce()
 
-&gt; **debounce**\<`T`\>(`delayMs`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
+> **debounce**\<`T`\>(`delayMs`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
 
-Defined in: [debounce/debounce.ts:59](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/debounce/debounce.ts#L59)
+Defined in: [debounce/debounce.ts:60](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/debounce/debounce.ts#L60)
 
 Decorator that debounces method calls, ensuring the method only executes
 after the specified delay has passed since the last call.

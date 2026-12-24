@@ -1,6 +1,6 @@
 # Variable: SpeakerNoneIcon
 
-&gt; `const` **SpeakerNoneIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SpeakerNoneIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SpeakerNone.d.ts:10
 

@@ -1,9 +1,9 @@
 # Variable: HttpUrl
 
-&gt; `const` **HttpUrl**: `String`
+> `const` **HttpUrl**: `String`
 
-Defined in: [packages/email-templates/src/schemas.ts:34](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/schemas.ts#L34)
+Defined in: [packages/email-templates/src/schemas.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/schemas.ts#L45)
 
-A non-empty, absolute http(s) URL. Validated with a pattern check (blocks
-`javascript:`/relative hrefs) but decoded as a plain `string`, so template
-props stay ergonomic. Exported for consumers building their own templates.
+A real absolute http(s) URL decoded as a plain string. Literal ASCII controls
+and whitespace, hostless/repaired authorities, and credential-bearing URLs
+are rejected before the value can reach an email href.

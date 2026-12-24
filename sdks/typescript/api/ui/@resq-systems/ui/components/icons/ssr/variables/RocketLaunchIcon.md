@@ -1,6 +1,6 @@
 # Variable: RocketLaunchIcon
 
-&gt; `const` **RocketLaunchIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **RocketLaunchIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/RocketLaunch.d.ts:10
 

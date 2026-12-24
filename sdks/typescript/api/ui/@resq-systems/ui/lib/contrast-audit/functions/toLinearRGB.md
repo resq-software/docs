@@ -1,8 +1,8 @@
 # Function: toLinearRGB()
 
-&gt; **toLinearRGB**(`raw`): [`LinearRGB`](../interfaces/LinearRGB)
+> **toLinearRGB**(`raw`): [`LinearRGB`](../interfaces/LinearRGB)
 
-Defined in: [packages/ui/src/lib/contrast-audit.ts:434](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/contrast-audit.ts#L434)
+Defined in: [packages/ui/src/lib/contrast-audit.ts:434](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/contrast-audit.ts#L434)
 
 Decode any supported CSS color string into [LinearRGB](../interfaces/LinearRGB).
 

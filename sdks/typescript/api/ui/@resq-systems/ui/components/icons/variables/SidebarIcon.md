@@ -1,6 +1,6 @@
 # Variable: SidebarIcon
 
-&gt; `const` **SidebarIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SidebarIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Sidebar.d.ts:10
 

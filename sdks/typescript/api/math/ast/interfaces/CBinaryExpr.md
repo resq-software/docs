@@ -1,6 +1,6 @@
 # Interface: CBinaryExpr
 
-Defined in: [packages/math/src/ast.ts:198](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L198)
+Defined in: [packages/math/src/ast.ts:199](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L199)
 
 Compiled binary operator application.
 
@@ -8,30 +8,30 @@ Compiled binary operator application.
 
 ### kind
 
-&gt; `readonly` **kind**: `"binary"`
+> `readonly` **kind**: `"binary"`
 
-Defined in: [packages/math/src/ast.ts:199](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L199)
+Defined in: [packages/math/src/ast.ts:200](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L200)
 
 ***
 
 ### left
 
-&gt; `readonly` **left**: [`CompiledExpr`](../type-aliases/CompiledExpr)
+> `readonly` **left**: [`CompiledExpr`](../type-aliases/CompiledExpr)
 
-Defined in: [packages/math/src/ast.ts:201](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L201)
+Defined in: [packages/math/src/ast.ts:202](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L202)
 
 ***
 
 ### op
 
-&gt; `readonly` **op**: [`BinaryOp`](../type-aliases/BinaryOp)
+> `readonly` **op**: [`BinaryOp`](../type-aliases/BinaryOp)
 
-Defined in: [packages/math/src/ast.ts:200](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L200)
+Defined in: [packages/math/src/ast.ts:201](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L201)
 
 ***
 
 ### right
 
-&gt; `readonly` **right**: [`CompiledExpr`](../type-aliases/CompiledExpr)
+> `readonly` **right**: [`CompiledExpr`](../type-aliases/CompiledExpr)
 
-Defined in: [packages/math/src/ast.ts:202](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L202)
+Defined in: [packages/math/src/ast.ts:203](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L203)

@@ -1,6 +1,6 @@
 # Variable: LadderIcon
 
-&gt; `const` **LadderIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **LadderIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Ladder.d.ts:10
 

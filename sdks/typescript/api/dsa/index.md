@@ -1,5 +1,7 @@
 # @resq-systems/dsa
 
+> **Version:** `v3.0.2` · **Ref:** `@resq-systems/dsa@3.0.2` · **Source:** [`resq-software/npm`](https://github.com/resq-software/npm)
+
 ## Modules
 
 - [\_assert](./assert)

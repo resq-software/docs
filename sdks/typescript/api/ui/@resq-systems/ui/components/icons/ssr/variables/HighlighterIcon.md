@@ -1,6 +1,6 @@
 # Variable: HighlighterIcon
 
-&gt; `const` **HighlighterIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HighlighterIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Highlighter.d.ts:10
 

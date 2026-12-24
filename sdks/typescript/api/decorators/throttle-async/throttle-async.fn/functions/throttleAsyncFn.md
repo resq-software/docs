@@ -1,16 +1,17 @@
 # Function: throttleAsyncFn()
 
-&gt; **throttleAsyncFn**\<`D`, `A`\>(`originalMethod`, `parallelCalls?`): [`AsyncMethod`](../../../types/type-aliases/AsyncMethod)\<`D`, `A`\>
+> **throttleAsyncFn**\<`D`, `A`\>(`originalMethod`, `parallelCalls?`): [`AsyncMethod`](../../../types/type-aliases/AsyncMethod)\<`D`, `A`\>
 
-Defined in: [throttle-async/throttle-async.fn.ts:65](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/throttle-async/throttle-async.fn.ts#L65)
+Defined in: [throttle-async/throttle-async.fn.ts:68](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/throttle-async/throttle-async.fn.ts#L68)
 
 Wrap an async method to limit concurrent executions (function form of
 throttleAsync). Calls beyond the limit queue and run in FIFO order.
 
 Each call to `throttleAsyncFn` owns its own [ThrottleAsyncExecutor](../../throttle-async-executor/classes/ThrottleAsyncExecutor) and
 queue. The queue is unbounded; a rejected call frees its slot so later calls
-still run. There is no cancellation. `parallelCalls` must be `>= 1` — a value
-below `1` never dispatches and every call queues indefinitely.
+still run. There is no cancellation. `parallelCalls` must be a positive integer
+(or `Infinity` for no limit); anything else (`0`, negatives, fractions, `NaN`)
+throws a `RangeError` immediately instead of queuing every call forever.
 
 ## Type Parameters
 
@@ -39,7 +40,7 @@ The async method to throttle.
 `number` = `1`
 
 Maximum number of concurrent calls; defaults to `1`. Must
-be `>= 1`.
+be a positive integer or `Infinity`.
 
 ## Returns
 
@@ -47,6 +48,10 @@ be `>= 1`.
 
 The throttled async method; each returned promise settles with its own
 call's result or rejection.
+
+## Throws
+
+When `parallelCalls` is not a positive integer.
 
 ## Example
 

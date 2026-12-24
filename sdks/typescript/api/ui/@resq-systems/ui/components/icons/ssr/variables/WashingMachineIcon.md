@@ -1,6 +1,6 @@
 # Variable: WashingMachineIcon
 
-&gt; `const` **WashingMachineIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WashingMachineIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/WashingMachine.d.ts:10
 

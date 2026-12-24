@@ -1,14 +1,14 @@
 # Interface: TelemetryMapProps
 
-Defined in: [telemetry-map.tsx:35](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/telemetry-map.tsx#L35)
+Defined in: [telemetry-map.tsx:36](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/telemetry-map.tsx#L36)
 
 ## Properties
 
 ### children?
 
-&gt; `optional` **children?**: `ReactNode`
+> `optional` **children?**: `ReactNode`
 
-Defined in: [telemetry-map.tsx:49](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/telemetry-map.tsx#L49)
+Defined in: [telemetry-map.tsx:50](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/telemetry-map.tsx#L50)
 
 Markers, sources, and layers.
 
@@ -16,9 +16,9 @@ Markers, sources, and layers.
 
 ### cursor?
 
-&gt; `optional` **cursor?**: `string`
+> `optional` **cursor?**: `string`
 
-Defined in: [telemetry-map.tsx:43](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/telemetry-map.tsx#L43)
+Defined in: [telemetry-map.tsx:44](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/telemetry-map.tsx#L44)
 
 CSS cursor over the canvas.
 
@@ -26,31 +26,31 @@ CSS cursor over the canvas.
 
 ### initialViewState?
 
-&gt; `optional` **initialViewState?**: `object`
+> `optional` **initialViewState?**: `object`
 
-Defined in: [telemetry-map.tsx:39](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/telemetry-map.tsx#L39)
+Defined in: [telemetry-map.tsx:40](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/telemetry-map.tsx#L40)
 
 Initial camera.
 
 #### latitude
 
-&gt; **latitude**: `number`
+> **latitude**: `number`
 
 #### longitude
 
-&gt; **longitude**: `number`
+> **longitude**: `number`
 
 #### zoom
 
-&gt; **zoom**: `number`
+> **zoom**: `number`
 
 ***
 
 ### interactive?
 
-&gt; `optional` **interactive?**: `boolean`
+> `optional` **interactive?**: `boolean`
 
-Defined in: [telemetry-map.tsx:41](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/telemetry-map.tsx#L41)
+Defined in: [telemetry-map.tsx:42](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/telemetry-map.tsx#L42)
 
 Disable pan/zoom for a static display.
 
@@ -58,9 +58,9 @@ Disable pan/zoom for a static display.
 
 ### mapStyle?
 
-&gt; `optional` **mapStyle?**: `string`
+> `optional` **mapStyle?**: `string`
 
-Defined in: [telemetry-map.tsx:37](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/telemetry-map.tsx#L37)
+Defined in: [telemetry-map.tsx:38](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/telemetry-map.tsx#L38)
 
 Basemap style URL; falls back to a token-free dark basemap.
 
@@ -68,9 +68,9 @@ Basemap style URL; falls back to a token-free dark basemap.
 
 ### onClick?
 
-&gt; `optional` **onClick?**: (`event`) =&gt; `void`
+> `optional` **onClick?**: (`event`) =&gt; `void`
 
-Defined in: [telemetry-map.tsx:45](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/telemetry-map.tsx#L45)
+Defined in: [telemetry-map.tsx:46](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/telemetry-map.tsx#L46)
 
 Map click handler.
 
@@ -98,8 +98,8 @@ Map click handler.
 
 ### style?
 
-&gt; `optional` **style?**: `CSSProperties`
+> `optional` **style?**: `CSSProperties`
 
-Defined in: [telemetry-map.tsx:47](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/telemetry-map.tsx#L47)
+Defined in: [telemetry-map.tsx:48](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/telemetry-map.tsx#L48)
 
 Container style; defaults to filling the positioned parent.

@@ -1,6 +1,6 @@
 # Variable: PulseIcon
 
-&gt; `const` **PulseIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PulseIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Pulse.d.ts:10
 

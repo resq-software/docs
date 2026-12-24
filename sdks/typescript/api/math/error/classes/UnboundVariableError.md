@@ -1,6 +1,6 @@
 # Class: UnboundVariableError
 
-Defined in: [packages/math/src/error.ts:82](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L82)
+Defined in: [packages/math/src/error.ts:83](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L83)
 
 Thrown when a variable is referenced but not present in the environment.
 
@@ -12,9 +12,9 @@ Thrown when a variable is referenced but not present in the environment.
 
 ### Constructor
 
-&gt; **new UnboundVariableError**(`name`): `UnboundVariableError`
+> **new UnboundVariableError**(`name`): `UnboundVariableError`
 
-Defined in: [packages/math/src/error.ts:89](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L89)
+Defined in: [packages/math/src/error.ts:90](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L90)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Name of the unbound variable.
 
 ### cause?
 
-&gt; `optional` **cause?**: `unknown`
+> `optional` **cause?**: `unknown`
 
 Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 
@@ -48,9 +48,9 @@ Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 
 ### code
 
-&gt; `readonly` **code**: `string`
+> `readonly` **code**: `string`
 
-Defined in: [packages/math/src/error.ts:38](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L38)
+Defined in: [packages/math/src/error.ts:39](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L39)
 
 Stable machine-readable error code (e.g. `"SORT_ERROR"`); constant per subclass.
 
@@ -62,7 +62,7 @@ Stable machine-readable error code (e.g. `"SORT_ERROR"`); constant per subclass.
 
 ### message
 
-&gt; **message**: `string`
+> **message**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1075
 
@@ -74,7 +74,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1075
 
 ### name
 
-&gt; **name**: `string`
+> **name**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1074
 
@@ -86,7 +86,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1074
 
 ### stack?
 
-&gt; `optional` **stack?**: `string`
+> `optional` **stack?**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 
@@ -98,8 +98,8 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 
 ### variableName
 
-&gt; `readonly` **variableName**: `string`
+> `readonly` **variableName**: `string`
 
-Defined in: [packages/math/src/error.ts:84](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L84)
+Defined in: [packages/math/src/error.ts:85](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L85)
 
 Name of the variable that was not found in the environment.

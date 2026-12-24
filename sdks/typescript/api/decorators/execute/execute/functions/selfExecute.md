@@ -1,8 +1,8 @@
 # Function: selfExecute()
 
-&gt; **selfExecute**\<`T`\>(`constructor`): `T`
+> **selfExecute**\<`T`\>(`constructor`): `T`
 
-Defined in: [execute/execute.ts:83](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/execute/execute.ts#L83)
+Defined in: [execute/execute.ts:84](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/execute/execute.ts#L84)
 
 Class decorator that automatically instantiates the class when decorated.
 Creates an instance immediately and returns the constructor.
@@ -19,7 +19,7 @@ Anything the constructor throws propagates out of module evaluation.
 
 ### T
 
-`T` *extends* (...`args`) =&gt; `object`
+`T` *extends* new (...`args`) =&gt; `object`
 
 The class constructor type; the `new (...args: never[]) => object`
   bound requires a constructor callable with no required arguments.

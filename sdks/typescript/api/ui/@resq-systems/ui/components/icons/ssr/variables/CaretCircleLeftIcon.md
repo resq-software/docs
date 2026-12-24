@@ -1,6 +1,6 @@
 # Variable: CaretCircleLeftIcon
 
-&gt; `const` **CaretCircleLeftIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CaretCircleLeftIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CaretCircleLeft.d.ts:10
 

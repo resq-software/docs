@@ -1,8 +1,8 @@
 # Function: fetch()
 
-&gt; **fetch**(`input`, `init?`): `Promise`\<`Response`\>
+> **fetch**(`input`, `init?`): `Promise`\<`Response`\>
 
-Defined in: [packages/helpers/src/browser/network.ts:39](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/network.ts#L39)
+Defined in: [packages/helpers/src/browser/network.ts:44](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/network.ts#L44)
 
 **`Internal`**
 

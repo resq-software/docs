@@ -1,6 +1,6 @@
 # Variable: FileHtmlIcon
 
-&gt; `const` **FileHtmlIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FileHtmlIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FileHtml.d.ts:10
 

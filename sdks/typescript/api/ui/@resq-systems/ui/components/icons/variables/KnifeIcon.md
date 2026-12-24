@@ -1,6 +1,6 @@
 # Variable: KnifeIcon
 
-&gt; `const` **KnifeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **KnifeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Knife.d.ts:10
 

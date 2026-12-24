@@ -1,8 +1,8 @@
 # Function: CommandGroup()
 
-&gt; **CommandGroup**(`__namedParameters`): `Element`
+> **CommandGroup**(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/command/command.tsx:108](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/command/command.tsx#L108)
+Defined in: [packages/ui/src/components/command/command.tsx:109](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/command/command.tsx#L109)
 
 Titled group of related command items.
 

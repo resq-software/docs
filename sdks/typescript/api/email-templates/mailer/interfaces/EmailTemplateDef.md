@@ -1,6 +1,6 @@
 # Interface: EmailTemplateDef\<Name, DataSchema\>
 
-Defined in: [packages/email-templates/src/mailer.tsx:64](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L64)
+Defined in: [packages/email-templates/src/mailer.tsx:65](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L65)
 
 A template definition: its discriminant [EmailTemplateDef.name](#name-1), `data`
 schema, subject builder, and React component.
@@ -30,9 +30,9 @@ The Effect Schema whose decoded `Type` is this template's `data`.
 
 ### Component
 
-&gt; `readonly` **Component**: (`data`) =&gt; `ReactElement`
+> `readonly` **Component**: (`data`) =&gt; `ReactElement`
 
-Defined in: [packages/email-templates/src/mailer.tsx:72](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L72)
+Defined in: [packages/email-templates/src/mailer.tsx:73](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L73)
 
 Renders the email body from already-validated `data`.
 
@@ -50,9 +50,9 @@ Renders the email body from already-validated `data`.
 
 ### data
 
-&gt; `readonly` **data**: `DataSchema`
+> `readonly` **data**: `DataSchema`
 
-Defined in: [packages/email-templates/src/mailer.tsx:68](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L68)
+Defined in: [packages/email-templates/src/mailer.tsx:69](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L69)
 
 Effect Schema that validates this template's `data` at the decode boundary.
 
@@ -60,9 +60,9 @@ Effect Schema that validates this template's `data` at the decode boundary.
 
 ### name
 
-&gt; `readonly` **name**: `Name`
+> `readonly` **name**: `Name`
 
-Defined in: [packages/email-templates/src/mailer.tsx:66](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L66)
+Defined in: [packages/email-templates/src/mailer.tsx:67](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L67)
 
 Unique template name; the payload union's discriminant.
 
@@ -70,9 +70,9 @@ Unique template name; the payload union's discriminant.
 
 ### subject
 
-&gt; `readonly` **subject**: (`data`) =&gt; `string`
+> `readonly` **subject**: (`data`) =&gt; `string`
 
-Defined in: [packages/email-templates/src/mailer.tsx:70](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L70)
+Defined in: [packages/email-templates/src/mailer.tsx:71](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L71)
 
 Builds the subject line from already-validated `data`. Should be pure.
 

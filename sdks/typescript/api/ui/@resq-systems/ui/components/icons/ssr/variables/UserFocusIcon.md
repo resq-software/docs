@@ -1,6 +1,6 @@
 # Variable: UserFocusIcon
 
-&gt; `const` **UserFocusIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **UserFocusIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/UserFocus.d.ts:10
 

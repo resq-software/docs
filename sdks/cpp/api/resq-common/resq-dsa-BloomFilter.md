@@ -15,15 +15,15 @@ Filter capacity must be >= 1
 
 False positive rate must be in (0, 1)
 
-:::note
+<Note>
 Memory usage: approximately 1.2 bytes per expected element at 1% FPR 
 
-:::
+</Note>
 
-:::note
+<Note>
 Uses FNV-1a hash with double hashing for k independent hash functions 
 
-:::
+</Note>
 
 ### Public Methods
 
@@ -82,15 +82,15 @@ Insert an element into the filter.
 
 Element will return true for subsequent [has()](#has) calls 
 
-:::note
+<Note>
 May set additional bits (affects other elements' FPR)
 
-:::
+</Note>
 
-:::note
+<Note>
 Thread-safe: caller must ensure no concurrent access 
 
-:::
+</Note>
 
 ---
 
@@ -115,15 +115,15 @@ true if element possibly exists, false if definitely not exists
 
 * `false` Element is definitely not in set
 
-:::note
+<Note>
 False positives are possible (returns true when element wasn't added) 
 
-:::
+</Note>
 
-:::note
+<Note>
 False negatives are impossible (returns false only for non-members)
 
-:::
+</Note>
 
 ## Example:
 

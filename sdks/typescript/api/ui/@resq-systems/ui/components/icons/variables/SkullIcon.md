@@ -1,6 +1,6 @@
 # Variable: SkullIcon
 
-&gt; `const` **SkullIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SkullIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Skull.d.ts:10
 

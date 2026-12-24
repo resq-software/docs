@@ -1,6 +1,6 @@
 # Variable: WarehouseIcon
 
-&gt; `const` **WarehouseIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **WarehouseIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Warehouse.d.ts:10
 

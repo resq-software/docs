@@ -1,6 +1,6 @@
 # Variable: LessThanOrEqualIcon
 
-&gt; `const` **LessThanOrEqualIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LessThanOrEqualIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/LessThanOrEqual.d.ts:10
 

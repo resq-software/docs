@@ -6,7 +6,7 @@ sidebarTitle: 'VirtualDrone'
 
 ## VirtualDrone Class
 
-Simulates a virtual drone that sends telemetry to HCE and reports detections\.
+Simulates a virtual drone that sends telemetry and reports detections\.
 
 ```csharp
 public class VirtualDrone

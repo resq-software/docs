@@ -1,6 +1,6 @@
 # Variable: PuzzlePieceIcon
 
-&gt; `const` **PuzzlePieceIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PuzzlePieceIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PuzzlePiece.d.ts:10
 

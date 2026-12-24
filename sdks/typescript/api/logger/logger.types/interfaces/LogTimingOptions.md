@@ -1,6 +1,6 @@
 # Interface: LogTimingOptions
 
-Defined in: [logger.types.ts:168](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L168)
+Defined in: [logger.types.ts:169](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L169)
 
 Options for the `@LogTiming` decorator.
 
@@ -8,9 +8,9 @@ Options for the `@LogTiming` decorator.
 
 ### label?
 
-&gt; `optional` **label?**: `string`
+> `optional` **label?**: `string`
 
-Defined in: [logger.types.ts:170](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L170)
+Defined in: [logger.types.ts:171](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L171)
 
 Custom label for timing logs.
 
@@ -18,9 +18,9 @@ Custom label for timing logs.
 
 ### level?
 
-&gt; `optional` **level?**: [`LogLevelString`](../type-aliases/LogLevelString)
+> `optional` **level?**: [`LogLevelString`](../type-aliases/LogLevelString)
 
-Defined in: [logger.types.ts:174](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L174)
+Defined in: [logger.types.ts:175](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L175)
 
 Log level to use (default: `"info"`).
 
@@ -28,8 +28,8 @@ Log level to use (default: `"info"`).
 
 ### threshold?
 
-&gt; `optional` **threshold?**: `number`
+> `optional` **threshold?**: `number`
 
-Defined in: [logger.types.ts:172](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L172)
+Defined in: [logger.types.ts:173](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L173)
 
 Threshold in ms — only log when execution exceeds this (default: `0`).

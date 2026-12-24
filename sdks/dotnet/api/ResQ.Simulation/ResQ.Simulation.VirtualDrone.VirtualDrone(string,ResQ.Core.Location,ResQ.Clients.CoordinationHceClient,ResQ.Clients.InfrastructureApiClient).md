@@ -29,13 +29,13 @@ Initial geographic position of the drone\.
 
 `hce` ResQ\.Clients\.CoordinationHceClient
 
-Client for the coordination\-hce service\.
+Client for a backend service\.
 
 <a name='ResQ.Simulation.VirtualDrone.VirtualDrone(string,ResQ.Core.Location,ResQ.Clients.CoordinationHceClient,ResQ.Clients.InfrastructureApiClient).infra'></a>
 
 `infra` ResQ\.Clients\.InfrastructureApiClient
 
-Client for the infrastructure\-api service\.
+Client for a backend service\.
 
 #### Exceptions
 

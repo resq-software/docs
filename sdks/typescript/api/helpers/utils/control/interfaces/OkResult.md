@@ -1,6 +1,6 @@
 # ~~Interface: OkResult\<T\>~~
 
-Defined in: [packages/helpers/src/utils/control.ts:48](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/control.ts#L48)
+Defined in: [packages/helpers/src/utils/control.ts:48](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/control.ts#L48)
 
 Represents a successful result containing a value.
 
@@ -33,9 +33,9 @@ discriminant is renamed `ok` → `success` when migrating. This parallel
 
 ### ~~ok~~
 
-&gt; `readonly` **ok**: `true`
+> `readonly` **ok**: `true`
 
-Defined in: [packages/helpers/src/utils/control.ts:50](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/control.ts#L50)
+Defined in: [packages/helpers/src/utils/control.ts:50](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/control.ts#L50)
 
 Discriminant marking the success branch; always `true`. Narrow on this to reach [value](#value).
 
@@ -43,6 +43,6 @@ Discriminant marking the success branch; always `true`. Narrow on this to reach 
 
 ### ~~value~~
 
-&gt; `readonly` **value**: `T`
+> `readonly` **value**: `T`
 
-Defined in: [packages/helpers/src/utils/control.ts:51](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/control.ts#L51)
+Defined in: [packages/helpers/src/utils/control.ts:51](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/control.ts#L51)

@@ -1,6 +1,6 @@
 # Variable: CurrencyJpyIcon
 
-&gt; `const` **CurrencyJpyIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CurrencyJpyIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CurrencyJpy.d.ts:10
 

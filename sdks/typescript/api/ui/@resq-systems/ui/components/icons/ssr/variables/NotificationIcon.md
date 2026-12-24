@@ -1,6 +1,6 @@
 # Variable: NotificationIcon
 
-&gt; `const` **NotificationIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **NotificationIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Notification.d.ts:10
 

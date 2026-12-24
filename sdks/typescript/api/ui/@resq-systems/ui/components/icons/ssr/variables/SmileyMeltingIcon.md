@@ -1,6 +1,6 @@
 # Variable: SmileyMeltingIcon
 
-&gt; `const` **SmileyMeltingIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SmileyMeltingIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SmileyMelting.d.ts:10
 

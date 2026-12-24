@@ -1,6 +1,6 @@
 # Variable: CloverIcon
 
-&gt; `const` **CloverIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CloverIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Clover.d.ts:10
 

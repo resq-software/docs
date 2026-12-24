@@ -1,6 +1,6 @@
 # Variable: MoneyWavyIcon
 
-&gt; `const` **MoneyWavyIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MoneyWavyIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/MoneyWavy.d.ts:10
 

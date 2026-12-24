@@ -1,6 +1,6 @@
 # Variable: RainbowIcon
 
-&gt; `const` **RainbowIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **RainbowIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Rainbow.d.ts:10
 

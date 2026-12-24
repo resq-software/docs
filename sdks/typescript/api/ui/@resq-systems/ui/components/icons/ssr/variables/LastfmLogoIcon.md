@@ -1,6 +1,6 @@
 # Variable: LastfmLogoIcon
 
-&gt; `const` **LastfmLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LastfmLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/LastfmLogo.d.ts:10
 

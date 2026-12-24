@@ -1,6 +1,6 @@
 # Variable: PaintBrushBroadIcon
 
-&gt; `const` **PaintBrushBroadIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PaintBrushBroadIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PaintBrushBroad.d.ts:10
 

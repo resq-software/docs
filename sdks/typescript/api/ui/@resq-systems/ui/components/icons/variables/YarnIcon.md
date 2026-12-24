@@ -1,6 +1,6 @@
 # Variable: YarnIcon
 
-&gt; `const` **YarnIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **YarnIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Yarn.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: PepperIcon
 
-&gt; `const` **PepperIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PepperIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Pepper.d.ts:10
 

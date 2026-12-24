@@ -1,8 +1,8 @@
 # Type Alias: Ciphertext
 
-&gt; **Ciphertext** = `Brand`\<`string`, `"Ciphertext"`\>
+> **Ciphertext** = `Brand`\<`string`, `"Ciphertext"`\>
 
-Defined in: [crypto.ts:60](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/crypto.ts#L60)
+Defined in: [crypto.ts:61](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/crypto.ts#L61)
 
 Base64 AES-256-GCM payload produced by [encryptData](../functions/encryptData) — the
 `salt | iv | authTag | ciphertext` envelope. Only [decryptData](../functions/decryptData)

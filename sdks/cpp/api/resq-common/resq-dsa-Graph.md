@@ -19,15 +19,15 @@ Implements an adjacency list graph with support for:
 
 * `IdHash` Hash function for Id type (default: std::hash&lt;Id>)
 
-:::note
+<Note>
 Edge weights must be non-negative for Dijkstra and A* 
 
-:::
+</Note>
 
-:::note
+<Note>
 Self-loops and duplicate edges are supported 
 
-:::
+</Note>
 
 ### Public Methods
 
@@ -59,10 +59,10 @@ Add a directed edge to the graph.
 
 Edge from->to exists with weight w 
 
-:::note
+<Note>
 If edge already exists, adds additional parallel edge
 
-:::
+</Note>
 
 ## Example:
 
@@ -94,10 +94,10 @@ Vector of visited vertices in BFS order
 
 Returns empty vector if start not in graph 
 
-:::note
+<Note>
 Does not consider edge weights (treats all as weight 1) 
 
-:::
+</Note>
 
 ---
 
@@ -125,15 +125,15 @@ On success, path contains vertices from start to end
 
 cost equals sum of edge weights along path
 
-:::note
+<Note>
 Time complexity: O((V + E) log V) 
 
-:::
+</Note>
 
-:::note
+<Note>
 Edge weights must be non-negative
 
-:::
+</Note>
 
 ## Example:
 
@@ -177,20 +177,20 @@ On success, path contains vertices from start to end
 
 cost equals g-score (actual cost, not f-score)
 
-:::note
+<Note>
 Time complexity: O(E log V) in best case with good heuristic 
 
-:::
+</Note>
 
-:::note
+<Note>
 Heuristic must be admissible for optimal results 
 
-:::
+</Note>
 
-:::note
+<Note>
 Edge weights must be non-negative
 
-:::
+</Note>
 
 ## Example:
 

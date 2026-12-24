@@ -1,6 +1,6 @@
 # Variable: BugIcon
 
-&gt; `const` **BugIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BugIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Bug.d.ts:10
 

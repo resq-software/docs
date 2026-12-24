@@ -1,8 +1,8 @@
 # Function: sortByIndex()
 
-&gt; **sortByIndex**\<`T`\>(`a`, `b`): `number`
+> **sortByIndex**\<`T`\>(`a`, `b`): `number`
 
-Defined in: [reordering.ts:203](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/reordering.ts#L203)
+Defined in: [reordering.ts:204](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/reordering.ts#L204)
 
 Comparator ordering objects by their `index` key ascending (lexicographic).
 

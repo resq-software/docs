@@ -1,6 +1,6 @@
 # Variable: AppStoreLogoIcon
 
-&gt; `const` **AppStoreLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **AppStoreLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/AppStoreLogo.d.ts:10
 

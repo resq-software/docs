@@ -1,6 +1,6 @@
 # Variable: DotsThreeOutlineVerticalIcon
 
-&gt; `const` **DotsThreeOutlineVerticalIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **DotsThreeOutlineVerticalIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/DotsThreeOutlineVertical.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ShareFatIcon
 
-&gt; `const` **ShareFatIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ShareFatIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ShareFat.d.ts:10
 

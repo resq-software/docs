@@ -1,6 +1,6 @@
 # Variable: HandWithdrawIcon
 
-&gt; `const` **HandWithdrawIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HandWithdrawIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/HandWithdraw.d.ts:10
 

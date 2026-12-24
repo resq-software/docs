@@ -1,6 +1,6 @@
 # Variable: FarmIcon
 
-&gt; `const` **FarmIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FarmIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Farm.d.ts:10
 

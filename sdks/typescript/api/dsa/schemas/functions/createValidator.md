@@ -1,8 +1,8 @@
 # Function: createValidator()
 
-&gt; **createValidator**\<`T`\>(`schema`): (`input`) =&gt; `T`\[`"Type"`\]
+> **createValidator**\<`T`\>(`schema`): (`input`) =&gt; `T`\[`"Type"`\]
 
-Defined in: [schemas.ts:228](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/schemas.ts#L228)
+Defined in: [schemas.ts:229](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/schemas.ts#L229)
 
 Build a reusable, throwing decoder bound to one schema. Equivalent
 to currying [validate](./validate).

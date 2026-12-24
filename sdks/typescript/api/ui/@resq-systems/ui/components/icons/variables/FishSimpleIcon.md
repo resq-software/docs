@@ -1,6 +1,6 @@
 # Variable: FishSimpleIcon
 
-&gt; `const` **FishSimpleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FishSimpleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FishSimple.d.ts:10
 

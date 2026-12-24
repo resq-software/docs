@@ -1,8 +1,8 @@
 # Variable: buttonVariants
 
-&gt; `const` **buttonVariants**: (`props?`) =&gt; `string`
+> `const` **buttonVariants**: (`props?`) =&gt; `string`
 
-Defined in: [packages/ui/src/components/button/button.tsx:53](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/button/button.tsx#L53)
+Defined in: [packages/ui/src/components/button/button.tsx:54](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/button/button.tsx#L54)
 
 Class-variance-authority definition for button styling; exported so
 non-button elements (e.g. a `<Link>`) can adopt the button look.

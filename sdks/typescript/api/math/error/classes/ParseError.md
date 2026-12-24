@@ -1,6 +1,6 @@
 # Class: ParseError
 
-Defined in: [packages/math/src/error.ts:148](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L148)
+Defined in: [packages/math/src/error.ts:149](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L149)
 
 Thrown by the Pratt parser for invalid or unexpected input.
 
@@ -12,9 +12,9 @@ Thrown by the Pratt parser for invalid or unexpected input.
 
 ### Constructor
 
-&gt; **new ParseError**(`message`, `position`, `found?`): `ParseError`
+> **new ParseError**(`message`, `position`, `found?`): `ParseError`
 
-Defined in: [packages/math/src/error.ts:159](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L159)
+Defined in: [packages/math/src/error.ts:160](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L160)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ The token or character actually encountered.
 
 ### cause?
 
-&gt; `optional` **cause?**: `unknown`
+> `optional` **cause?**: `unknown`
 
 Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 
@@ -60,9 +60,9 @@ Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 
 ### code
 
-&gt; `readonly` **code**: `string`
+> `readonly` **code**: `string`
 
-Defined in: [packages/math/src/error.ts:38](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L38)
+Defined in: [packages/math/src/error.ts:39](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L39)
 
 Stable machine-readable error code (e.g. `"SORT_ERROR"`); constant per subclass.
 
@@ -74,9 +74,9 @@ Stable machine-readable error code (e.g. `"SORT_ERROR"`); constant per subclass.
 
 ### found
 
-&gt; `readonly` **found**: `string`
+> `readonly` **found**: `string`
 
-Defined in: [packages/math/src/error.ts:152](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L152)
+Defined in: [packages/math/src/error.ts:153](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L153)
 
 The token or character actually encountered.
 
@@ -84,7 +84,7 @@ The token or character actually encountered.
 
 ### message
 
-&gt; **message**: `string`
+> **message**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1075
 
@@ -96,7 +96,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1075
 
 ### name
 
-&gt; **name**: `string`
+> **name**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1074
 
@@ -108,9 +108,9 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1074
 
 ### position
 
-&gt; `readonly` **position**: `number`
+> `readonly` **position**: `number`
 
-Defined in: [packages/math/src/error.ts:150](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L150)
+Defined in: [packages/math/src/error.ts:151](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L151)
 
 Zero-based character offset in the source where parsing failed.
 
@@ -118,7 +118,7 @@ Zero-based character offset in the source where parsing failed.
 
 ### stack?
 
-&gt; `optional` **stack?**: `string`
+> `optional` **stack?**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 

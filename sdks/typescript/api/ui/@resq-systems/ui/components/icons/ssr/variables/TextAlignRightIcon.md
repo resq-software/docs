@@ -1,6 +1,6 @@
 # Variable: TextAlignRightIcon
 
-&gt; `const` **TextAlignRightIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TextAlignRightIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TextAlignRight.d.ts:10
 

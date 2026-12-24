@@ -1,8 +1,8 @@
 # Function: useAnalytics()
 
-&gt; **useAnalytics**(): [`UseAnalyticsReturn`](../interfaces/UseAnalyticsReturn)
+> **useAnalytics**(): [`UseAnalyticsReturn`](../interfaces/UseAnalyticsReturn)
 
-Defined in: [react/index.ts:171](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/react/index.ts#L171)
+Defined in: [react/index.ts:302](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/react/index.ts#L302)
 
 Component-level access to the analytics surface.
 

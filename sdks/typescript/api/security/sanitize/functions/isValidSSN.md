@@ -1,8 +1,8 @@
 # Function: isValidSSN()
 
-&gt; **isValidSSN**(`ssn`): `ssn is Brand<string, "SSN">`
+> **isValidSSN**(`ssn`): `ssn is SSN`
 
-Defined in: [sanitize.ts:863](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L863)
+Defined in: [sanitize.ts:1010](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L1010)
 
 Validates if a string is a valid SSN using Effect Schema.
 
@@ -18,6 +18,6 @@ The string to validate.
 
 ## Returns
 
-`ssn is Brand<string, "SSN">`
+`ssn is SSN`
 
 true if valid SSN, false otherwise.

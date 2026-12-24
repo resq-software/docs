@@ -1,6 +1,6 @@
 # Variable: YinYangIcon
 
-&gt; `const` **YinYangIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **YinYangIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/YinYang.d.ts:10
 

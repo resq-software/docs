@@ -1,6 +1,6 @@
 # Variable: QuestionIcon
 
-&gt; `const` **QuestionIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **QuestionIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Question.d.ts:10
 

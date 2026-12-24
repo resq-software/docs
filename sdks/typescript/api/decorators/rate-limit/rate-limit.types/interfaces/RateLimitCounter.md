@@ -1,6 +1,6 @@
 # Interface: RateLimitCounter
 
-Defined in: [rate-limit/rate-limit.types.ts:100](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/rate-limit/rate-limit.types.ts#L100)
+Defined in: [rate-limit/rate-limit.types.ts:101](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/rate-limit/rate-limit.types.ts#L101)
 
 Synchronous counter contract used to track call counts within time windows.
 
@@ -38,9 +38,9 @@ class InMemoryCounter implements RateLimitCounter {
 
 ### dec
 
-&gt; **dec**: (`key`) =&gt; `void`
+> **dec**: (`key`) =&gt; `void`
 
-Defined in: [rate-limit/rate-limit.types.ts:104](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/rate-limit/rate-limit.types.ts#L104)
+Defined in: [rate-limit/rate-limit.types.ts:105](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/rate-limit/rate-limit.types.ts#L105)
 
 Decrement the count for a key.
 
@@ -58,9 +58,9 @@ Decrement the count for a key.
 
 ### getCount
 
-&gt; **getCount**: (`key`) =&gt; `number`
+> **getCount**: (`key`) =&gt; `number`
 
-Defined in: [rate-limit/rate-limit.types.ts:106](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/rate-limit/rate-limit.types.ts#L106)
+Defined in: [rate-limit/rate-limit.types.ts:107](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/rate-limit/rate-limit.types.ts#L107)
 
 Get the current count for a key.
 
@@ -78,9 +78,9 @@ Get the current count for a key.
 
 ### inc
 
-&gt; **inc**: (`key`) =&gt; `void`
+> **inc**: (`key`) =&gt; `void`
 
-Defined in: [rate-limit/rate-limit.types.ts:102](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/rate-limit/rate-limit.types.ts#L102)
+Defined in: [rate-limit/rate-limit.types.ts:103](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/rate-limit/rate-limit.types.ts#L103)
 
 Increment the count for a key.
 

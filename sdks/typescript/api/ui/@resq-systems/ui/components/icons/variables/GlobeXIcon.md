@@ -1,6 +1,6 @@
 # Variable: GlobeXIcon
 
-&gt; `const` **GlobeXIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GlobeXIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GlobeX.d.ts:10
 

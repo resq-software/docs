@@ -1,6 +1,6 @@
 # Variable: BankIcon
 
-&gt; `const` **BankIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BankIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Bank.d.ts:10
 

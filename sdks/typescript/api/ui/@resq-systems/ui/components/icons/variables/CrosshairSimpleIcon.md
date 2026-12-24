@@ -1,6 +1,6 @@
 # Variable: CrosshairSimpleIcon
 
-&gt; `const` **CrosshairSimpleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CrosshairSimpleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CrosshairSimple.d.ts:10
 

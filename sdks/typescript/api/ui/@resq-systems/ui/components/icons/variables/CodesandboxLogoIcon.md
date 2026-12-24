@@ -1,6 +1,6 @@
 # Variable: CodesandboxLogoIcon
 
-&gt; `const` **CodesandboxLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CodesandboxLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CodesandboxLogo.d.ts:10
 

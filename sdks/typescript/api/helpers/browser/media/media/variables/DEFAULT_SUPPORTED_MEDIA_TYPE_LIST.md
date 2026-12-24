@@ -1,8 +1,8 @@
 # Variable: DEFAULT\_SUPPORTED\_MEDIA\_TYPE\_LIST
 
-&gt; `const` **DEFAULT\_SUPPORTED\_MEDIA\_TYPE\_LIST**: `string`
+> `const` **DEFAULT\_SUPPORTED\_MEDIA\_TYPE\_LIST**: `string`
 
-Defined in: [packages/helpers/src/browser/media/media.ts:151](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L151)
+Defined in: [packages/helpers/src/browser/media/media.ts:152](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L152)
 
 Comma-separated string of all supported media MIME types, useful for HTML file input accept attributes.
 

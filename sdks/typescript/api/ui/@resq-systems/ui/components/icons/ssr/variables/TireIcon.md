@@ -1,6 +1,6 @@
 # Variable: TireIcon
 
-&gt; `const` **TireIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TireIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Tire.d.ts:10
 

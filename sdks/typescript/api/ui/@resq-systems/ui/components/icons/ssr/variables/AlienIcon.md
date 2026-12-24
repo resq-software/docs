@@ -1,6 +1,6 @@
 # Variable: AlienIcon
 
-&gt; `const` **AlienIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **AlienIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Alien.d.ts:10
 

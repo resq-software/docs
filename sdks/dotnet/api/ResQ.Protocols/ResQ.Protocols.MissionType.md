@@ -47,7 +47,7 @@ Assessment mission \- damage and situation evaluation\.
 
 `ReturnToBase` 5
 
-Return to base mission \- autonomous return to home\.
+Return to base mission \- automatic return to home\.
 
 ### Example
 

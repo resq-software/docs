@@ -1,6 +1,6 @@
 # Variable: PlusSquareIcon
 
-&gt; `const` **PlusSquareIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PlusSquareIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PlusSquare.d.ts:10
 

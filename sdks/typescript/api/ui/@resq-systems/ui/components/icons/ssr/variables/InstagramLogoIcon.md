@@ -1,6 +1,6 @@
 # Variable: InstagramLogoIcon
 
-&gt; `const` **InstagramLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **InstagramLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/InstagramLogo.d.ts:10
 

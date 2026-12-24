@@ -1,6 +1,6 @@
 # Variable: LecternIcon
 
-&gt; `const` **LecternIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **LecternIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Lectern.d.ts:10
 

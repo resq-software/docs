@@ -1,6 +1,6 @@
 # Interface: Rgb
 
-Defined in: [packages/ui/src/lib/get-contrasting-color.types.ts:42](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/get-contrasting-color.types.ts#L42)
+Defined in: [packages/ui/src/lib/get-contrasting-color.types.ts:43](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/get-contrasting-color.types.ts#L43)
 
 A parsed, in-gamut RGB triple.
 
@@ -12,22 +12,22 @@ so downstream code never has to re-check for `null`.
 
 ### b
 
-&gt; `readonly` **b**: `NumberRange`
+> `readonly` **b**: [`Channel`](../type-aliases/Channel)
 
-Defined in: [packages/ui/src/lib/get-contrasting-color.types.ts:45](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/get-contrasting-color.types.ts#L45)
+Defined in: [packages/ui/src/lib/get-contrasting-color.types.ts:46](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/get-contrasting-color.types.ts#L46)
 
 ***
 
 ### g
 
-&gt; `readonly` **g**: `NumberRange`
+> `readonly` **g**: [`Channel`](../type-aliases/Channel)
 
-Defined in: [packages/ui/src/lib/get-contrasting-color.types.ts:44](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/get-contrasting-color.types.ts#L44)
+Defined in: [packages/ui/src/lib/get-contrasting-color.types.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/get-contrasting-color.types.ts#L45)
 
 ***
 
 ### r
 
-&gt; `readonly` **r**: `NumberRange`
+> `readonly` **r**: [`Channel`](../type-aliases/Channel)
 
-Defined in: [packages/ui/src/lib/get-contrasting-color.types.ts:43](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/get-contrasting-color.types.ts#L43)
+Defined in: [packages/ui/src/lib/get-contrasting-color.types.ts:44](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/get-contrasting-color.types.ts#L44)

@@ -1,8 +1,8 @@
 # Function: ga4Stream()
 
-&gt; **ga4Stream**(`measurementId`, `domains?`): [`GA4ProviderConfig`](../../index/interfaces/GA4ProviderConfig)
+> **ga4Stream**(`measurementId`, `domains?`): [`GA4ProviderConfig`](../../index/interfaces/GA4ProviderConfig)
 
-Defined in: [next/index.ts:152](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/next/index.ts#L152)
+Defined in: [next/index.ts:153](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/next/index.ts#L153)
 
 Build a [GA4ProviderConfig](../../index/interfaces/GA4ProviderConfig) with cross-subdomain linker domains. Drop
 the result into `AnalyticsConfig.ga4`.
@@ -11,7 +11,7 @@ the result into `AnalyticsConfig.ga4`.
 
 ### measurementId
 
-`Brand`
+[`Ga4MeasurementId`](../../resq/type-aliases/Ga4MeasurementId)
 
 GA4 Measurement ID (`G-…`).
 

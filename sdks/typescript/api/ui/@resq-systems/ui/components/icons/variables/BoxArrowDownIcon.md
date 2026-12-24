@@ -1,6 +1,6 @@
 # Variable: BoxArrowDownIcon
 
-&gt; `const` **BoxArrowDownIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BoxArrowDownIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/BoxArrowDown.d.ts:10
 

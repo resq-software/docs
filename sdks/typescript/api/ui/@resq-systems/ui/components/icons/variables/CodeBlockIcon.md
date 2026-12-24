@@ -1,6 +1,6 @@
 # Variable: CodeBlockIcon
 
-&gt; `const` **CodeBlockIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CodeBlockIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CodeBlock.d.ts:10
 

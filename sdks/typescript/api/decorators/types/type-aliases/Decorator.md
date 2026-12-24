@@ -1,8 +1,8 @@
 # Type Alias: Decorator\<T\>
 
-&gt; **Decorator**\<`T`\> = \<`F`\>(`target`, `propertyName`, `descriptor`) =&gt; `TypedPropertyDescriptor`\<`F`\>
+> **Decorator**\<`T`\> = \<`F`\>(`target`, `propertyName`, `descriptor`) =&gt; `TypedPropertyDescriptor`\<`F`\>
 
-Defined in: [types.ts:68](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/types.ts#L68)
+Defined in: [types.ts:69](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/types.ts#L69)
 
 A generic decorator type for method decorators.
 

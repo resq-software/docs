@@ -1,8 +1,8 @@
 # Function: LogError()
 
-&gt; **LogError**(`options?`): `MethodDecorator`
+> **LogError**(`options?`): `MethodDecorator`
 
-Defined in: [logger.decorators.ts:200](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.decorators.ts#L200)
+Defined in: [logger.decorators.ts:201](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.decorators.ts#L201)
 
 Decorator that wraps a method in try/catch and logs any error, then either
 rethrows it or swallows it (returning `undefined`) per

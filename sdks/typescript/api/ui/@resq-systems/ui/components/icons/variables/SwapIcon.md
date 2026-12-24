@@ -1,6 +1,6 @@
 # Variable: SwapIcon
 
-&gt; `const` **SwapIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SwapIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Swap.d.ts:10
 

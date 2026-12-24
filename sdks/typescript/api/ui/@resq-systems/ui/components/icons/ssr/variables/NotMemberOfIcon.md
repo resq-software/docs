@@ -1,6 +1,6 @@
 # Variable: NotMemberOfIcon
 
-&gt; `const` **NotMemberOfIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **NotMemberOfIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/NotMemberOf.d.ts:10
 

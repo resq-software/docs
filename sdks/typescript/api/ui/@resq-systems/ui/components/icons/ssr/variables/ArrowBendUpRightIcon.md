@@ -1,6 +1,6 @@
 # Variable: ArrowBendUpRightIcon
 
-&gt; `const` **ArrowBendUpRightIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ArrowBendUpRightIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ArrowBendUpRight.d.ts:10
 

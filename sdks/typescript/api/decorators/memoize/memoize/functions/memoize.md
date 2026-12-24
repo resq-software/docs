@@ -2,9 +2,9 @@
 
 ## Call Signature
 
-&gt; **memoize**\<`T`\>(): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
+> **memoize**\<`T`\>(): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
 
-Defined in: [memoize/memoize.ts:82](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize/memoize.ts#L82)
+Defined in: [memoize/memoize.ts:83](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize/memoize.ts#L83)
 
 Cache a synchronous method's results by their arguments; a repeat call with
 the same arguments returns the cached value instead of re-running the method.
@@ -14,7 +14,7 @@ a [MemoizeConfig](../../memoize.types/interfaces/MemoizeConfig) for a custom cac
 
 The cache is built once, when the method is decorated, so it is shared across
 every instance of the class rather than being per-instance. The default key is
-`JSON.stringify` of the arguments, which omits the instance identity — calls on
+type-aware `JSON.stringify` of the arguments, which omits the instance identity — calls on
 different instances with equal arguments therefore collide on one entry. Supply
 a `keyResolver` that encodes the instance (or per-instance state) to isolate
 caches. Mutates the supplied property descriptor in place.
@@ -76,9 +76,9 @@ memoizeAsync for promise-returning methods.
 
 ## Call Signature
 
-&gt; **memoize**\<`T`, `D`\>(`config`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
+> **memoize**\<`T`, `D`\>(`config`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
 
-Defined in: [memoize/memoize.ts:83](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize/memoize.ts#L83)
+Defined in: [memoize/memoize.ts:84](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize/memoize.ts#L84)
 
 Cache a synchronous method's results by their arguments; a repeat call with
 the same arguments returns the cached value instead of re-running the method.
@@ -88,7 +88,7 @@ a [MemoizeConfig](../../memoize.types/interfaces/MemoizeConfig) for a custom cac
 
 The cache is built once, when the method is decorated, so it is shared across
 every instance of the class rather than being per-instance. The default key is
-`JSON.stringify` of the arguments, which omits the instance identity — calls on
+type-aware `JSON.stringify` of the arguments, which omits the instance identity — calls on
 different instances with equal arguments therefore collide on one entry. Supply
 a `keyResolver` that encodes the instance (or per-instance state) to isolate
 caches. Mutates the supplied property descriptor in place.
@@ -162,9 +162,9 @@ memoizeAsync for promise-returning methods.
 
 ## Call Signature
 
-&gt; **memoize**\<`T`\>(`expirationTimeMs`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
+> **memoize**\<`T`\>(`expirationTimeMs`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
 
-Defined in: [memoize/memoize.ts:84](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize/memoize.ts#L84)
+Defined in: [memoize/memoize.ts:85](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize/memoize.ts#L85)
 
 Cache a synchronous method's results by their arguments; a repeat call with
 the same arguments returns the cached value instead of re-running the method.
@@ -174,7 +174,7 @@ a [MemoizeConfig](../../memoize.types/interfaces/MemoizeConfig) for a custom cac
 
 The cache is built once, when the method is decorated, so it is shared across
 every instance of the class rather than being per-instance. The default key is
-`JSON.stringify` of the arguments, which omits the instance identity — calls on
+type-aware `JSON.stringify` of the arguments, which omits the instance identity — calls on
 different instances with equal arguments therefore collide on one entry. Supply
 a `keyResolver` that encodes the instance (or per-instance state) to isolate
 caches. Mutates the supplied property descriptor in place.

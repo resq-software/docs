@@ -1,6 +1,6 @@
 # Variable: SteamLogoIcon
 
-&gt; `const` **SteamLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SteamLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SteamLogo.d.ts:10
 

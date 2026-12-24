@@ -1,6 +1,6 @@
 # Variable: TextIndentIcon
 
-&gt; `const` **TextIndentIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TextIndentIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TextIndent.d.ts:10
 

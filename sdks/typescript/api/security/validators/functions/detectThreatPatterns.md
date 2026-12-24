@@ -1,18 +1,10 @@
-# Function: detectThreatPatterns()
+# ~~Function: detectThreatPatterns()~~
 
-&gt; **detectThreatPatterns**(`input`, `config?`): [`ThreatDetectionResult`](../interfaces/ThreatDetectionResult)
+> **detectThreatPatterns**(`input`, `config?`): [`ThreatDetectionResult`](../interfaces/ThreatDetectionResult)
 
-Defined in: [validators.ts:465](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L465)
+Defined in: [validators.ts:306](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L306)
 
-Run every enabled detector against `input` and aggregate findings.
-
-Returns early-but-not-immediately: each individual detector still
-runs to completion, but each detector returns at most one finding,
-so the aggregate threats array is small (≤ 6 entries).
-
-Non-string inputs (`null`, `undefined`, numbers, …) are treated as
-safe — wrap caller-side validation around this if you want to
-reject non-strings.
+Run the enabled detectors against `input` and aggregate findings.
 
 ## Parameters
 
@@ -24,10 +16,9 @@ The candidate string.
 
 ### config?
 
-[`ThreatDetectionConfig`](../interfaces/ThreatDetectionConfig) = `DEFAULT_CONFIG`
+[`ThreatDetectionConfig`](../interfaces/ThreatDetectionConfig) = `{}`
 
-Detector toggles. Defaults turn on everything
-  except command-injection.
+Detector toggles. Everything except command injection defaults on.
 
 ## Returns
 
@@ -35,9 +26,11 @@ Detector toggles. Defaults turn on everything
 
 `{ isSafe, threats }`.
 
-## Example
+## Deprecated
 
-```ts
-const result = detectThreatPatterns(req.body.query);
-if (!result.isSafe) return new Response(getThreatErrorMessage(result), { status: 400 });
-```
+Prefer [scanForThreats](../../threats/engine/functions/scanForThreats), which takes explicit contexts and returns
+  a score and verdict rather than one boolean. This wrapper maps the legacy toggles
+  onto contexts and keeps the one-finding-per-category shape.
+
+Non-string input (`null`, `undefined`, a number) is reported safe — wrap your own
+type validation around this if you need to reject those.

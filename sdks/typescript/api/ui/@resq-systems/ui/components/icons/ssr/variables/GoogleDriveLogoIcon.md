@@ -1,6 +1,6 @@
 # Variable: GoogleDriveLogoIcon
 
-&gt; `const` **GoogleDriveLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GoogleDriveLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/GoogleDriveLogo.d.ts:10
 

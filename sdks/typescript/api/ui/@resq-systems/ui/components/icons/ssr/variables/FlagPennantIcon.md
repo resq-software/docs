@@ -1,6 +1,6 @@
 # Variable: FlagPennantIcon
 
-&gt; `const` **FlagPennantIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FlagPennantIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FlagPennant.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ScissorsIcon
 
-&gt; `const` **ScissorsIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ScissorsIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Scissors.d.ts:10
 

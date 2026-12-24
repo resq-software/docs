@@ -1,6 +1,6 @@
 # Interface: TrieSearchResult\<T\>
 
-Defined in: [trie.ts:54](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/trie.ts#L54)
+Defined in: [trie.ts:55](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/trie.ts#L55)
 
 Search result with relevance score
 
@@ -16,9 +16,9 @@ Type of stored data
 
 ### data
 
-&gt; **data**: `T`
+> **data**: `T`
 
-Defined in: [trie.ts:58](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/trie.ts#L58)
+Defined in: [trie.ts:59](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/trie.ts#L59)
 
 Associated data
 
@@ -26,9 +26,9 @@ Associated data
 
 ### score
 
-&gt; **score**: `number`
+> **score**: `number`
 
-Defined in: [trie.ts:60](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/trie.ts#L60)
+Defined in: [trie.ts:61](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/trie.ts#L61)
 
 Relevance score based on frequency
 
@@ -36,8 +36,8 @@ Relevance score based on frequency
 
 ### word
 
-&gt; **word**: `string`
+> **word**: `string`
 
-Defined in: [trie.ts:56](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/trie.ts#L56)
+Defined in: [trie.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/trie.ts#L57)
 
 The matched word

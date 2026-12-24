@@ -1,6 +1,6 @@
 # Variable: ShareNetworkIcon
 
-&gt; `const` **ShareNetworkIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ShareNetworkIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ShareNetwork.d.ts:10
 

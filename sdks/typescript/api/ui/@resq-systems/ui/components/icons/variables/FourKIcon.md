@@ -1,6 +1,6 @@
 # Variable: FourKIcon
 
-&gt; `const` **FourKIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FourKIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FourK.d.ts:10
 

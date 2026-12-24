@@ -1,6 +1,6 @@
 # Variable: PlusCircleIcon
 
-&gt; `const` **PlusCircleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PlusCircleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PlusCircle.d.ts:10
 

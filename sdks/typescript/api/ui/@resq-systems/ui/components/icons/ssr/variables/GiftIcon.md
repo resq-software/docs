@@ -1,6 +1,6 @@
 # Variable: GiftIcon
 
-&gt; `const` **GiftIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GiftIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Gift.d.ts:10
 

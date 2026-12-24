@@ -1,6 +1,6 @@
 # Variable: WaveformIcon
 
-&gt; `const` **WaveformIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WaveformIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Waveform.d.ts:10
 

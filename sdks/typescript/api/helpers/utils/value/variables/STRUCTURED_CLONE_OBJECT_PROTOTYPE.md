@@ -1,8 +1,8 @@
 # Variable: STRUCTURED\_CLONE\_OBJECT\_PROTOTYPE
 
-&gt; `const` **STRUCTURED\_CLONE\_OBJECT\_PROTOTYPE**: `any`
+> `const` **STRUCTURED\_CLONE\_OBJECT\_PROTOTYPE**: `any`
 
-Defined in: [packages/helpers/src/utils/value.ts:178](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/value.ts#L178)
+Defined in: [packages/helpers/src/utils/value.ts:121](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/value.ts#L121)
 
 **`Internal`**
 

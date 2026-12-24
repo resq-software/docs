@@ -1,8 +1,8 @@
 # Type Alias: Opaque\<T, B\>
 
-&gt; **Opaque**\<`T`, `B`\> = [`Brand`](./Brand)\<`T`, `B`\>
+> **Opaque**\<`T`, `B`\> = [`Brand`](./Brand)\<`T`, `B`\>
 
-Defined in: [brand.ts:89](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/brand.ts#L89)
+Defined in: [packages/types/src/brand.ts:92](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/brand.ts#L92)
 
 Alias of [Brand](./Brand) for teams that prefer the "opaque type" vocabulary.
 Identical semantics.

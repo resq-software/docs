@@ -1,6 +1,6 @@
 # Variable: ListBulletsIcon
 
-&gt; `const` **ListBulletsIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ListBulletsIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ListBullets.d.ts:10
 

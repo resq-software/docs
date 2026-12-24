@@ -1,6 +1,6 @@
 # Variable: WrenchIcon
 
-&gt; `const` **WrenchIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **WrenchIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Wrench.d.ts:10
 

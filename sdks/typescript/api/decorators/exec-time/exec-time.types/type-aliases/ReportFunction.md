@@ -1,8 +1,8 @@
 # Type Alias: ReportFunction
 
-&gt; **ReportFunction** = (`data`) =&gt; `unknown`
+> **ReportFunction** = (`data`) =&gt; `unknown`
 
-Defined in: [exec-time/exec-time.types.ts:45](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/exec-time/exec-time.types.ts#L45)
+Defined in: [exec-time/exec-time.types.ts:46](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/exec-time/exec-time.types.ts#L46)
 
 Function type for reporting execution time data.
 

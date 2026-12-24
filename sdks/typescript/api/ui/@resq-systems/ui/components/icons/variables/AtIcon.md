@@ -1,6 +1,6 @@
 # Variable: AtIcon
 
-&gt; `const` **AtIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **AtIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/At.d.ts:10
 

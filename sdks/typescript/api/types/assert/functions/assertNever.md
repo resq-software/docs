@@ -1,8 +1,8 @@
 # Function: assertNever()
 
-&gt; **assertNever**(`value`, `message?`): `never`
+> **assertNever**(`value`, `message?`): `never`
 
-Defined in: [assert.ts:59](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/assert.ts#L59)
+Defined in: [packages/types/src/assert.ts:60](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/assert.ts#L60)
 
 Assert that a code path is unreachable. Placed in the `default` arm of an
 exhaustive `switch`, the `value: never` parameter fails to type-check the

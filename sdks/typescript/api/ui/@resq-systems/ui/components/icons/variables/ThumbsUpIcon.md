@@ -1,6 +1,6 @@
 # Variable: ThumbsUpIcon
 
-&gt; `const` **ThumbsUpIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ThumbsUpIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ThumbsUp.d.ts:10
 

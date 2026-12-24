@@ -1,6 +1,6 @@
 # Variable: GenderNeuterIcon
 
-&gt; `const` **GenderNeuterIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GenderNeuterIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GenderNeuter.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: DesktopIcon
 
-&gt; `const` **DesktopIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **DesktopIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Desktop.d.ts:10
 

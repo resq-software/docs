@@ -1,6 +1,6 @@
 # Variable: BootIcon
 
-&gt; `const` **BootIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BootIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Boot.d.ts:10
 

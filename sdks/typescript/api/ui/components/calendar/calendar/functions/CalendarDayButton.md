@@ -1,8 +1,8 @@
 # Function: CalendarDayButton()
 
-&gt; **CalendarDayButton**(`__namedParameters`): `Element`
+> **CalendarDayButton**(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/calendar/calendar.tsx:189](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/calendar/calendar.tsx#L189)
+Defined in: [packages/ui/src/components/calendar/calendar.tsx:224](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/calendar/calendar.tsx#L224)
 
 Renders one day cell as a button, reflecting today/selected/range-edge states.
 

@@ -1,6 +1,6 @@
 # Variable: MonitorArrowUpIcon
 
-&gt; `const` **MonitorArrowUpIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MonitorArrowUpIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/MonitorArrowUp.d.ts:10
 

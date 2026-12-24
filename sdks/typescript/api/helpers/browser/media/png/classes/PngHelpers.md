@@ -1,6 +1,6 @@
 # Class: PngHelpers
 
-Defined in: [packages/helpers/src/browser/media/png.ts:120](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/png.ts#L120)
+Defined in: [packages/helpers/src/browser/media/png.ts:134](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/png.ts#L134)
 
 Utility class for reading and manipulating PNG image files.
 Provides methods for parsing PNG chunks, validating PNG format, and modifying PNG metadata.
@@ -25,7 +25,7 @@ const highDpiBlob = PngHelpers.setPhysChunk(view, 2, { type: 'image/png' })
 
 ### Constructor
 
-&gt; **new PngHelpers**(): `PngHelpers`
+> **new PngHelpers**(): `PngHelpers`
 
 #### Returns
 
@@ -35,9 +35,9 @@ const highDpiBlob = PngHelpers.setPhysChunk(view, 2, { type: 'image/png' })
 
 ### findChunk()
 
-&gt; `static` **findChunk**(`view`, `type`): `object`
+> `static` **findChunk**(`view`, `type`): `object`
 
-Defined in: [packages/helpers/src/browser/media/png.ts:301](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/png.ts#L301)
+Defined in: [packages/helpers/src/browser/media/png.ts:332](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/png.ts#L332)
 
 Finds a specific chunk type in the PNG file and returns its metadata.
 
@@ -63,15 +63,15 @@ Chunk metadata object if found, undefined otherwise
 
 ##### dataOffset
 
-&gt; **dataOffset**: `number`
+> **dataOffset**: `number`
 
 ##### size
 
-&gt; **size**: `number`
+> **size**: `number`
 
 ##### start
 
-&gt; **start**: `number`
+> **start**: `number`
 
 #### Example
 
@@ -94,9 +94,9 @@ if (textChunk) {
 
 ### getChunkType()
 
-&gt; `static` **getChunkType**(`view`, `offset`): `string`
+> `static` **getChunkType**(`view`, `offset`): `string`
 
-Defined in: [packages/helpers/src/browser/media/png.ts:179](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/png.ts#L179)
+Defined in: [packages/helpers/src/browser/media/png.ts:193](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/png.ts#L193)
 
 Reads the 4-character chunk type identifier from a PNG chunk header.
 
@@ -137,9 +137,9 @@ const type = PngHelpers.getChunkType(dataView, offset + 4)
 
 ### isPng()
 
-&gt; `static` **isPng**(`view`, `offset`): `boolean`
+> `static` **isPng**(`view`, `offset`): `boolean`
 
-Defined in: [packages/helpers/src/browser/media/png.ts:144](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/png.ts#L144)
+Defined in: [packages/helpers/src/browser/media/png.ts:158](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/png.ts#L158)
 
 Checks if binary data at the specified offset contains a valid PNG file signature.
 Validates the 8-byte PNG signature: 89 50 4E 47 0D 0A 1A 0A.
@@ -184,9 +184,9 @@ if (PngHelpers.isPng(view, 0)) {
 
 ### parsePhys()
 
-&gt; `static` **parsePhys**(`view`, `offset`): `object`
+> `static` **parsePhys**(`view`, `offset`): `object`
 
-Defined in: [packages/helpers/src/browser/media/png.ts:270](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/png.ts#L270)
+Defined in: [packages/helpers/src/browser/media/png.ts:301](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/png.ts#L301)
 
 Parses the pHYs (physical pixel dimensions) chunk data.
 Reads pixels per unit for X and Y axes, and the unit specifier.
@@ -213,15 +213,15 @@ Object with ppux (pixels per unit X), ppuy (pixels per unit Y), and unit specifi
 
 ##### ppux
 
-&gt; **ppux**: `number`
+> **ppux**: `number`
 
 ##### ppuy
 
-&gt; **ppuy**: `number`
+> **ppuy**: `number`
 
 ##### unit
 
-&gt; **unit**: `number`
+> **unit**: `number`
 
 #### Example
 
@@ -243,9 +243,9 @@ if (physChunk) {
 
 ### readChunks()
 
-&gt; `static` **readChunks**(`view`, `offset?`): `Record`\<`string`, \{ `dataOffset`: `number`; `size`: `number`; `start`: `number`; \}\>
+> `static` **readChunks**(`view`, `offset?`): `Record`\<`string`, \{ `dataOffset`: `number`; `size`: `number`; `start`: `number`; \}\>
 
-Defined in: [packages/helpers/src/browser/media/png.ts:214](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/png.ts#L214)
+Defined in: [packages/helpers/src/browser/media/png.ts:228](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/png.ts#L228)
 
 Parses all chunks in a PNG file and returns their metadata.
 Skips duplicate IDAT chunks but includes all other chunk types.
@@ -296,9 +296,9 @@ if (physChunk) {
 
 ### setPhysChunk()
 
-&gt; `static` **setPhysChunk**(`view`, `dpr?`, `options?`): `Blob`
+> `static` **setPhysChunk**(`view`, `dpr?`, `options?`): `Blob`
 
-Defined in: [packages/helpers/src/browser/media/png.ts:333](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/png.ts#L333)
+Defined in: [packages/helpers/src/browser/media/png.ts:364](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/png.ts#L364)
 
 Adds or replaces a pHYs chunk in a PNG file to set pixel density for high-DPI displays.
 The method determines insertion point by prioritizing IDAT chunk position over existing pHYs,

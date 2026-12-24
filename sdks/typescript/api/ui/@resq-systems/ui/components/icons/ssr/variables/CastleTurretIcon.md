@@ -1,6 +1,6 @@
 # Variable: CastleTurretIcon
 
-&gt; `const` **CastleTurretIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CastleTurretIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CastleTurret.d.ts:10
 

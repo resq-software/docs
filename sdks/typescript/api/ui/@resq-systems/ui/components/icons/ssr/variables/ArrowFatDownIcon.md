@@ -1,6 +1,6 @@
 # Variable: ArrowFatDownIcon
 
-&gt; `const` **ArrowFatDownIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ArrowFatDownIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ArrowFatDown.d.ts:10
 

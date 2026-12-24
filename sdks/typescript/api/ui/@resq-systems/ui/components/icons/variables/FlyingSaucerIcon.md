@@ -1,6 +1,6 @@
 # Variable: FlyingSaucerIcon
 
-&gt; `const` **FlyingSaucerIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FlyingSaucerIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FlyingSaucer.d.ts:10
 

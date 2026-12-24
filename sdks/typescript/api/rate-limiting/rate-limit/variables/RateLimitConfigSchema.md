@@ -1,8 +1,8 @@
 # Variable: RateLimitConfigSchema
 
-&gt; `const` **RateLimitConfigSchema**: `Struct`\<\{ `headers`: `optional`\<`Boolean`\>; `maxRequests`: `Int`; `windowMs`: `Int`; \}\>
+> `const` **RateLimitConfigSchema**: `Struct`\<\{ `headers`: `optional`\<`Boolean`\>; `maxRequests`: `Int`; `windowMs`: `Int`; \}\>
 
-Defined in: [rate-limit.ts:51](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/rate-limit.ts#L51)
+Defined in: [rate-limit.ts:52](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/rate-limit.ts#L52)
 
 Effect Schema for runtime-validating a rate-limit configuration —
 useful at framework boundaries where the config arrives as untyped

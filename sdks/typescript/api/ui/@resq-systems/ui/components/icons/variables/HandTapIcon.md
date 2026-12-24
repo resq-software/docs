@@ -1,6 +1,6 @@
 # Variable: HandTapIcon
 
-&gt; `const` **HandTapIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HandTapIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/HandTap.d.ts:10
 

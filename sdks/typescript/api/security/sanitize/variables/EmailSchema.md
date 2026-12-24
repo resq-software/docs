@@ -1,8 +1,8 @@
 # Variable: EmailSchema
 
-&gt; `const` **EmailSchema**: `String`
+> `const` **EmailSchema**: `String`
 
-Defined in: [sanitize.ts:130](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L130)
+Defined in: [sanitize.ts:168](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L168)
 
 Schema for email address validation.
 

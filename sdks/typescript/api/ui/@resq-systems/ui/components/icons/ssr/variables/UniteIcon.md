@@ -1,6 +1,6 @@
 # Variable: UniteIcon
 
-&gt; `const` **UniteIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **UniteIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Unite.d.ts:10
 

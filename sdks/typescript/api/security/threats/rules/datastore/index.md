@@ -1,0 +1,8 @@
+# threats/rules/datastore
+
+## Variables
+
+- [LDAP\_INJECTION\_RULES](./variables/LDAP_INJECTION_RULES)
+- [NOSQL\_INJECTION\_RULES](./variables/NOSQL_INJECTION_RULES)
+- [SQL\_INJECTION\_RULES](./variables/SQL_INJECTION_RULES)
+- [XPATH\_INJECTION\_RULES](./variables/XPATH_INJECTION_RULES)

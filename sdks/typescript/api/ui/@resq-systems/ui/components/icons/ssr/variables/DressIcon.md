@@ -1,6 +1,6 @@
 # Variable: DressIcon
 
-&gt; `const` **DressIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DressIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Dress.d.ts:10
 

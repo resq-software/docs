@@ -1,6 +1,6 @@
 # Variable: DotsThreeOutlineIcon
 
-&gt; `const` **DotsThreeOutlineIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DotsThreeOutlineIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/DotsThreeOutline.d.ts:10
 

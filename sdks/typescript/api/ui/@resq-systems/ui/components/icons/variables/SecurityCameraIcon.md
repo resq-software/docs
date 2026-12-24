@@ -1,6 +1,6 @@
 # Variable: SecurityCameraIcon
 
-&gt; `const` **SecurityCameraIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SecurityCameraIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SecurityCamera.d.ts:10
 

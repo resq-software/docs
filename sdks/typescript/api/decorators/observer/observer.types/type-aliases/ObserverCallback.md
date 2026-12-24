@@ -1,8 +1,8 @@
 # Type Alias: ObserverCallback\<T\>
 
-&gt; **ObserverCallback**\<`T`\> = (`value`) =&gt; `unknown`
+> **ObserverCallback**\<`T`\> = (`value`) =&gt; `unknown`
 
-Defined in: [observer/observer.types.ts:44](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/observer/observer.types.ts#L44)
+Defined in: [observer/observer.types.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/observer/observer.types.ts#L45)
 
 Callback invoked whenever an observed property is assigned a new value. Any
 return value is ignored.

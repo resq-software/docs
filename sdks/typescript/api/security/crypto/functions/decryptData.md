@@ -1,8 +1,8 @@
 # Function: decryptData()
 
-&gt; **decryptData**(`encryptedData`, `encryptionKey`): `Promise`\<`string`\>
+> **decryptData**(`encryptedData`, `encryptionKey`): `Promise`\<`string`\>
 
-Defined in: [crypto.ts:216](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/crypto.ts#L216)
+Defined in: [crypto.ts:217](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/crypto.ts#L217)
 
 Reverse [encryptData](./encryptData). Verifies the GCM authentication tag
 before returning plaintext — tampered ciphertexts throw.
@@ -11,13 +11,13 @@ before returning plaintext — tampered ciphertexts throw.
 
 ### encryptedData
 
-`Brand`
+[`Ciphertext`](../type-aliases/Ciphertext)
 
 Base64 string produced by [encryptData](./encryptData).
 
 ### encryptionKey
 
-`Brand`
+[`EncryptionKey`](../type-aliases/EncryptionKey)
 
 Same key/password used to encrypt. Wrong keys
   throw an "Unsupported state or unable to authenticate data" error

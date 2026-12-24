@@ -1,8 +1,8 @@
 # Function: useAssetPositions()
 
-&gt; **useAssetPositions**(): [`AssetPositions`](../interfaces/AssetPositions)
+> **useAssetPositions**(): [`AssetPositions`](../interfaces/AssetPositions)
 
-Defined in: [use-asset-positions.ts:49](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/use-asset-positions.ts#L49)
+Defined in: [use-asset-positions.ts:50](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/use-asset-positions.ts#L50)
 
 Track the latest position of every asset seen on the telemetry socket.
 

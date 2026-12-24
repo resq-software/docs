@@ -1,6 +1,6 @@
 # Variable: FireTruckIcon
 
-&gt; `const` **FireTruckIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FireTruckIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FireTruck.d.ts:10
 

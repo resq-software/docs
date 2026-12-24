@@ -1,6 +1,6 @@
 # Variable: PictureInPictureIcon
 
-&gt; `const` **PictureInPictureIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PictureInPictureIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PictureInPicture.d.ts:10
 

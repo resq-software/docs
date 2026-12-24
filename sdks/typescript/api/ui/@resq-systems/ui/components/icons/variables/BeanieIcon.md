@@ -1,6 +1,6 @@
 # Variable: BeanieIcon
 
-&gt; `const` **BeanieIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BeanieIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Beanie.d.ts:10
 

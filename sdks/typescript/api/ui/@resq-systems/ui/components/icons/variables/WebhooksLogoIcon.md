@@ -1,6 +1,6 @@
 # Variable: WebhooksLogoIcon
 
-&gt; `const` **WebhooksLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **WebhooksLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/WebhooksLogo.d.ts:10
 

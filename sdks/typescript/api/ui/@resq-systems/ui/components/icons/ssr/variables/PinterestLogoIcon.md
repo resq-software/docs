@@ -1,6 +1,6 @@
 # Variable: PinterestLogoIcon
 
-&gt; `const` **PinterestLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PinterestLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PinterestLogo.d.ts:10
 

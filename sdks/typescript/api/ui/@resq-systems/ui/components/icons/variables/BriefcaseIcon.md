@@ -1,6 +1,6 @@
 # Variable: BriefcaseIcon
 
-&gt; `const` **BriefcaseIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BriefcaseIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Briefcase.d.ts:10
 

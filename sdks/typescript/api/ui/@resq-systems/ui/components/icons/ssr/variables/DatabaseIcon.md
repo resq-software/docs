@@ -1,6 +1,6 @@
 # Variable: DatabaseIcon
 
-&gt; `const` **DatabaseIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DatabaseIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Database.d.ts:10
 

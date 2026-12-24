@@ -1,6 +1,6 @@
 # Variable: WaveSineIcon
 
-&gt; `const` **WaveSineIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WaveSineIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/WaveSine.d.ts:10
 

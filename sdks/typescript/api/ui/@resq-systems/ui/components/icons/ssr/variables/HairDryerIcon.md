@@ -1,6 +1,6 @@
 # Variable: HairDryerIcon
 
-&gt; `const` **HairDryerIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HairDryerIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HairDryer.d.ts:10
 

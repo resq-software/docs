@@ -1,6 +1,6 @@
 # Variable: ShieldSlashIcon
 
-&gt; `const` **ShieldSlashIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ShieldSlashIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ShieldSlash.d.ts:10
 

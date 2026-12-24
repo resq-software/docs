@@ -1,6 +1,6 @@
 # Variable: ArrowsOutLineHorizontalIcon
 
-&gt; `const` **ArrowsOutLineHorizontalIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ArrowsOutLineHorizontalIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ArrowsOutLineHorizontal.d.ts:10
 

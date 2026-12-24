@@ -1,6 +1,6 @@
 # Variable: ArticleMediumIcon
 
-&gt; `const` **ArticleMediumIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ArticleMediumIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ArticleMedium.d.ts:10
 

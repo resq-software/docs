@@ -1,6 +1,6 @@
 # Variable: MountainsIcon
 
-&gt; `const` **MountainsIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MountainsIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Mountains.d.ts:10
 

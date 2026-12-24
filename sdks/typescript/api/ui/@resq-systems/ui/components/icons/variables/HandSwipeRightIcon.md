@@ -1,6 +1,6 @@
 # Variable: HandSwipeRightIcon
 
-&gt; `const` **HandSwipeRightIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HandSwipeRightIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/HandSwipeRight.d.ts:10
 

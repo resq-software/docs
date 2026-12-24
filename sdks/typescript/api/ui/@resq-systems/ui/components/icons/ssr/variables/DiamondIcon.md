@@ -1,6 +1,6 @@
 # Variable: DiamondIcon
 
-&gt; `const` **DiamondIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DiamondIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Diamond.d.ts:10
 

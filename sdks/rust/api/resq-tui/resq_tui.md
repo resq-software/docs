@@ -33,7 +33,7 @@
 Helper to create a centered rectangle for popups.
 
 ```rust
-fn centered_rect(percent_x: u16, percent_y: u16, r: ratatui::layout::Rect) -> ratatui::layout::Rect
+fn centered_rect(percent_x: u16, percent_y: u16, r: ratatui::Rect) -> ratatui::Rect
 ```
 
 
@@ -73,7 +73,7 @@ All console output formatting in [`crate::console`] is gated through
 Renders a standardized footer with keyboard shortcuts.
 
 ```rust
-fn draw_footer(frame: & mut ratatui::Frame, area: ratatui::layout::Rect, keys: &[(&str, &str)], theme: &Theme)
+fn draw_footer(frame: & mut ratatui::Frame, area: ratatui::Rect, keys: &[(&str, &str)], theme: &Theme)
 ```
 
 
@@ -85,7 +85,7 @@ fn draw_footer(frame: & mut ratatui::Frame, area: ratatui::layout::Rect, keys: &
 Renders a standardized header with service metadata and PID.
 
 ```rust
-fn draw_header(frame: & mut ratatui::Frame, area: ratatui::layout::Rect, title: &str, status: &str, status_color: ratatui::style::Color, pid: Option<i32>, url: &str, theme: &Theme)
+fn draw_header(frame: & mut ratatui::Frame, area: ratatui::Rect, title: &str, status: &str, status_color: ratatui::Color, pid: Option<i32>, url: &str, theme: &Theme)
 ```
 
 
@@ -97,7 +97,7 @@ fn draw_header(frame: & mut ratatui::Frame, area: ratatui::layout::Rect, title: 
 Renders a centered popup for help or errors.
 
 ```rust
-fn draw_popup(frame: & mut ratatui::Frame, area: ratatui::layout::Rect, title: &str, lines: &[ratatui::text::Line], percent_x: u16, percent_y: u16, theme: &Theme)
+fn draw_popup(frame: & mut ratatui::Frame, area: ratatui::Rect, title: &str, lines: &[ratatui::Line], percent_x: u16, percent_y: u16, theme: &Theme)
 ```
 
 
@@ -109,7 +109,7 @@ fn draw_popup(frame: & mut ratatui::Frame, area: ratatui::layout::Rect, title: &
 Renders a standardized tab bar.
 
 ```rust
-fn draw_tabs(frame: & mut ratatui::Frame, area: ratatui::layout::Rect, titles: Vec<&str>, selected: usize)
+fn draw_tabs(frame: & mut ratatui::Frame, area: ratatui::Rect, titles: Vec<&str>, selected: usize)
 ```
 
 

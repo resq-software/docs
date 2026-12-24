@@ -1,6 +1,6 @@
 # Variable: FileXlsIcon
 
-&gt; `const` **FileXlsIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FileXlsIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FileXls.d.ts:10
 

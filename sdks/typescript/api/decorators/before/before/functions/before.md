@@ -1,8 +1,8 @@
 # Function: before()
 
-&gt; **before**\<`T`\>(`config`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
+> **before**\<`T`\>(`config`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
 
-Defined in: [before/before.ts:78](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/before/before.ts#L78)
+Defined in: [before/before.ts:79](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/before/before.ts#L79)
 
 Decorator that executes a function before the decorated method.
 The before function is called before the method body executes.

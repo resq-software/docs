@@ -1,6 +1,6 @@
 # Variable: SortDescendingIcon
 
-&gt; `const` **SortDescendingIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SortDescendingIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SortDescending.d.ts:10
 

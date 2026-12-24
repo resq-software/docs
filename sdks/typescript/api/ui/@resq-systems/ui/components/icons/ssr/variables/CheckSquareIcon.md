@@ -1,6 +1,6 @@
 # Variable: CheckSquareIcon
 
-&gt; `const` **CheckSquareIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CheckSquareIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CheckSquare.d.ts:10
 

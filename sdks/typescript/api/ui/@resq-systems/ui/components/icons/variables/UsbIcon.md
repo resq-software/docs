@@ -1,6 +1,6 @@
 # Variable: UsbIcon
 
-&gt; `const` **UsbIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **UsbIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Usb.d.ts:10
 

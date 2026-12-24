@@ -1,6 +1,6 @@
 # Interface: UseAnalyticsReturn
 
-Defined in: [react/index.ts:145](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/react/index.ts#L145)
+Defined in: [react/index.ts:276](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/react/index.ts#L276)
 
 Return type of [useAnalytics](../functions/useAnalytics).
 
@@ -12,9 +12,9 @@ reference to it for advanced callers (e.g. component-level
 
 ### analytics
 
-&gt; **analytics**: [`Analytics`](../../index/classes/Analytics)
+> **analytics**: [`Analytics`](../../index/classes/Analytics)
 
-Defined in: [react/index.ts:155](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/react/index.ts#L155)
+Defined in: [react/index.ts:286](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/react/index.ts#L286)
 
 Direct singleton reference for advanced PostHog/GA4 features not on this surface.
 
@@ -22,9 +22,9 @@ Direct singleton reference for advanced PostHog/GA4 features not on this surface
 
 ### identify
 
-&gt; **identify**: (`userId`, `traits?`) =&gt; `void`
+> **identify**: (`userId`, `traits?`) =&gt; `void`
 
-Defined in: [react/index.ts:149](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/react/index.ts#L149)
+Defined in: [react/index.ts:280](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/react/index.ts#L280)
 
 Bind an identity to the current session. Use on sign-in.
 
@@ -53,9 +53,9 @@ Optional user properties / person profile fields.
 
 ### pageview
 
-&gt; **pageview**: (`url?`) =&gt; `void`
+> **pageview**: (`url?`) =&gt; `void`
 
-Defined in: [react/index.ts:153](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/react/index.ts#L153)
+Defined in: [react/index.ts:284](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/react/index.ts#L284)
 
 Manually emit a pageview (rarely needed — auto-capture is on by default).
 
@@ -78,9 +78,9 @@ Explicit page URL; defaults to the current location.
 
 ### reset
 
-&gt; **reset**: () =&gt; `void`
+> **reset**: () =&gt; `void`
 
-Defined in: [react/index.ts:151](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/react/index.ts#L151)
+Defined in: [react/index.ts:282](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/react/index.ts#L282)
 
 Clear identity + provider state. Use on sign-out.
 
@@ -95,9 +95,9 @@ Convenience wrapper over [Analytics.reset](../../index/classes/Analytics#reset).
 
 ### track
 
-&gt; **track**: \<`E`\>(`event`, ...`args`) =&gt; `void`
+> **track**: \<`E`\>(`event`, ...`args`) =&gt; `void`
 
-Defined in: [react/index.ts:147](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/react/index.ts#L147)
+Defined in: [react/index.ts:278](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/react/index.ts#L278)
 
 Type-safe `track(event, props)` — extend `AnalyticsEvents` for typed events.
 
@@ -106,9 +106,14 @@ Emit an event to every configured provider. Registered events (via
 payload; ad-hoc names accept an optional free-form bag. GA4 params are
 flattened to primitives by primitivesOnly before dispatch.
 
-Effectful, never throws: a no-op before [init](../../index/classes/Analytics#init) and while `disabled`
-(a `debug` log still fires first). Otherwise forwards to `posthog.capture`
-and pushes a gtag `event` command onto `window.dataLayer`.
+Effectful, never throws: a no-op before [init](../../index/classes/Analytics#init), while `disabled` and
+without the visitor's consent (a `debug` log still fires first). Otherwise
+forwards to `posthog.capture` and pushes a gtag `event` command onto
+`window.dataLayer`. While a provider is still starting (the `posthog-js`
+import in flight, or GA4's `js`/`config` not yet queued) the call is
+buffered for that provider — at most [MAX\_BUFFERED\_EVENTS](../../index/variables/MAX_BUFFERED_EVENTS), oldest
+dropped first — and replayed in order once it is ready; [reset](../../index/functions/reset),
+[denyConsent](../../index/functions/denyConsent) and a failed PostHog import discard it.
 
 #### Type Parameters
 

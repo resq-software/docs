@@ -1,6 +1,6 @@
 # Variable: SailboatIcon
 
-&gt; `const` **SailboatIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SailboatIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Sailboat.d.ts:10
 

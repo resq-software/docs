@@ -1,6 +1,6 @@
 # Variable: GpsSlashIcon
 
-&gt; `const` **GpsSlashIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GpsSlashIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/GpsSlash.d.ts:10
 

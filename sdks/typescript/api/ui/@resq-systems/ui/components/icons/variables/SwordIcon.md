@@ -1,6 +1,6 @@
 # Variable: SwordIcon
 
-&gt; `const` **SwordIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SwordIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Sword.d.ts:10
 

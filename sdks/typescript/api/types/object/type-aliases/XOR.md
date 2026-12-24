@@ -1,8 +1,8 @@
 # Type Alias: XOR\<T, U\>
 
-&gt; **XOR**\<`T`, `U`\> = `T` \| `U` *extends* `object` ? [`Without`](./Without)\<`T`, `U`\> & `U` \| [`Without`](./Without)\<`U`, `T`\> & `T` : `T` \| `U`
+> **XOR**\<`T`, `U`\> = `T` \| `U` *extends* `object` ? [`Without`](./Without)\<`T`, `U`\> & `U` \| [`Without`](./Without)\<`U`, `T`\> & `T` : `T` \| `U`
 
-Defined in: [object.ts:185](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/object.ts#L185)
+Defined in: [packages/types/src/object.ts:186](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/object.ts#L186)
 
 Exclusive-or of two object types: a value matching `T` **or** `U` but never a
 mix of both. Stronger than a plain union — it forbids the keys of the other

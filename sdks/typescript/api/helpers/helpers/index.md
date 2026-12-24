@@ -1,15 +1,18 @@
 # helpers
 
-## Functions
+## guards
+
+- [isFunction](./variables/isFunction)
+- [isNumber](./variables/isNumber)
+- [isPromise](./variables/isPromise)
+- [isString](./variables/isString)
+
+## Other
 
 - [bindResult](./functions/bindResult)
 - [catchError](./functions/catchError)
 - [failure](./functions/failure)
 - [getURL](./functions/getURL)
-- [isFunction](./functions/isFunction)
-- [isNumber](./functions/isNumber)
-- [isPromise](./functions/isPromise)
-- [isString](./functions/isString)
 - [map](./functions/map)
 - [railway](./functions/railway)
 - [recover](./functions/recover)

@@ -1,8 +1,8 @@
 # Type Alias: RequestId
 
-&gt; **RequestId** = `Brand`\<`string`, `"RequestId"`\>
+> **RequestId** = `Brand`\<`string`, `"RequestId"`\>
 
-Defined in: [packages/http/src/security.ts:112](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/http/src/security.ts#L112)
+Defined in: [packages/http/src/security.ts:136](https://github.com/resq-software/npm/blob/@resq-systems/http@3.7.0/packages/http/src/security.ts#L136)
 
 A correlation ID that is safe to write into log lines, response headers, and
 downstream service hops.

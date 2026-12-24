@@ -1,6 +1,6 @@
 # Variable: SwimmingPoolIcon
 
-&gt; `const` **SwimmingPoolIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SwimmingPoolIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SwimmingPool.d.ts:10
 

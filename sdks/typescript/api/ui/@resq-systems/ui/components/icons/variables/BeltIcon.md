@@ -1,6 +1,6 @@
 # Variable: BeltIcon
 
-&gt; `const` **BeltIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BeltIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Belt.d.ts:10
 

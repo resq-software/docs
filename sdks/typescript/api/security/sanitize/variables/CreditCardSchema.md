@@ -1,7 +1,7 @@
 # Variable: CreditCardSchema
 
-&gt; `const` **CreditCardSchema**: `String`
+> `const` **CreditCardSchema**: `String`
 
-Defined in: [sanitize.ts:173](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L173)
+Defined in: [sanitize.ts:211](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L211)
 
 Schema for credit card number validation.

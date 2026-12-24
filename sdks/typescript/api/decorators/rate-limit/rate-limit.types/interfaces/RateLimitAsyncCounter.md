@@ -1,6 +1,6 @@
 # Interface: RateLimitAsyncCounter
 
-Defined in: [rate-limit/rate-limit.types.ts:136](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/rate-limit/rate-limit.types.ts#L136)
+Defined in: [rate-limit/rate-limit.types.ts:137](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/rate-limit/rate-limit.types.ts#L137)
 
 Asynchronous counter contract for distributed rate limiting; use it when the
 counter performs async operations (e.g. Redis or a database).
@@ -33,9 +33,9 @@ class RedisCounter implements RateLimitAsyncCounter {
 
 ### dec
 
-&gt; **dec**: (`key`) =&gt; `Promise`\<`void`\>
+> **dec**: (`key`) =&gt; `Promise`\<`void`\>
 
-Defined in: [rate-limit/rate-limit.types.ts:140](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/rate-limit/rate-limit.types.ts#L140)
+Defined in: [rate-limit/rate-limit.types.ts:141](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/rate-limit/rate-limit.types.ts#L141)
 
 Decrement the count for a key asynchronously.
 
@@ -53,9 +53,9 @@ Decrement the count for a key asynchronously.
 
 ### getCount
 
-&gt; **getCount**: (`key`) =&gt; `Promise`\<`number`\>
+> **getCount**: (`key`) =&gt; `Promise`\<`number`\>
 
-Defined in: [rate-limit/rate-limit.types.ts:142](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/rate-limit/rate-limit.types.ts#L142)
+Defined in: [rate-limit/rate-limit.types.ts:143](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/rate-limit/rate-limit.types.ts#L143)
 
 Get the current count for a key asynchronously.
 
@@ -73,9 +73,9 @@ Get the current count for a key asynchronously.
 
 ### inc
 
-&gt; **inc**: (`key`) =&gt; `Promise`\<`void`\>
+> **inc**: (`key`) =&gt; `Promise`\<`void`\>
 
-Defined in: [rate-limit/rate-limit.types.ts:138](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/rate-limit/rate-limit.types.ts#L138)
+Defined in: [rate-limit/rate-limit.types.ts:139](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/rate-limit/rate-limit.types.ts#L139)
 
 Increment the count for a key asynchronously.
 

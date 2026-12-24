@@ -1,8 +1,8 @@
 # Function: maskEmail()
 
-&gt; **maskEmail**(`email`): `Brand`
+> **maskEmail**(`email`): [`Masked`](../type-aliases/Masked)
 
-Defined in: [crypto.ts:321](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/crypto.ts#L321)
+Defined in: [crypto.ts:322](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/crypto.ts#L322)
 
 Mask an email address while preserving the domain — useful for
 deduplication and support workflows where the domain is non-PII but
@@ -19,7 +19,7 @@ Full email. Falls back to [maskPII](./maskPII) if the input
 
 ## Returns
 
-`Brand`
+[`Masked`](../type-aliases/Masked)
 
 Masked email; e.g. `"j*****e@example.com"`.
 

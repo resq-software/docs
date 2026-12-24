@@ -1,6 +1,6 @@
 # Variable: SunIcon
 
-&gt; `const` **SunIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SunIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Sun.d.ts:10
 

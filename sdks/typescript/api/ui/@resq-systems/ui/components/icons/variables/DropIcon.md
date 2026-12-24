@@ -1,6 +1,6 @@
 # Variable: DropIcon
 
-&gt; `const` **DropIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **DropIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Drop.d.ts:10
 

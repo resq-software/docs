@@ -1,8 +1,8 @@
 # Type Alias: MakeUndefinedOptional\<T\>
 
-&gt; **MakeUndefinedOptional**\<`T`\> = [`Simplify`](../../object/type-aliases/Simplify)\<`{ [K in keyof T as undefined extends T[K] ? never : K]: T[K] }` & `{ [K in keyof T as undefined extends T[K] ? K : never]?: T[K] }`\>
+> **MakeUndefinedOptional**\<`T`\> = [`Simplify`](../../object/type-aliases/Simplify)\<`{ [K in keyof T as undefined extends T[K] ? never : K]: T[K] }` & `{ [K in keyof T as undefined extends T[K] ? K : never]?: T[K] }`\>
 
-Defined in: [compat.ts:97](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/compat.ts#L97)
+Defined in: [packages/types/src/compat.ts:98](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/compat.ts#L98)
 
 Rewrite `T` so that any property whose type includes `undefined` becomes
 genuinely **optional** (`?`), while properties that cannot be `undefined` stay

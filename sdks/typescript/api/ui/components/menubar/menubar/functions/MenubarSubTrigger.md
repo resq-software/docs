@@ -1,8 +1,8 @@
 # Function: MenubarSubTrigger()
 
-&gt; **MenubarSubTrigger**(`__namedParameters`): `Element`
+> **MenubarSubTrigger**(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/menubar/menubar.tsx:254](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/menubar/menubar.tsx#L254)
+Defined in: [packages/ui/src/components/menubar/menubar.tsx:255](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/menubar/menubar.tsx#L255)
 
 Menu row that opens its submenu on hover or focus.
 

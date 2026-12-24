@@ -1,6 +1,6 @@
 # Variable: CaretDownIcon
 
-&gt; `const` **CaretDownIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CaretDownIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CaretDown.d.ts:10
 

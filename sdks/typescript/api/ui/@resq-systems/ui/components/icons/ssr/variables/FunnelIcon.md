@@ -1,6 +1,6 @@
 # Variable: FunnelIcon
 
-&gt; `const` **FunnelIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FunnelIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Funnel.d.ts:10
 

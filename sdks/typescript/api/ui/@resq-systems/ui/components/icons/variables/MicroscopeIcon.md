@@ -1,6 +1,6 @@
 # Variable: MicroscopeIcon
 
-&gt; `const` **MicroscopeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MicroscopeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Microscope.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: TentIcon
 
-&gt; `const` **TentIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TentIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Tent.d.ts:10
 

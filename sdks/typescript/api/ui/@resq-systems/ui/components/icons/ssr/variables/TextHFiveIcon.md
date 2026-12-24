@@ -1,6 +1,6 @@
 # Variable: TextHFiveIcon
 
-&gt; `const` **TextHFiveIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TextHFiveIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TextHFive.d.ts:10
 

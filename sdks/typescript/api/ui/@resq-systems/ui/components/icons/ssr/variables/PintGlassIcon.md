@@ -1,6 +1,6 @@
 # Variable: PintGlassIcon
 
-&gt; `const` **PintGlassIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PintGlassIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PintGlass.d.ts:10
 

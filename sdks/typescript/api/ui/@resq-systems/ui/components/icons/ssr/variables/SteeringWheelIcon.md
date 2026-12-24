@@ -1,6 +1,6 @@
 # Variable: SteeringWheelIcon
 
-&gt; `const` **SteeringWheelIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SteeringWheelIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SteeringWheel.d.ts:10
 

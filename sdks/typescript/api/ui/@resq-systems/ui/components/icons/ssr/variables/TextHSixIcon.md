@@ -1,6 +1,6 @@
 # Variable: TextHSixIcon
 
-&gt; `const` **TextHSixIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TextHSixIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TextHSix.d.ts:10
 

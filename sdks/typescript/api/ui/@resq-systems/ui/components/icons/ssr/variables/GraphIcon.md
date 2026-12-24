@@ -1,6 +1,6 @@
 # Variable: GraphIcon
 
-&gt; `const` **GraphIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GraphIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Graph.d.ts:10
 

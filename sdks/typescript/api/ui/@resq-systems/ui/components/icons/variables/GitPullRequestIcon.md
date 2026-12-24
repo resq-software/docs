@@ -1,6 +1,6 @@
 # Variable: GitPullRequestIcon
 
-&gt; `const` **GitPullRequestIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GitPullRequestIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GitPullRequest.d.ts:10
 

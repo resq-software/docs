@@ -1,29 +1,39 @@
 # Interface: EmailMessage
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:208](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L208)
+Defined in: [packages/email-templates/src/emails/theme.tsx:290](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L290)
 
 Per-send message policy carried through context to the legal footer.
 
-The unsubscribe affordance renders only when [EmailMessage.category](#category) is
-`"marketing"` **and** [EmailMessage.unsubscribeUrl](#unsubscribeurl) is set; a marketing
-send with no `unsubscribeUrl` simply omits it (there is no homepage fallback).
+Legal controls render only for `"marketing"` messages. The mailer boundary
+requires [EmailMessage.unsubscribeUrl](#unsubscribeurl); preference management remains a
+separate optional destination. Neither URL ever falls back to the homepage.
 
 ## Properties
 
 ### category
 
-&gt; **category**: `"transactional"` \| `"marketing"`
+> **category**: `"transactional"` \| `"marketing"`
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:210](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L210)
+Defined in: [packages/email-templates/src/emails/theme.tsx:292](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L292)
 
 Compliance class; defaults to `transactional`.
 
 ***
 
+### preferencesUrl?
+
+> `optional` **preferencesUrl?**: `string`
+
+Defined in: [packages/email-templates/src/emails/theme.tsx:296](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L296)
+
+Separate optional preference-management URL for marketing sends.
+
+***
+
 ### unsubscribeUrl?
 
-&gt; `optional` **unsubscribeUrl?**: `string`
+> `optional` **unsubscribeUrl?**: `string`
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:212](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L212)
+Defined in: [packages/email-templates/src/emails/theme.tsx:294](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L294)
 
-Absolute unsubscribe/preferences URL; only consulted for `marketing` sends.
+Absolute unsubscribe URL; required by the mailer boundary for marketing sends.

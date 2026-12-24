@@ -1,8 +1,8 @@
 # ~~Variable: Result~~
 
-&gt; **Result**: `object`
+> **Result**: `object`
 
-Defined in: [packages/helpers/src/utils/control.ts:108](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/control.ts#L108)
+Defined in: [packages/helpers/src/utils/control.ts:108](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/control.ts#L108)
 
 Utility object for creating Result instances.
 
@@ -13,7 +13,7 @@ This is the preferred way to construct Result values for consistent structure.
 
 ### ~~all()~~
 
-&gt; **all**\<`T`, `E`\>(`results`): [`Result`](../type-aliases/Result)\<`T`[], `E`\>
+> **all**\<`T`, `E`\>(`results`): [`Result`](../type-aliases/Result)\<`T`[], `E`\>
 
 Create a successful result containing an array of values.
 
@@ -48,7 +48,7 @@ An [OkResult](../interfaces/OkResult) of all values in order, or the first
 
 ### ~~err()~~
 
-&gt; **err**\<`E`\>(`error`): [`ErrorResult`](../interfaces/ErrorResult)\<`E`\>
+> **err**\<`E`\>(`error`): [`ErrorResult`](../interfaces/ErrorResult)\<`E`\>
 
 Create a failed result containing an error.
 
@@ -74,7 +74,7 @@ An ErrorResult containing the error
 
 ### ~~ok()~~
 
-&gt; **ok**\<`T`\>(`value`): [`OkResult`](../interfaces/OkResult)\<`T`\>
+> **ok**\<`T`\>(`value`): [`OkResult`](../interfaces/OkResult)\<`T`\>
 
 Create a successful result containing a value.
 

@@ -1,6 +1,6 @@
 # Variable: FloppyDiskIcon
 
-&gt; `const` **FloppyDiskIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FloppyDiskIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FloppyDisk.d.ts:10
 

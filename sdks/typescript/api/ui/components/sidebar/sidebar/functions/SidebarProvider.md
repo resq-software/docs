@@ -1,8 +1,8 @@
 # Function: SidebarProvider()
 
-&gt; **SidebarProvider**(`defaultOpen`): `Element`
+> **SidebarProvider**(`defaultOpen`): `Element`
 
-Defined in: [packages/ui/src/components/sidebar/sidebar.tsx:350](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/sidebar/sidebar.tsx#L350)
+Defined in: [packages/ui/src/components/sidebar/sidebar.tsx:351](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/sidebar/sidebar.tsx#L351)
 
 Root provider for the sidebar family — owns open/collapsed state and exposes
 it via [useSidebar](./useSidebar). Supports both controlled (`open` + `onOpenChange`)

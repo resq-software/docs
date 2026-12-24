@@ -1,6 +1,6 @@
 # Variable: MatrixLogoIcon
 
-&gt; `const` **MatrixLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MatrixLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/MatrixLogo.d.ts:10
 

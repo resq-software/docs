@@ -1,6 +1,6 @@
 # Variable: FootprintsIcon
 
-&gt; `const` **FootprintsIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FootprintsIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Footprints.d.ts:10
 

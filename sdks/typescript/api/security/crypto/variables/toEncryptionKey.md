@@ -1,7 +1,17 @@
 # Variable: toEncryptionKey
 
-&gt; `const` **toEncryptionKey**: `any` = `EncryptionKeyBrand.from`
+> `const` **toEncryptionKey**: (`value`) =&gt; `Brand`\<`string`, `"EncryptionKey"`\> = `EncryptionKeyBrand.from`
 
-Defined in: [crypto.ts:95](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/crypto.ts#L95)
+Defined in: [crypto.ts:96](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/crypto.ts#L96)
 
 Assert `value` is a non-empty secret and brand it, throwing otherwise.
+
+## Parameters
+
+### value
+
+`string`
+
+## Returns
+
+`Brand`\<`string`, `"EncryptionKey"`\>

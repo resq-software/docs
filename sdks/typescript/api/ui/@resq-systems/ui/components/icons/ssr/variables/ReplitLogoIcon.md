@@ -1,6 +1,6 @@
 # Variable: ReplitLogoIcon
 
-&gt; `const` **ReplitLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ReplitLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ReplitLogo.d.ts:10
 

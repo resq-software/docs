@@ -1,6 +1,6 @@
 # Variable: DiscordLogoIcon
 
-&gt; `const` **DiscordLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DiscordLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/DiscordLogo.d.ts:10
 

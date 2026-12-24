@@ -1,6 +1,6 @@
 # Variable: EyedropperIcon
 
-&gt; `const` **EyedropperIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **EyedropperIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Eyedropper.d.ts:10
 

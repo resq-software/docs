@@ -1,6 +1,6 @@
 # Variable: ShieldStarIcon
 
-&gt; `const` **ShieldStarIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ShieldStarIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ShieldStar.d.ts:10
 

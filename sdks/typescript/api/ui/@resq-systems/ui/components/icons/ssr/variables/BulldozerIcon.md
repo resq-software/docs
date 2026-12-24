@@ -1,6 +1,6 @@
 # Variable: BulldozerIcon
 
-&gt; `const` **BulldozerIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BulldozerIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Bulldozer.d.ts:10
 

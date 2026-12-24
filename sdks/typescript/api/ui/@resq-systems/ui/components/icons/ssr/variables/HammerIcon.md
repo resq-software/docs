@@ -1,6 +1,6 @@
 # Variable: HammerIcon
 
-&gt; `const` **HammerIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HammerIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Hammer.d.ts:10
 

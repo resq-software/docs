@@ -1,6 +1,6 @@
 # Variable: TeaBagIcon
 
-&gt; `const` **TeaBagIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TeaBagIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TeaBag.d.ts:10
 

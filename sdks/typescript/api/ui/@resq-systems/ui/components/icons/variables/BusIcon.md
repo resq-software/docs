@@ -1,6 +1,6 @@
 # Variable: BusIcon
 
-&gt; `const` **BusIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BusIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Bus.d.ts:10
 

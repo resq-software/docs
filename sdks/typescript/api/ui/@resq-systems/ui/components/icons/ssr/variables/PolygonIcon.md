@@ -1,6 +1,6 @@
 # Variable: PolygonIcon
 
-&gt; `const` **PolygonIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PolygonIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Polygon.d.ts:10
 

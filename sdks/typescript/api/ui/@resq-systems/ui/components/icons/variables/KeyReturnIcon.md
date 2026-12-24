@@ -1,6 +1,6 @@
 # Variable: KeyReturnIcon
 
-&gt; `const` **KeyReturnIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **KeyReturnIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/KeyReturn.d.ts:10
 

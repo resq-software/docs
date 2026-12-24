@@ -1,6 +1,6 @@
 # Variable: DotIcon
 
-&gt; `const` **DotIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **DotIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Dot.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ArrowBendDoubleUpLeftIcon
 
-&gt; `const` **ArrowBendDoubleUpLeftIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ArrowBendDoubleUpLeftIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ArrowBendDoubleUpLeft.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: WebcamSlashIcon
 
-&gt; `const` **WebcamSlashIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **WebcamSlashIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/WebcamSlash.d.ts:10
 

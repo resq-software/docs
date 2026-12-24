@@ -1,6 +1,6 @@
 # Variable: ArrowsInCardinalIcon
 
-&gt; `const` **ArrowsInCardinalIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ArrowsInCardinalIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ArrowsInCardinal.d.ts:10
 

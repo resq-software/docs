@@ -1,6 +1,6 @@
 # Variable: HouseIcon
 
-&gt; `const` **HouseIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HouseIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/House.d.ts:10
 

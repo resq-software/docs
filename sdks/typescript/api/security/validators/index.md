@@ -2,13 +2,9 @@
 
 ## Interfaces
 
-- [ThreatDetectionConfig](./interfaces/ThreatDetectionConfig)
+- [~~ThreatDetectionConfig~~](./interfaces/ThreatDetectionConfig)
 - [ThreatDetectionResult](./interfaces/ThreatDetectionResult)
-- [ThreatFinding](./interfaces/ThreatFinding)
-
-## Type Aliases
-
-- [ThreatType](./type-aliases/ThreatType)
+- [ThreatSummary](./interfaces/ThreatSummary)
 
 ## Variables
 
@@ -20,13 +16,33 @@
 - [containsHomoglyphs](./functions/containsHomoglyphs)
 - [containsNoSQLInjection](./functions/containsNoSQLInjection)
 - [containsPathTraversal](./functions/containsPathTraversal)
+- [containsPrototypePollution](./functions/containsPrototypePollution)
 - [containsSQLInjection](./functions/containsSQLInjection)
 - [containsXSSPatterns](./functions/containsXSSPatterns)
-- [detectThreatPatterns](./functions/detectThreatPatterns)
+- [~~detectThreatPatterns~~](./functions/detectThreatPatterns)
+- [encodeJsonForScript](./functions/encodeJsonForScript)
+- [encodeLogValue](./functions/encodeLogValue)
+- [escapeCsvField](./functions/escapeCsvField)
+- [escapeHtmlAttribute](./functions/escapeHtmlAttribute)
+- [escapeHtmlText](./functions/escapeHtmlText)
 - [getThreatErrorMessage](./functions/getThreatErrorMessage)
 - [isSafeInput](./functions/isSafeInput)
-- [normalizeUnicode](./functions/normalizeUnicode)
-- [sanitizeForDisplay](./functions/sanitizeForDisplay)
+- [~~normalizeUnicode~~](./functions/normalizeUnicode)
+- [~~sanitizeForDisplay~~](./functions/sanitizeForDisplay)
+- [toCsvRow](./functions/toCsvRow)
+- [validatePersonName](./functions/validatePersonName)
 - [validateSafeEmail](./functions/validateSafeEmail)
-- [validateSafeName](./functions/validateSafeName)
+- [~~validateSafeName~~](./functions/validateSafeName)
 - [validateSafeText](./functions/validateSafeText)
+
+## References
+
+### ThreatFinding
+
+Re-exports [ThreatFinding](../threats/types/interfaces/ThreatFinding)
+
+***
+
+### ThreatType
+
+Re-exports [ThreatType](../threats/types/type-aliases/ThreatType)

@@ -1,6 +1,6 @@
 # Variable: ListNumbersIcon
 
-&gt; `const` **ListNumbersIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ListNumbersIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ListNumbers.d.ts:10
 

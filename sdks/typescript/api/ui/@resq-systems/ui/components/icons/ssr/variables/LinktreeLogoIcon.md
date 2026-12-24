@@ -1,6 +1,6 @@
 # Variable: LinktreeLogoIcon
 
-&gt; `const` **LinktreeLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LinktreeLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/LinktreeLogo.d.ts:10
 

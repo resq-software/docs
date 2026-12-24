@@ -1,6 +1,6 @@
 # Variable: ScreencastIcon
 
-&gt; `const` **ScreencastIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ScreencastIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Screencast.d.ts:10
 

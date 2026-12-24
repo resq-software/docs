@@ -1,6 +1,6 @@
 # Class: MediaHelpers
 
-Defined in: [packages/helpers/src/browser/media/media.ts:234](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L234)
+Defined in: [packages/helpers/src/browser/media/media.ts:353](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L353)
 
 Helpers for media
 
@@ -8,7 +8,7 @@ Helpers for media
 
 ### Constructor
 
-&gt; **new MediaHelpers**(): `MediaHelpers`
+> **new MediaHelpers**(): `MediaHelpers`
 
 #### Returns
 
@@ -18,9 +18,9 @@ Helpers for media
 
 ### getImageAndDimensions()
 
-&gt; `static` **getImageAndDimensions**(`src`, `doc?`): `Promise`\<\{ `h`: `number`; `image`: `HTMLImageElement`; `w`: `number`; \}\>
+> `static` **getImageAndDimensions**(`src`, `doc?`): `Promise`\<\{ `h`: `number`; `image`: `HTMLImageElement`; `w`: `number`; \}\>
 
-Defined in: [packages/helpers/src/browser/media/media.ts:383](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L383)
+Defined in: [packages/helpers/src/browser/media/media.ts:502](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L502)
 
 Load an image from a URL and get its dimensions along with the image element.
 
@@ -67,9 +67,9 @@ document.body.appendChild(image)
 
 ### getImageSize()
 
-&gt; `static` **getImageSize**(`blob`, `doc?`): `Promise`\<\{ `h`: `number`; `pixelRatio`: `number`; `w`: `number`; \}\>
+> `static` **getImageSize**(`blob`, `doc?`): `Promise`\<\{ `h`: `number`; `pixelRatio`: `number`; `w`: `number`; \}\>
 
-Defined in: [packages/helpers/src/browser/media/media.ts:470](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L470)
+Defined in: [packages/helpers/src/browser/media/media.ts:589](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L589)
 
 Get the size of an image blob
 
@@ -115,9 +115,9 @@ console.log(`Image dimensions: ${w}x${h}`)
 
 ### getVideoFrameAsDataUrl()
 
-&gt; `static` **getVideoFrameAsDataUrl**(`video`, `time?`): `Promise`\<`string`\>
+> `static` **getVideoFrameAsDataUrl**(`video`, `time?`): `Promise`\<`string`\>
 
-Defined in: [packages/helpers/src/browser/media/media.ts:294](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L294)
+Defined in: [packages/helpers/src/browser/media/media.ts:413](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L413)
 
 Extract a frame from a video element as a data URL.
 
@@ -168,9 +168,9 @@ img.src = frameDataUrl
 
 ### getVideoSize()
 
-&gt; `static` **getVideoSize**(`blob`, `doc?`): `Promise`\<\{ `h`: `number`; `w`: `number`; \}\>
+> `static` **getVideoSize**(`blob`, `doc?`): `Promise`\<\{ `h`: `number`; `w`: `number`; \}\>
 
-Defined in: [packages/helpers/src/browser/media/media.ts:442](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L442)
+Defined in: [packages/helpers/src/browser/media/media.ts:561](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L561)
 
 Get the size of a video blob
 
@@ -213,9 +213,9 @@ console.log(`Video dimensions: ${w}x${h}`)
 
 ### isAnimated()
 
-&gt; `static` **isAnimated**(`file`): `Promise`\<`boolean`\>
+> `static` **isAnimated**(`file`): `Promise`\<`boolean`\>
 
-Defined in: [packages/helpers/src/browser/media/media.ts:528](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L528)
+Defined in: [packages/helpers/src/browser/media/media.ts:647](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L647)
 
 Check if a media file blob contains animation data.
 
@@ -245,9 +245,9 @@ console.log(animated ? 'Animated' : 'Static')
 
 ### isAnimatedImageType()
 
-&gt; `static` **isAnimatedImageType**(`mimeType`): mimeType is "image/gif" \| "image/apng" \| "image/avif"
+> `static` **isAnimatedImageType**(`mimeType`): mimeType is "image/gif" \| "image/apng" \| "image/avif"
 
-Defined in: [packages/helpers/src/browser/media/media.ts:560](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L560)
+Defined in: [packages/helpers/src/browser/media/media.ts:685](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L685)
 
 Check if a MIME type represents an animated image format.
 
@@ -276,9 +276,9 @@ console.log(isAnimated) // true
 
 ### isImageType()
 
-&gt; `static` **isImageType**(`mimeType`): mimeType is "image/svg+xml" \| "image/jpeg" \| "image/png" \| "image/webp" \| "image/gif" \| "image/apng" \| "image/avif"
+> `static` **isImageType**(`mimeType`): mimeType is "image/svg+xml" \| "image/jpeg" \| "image/png" \| "image/webp" \| "image/gif" \| "image/apng" \| "image/avif"
 
-Defined in: [packages/helpers/src/browser/media/media.ts:608](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L608)
+Defined in: [packages/helpers/src/browser/media/media.ts:733](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L733)
 
 Check if a MIME type represents any supported image format (static, animated, or vector).
 
@@ -307,9 +307,9 @@ console.log(isImage) // true
 
 ### isStaticImageType()
 
-&gt; `static` **isStaticImageType**(`mimeType`): mimeType is "image/jpeg" \| "image/png" \| "image/webp"
+> `static` **isStaticImageType**(`mimeType`): mimeType is "image/jpeg" \| "image/png" \| "image/webp"
 
-Defined in: [packages/helpers/src/browser/media/media.ts:576](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L576)
+Defined in: [packages/helpers/src/browser/media/media.ts:701](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L701)
 
 Check if a MIME type represents a static (non-animated) image format.
 
@@ -338,9 +338,9 @@ console.log(isStatic) // true
 
 ### isVectorImageType()
 
-&gt; `static` **isVectorImageType**(`mimeType`): `mimeType is "image/svg+xml"`
+> `static` **isVectorImageType**(`mimeType`): `mimeType is "image/svg+xml"`
 
-Defined in: [packages/helpers/src/browser/media/media.ts:592](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L592)
+Defined in: [packages/helpers/src/browser/media/media.ts:717](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L717)
 
 Check if a MIME type represents a vector image format.
 
@@ -369,9 +369,9 @@ console.log(isVector) // true
 
 ### loadVideo()
 
-&gt; `static` **loadVideo**(`src`, `doc?`): `Promise`\<`HTMLVideoElement`\>
+> `static` **loadVideo**(`src`, `doc?`): `Promise`\<`HTMLVideoElement`\>
 
-Defined in: [packages/helpers/src/browser/media/media.ts:254](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L254)
+Defined in: [packages/helpers/src/browser/media/media.ts:373](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L373)
 
 Load a video element from a URL with cross-origin support.
 
@@ -415,9 +415,9 @@ console.log(`Video dimensions: ${video.videoWidth}x${video.videoHeight}`)
 
 ### usingObjectURL()
 
-&gt; `static` **usingObjectURL**\<`T`\>(`blob`, `fn`): `Promise`\<`T`\>
+> `static` **usingObjectURL**\<`T`\>(`blob`, `fn`): `Promise`\<`T`\>
 
-Defined in: [packages/helpers/src/browser/media/media.ts:633](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/media.ts#L633)
+Defined in: [packages/helpers/src/browser/media/media.ts:758](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/media.ts#L758)
 
 Utility function to create an object URL from a blob, execute a function with it, and automatically clean it up.
 

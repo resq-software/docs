@@ -1,6 +1,6 @@
 # Variable: FireSimpleIcon
 
-&gt; `const` **FireSimpleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FireSimpleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FireSimple.d.ts:10
 

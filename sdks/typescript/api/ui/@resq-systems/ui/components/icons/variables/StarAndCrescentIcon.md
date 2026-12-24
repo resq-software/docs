@@ -1,6 +1,6 @@
 # Variable: StarAndCrescentIcon
 
-&gt; `const` **StarAndCrescentIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **StarAndCrescentIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/StarAndCrescent.d.ts:10
 

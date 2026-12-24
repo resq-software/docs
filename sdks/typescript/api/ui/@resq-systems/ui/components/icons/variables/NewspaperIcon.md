@@ -1,6 +1,6 @@
 # Variable: NewspaperIcon
 
-&gt; `const` **NewspaperIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **NewspaperIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Newspaper.d.ts:10
 

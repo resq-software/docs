@@ -1,6 +1,6 @@
 # Variable: StepsIcon
 
-&gt; `const` **StepsIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **StepsIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Steps.d.ts:10
 

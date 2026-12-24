@@ -1,6 +1,6 @@
 # Variable: FlagBannerIcon
 
-&gt; `const` **FlagBannerIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FlagBannerIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FlagBanner.d.ts:10
 

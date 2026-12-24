@@ -1,6 +1,6 @@
 # Variable: DownloadIcon
 
-&gt; `const` **DownloadIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DownloadIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Download.d.ts:10
 

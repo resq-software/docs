@@ -1,6 +1,6 @@
 # Variable: WhatsappLogoIcon
 
-&gt; `const` **WhatsappLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WhatsappLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/WhatsappLogo.d.ts:10
 

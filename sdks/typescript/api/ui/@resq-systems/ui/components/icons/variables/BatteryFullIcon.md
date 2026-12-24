@@ -1,6 +1,6 @@
 # Variable: BatteryFullIcon
 
-&gt; `const` **BatteryFullIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BatteryFullIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/BatteryFull.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: SmileyBlankIcon
 
-&gt; `const` **SmileyBlankIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SmileyBlankIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SmileyBlank.d.ts:10
 

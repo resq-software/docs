@@ -1,6 +1,6 @@
 # Interface: EmailThemeFonts
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:38](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L38)
+Defined in: [packages/email-templates/src/emails/theme.tsx:39](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L39)
 
 Font stacks the theme exposes to Tailwind's `fontFamily` extension. Each array
 is a CSS font-family stack in priority order (preferred face first, generic
@@ -11,9 +11,9 @@ fallback last); multi-word names are pre-quoted so they drop straight into a
 
 ### display
 
-&gt; **display**: `string`[]
+> **display**: `string`[]
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:40](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L40)
+Defined in: [packages/email-templates/src/emails/theme.tsx:41](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L41)
 
 Stack for display/heading text.
 
@@ -21,9 +21,9 @@ Stack for display/heading text.
 
 ### mono
 
-&gt; **mono**: `string`[]
+> **mono**: `string`[]
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:44](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L44)
+Defined in: [packages/email-templates/src/emails/theme.tsx:45](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L45)
 
 Stack for monospace text (codes, metadata).
 
@@ -31,8 +31,8 @@ Stack for monospace text (codes, metadata).
 
 ### sans
 
-&gt; **sans**: `string`[]
+> **sans**: `string`[]
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:42](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L42)
+Defined in: [packages/email-templates/src/emails/theme.tsx:43](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L43)
 
 Stack for body/sans text.

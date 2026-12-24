@@ -1,6 +1,6 @@
 # Variable: SlideshowIcon
 
-&gt; `const` **SlideshowIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SlideshowIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Slideshow.d.ts:10
 

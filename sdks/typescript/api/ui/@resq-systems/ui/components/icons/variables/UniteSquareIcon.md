@@ -1,6 +1,6 @@
 # Variable: UniteSquareIcon
 
-&gt; `const` **UniteSquareIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **UniteSquareIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/UniteSquare.d.ts:10
 

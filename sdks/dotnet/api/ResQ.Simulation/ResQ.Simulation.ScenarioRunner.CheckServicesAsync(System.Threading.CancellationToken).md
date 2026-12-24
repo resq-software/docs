@@ -22,5 +22,5 @@ public System.Threading.Tasks.Task<bool> CheckServicesAsync(System.Threading.Can
 True if all services are healthy; false otherwise\.
 
 ### Remarks
-Verifies connectivity to both coordination\-hce and infrastructure\-api services\.
+Verifies connectivity to both backend services\.
 Outputs health status to console\.

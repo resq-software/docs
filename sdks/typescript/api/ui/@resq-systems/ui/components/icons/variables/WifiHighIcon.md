@@ -1,6 +1,6 @@
 # Variable: WifiHighIcon
 
-&gt; `const` **WifiHighIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **WifiHighIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/WifiHigh.d.ts:10
 

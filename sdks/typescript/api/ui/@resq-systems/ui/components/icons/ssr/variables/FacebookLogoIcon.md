@@ -1,6 +1,6 @@
 # Variable: FacebookLogoIcon
 
-&gt; `const` **FacebookLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FacebookLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FacebookLogo.d.ts:10
 

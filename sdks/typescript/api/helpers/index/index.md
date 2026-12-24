@@ -1,6 +1,16 @@
 # index
 
-## References
+## assertions
+
+- [~~assert~~](./functions/assert)
+
+## guards
+
+- [isDefined](./variables/isDefined)
+- [isNonNull](./variables/isNonNull)
+- [isNonNullish](./variables/isNonNullish)
+
+## Other
 
 ### areArraysShallowEqual
 
@@ -11,18 +21,6 @@ Re-exports [areArraysShallowEqual](../utils/array/functions/areArraysShallowEqua
 ### areObjectsShallowEqual
 
 Re-exports [areObjectsShallowEqual](../utils/object/functions/areObjectsShallowEqual)
-
-***
-
-### assert
-
-Re-exports [assert](../utils/control/variables/assert)
-
-***
-
-### assertExists
-
-Re-exports [assertExists](../utils/control/variables/assertExists)
 
 ***
 
@@ -392,12 +390,6 @@ Re-exports [groupBy](../utils/object/functions/groupBy)
 
 ***
 
-### hasOwnProperty
-
-Re-exports [hasOwnProperty](../utils/object/functions/hasOwnProperty)
-
-***
-
 ### HtmlEntityEncoded
 
 Re-exports [HtmlEntityEncoded](../browser/html-entities/type-aliases/HtmlEntityEncoded)
@@ -452,12 +444,6 @@ Re-exports [isChromeOS](../browser/platform/functions/isChromeOS)
 
 ***
 
-### isDefined
-
-Re-exports [isDefined](../utils/value/functions/isDefined)
-
-***
-
 ### isEdge
 
 Re-exports [isEdge](../browser/platform/functions/isEdge)
@@ -490,7 +476,7 @@ Re-exports [isFirefox](../browser/platform/functions/isFirefox)
 
 ### isFunction
 
-Re-exports [isFunction](../helpers/functions/isFunction)
+Re-exports [isFunction](../helpers/variables/isFunction)
 
 ***
 
@@ -560,21 +546,9 @@ Re-exports [isNativeStructuredClone](../utils/value/variables/isNativeStructured
 
 ***
 
-### isNonNull
-
-Re-exports [isNonNull](../utils/value/functions/isNonNull)
-
-***
-
-### isNonNullish
-
-Re-exports [isNonNullish](../utils/value/functions/isNonNullish)
-
-***
-
 ### isNumber
 
-Re-exports [isNumber](../helpers/functions/isNumber)
+Re-exports [isNumber](../helpers/variables/isNumber)
 
 ***
 
@@ -586,7 +560,7 @@ Re-exports [isOpera](../browser/platform/functions/isOpera)
 
 ### isPromise
 
-Re-exports [isPromise](../helpers/functions/isPromise)
+Re-exports [isPromise](../helpers/variables/isPromise)
 
 ***
 
@@ -598,7 +572,7 @@ Re-exports [isSafari](../browser/platform/functions/isSafari)
 
 ### isString
 
-Re-exports [isString](../helpers/functions/isString)
+Re-exports [isString](../helpers/variables/isString)
 
 ***
 
@@ -1025,3 +999,11 @@ Re-exports [warnDeprecatedGetter](../utils/warn/functions/warnDeprecatedGetter)
 ### warnOnce
 
 Re-exports [warnOnce](../utils/warn/functions/warnOnce)
+
+## predicates
+
+- [~~hasOwnProperty~~](./functions/hasOwnProperty)
+
+## refinements
+
+- [~~assertExists~~](./functions/assertExists)

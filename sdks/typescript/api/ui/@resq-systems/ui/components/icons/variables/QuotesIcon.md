@@ -1,6 +1,6 @@
 # Variable: QuotesIcon
 
-&gt; `const` **QuotesIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **QuotesIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Quotes.d.ts:10
 

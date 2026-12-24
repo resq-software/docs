@@ -1,6 +1,6 @@
 # Variable: FolderPlusIcon
 
-&gt; `const` **FolderPlusIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FolderPlusIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FolderPlus.d.ts:10
 

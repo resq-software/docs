@@ -1,8 +1,8 @@
 # Function: registerRelation()
 
-&gt; **registerRelation**(`key`, `impl`): `void`
+> **registerRelation**(`key`, `impl`): `void`
 
-Defined in: [packages/math/src/instance.ts:431](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/instance.ts#L431)
+Defined in: [packages/math/src/instance.ts:432](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/instance.ts#L432)
 
 Register a custom relational operator instance.
 

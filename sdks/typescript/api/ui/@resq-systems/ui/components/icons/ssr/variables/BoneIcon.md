@@ -1,6 +1,6 @@
 # Variable: BoneIcon
 
-&gt; `const` **BoneIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BoneIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Bone.d.ts:10
 

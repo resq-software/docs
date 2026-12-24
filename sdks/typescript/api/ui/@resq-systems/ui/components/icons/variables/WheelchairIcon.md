@@ -1,6 +1,6 @@
 # Variable: WheelchairIcon
 
-&gt; `const` **WheelchairIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **WheelchairIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Wheelchair.d.ts:10
 

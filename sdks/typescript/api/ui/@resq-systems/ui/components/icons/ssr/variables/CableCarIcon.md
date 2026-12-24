@@ -1,6 +1,6 @@
 # Variable: CableCarIcon
 
-&gt; `const` **CableCarIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CableCarIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CableCar.d.ts:10
 

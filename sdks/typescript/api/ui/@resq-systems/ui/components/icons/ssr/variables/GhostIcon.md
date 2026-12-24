@@ -1,6 +1,6 @@
 # Variable: GhostIcon
 
-&gt; `const` **GhostIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GhostIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Ghost.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: XIcon
 
-&gt; `const` **XIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **XIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/X.d.ts:10
 

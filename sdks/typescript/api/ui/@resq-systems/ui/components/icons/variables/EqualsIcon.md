@@ -1,6 +1,6 @@
 # Variable: EqualsIcon
 
-&gt; `const` **EqualsIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **EqualsIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Equals.d.ts:10
 

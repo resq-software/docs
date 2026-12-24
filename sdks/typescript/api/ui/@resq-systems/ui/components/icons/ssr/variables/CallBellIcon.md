@@ -1,6 +1,6 @@
 # Variable: CallBellIcon
 
-&gt; `const` **CallBellIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CallBellIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CallBell.d.ts:10
 

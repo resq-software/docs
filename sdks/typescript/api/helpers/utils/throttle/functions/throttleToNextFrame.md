@@ -1,8 +1,8 @@
 # Function: throttleToNextFrame()
 
-&gt; **throttleToNextFrame**(`fn`): () =&gt; `void`
+> **throttleToNextFrame**(`fn`): () =&gt; `void`
 
-Defined in: [packages/helpers/src/utils/throttle.ts:271](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/throttle.ts#L271)
+Defined in: [packages/helpers/src/utils/throttle.ts:272](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/throttle.ts#L272)
 
 **`Internal`**
 

@@ -1,6 +1,6 @@
 # Interface: DateFormatOptions
 
-Defined in: [packages/helpers/src/formatting/date.types.ts:34](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/formatting/date.types.ts#L34)
+Defined in: [packages/helpers/src/formatting/date.types.ts:35](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/formatting/date.types.ts#L35)
 
 Format options for date display — the subset of `Intl.DateTimeFormat`
 component options the formatters expose.
@@ -15,9 +15,9 @@ own vocabulary.
 
 ### day?
 
-&gt; `optional` **day?**: `"numeric"` \| `"2-digit"`
+> `optional` **day?**: `"numeric"` \| `"2-digit"`
 
-Defined in: [packages/helpers/src/formatting/date.types.ts:40](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/formatting/date.types.ts#L40)
+Defined in: [packages/helpers/src/formatting/date.types.ts:41](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/formatting/date.types.ts#L41)
 
 `"numeric"` → `5`, `"2-digit"` → `05`.
 
@@ -25,9 +25,9 @@ Defined in: [packages/helpers/src/formatting/date.types.ts:40](https://github.co
 
 ### hour?
 
-&gt; `optional` **hour?**: `"numeric"` \| `"2-digit"`
+> `optional` **hour?**: `"numeric"` \| `"2-digit"`
 
-Defined in: [packages/helpers/src/formatting/date.types.ts:42](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/formatting/date.types.ts#L42)
+Defined in: [packages/helpers/src/formatting/date.types.ts:43](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/formatting/date.types.ts#L43)
 
 Hour digits; rendered in the formatter's fixed UTC zone.
 
@@ -35,9 +35,9 @@ Hour digits; rendered in the formatter's fixed UTC zone.
 
 ### minute?
 
-&gt; `optional` **minute?**: `"numeric"` \| `"2-digit"`
+> `optional` **minute?**: `"numeric"` \| `"2-digit"`
 
-Defined in: [packages/helpers/src/formatting/date.types.ts:44](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/formatting/date.types.ts#L44)
+Defined in: [packages/helpers/src/formatting/date.types.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/formatting/date.types.ts#L45)
 
 Minute digits, e.g. `"2-digit"` → `07`.
 
@@ -45,9 +45,9 @@ Minute digits, e.g. `"2-digit"` → `07`.
 
 ### month?
 
-&gt; `optional` **month?**: `"short"` \| `"long"` \| `"numeric"`
+> `optional` **month?**: `"short"` \| `"long"` \| `"numeric"`
 
-Defined in: [packages/helpers/src/formatting/date.types.ts:36](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/formatting/date.types.ts#L36)
+Defined in: [packages/helpers/src/formatting/date.types.ts:37](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/formatting/date.types.ts#L37)
 
 `"short"` → `Jan`, `"long"` → `January`, `"numeric"` → `1`.
 
@@ -55,8 +55,8 @@ Defined in: [packages/helpers/src/formatting/date.types.ts:36](https://github.co
 
 ### year?
 
-&gt; `optional` **year?**: `"numeric"` \| `"2-digit"`
+> `optional` **year?**: `"numeric"` \| `"2-digit"`
 
-Defined in: [packages/helpers/src/formatting/date.types.ts:38](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/formatting/date.types.ts#L38)
+Defined in: [packages/helpers/src/formatting/date.types.ts:39](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/formatting/date.types.ts#L39)
 
 `"numeric"` → `2023`, `"2-digit"` → `23`.

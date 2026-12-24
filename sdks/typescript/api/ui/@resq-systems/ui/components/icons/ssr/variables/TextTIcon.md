@@ -1,6 +1,6 @@
 # Variable: TextTIcon
 
-&gt; `const` **TextTIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TextTIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TextT.d.ts:10
 

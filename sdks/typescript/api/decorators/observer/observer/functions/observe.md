@@ -28,9 +28,9 @@ If called with an unsupported argument combination.
 
 ## Call Signature
 
-&gt; **observe**(`target`, `propertyKey`): `void`
+> **observe**(`target`, `propertyKey`): `void`
 
-Defined in: [observer/observer.ts:82](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/observer/observer.ts#L82)
+Defined in: [observer/observer.ts:319](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/observer/observer.ts#L319)
 
 Observe every assignment to a property, logging each new value to the console.
 
@@ -38,6 +38,14 @@ Redefines the property on `target` (the prototype) with a getter/setter pair via
 `Object.defineProperty`, and writes to `console.log` on every assignment. The
 backing value is held in a single closure shared by the prototype, so all
 instances read and write the same slot rather than getting per-instance storage.
+
+Works as-is under assign semantics for class fields (`useDefineForClassFields:
+false`, or a target below ES2022 with `experimentalDecorators`). Under define
+semantics an initialised field is created as an own data property on each
+instance, which shadows the prototype accessor, so the setter and callback never
+run — a legacy property decorator cannot prevent that, so also decorate the class
+with [observed](./observed), which re-installs the observer on each instance after
+construction.
 
 ### Parameters
 
@@ -72,9 +80,9 @@ counter.value = 10; // Logs: "setting property Counter#value = 10".
 
 ## Call Signature
 
-&gt; **observe**\<`T`\>(`cb`): `PropertyDecorator`
+> **observe**\<`T`\>(`cb`): `PropertyDecorator`
 
-Defined in: [observer/observer.ts:115](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/observer/observer.ts#L115)
+Defined in: [observer/observer.ts:352](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/observer/observer.ts#L352)
 
 Observe every assignment to a property and invoke `cb` with each new value.
 

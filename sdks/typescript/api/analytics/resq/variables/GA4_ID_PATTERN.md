@@ -1,8 +1,8 @@
 # Variable: GA4\_ID\_PATTERN
 
-&gt; `const` **GA4\_ID\_PATTERN**: `RegExp`
+> `const` **GA4\_ID\_PATTERN**: `RegExp`
 
-Defined in: [resq.ts:83](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/resq.ts#L83)
+Defined in: [resq.ts:83](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/resq.ts#L83)
 
 Strict GA4 Measurement ID shape per Google's documented format:
 `G-` followed by 6–32 uppercase ASCII letters / digits.

@@ -1,8 +1,8 @@
 # Type Alias: Ga4MeasurementId
 
-&gt; **Ga4MeasurementId** = `Brand`\<`string`, `"Ga4MeasurementId"`\>
+> **Ga4MeasurementId** = `Brand`\<`string`, `"Ga4MeasurementId"`\>
 
-Defined in: [resq.ts:70](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/resq.ts#L70)
+Defined in: [resq.ts:70](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/resq.ts#L70)
 
 A GA4 Measurement ID that has been validated against [GA4\_ID\_PATTERN](../variables/GA4_ID_PATTERN).
 

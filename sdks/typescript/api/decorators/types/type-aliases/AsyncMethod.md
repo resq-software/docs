@@ -1,8 +1,8 @@
 # Type Alias: AsyncMethod\<D, A\>
 
-&gt; **AsyncMethod**\<`D`, `A`\> = (...`args`) =&gt; `Promise`\<`D`\>
+> **AsyncMethod**\<`D`, `A`\> = (...`args`) =&gt; `Promise`\<`D`\>
 
-Defined in: [types.ts:92](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/types.ts#L92)
+Defined in: [types.ts:93](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/types.ts#L93)
 
 A generic async method type.
 

@@ -1,6 +1,6 @@
 # Interface: LogEntry
 
-Defined in: [logger.types.ts:109](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L109)
+Defined in: [logger.types.ts:110](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L110)
 
 A structured log entry as delivered to every registered [LogTransport](./LogTransport).
 
@@ -12,9 +12,9 @@ read-only rather than mutate the shared entry.
 
 ### context
 
-&gt; **context**: `string`
+> **context**: `string`
 
-Defined in: [logger.types.ts:115](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L115)
+Defined in: [logger.types.ts:116](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L116)
 
 Logger context/category that emitted the entry.
 
@@ -22,9 +22,9 @@ Logger context/category that emitted the entry.
 
 ### data?
 
-&gt; `optional` **data?**: [`LogData`](./LogData)
+> `optional` **data?**: [`LogData`](./LogData)
 
-Defined in: [logger.types.ts:122](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L122)
+Defined in: [logger.types.ts:123](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L123)
 
 Structured payload. Absent when no data was passed *or* the passed object
 was empty — an empty bag is dropped rather than emitted as `{}`.
@@ -33,9 +33,9 @@ was empty — an empty bag is dropped rather than emitted as `{}`.
 
 ### environment
 
-&gt; **environment**: `"client"` \| `"server"`
+> **environment**: `"client"` \| `"server"`
 
-Defined in: [logger.types.ts:127](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L127)
+Defined in: [logger.types.ts:128](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L128)
 
 Where the entry originated, derived from `typeof window`: `"server"` when
 `window` is undefined, otherwise `"client"`.
@@ -44,9 +44,9 @@ Where the entry originated, derived from `typeof window`: `"server"` when
 
 ### level
 
-&gt; **level**: [`LogLevelString`](../type-aliases/LogLevelString)
+> **level**: [`LogLevelString`](../type-aliases/LogLevelString)
 
-Defined in: [logger.types.ts:113](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L113)
+Defined in: [logger.types.ts:114](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L114)
 
 Severity level of the entry.
 
@@ -54,9 +54,9 @@ Severity level of the entry.
 
 ### message
 
-&gt; **message**: `string`
+> **message**: `string`
 
-Defined in: [logger.types.ts:117](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L117)
+Defined in: [logger.types.ts:118](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L118)
 
 Human-readable log message.
 
@@ -64,8 +64,8 @@ Human-readable log message.
 
 ### timestamp
 
-&gt; **timestamp**: `string`
+> **timestamp**: `string`
 
-Defined in: [logger.types.ts:111](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L111)
+Defined in: [logger.types.ts:112](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L112)
 
 UTC timestamp in ISO-8601 (`Date#toISOString`), captured at dispatch time.

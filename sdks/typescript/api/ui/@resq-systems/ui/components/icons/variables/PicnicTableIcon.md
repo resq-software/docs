@@ -1,6 +1,6 @@
 # Variable: PicnicTableIcon
 
-&gt; `const` **PicnicTableIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PicnicTableIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PicnicTable.d.ts:10
 

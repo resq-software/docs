@@ -1,6 +1,6 @@
 # Variable: PencilLineIcon
 
-&gt; `const` **PencilLineIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PencilLineIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PencilLine.d.ts:10
 

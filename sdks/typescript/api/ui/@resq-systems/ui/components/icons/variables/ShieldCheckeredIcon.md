@@ -1,6 +1,6 @@
 # Variable: ShieldCheckeredIcon
 
-&gt; `const` **ShieldCheckeredIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ShieldCheckeredIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ShieldCheckered.d.ts:10
 

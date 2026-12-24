@@ -1,6 +1,6 @@
 # Variable: TextHFourIcon
 
-&gt; `const` **TextHFourIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TextHFourIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TextHFour.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: PlugsIcon
 
-&gt; `const` **PlugsIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PlugsIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Plugs.d.ts:10
 

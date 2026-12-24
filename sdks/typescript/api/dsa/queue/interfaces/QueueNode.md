@@ -1,6 +1,6 @@
 # Interface: QueueNode\<T\>
 
-Defined in: [queue.ts:28](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/queue.ts#L28)
+Defined in: [queue.ts:29](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/queue.ts#L29)
 
 A cell in the queue's singly-linked chain. Exposed because [Queue](../classes/Queue)
 fields reference it, but callers rarely construct one directly.
@@ -15,9 +15,9 @@ fields reference it, but callers rarely construct one directly.
 
 ### next
 
-&gt; **next**: `QueueNode`\<`T`\> \| `null`
+> **next**: `QueueNode`\<`T`\> \| `null`
 
-Defined in: [queue.ts:30](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/queue.ts#L30)
+Defined in: [queue.ts:31](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/queue.ts#L31)
 
 The next node toward the back of the queue, or `null` at the tail.
 
@@ -25,8 +25,8 @@ The next node toward the back of the queue, or `null` at the tail.
 
 ### value
 
-&gt; **value**: `T`
+> **value**: `T`
 
-Defined in: [queue.ts:32](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/queue.ts#L32)
+Defined in: [queue.ts:33](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/queue.ts#L33)
 
 The stored element, held by reference.

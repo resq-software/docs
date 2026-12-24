@@ -1,8 +1,8 @@
 # Type Alias: RateLimitDecision
 
-&gt; **RateLimitDecision** = *typeof* `RateLimitDecisionSchema.Type`
+> **RateLimitDecision** = *typeof* `RateLimitDecisionSchema.Type`
 
-Defined in: [decision.ts:90](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/decision.ts#L90)
+Defined in: [decision.ts:91](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/decision.ts#L91)
 
 The outcome of a rate-limit check.
 

@@ -1,6 +1,6 @@
 # Variable: StackIcon
 
-&gt; `const` **StackIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **StackIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Stack.d.ts:10
 

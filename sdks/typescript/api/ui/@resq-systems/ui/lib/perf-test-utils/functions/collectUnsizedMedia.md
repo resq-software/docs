@@ -1,8 +1,8 @@
 # Function: collectUnsizedMedia()
 
-&gt; **collectUnsizedMedia**(`element`, `acc?`): `string`[]
+> **collectUnsizedMedia**(`element`, `acc?`): `string`[]
 
-Defined in: [packages/ui/src/lib/perf-test-utils.ts:464](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/perf-test-utils.ts#L464)
+Defined in: [packages/ui/src/lib/perf-test-utils.ts:505](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/perf-test-utils.ts#L505)
 
 Checks whether replaced elements (img, video, iframe, canvas) have
 explicit dimensions — missing dimensions are the #1 cause of CLS.

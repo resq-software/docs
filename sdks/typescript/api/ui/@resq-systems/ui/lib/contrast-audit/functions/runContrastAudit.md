@@ -1,8 +1,8 @@
 # Function: runContrastAudit()
 
-&gt; **runContrastAudit**(`themes`, `pairs?`): `object`
+> **runContrastAudit**(`themes`, `pairs?`): `object`
 
-Defined in: [packages/ui/src/lib/contrast-audit.ts:696](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/contrast-audit.ts#L696)
+Defined in: [packages/ui/src/lib/contrast-audit.ts:699](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/contrast-audit.ts#L699)
 
 Run [auditTheme](./auditTheme) across every theme in `themes` and return
 an aggregate decision plus per-theme details.
@@ -32,11 +32,11 @@ Contrast pairs to enforce. Defaults to
 
 ### audits
 
-&gt; **audits**: [`ThemeAudit`](../interfaces/ThemeAudit)[]
+> **audits**: [`ThemeAudit`](../interfaces/ThemeAudit)[]
 
 ### globalPass
 
-&gt; **globalPass**: `boolean`
+> **globalPass**: `boolean`
 
 ## Throws
 

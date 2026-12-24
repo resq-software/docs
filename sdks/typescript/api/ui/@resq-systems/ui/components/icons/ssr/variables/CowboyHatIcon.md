@@ -1,6 +1,6 @@
 # Variable: CowboyHatIcon
 
-&gt; `const` **CowboyHatIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CowboyHatIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CowboyHat.d.ts:10
 

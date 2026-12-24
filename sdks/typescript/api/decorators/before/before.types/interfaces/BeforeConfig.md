@@ -1,6 +1,6 @@
 # Interface: BeforeConfig\<T\>
 
-Defined in: [before/before.types.ts:50](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/before/before.types.ts#L50)
+Defined in: [before/before.types.ts:51](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/before/before.types.ts#L51)
 
 Configuration options for the `@before` decorator.
 
@@ -39,9 +39,9 @@ The class owning the decorated method; constrains the `keyof T`
 
 ### func
 
-&gt; **func**: ((...`args`) =&gt; `unknown`) \| keyof `T`
+> **func**: ((...`args`) =&gt; `unknown`) \| keyof `T`
 
-Defined in: [before/before.types.ts:52](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/before/before.types.ts#L52)
+Defined in: [before/before.types.ts:53](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/before/before.types.ts#L53)
 
 The before function to execute, or the name of a method on the instance.
 
@@ -49,11 +49,13 @@ The before function to execute, or the name of a method on the instance.
 
 ### wait?
 
-&gt; `optional` **wait?**: `boolean`
+> `optional` **wait?**: `boolean`
 
-Defined in: [before/before.types.ts:59](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/before/before.types.ts#L59)
+Defined in: [before/before.types.ts:62](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/before/before.types.ts#L62)
 
 When `true`, the wrapper awaits the hook before running the method, so a
 hook that throws or rejects prevents the method from running (a guard).
 When `false` or absent (the default), the hook is fired without awaiting and
-the method runs regardless of the hook's outcome.
+the method runs regardless of the hook's outcome: a synchronous throw or an
+async rejection is reported to `console.error` (never re-raised, so it cannot
+crash the process) rather than aborting the call.

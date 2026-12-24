@@ -1,6 +1,6 @@
 # Variable: EraserIcon
 
-&gt; `const` **EraserIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **EraserIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Eraser.d.ts:10
 

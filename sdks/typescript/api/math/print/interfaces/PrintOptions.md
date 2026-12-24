@@ -1,6 +1,6 @@
 # Interface: PrintOptions
 
-Defined in: [packages/math/src/print.ts:35](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/print.ts#L35)
+Defined in: [packages/math/src/print.ts:36](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/print.ts#L36)
 
 Configuration for the expression pretty-printer.
 
@@ -8,8 +8,8 @@ Configuration for the expression pretty-printer.
 
 ### ascii?
 
-&gt; `readonly` `optional` **ascii?**: `boolean`
+> `readonly` `optional` **ascii?**: `boolean`
 
-Defined in: [packages/math/src/print.ts:37](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/print.ts#L37)
+Defined in: [packages/math/src/print.ts:38](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/print.ts#L38)
 
 Use ASCII-only symbols instead of Unicode. Default: false.

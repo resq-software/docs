@@ -1,6 +1,6 @@
 # Variable: PopcornIcon
 
-&gt; `const` **PopcornIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PopcornIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Popcorn.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: CameraRotateIcon
 
-&gt; `const` **CameraRotateIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CameraRotateIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CameraRotate.d.ts:10
 

@@ -1,8 +1,8 @@
 # Function: PictureInternal()
 
-&gt; **PictureInternal**\<`TRootElement`\>(`__namedParameters`): `Element`
+> **PictureInternal**\<`TRootElement`\>(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/picture/picture.tsx:229](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/picture/picture.tsx#L229)
+Defined in: [packages/ui/src/components/picture/picture.tsx:229](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/picture/picture.tsx#L229)
 
 Generic implementation of the Picture component. Prefer the [Picture](../variables/Picture)
 alias, which carries the overloaded call signatures (Picture.Type) that

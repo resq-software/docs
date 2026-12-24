@@ -1,7 +1,7 @@
 # Variable: SafeUrlSchema
 
-&gt; `const` **SafeUrlSchema**: `String`
+> `const` **SafeUrlSchema**: `String`
 
-Defined in: [sanitize.ts:82](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L82)
+Defined in: [sanitize.ts:115](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L115)
 
 Schema for a safe URL — validates URL format and restricts to safe protocols.

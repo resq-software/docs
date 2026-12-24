@@ -1,8 +1,8 @@
 # Type Alias: RateLimiterStats
 
-&gt; **RateLimiterStats** = *typeof* `RateLimiterStatsSchema.Type`
+> **RateLimiterStats** = *typeof* `RateLimiterStatsSchema.Type`
 
-Defined in: [throttle.ts:81](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L81)
+Defined in: [throttle.ts:82](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L82)
 
 Capacity snapshot for a keyless limiter, inferred from
 [RateLimiterStatsSchema](../variables/RateLimiterStatsSchema).

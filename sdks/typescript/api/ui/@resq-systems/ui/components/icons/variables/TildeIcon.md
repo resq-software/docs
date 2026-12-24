@@ -1,6 +1,6 @@
 # Variable: TildeIcon
 
-&gt; `const` **TildeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TildeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Tilde.d.ts:10
 

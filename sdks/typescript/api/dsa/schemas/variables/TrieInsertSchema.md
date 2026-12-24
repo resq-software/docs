@@ -1,7 +1,7 @@
 # Variable: TrieInsertSchema
 
-&gt; `const` **TrieInsertSchema**: `Struct`\<\{ `word`: `String`; \}\>
+> `const` **TrieInsertSchema**: `Struct`\<\{ `word`: `String`; \}\>
 
-Defined in: [schemas.ts:44](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/schemas.ts#L44)
+Defined in: [schemas.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/schemas.ts#L45)
 
 Validates input to a single Trie insertion (non-empty word).

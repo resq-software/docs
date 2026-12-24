@@ -1,6 +1,6 @@
 # Variable: VibrateIcon
 
-&gt; `const` **VibrateIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **VibrateIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Vibrate.d.ts:10
 

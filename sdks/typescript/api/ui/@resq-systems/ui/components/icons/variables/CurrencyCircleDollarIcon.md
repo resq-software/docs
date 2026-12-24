@@ -1,6 +1,6 @@
 # Variable: CurrencyCircleDollarIcon
 
-&gt; `const` **CurrencyCircleDollarIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CurrencyCircleDollarIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CurrencyCircleDollar.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: FileCIcon
 
-&gt; `const` **FileCIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FileCIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FileC.d.ts:10
 

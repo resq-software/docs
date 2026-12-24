@@ -1,6 +1,6 @@
 # Variable: AcornIcon
 
-&gt; `const` **AcornIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **AcornIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Acorn.d.ts:10
 

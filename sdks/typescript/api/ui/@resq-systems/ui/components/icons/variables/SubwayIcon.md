@@ -1,6 +1,6 @@
 # Variable: SubwayIcon
 
-&gt; `const` **SubwayIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SubwayIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Subway.d.ts:10
 

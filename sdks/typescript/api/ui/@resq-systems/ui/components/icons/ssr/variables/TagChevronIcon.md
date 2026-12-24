@@ -1,6 +1,6 @@
 # Variable: TagChevronIcon
 
-&gt; `const` **TagChevronIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TagChevronIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TagChevron.d.ts:10
 

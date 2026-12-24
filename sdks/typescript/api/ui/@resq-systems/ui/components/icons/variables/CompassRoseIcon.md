@@ -1,6 +1,6 @@
 # Variable: CompassRoseIcon
 
-&gt; `const` **CompassRoseIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CompassRoseIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CompassRose.d.ts:10
 

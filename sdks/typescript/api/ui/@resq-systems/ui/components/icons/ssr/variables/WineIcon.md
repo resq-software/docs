@@ -1,6 +1,6 @@
 # Variable: WineIcon
 
-&gt; `const` **WineIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WineIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Wine.d.ts:10
 

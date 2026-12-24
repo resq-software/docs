@@ -1,13 +1,18 @@
 # Class: KeyedThrottle\<T\>
 
-Defined in: [throttle.ts:314](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L314)
+Defined in: [throttle.ts:398](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L398)
 
 Per-key throttle manager — wraps [throttle](../functions/throttle) with a `Map` keyed
 by user-supplied identifiers so different keys throttle independently.
 
 Use cases: per-endpoint throttles, per-user click handlers,
-per-document save buffers. Memory grows with the number of distinct
-keys; call [cancel](#cancel) or [cancelAll](#cancelall) to free resources.
+per-document save buffers. Memory is bounded by `maxKeys` (default 10000,
+must be a positive integer): the least-recently-used key is evicted when the
+bound is exceeded, and **eviction cancels that key's pending trailing call and
+forgets its throttle window**. The "at most once per interval" guarantee
+therefore only holds while a key stays among the most recent `maxKeys` keys; an
+evicted key's next call executes immediately. Call [cancel](#cancel) or
+[cancelAll](#cancelall) to free resources explicitly.
 
 ## Example
 
@@ -29,9 +34,9 @@ Function being throttled.
 
 ### Constructor
 
-&gt; **new KeyedThrottle**\<`T`\>(`func`, `wait`, `options?`): `KeyedThrottle`\<`T`\>
+> **new KeyedThrottle**\<`T`\>(`func`, `wait`, `options?`): `KeyedThrottle`\<`T`\>
 
-Defined in: [throttle.ts:330](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L330)
+Defined in: [throttle.ts:416](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L416)
 
 #### Parameters
 
@@ -53,19 +58,24 @@ Throttle window in milliseconds.
 `object` & `object` = `{}`
 
 Forwarded to [throttle](../functions/throttle) for each key's
-  internal throttled wrapper. Supports `maxKeys` configuration.
+  internal throttled wrapper. `maxKeys` (default 10000) bounds the number
+  of tracked keys.
 
 #### Returns
 
 `KeyedThrottle`\<`T`\>
 
+#### Throws
+
+If `maxKeys` is not a positive integer.
+
 ## Methods
 
 ### cancel()
 
-&gt; **cancel**(`key`): `void`
+> **cancel**(`key`): `void`
 
-Defined in: [throttle.ts:366](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L366)
+Defined in: [throttle.ts:453](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L453)
 
 Cancel any pending trailing-edge call for `key` and drop the
 bucket from the map. The next `execute(key, …)` will start fresh.
@@ -84,9 +94,9 @@ bucket from the map. The next `execute(key, …)` will start fresh.
 
 ### cancelAll()
 
-&gt; **cancelAll**(): `void`
+> **cancelAll**(): `void`
 
-Defined in: [throttle.ts:375](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L375)
+Defined in: [throttle.ts:462](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L462)
 
 Cancel and drop every bucket.
 
@@ -98,9 +108,9 @@ Cancel and drop every bucket.
 
 ### execute()
 
-&gt; **execute**(`key`, ...`args`): `ReturnType`\<`T`\> \| `undefined`
+> **execute**(`key`, ...`args`): `ReturnType`\<`T`\> \| `undefined`
 
-Defined in: [throttle.ts:351](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L351)
+Defined in: [throttle.ts:438](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L438)
 
 Invoke `func` under the throttle bucket associated with `key`,
 lazily creating that bucket on first call.
@@ -127,15 +137,23 @@ Whatever the throttled call returns this tick — either
 
 ### getStats()
 
-&gt; **getStats**(): [`KeyedStats`](../type-aliases/KeyedStats)
+> **getStats**(): `object`
 
-Defined in: [throttle.ts:388](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L388)
+Defined in: [throttle.ts:475](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L475)
 
 Snapshot of currently-tracked keys.
 
 #### Returns
 
-[`KeyedStats`](../type-aliases/KeyedStats)
+`object`
 
 `{ activeKeys, keys }`. The `keys` array is a one-shot
   copy and not kept in sync with future mutations.
+
+##### activeKeys
+
+> `readonly` **activeKeys**: `number` = `S.Number`
+
+##### keys
+
+> `readonly` **keys**: readonly `string`[]

@@ -1,8 +1,8 @@
 # Function: assertNever()
 
-&gt; **assertNever**(`x`): `never`
+> **assertNever**(`x`): `never`
 
-Defined in: [\_assert.ts:47](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/_assert.ts#L47)
+Defined in: [\_assert.ts:48](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/_assert.ts#L48)
 
 Exhaustiveness guard for discriminated unions.
 

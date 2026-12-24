@@ -1,6 +1,6 @@
 # Variable: JeepIcon
 
-&gt; `const` **JeepIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **JeepIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Jeep.d.ts:10
 

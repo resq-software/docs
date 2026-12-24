@@ -1,6 +1,6 @@
 # Variable: KeyholeIcon
 
-&gt; `const` **KeyholeIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **KeyholeIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Keyhole.d.ts:10
 

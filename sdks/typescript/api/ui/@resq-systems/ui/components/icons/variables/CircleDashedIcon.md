@@ -1,6 +1,6 @@
 # Variable: CircleDashedIcon
 
-&gt; `const` **CircleDashedIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CircleDashedIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CircleDashed.d.ts:10
 

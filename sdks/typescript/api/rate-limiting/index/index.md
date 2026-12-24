@@ -128,6 +128,18 @@ Re-exports [RedisRateLimitStore](../rate-limit/classes/RedisRateLimitStore)
 
 ***
 
+### RedisRateLimitStoreOptions
+
+Re-exports [RedisRateLimitStoreOptions](../rate-limit/interfaces/RedisRateLimitStoreOptions)
+
+***
+
+### RedisTimeoutPolicy
+
+Re-exports [RedisTimeoutPolicy](../rate-limit/type-aliases/RedisTimeoutPolicy)
+
+***
+
 ### SlidingWindowCounter
 
 Re-exports [SlidingWindowCounter](../throttle/classes/SlidingWindowCounter)

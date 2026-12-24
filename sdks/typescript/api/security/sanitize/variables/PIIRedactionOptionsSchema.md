@@ -1,7 +1,7 @@
 # Variable: PIIRedactionOptionsSchema
 
-&gt; `const` **PIIRedactionOptionsSchema**: `Struct`\<\{ `redactCreditCards`: `optional`\<`Boolean`\>; `redactDates`: `optional`\<`Boolean`\>; `redactEmails`: `optional`\<`Boolean`\>; `redactIPs`: `optional`\<`Boolean`\>; `redactPhones`: `optional`\<`Boolean`\>; `redactSSN`: `optional`\<`Boolean`\>; \}\>
+> `const` **PIIRedactionOptionsSchema**: `Struct`\<\{ `redactCreditCards`: `optional`\<`Boolean`\>; `redactDates`: `optional`\<`Boolean`\>; `redactEmails`: `optional`\<`Boolean`\>; `redactIPs`: `optional`\<`Boolean`\>; `redactPhones`: `optional`\<`Boolean`\>; `redactSSN`: `optional`\<`Boolean`\>; \}\>
 
-Defined in: [sanitize.ts:54](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L54)
+Defined in: [sanitize.ts:55](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L55)
 
 Schema for the per-category toggles that drive [redactPII](../functions/redactPII).

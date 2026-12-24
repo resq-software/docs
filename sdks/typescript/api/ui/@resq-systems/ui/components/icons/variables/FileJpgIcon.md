@@ -1,6 +1,6 @@
 # Variable: FileJpgIcon
 
-&gt; `const` **FileJpgIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FileJpgIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FileJpg.d.ts:10
 

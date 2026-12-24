@@ -1,5 +1,7 @@
 # @resq-systems/map
 
+> **Version:** `v4.0.1` · **Ref:** `@resq-systems/map@4.0.1` · **Source:** [`resq-software/npm`](https://github.com/resq-software/npm)
+
 ## Modules
 
 - [asset](./asset)

@@ -1,6 +1,6 @@
 # Variable: TrophyIcon
 
-&gt; `const` **TrophyIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TrophyIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Trophy.d.ts:10
 

@@ -1,6 +1,6 @@
 # Interface: LitExpr
 
-Defined in: [packages/math/src/ast.ts:54](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L54)
+Defined in: [packages/math/src/ast.ts:55](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L55)
 
 Literal value node (number, set, bool, function, or record).
 
@@ -8,14 +8,14 @@ Literal value node (number, set, bool, function, or record).
 
 ### kind
 
-&gt; `readonly` **kind**: `"lit"`
+> `readonly` **kind**: `"lit"`
 
-Defined in: [packages/math/src/ast.ts:55](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L55)
+Defined in: [packages/math/src/ast.ts:56](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L56)
 
 ***
 
 ### value
 
-&gt; `readonly` **value**: [`Value`](../../value/type-aliases/Value)
+> `readonly` **value**: [`Value`](../../value/type-aliases/Value)
 
-Defined in: [packages/math/src/ast.ts:56](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L56)
+Defined in: [packages/math/src/ast.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L57)

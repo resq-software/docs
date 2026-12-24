@@ -1,6 +1,6 @@
 # Variable: StampIcon
 
-&gt; `const` **StampIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **StampIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Stamp.d.ts:10
 

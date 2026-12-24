@@ -1,5 +1,7 @@
 # @resq-systems/decorators
 
+> **Version:** `v0.5.2` · **Ref:** `@resq-systems/decorators@0.5.2` · **Source:** [`resq-software/npm`](https://github.com/resq-software/npm)
+
 ## Modules
 
 - [\_assert](./assert)
@@ -35,6 +37,7 @@
 - [index](./index)
 - [memoize](./memoize)
 - [memoize-async](./memoize-async)
+- [memoize-async/expiry-ledger](./memoize-async/expiry-ledger)
 - [memoize-async/memoize-async](./memoize-async/memoize-async)
 - [memoize-async/memoize-async.fn](./memoize-async/memoize-async.fn)
 - [memoize-async/memoize-async.types](./memoize-async/memoize-async.types)

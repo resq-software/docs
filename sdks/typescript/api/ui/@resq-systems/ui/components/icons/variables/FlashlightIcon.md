@@ -1,6 +1,6 @@
 # Variable: FlashlightIcon
 
-&gt; `const` **FlashlightIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FlashlightIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Flashlight.d.ts:10
 

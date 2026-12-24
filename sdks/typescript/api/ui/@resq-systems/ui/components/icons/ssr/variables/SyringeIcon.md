@@ -1,6 +1,6 @@
 # Variable: SyringeIcon
 
-&gt; `const` **SyringeIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SyringeIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Syringe.d.ts:10
 

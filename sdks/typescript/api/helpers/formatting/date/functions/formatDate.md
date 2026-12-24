@@ -1,8 +1,8 @@
 # Function: formatDate()
 
-&gt; **formatDate**(`date`, `options?`): `string`
+> **formatDate**(`date`, `options?`): `string`
 
-Defined in: [packages/helpers/src/formatting/date.ts:45](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/formatting/date.ts#L45)
+Defined in: [packages/helpers/src/formatting/date.ts:46](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/formatting/date.ts#L46)
 
 Format a date to a consistent, UTC-fixed string to prevent hydration
 mismatches. Invalid dates return `"Invalid date"` rather than throwing.

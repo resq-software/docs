@@ -1,13 +1,11 @@
 # Function: validateSafeText()
 
-&gt; **validateSafeText**(`input`): `boolean`
+> **validateSafeText**(`input`): `boolean`
 
-Defined in: [validators.ts:594](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L594)
+Defined in: [validators.ts:1042](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L1042)
 
-Boolean refinement helper for use with `zod.string().refine(...)`,
-`effect/Schema.filter(...)`, or any predicate-based validator.
-
-Equivalent to `isSafeInput(input)` with default config.
+Refinement helper for `zod.string().refine(...)`, `effect/Schema.filter(...)`, or
+any predicate-based validator. Equivalent to [isSafeInput](./isSafeInput) with defaults.
 
 ## Parameters
 
@@ -15,6 +13,10 @@ Equivalent to `isSafeInput(input)` with default config.
 
 `string`
 
+String to test.
+
 ## Returns
 
 `boolean`
+
+`true` when no detector fires.

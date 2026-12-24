@@ -1,6 +1,6 @@
 # Variable: PottedPlantIcon
 
-&gt; `const` **PottedPlantIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PottedPlantIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PottedPlant.d.ts:10
 

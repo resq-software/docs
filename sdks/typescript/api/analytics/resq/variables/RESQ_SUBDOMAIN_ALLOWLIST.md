@@ -1,8 +1,8 @@
 # Variable: RESQ\_SUBDOMAIN\_ALLOWLIST
 
-&gt; `const` **RESQ\_SUBDOMAIN\_ALLOWLIST**: readonly \[`"resq.software"`, `"research.resq.software"`, `"viz.resq.software"`\]
+> `const` **RESQ\_SUBDOMAIN\_ALLOWLIST**: readonly \[`"resq.software"`, `"research.resq.software"`, `"viz.resq.software"`\]
 
-Defined in: [resq.ts:46](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/resq.ts#L46)
+Defined in: [resq.ts:46](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/resq.ts#L46)
 
 Cross-subdomain allow-list for GA4 cross-domain linking.
 

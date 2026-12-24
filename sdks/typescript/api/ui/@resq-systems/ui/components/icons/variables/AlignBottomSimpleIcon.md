@@ -1,6 +1,6 @@
 # Variable: AlignBottomSimpleIcon
 
-&gt; `const` **AlignBottomSimpleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **AlignBottomSimpleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/AlignBottomSimple.d.ts:10
 

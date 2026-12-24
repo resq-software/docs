@@ -1,6 +1,6 @@
 # Variable: TextboxIcon
 
-&gt; `const` **TextboxIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TextboxIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Textbox.d.ts:10
 

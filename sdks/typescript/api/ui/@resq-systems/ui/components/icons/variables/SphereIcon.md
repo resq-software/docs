@@ -1,6 +1,6 @@
 # Variable: SphereIcon
 
-&gt; `const` **SphereIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SphereIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Sphere.d.ts:10
 

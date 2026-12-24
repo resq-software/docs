@@ -1,6 +1,6 @@
 # Variable: CellSignalNoneIcon
 
-&gt; `const` **CellSignalNoneIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CellSignalNoneIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CellSignalNone.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: AmbulanceIcon
 
-&gt; `const` **AmbulanceIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **AmbulanceIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Ambulance.d.ts:10
 

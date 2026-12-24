@@ -1,6 +1,6 @@
 # Variable: SoundcloudLogoIcon
 
-&gt; `const` **SoundcloudLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SoundcloudLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SoundcloudLogo.d.ts:10
 

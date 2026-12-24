@@ -1,6 +1,6 @@
 # Variable: EmptyIcon
 
-&gt; `const` **EmptyIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **EmptyIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Empty.d.ts:10
 

@@ -1,8 +1,8 @@
 # Function: delayFn()
 
-&gt; **delayFn**\<`D`, `A`\>(`originalMethod`, `delayMs`): [`Method`](../../../types/type-aliases/Method)\<`void`, `A`\>
+> **delayFn**\<`D`, `A`\>(`originalMethod`, `delayMs`): [`Method`](../../../types/type-aliases/Method)\<`void`, `A`\>
 
-Defined in: [delay/delay.fn.ts:59](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/delay/delay.fn.ts#L59)
+Defined in: [delay/delay.fn.ts:60](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/delay/delay.fn.ts#L60)
 
 Wraps a method to delay its execution by the specified time.
 

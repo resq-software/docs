@@ -1,6 +1,6 @@
 # Variable: GitForkIcon
 
-&gt; `const` **GitForkIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GitForkIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GitFork.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: MapPinSimpleIcon
 
-&gt; `const` **MapPinSimpleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MapPinSimpleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/MapPinSimple.d.ts:10
 

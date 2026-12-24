@@ -1,8 +1,8 @@
 # Function: throttle()
 
-&gt; **throttle**\<`T`\>(`delayMs`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
+> **throttle**\<`T`\>(`delayMs`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
 
-Defined in: [throttle/throttle.ts:62](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/throttle/throttle.ts#L62)
+Defined in: [throttle/throttle.ts:63](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/throttle/throttle.ts#L63)
 
 Throttle a method to at most one call per `delayMs`; calls made during the
 cooldown are dropped.

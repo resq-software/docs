@@ -1,6 +1,6 @@
 # Variable: PlaylistIcon
 
-&gt; `const` **PlaylistIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PlaylistIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Playlist.d.ts:10
 

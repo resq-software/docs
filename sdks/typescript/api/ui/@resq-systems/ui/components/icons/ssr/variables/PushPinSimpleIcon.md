@@ -1,6 +1,6 @@
 # Variable: PushPinSimpleIcon
 
-&gt; `const` **PushPinSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PushPinSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PushPinSimple.d.ts:10
 

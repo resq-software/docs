@@ -1,8 +1,8 @@
 # Type Alias: Channel
 
-&gt; **Channel** = `NumberRange`\<`0`, `255`\>
+> **Channel** = `NumberRange`\<`0`, `255`\>
 
-Defined in: [packages/ui/src/lib/get-contrasting-color.types.ts:33](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/get-contrasting-color.types.ts#L33)
+Defined in: [packages/ui/src/lib/get-contrasting-color.types.ts:34](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/get-contrasting-color.types.ts#L34)
 
 A single 8-bit color channel: an integer in the **inclusive** range `0–255`.
 

@@ -1,6 +1,6 @@
 # Variable: ArrowUDownLeftIcon
 
-&gt; `const` **ArrowUDownLeftIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ArrowUDownLeftIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ArrowUDownLeft.d.ts:10
 

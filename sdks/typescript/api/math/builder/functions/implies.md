@@ -1,8 +1,8 @@
 # Function: implies()
 
-&gt; **implies**(`a`, `b`): [`Expr`](../../ast/type-aliases/Expr)
+> **implies**(`a`, `b`): [`Expr`](../../ast/type-aliases/Expr)
 
-Defined in: [packages/math/src/builder.ts:166](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/builder.ts#L166)
+Defined in: [packages/math/src/builder.ts:167](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/builder.ts#L167)
 
 Material conditional: `p ⇒ q`.
 

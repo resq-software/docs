@@ -1,6 +1,6 @@
 # Variable: FileVideoIcon
 
-&gt; `const` **FileVideoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FileVideoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FileVideo.d.ts:10
 

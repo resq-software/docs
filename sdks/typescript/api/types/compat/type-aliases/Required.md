@@ -1,8 +1,8 @@
 # Type Alias: Required\<T, K\>
 
-&gt; **Required**\<`T`, `K`\> = [`Simplify`](../../object/type-aliases/Simplify)\<`Omit`\<`T`, `K`\> & `{ [P in K]-?: T[P] }`\>
+> **Required**\<`T`, `K`\> = [`Simplify`](../../object/type-aliases/Simplify)\<`Omit`\<`T`, `K`\> & `{ [P in K]-?: T[P] }`\>
 
-Defined in: [compat.ts:77](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/compat.ts#L77)
+Defined in: [packages/types/src/compat.ts:78](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/compat.ts#L78)
 
 Make the keys `K` of `T` required while leaving the rest untouched — the
 partial-application counterpart of the global `Required`, which has no

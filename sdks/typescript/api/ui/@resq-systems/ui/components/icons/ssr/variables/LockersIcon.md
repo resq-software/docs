@@ -1,6 +1,6 @@
 # Variable: LockersIcon
 
-&gt; `const` **LockersIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LockersIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Lockers.d.ts:10
 

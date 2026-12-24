@@ -1,6 +1,6 @@
 # Variable: FilmStripIcon
 
-&gt; `const` **FilmStripIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FilmStripIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FilmStrip.d.ts:10
 

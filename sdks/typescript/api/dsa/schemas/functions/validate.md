@@ -1,8 +1,8 @@
 # Function: validate()
 
-&gt; **validate**\<`T`\>(`schema`, `input`): `T`\[`"Type"`\]
+> **validate**\<`T`\>(`schema`, `input`): `T`\[`"Type"`\]
 
-Defined in: [schemas.ts:176](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/schemas.ts#L176)
+Defined in: [schemas.ts:177](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/schemas.ts#L177)
 
 Decode `input` against `schema` synchronously, throwing on failure.
 

@@ -1,6 +1,6 @@
 # Interface: CRelExpr
 
-Defined in: [packages/math/src/ast.ts:206](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L206)
+Defined in: [packages/math/src/ast.ts:207](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L207)
 
 Compiled relational comparison.
 
@@ -8,30 +8,30 @@ Compiled relational comparison.
 
 ### kind
 
-&gt; `readonly` **kind**: `"relation"`
+> `readonly` **kind**: `"relation"`
 
-Defined in: [packages/math/src/ast.ts:207](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L207)
+Defined in: [packages/math/src/ast.ts:208](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L208)
 
 ***
 
 ### left
 
-&gt; `readonly` **left**: [`CompiledExpr`](../type-aliases/CompiledExpr)
+> `readonly` **left**: [`CompiledExpr`](../type-aliases/CompiledExpr)
 
-Defined in: [packages/math/src/ast.ts:209](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L209)
+Defined in: [packages/math/src/ast.ts:210](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L210)
 
 ***
 
 ### op
 
-&gt; `readonly` **op**: [`RelOp`](../type-aliases/RelOp)
+> `readonly` **op**: [`RelOp`](../type-aliases/RelOp)
 
-Defined in: [packages/math/src/ast.ts:208](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L208)
+Defined in: [packages/math/src/ast.ts:209](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L209)
 
 ***
 
 ### right
 
-&gt; `readonly` **right**: [`CompiledExpr`](../type-aliases/CompiledExpr)
+> `readonly` **right**: [`CompiledExpr`](../type-aliases/CompiledExpr)
 
-Defined in: [packages/math/src/ast.ts:210](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L210)
+Defined in: [packages/math/src/ast.ts:211](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L211)

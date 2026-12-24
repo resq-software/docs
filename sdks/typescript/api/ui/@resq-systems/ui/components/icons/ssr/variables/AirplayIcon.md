@@ -1,6 +1,6 @@
 # Variable: AirplayIcon
 
-&gt; `const` **AirplayIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **AirplayIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Airplay.d.ts:10
 

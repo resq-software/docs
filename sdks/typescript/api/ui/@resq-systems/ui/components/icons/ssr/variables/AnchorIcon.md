@@ -1,6 +1,6 @@
 # Variable: AnchorIcon
 
-&gt; `const` **AnchorIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **AnchorIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Anchor.d.ts:10
 

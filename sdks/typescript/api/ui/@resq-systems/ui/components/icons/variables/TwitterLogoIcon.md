@@ -1,6 +1,6 @@
 # Variable: TwitterLogoIcon
 
-&gt; `const` **TwitterLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TwitterLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TwitterLogo.d.ts:10
 

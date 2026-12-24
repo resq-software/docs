@@ -1,8 +1,13 @@
 # @resq-systems/email-templates
 
+> **Version:** `v2.0.1` · **Ref:** `@resq-systems/email-templates@2.0.1` · **Source:** [`resq-software/npm`](https://github.com/resq-software/npm)
+
 ## Modules
 
 - [contract](./contract)
+- [email-design-contract](./email-design-contract)
+- [email-design-contract-core](./email-design-contract-core)
+- [email-design-contract-integrity](./email-design-contract-integrity)
 - [emails](./emails)
 - [emails/incident-alert](./emails/incident-alert)
 - [emails/mission-approval](./emails/mission-approval)

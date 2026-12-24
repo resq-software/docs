@@ -1,6 +1,6 @@
 # Variable: PlaceholderIcon
 
-&gt; `const` **PlaceholderIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PlaceholderIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Placeholder.d.ts:10
 

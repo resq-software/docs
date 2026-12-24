@@ -1,6 +1,6 @@
 # Variable: ToteSimpleIcon
 
-&gt; `const` **ToteSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ToteSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ToteSimple.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: MusicNoteSimpleIcon
 
-&gt; `const` **MusicNoteSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MusicNoteSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/MusicNoteSimple.d.ts:10
 

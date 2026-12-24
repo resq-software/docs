@@ -1,8 +1,8 @@
 # Function: asSet()
 
-&gt; **asSet**(`v`, `context?`): `ReadonlySet`\<`number`\>
+> **asSet**(`v`, `context?`): `ReadonlySet`\<`number`\>
 
-Defined in: [packages/math/src/value.ts:138](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/value.ts#L138)
+Defined in: [packages/math/src/value.ts:139](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/value.ts#L139)
 
 Extract the `ReadonlySet<number>` from a `set` value, or throw [SortError](../../error/classes/SortError).
 

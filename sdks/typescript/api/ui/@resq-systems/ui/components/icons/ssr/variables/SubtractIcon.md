@@ -1,6 +1,6 @@
 # Variable: SubtractIcon
 
-&gt; `const` **SubtractIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SubtractIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Subtract.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: GitMergeIcon
 
-&gt; `const` **GitMergeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GitMergeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GitMerge.d.ts:10
 

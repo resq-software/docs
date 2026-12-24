@@ -1,6 +1,6 @@
 # Variable: CalculatorIcon
 
-&gt; `const` **CalculatorIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CalculatorIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Calculator.d.ts:10
 

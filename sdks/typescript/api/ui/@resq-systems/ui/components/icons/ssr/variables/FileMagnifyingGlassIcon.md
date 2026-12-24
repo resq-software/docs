@@ -1,6 +1,6 @@
 # Variable: FileMagnifyingGlassIcon
 
-&gt; `const` **FileMagnifyingGlassIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FileMagnifyingGlassIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FileMagnifyingGlass.d.ts:10
 

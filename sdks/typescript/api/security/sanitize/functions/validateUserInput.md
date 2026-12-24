@@ -1,8 +1,8 @@
 # Function: validateUserInput()
 
-&gt; **validateUserInput**(`input`, `maxLength?`, `allowHtml?`): `string`
+> **validateUserInput**(`input`, `maxLength?`, `allowHtml?`): `string`
 
-Defined in: [sanitize.ts:459](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L459)
+Defined in: [sanitize.ts:569](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L569)
 
 Validates and sanitizes generic user input by trimming, removing HTML tags (unless allowed),
 normalizing whitespace, and removing dangerous patterns to prevent XSS and basic injection flaws.

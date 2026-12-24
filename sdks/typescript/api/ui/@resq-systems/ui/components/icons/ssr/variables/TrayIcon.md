@@ -1,6 +1,6 @@
 # Variable: TrayIcon
 
-&gt; `const` **TrayIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TrayIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Tray.d.ts:10
 

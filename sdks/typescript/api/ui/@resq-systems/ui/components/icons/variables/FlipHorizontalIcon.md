@@ -1,6 +1,6 @@
 # Variable: FlipHorizontalIcon
 
-&gt; `const` **FlipHorizontalIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FlipHorizontalIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FlipHorizontal.d.ts:10
 

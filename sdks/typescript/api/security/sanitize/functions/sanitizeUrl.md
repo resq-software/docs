@@ -1,8 +1,8 @@
 # Function: sanitizeUrl()
 
-&gt; **sanitizeUrl**(`url`, `allowedProtocols?`): `string`
+> **sanitizeUrl**(`url`, `allowedProtocols?`): `string`
 
-Defined in: [sanitize.ts:297](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L297)
+Defined in: [sanitize.ts:340](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L340)
 
 Validates and sanitizes a user-supplied URL, ensuring it conforms to allowed protocols
 and is not a vector for injection attacks like `javascript:` or `data:`.

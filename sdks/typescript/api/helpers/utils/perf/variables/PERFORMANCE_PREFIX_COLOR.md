@@ -1,8 +1,8 @@
 # Variable: PERFORMANCE\_PREFIX\_COLOR
 
-&gt; `const` **PERFORMANCE\_PREFIX\_COLOR**: `string` = `PERFORMANCE_COLORS.Good`
+> `const` **PERFORMANCE\_PREFIX\_COLOR**: `string` = `PERFORMANCE_COLORS.Good`
 
-Defined in: [packages/helpers/src/utils/perf.ts:44](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/perf.ts#L44)
+Defined in: [packages/helpers/src/utils/perf.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/perf.ts#L45)
 
 Default color for performance measurement log prefixes.
 Uses the 'Good' performance color for console output styling.

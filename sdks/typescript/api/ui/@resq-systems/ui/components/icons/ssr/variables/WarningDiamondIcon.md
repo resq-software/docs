@@ -1,6 +1,6 @@
 # Variable: WarningDiamondIcon
 
-&gt; `const` **WarningDiamondIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WarningDiamondIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/WarningDiamond.d.ts:10
 

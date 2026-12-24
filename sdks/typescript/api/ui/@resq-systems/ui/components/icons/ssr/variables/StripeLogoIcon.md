@@ -1,6 +1,6 @@
 # Variable: StripeLogoIcon
 
-&gt; `const` **StripeLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **StripeLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/StripeLogo.d.ts:10
 

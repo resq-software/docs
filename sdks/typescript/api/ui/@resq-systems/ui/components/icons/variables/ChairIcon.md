@@ -1,6 +1,6 @@
 # Variable: ChairIcon
 
-&gt; `const` **ChairIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ChairIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Chair.d.ts:10
 

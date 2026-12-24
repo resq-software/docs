@@ -1,6 +1,6 @@
 # Variable: PawPrintIcon
 
-&gt; `const` **PawPrintIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PawPrintIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PawPrint.d.ts:10
 

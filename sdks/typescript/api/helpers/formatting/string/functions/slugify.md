@@ -1,8 +1,8 @@
 # Function: slugify()
 
-&gt; **slugify**(`str`): `string`
+> **slugify**(`str`): `string`
 
-Defined in: [packages/helpers/src/formatting/string.ts:90](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/formatting/string.ts#L90)
+Defined in: [packages/helpers/src/formatting/string.ts:91](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/formatting/string.ts#L91)
 
 Convert an arbitrary string into a URL-safe slug — lower-cased,
 non-word characters removed, runs of spaces collapsed to single

@@ -1,6 +1,6 @@
 # Variable: PatreonLogoIcon
 
-&gt; `const` **PatreonLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PatreonLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PatreonLogo.d.ts:10
 

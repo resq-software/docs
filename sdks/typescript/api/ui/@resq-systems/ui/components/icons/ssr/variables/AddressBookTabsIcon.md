@@ -1,6 +1,6 @@
 # Variable: AddressBookTabsIcon
 
-&gt; `const` **AddressBookTabsIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **AddressBookTabsIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/AddressBookTabs.d.ts:10
 

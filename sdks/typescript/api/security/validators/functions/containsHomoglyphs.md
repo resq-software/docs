@@ -1,16 +1,18 @@
 # Function: containsHomoglyphs()
 
-&gt; **containsHomoglyphs**(`input`): [`ThreatFinding`](../interfaces/ThreatFinding)[]
+> **containsHomoglyphs**(`input`): [`ThreatFinding`](../../threats/types/interfaces/ThreatFinding)[]
 
-Defined in: [validators.ts:388](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L388)
+Defined in: [validators.ts:264](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L264)
 
-Detect lookalike Unicode characters (Cyrillic / Greek glyphs that
-render identically to common ASCII letters). The classic phishing
-trick is `paypaӏ.com` (`ӏ` instead of `l`); this detector catches
-the building blocks.
+Detect visually confusable characters in a **protected identifier**.
 
-Use [normalizeUnicode](./normalizeUnicode) to *replace* homoglyphs with their
-ASCII equivalents — this function only flags their presence.
+Backed by UTS #39 script analysis rather than a hand-written lookalike table, so it
+reports the actual signal — a Latin/Cyrillic mix in `pаypal` — instead of flagging
+every non-ASCII character. Single-script values are not confusable with anything, so
+`Ольга Иванова` and `東京タワー` pass where the previous implementation rejected both.
+
+Scope this to usernames, domains, org names, and package names. Do **not** run it on
+prose or on people's names — see [validatePersonName](./validatePersonName).
 
 ## Parameters
 
@@ -18,11 +20,10 @@ ASCII equivalents — this function only flags their presence.
 
 `string`
 
-String to scan.
+Identifier to scan.
 
 ## Returns
 
-[`ThreatFinding`](../interfaces/ThreatFinding)[]
+[`ThreatFinding`](../../threats/types/interfaces/ThreatFinding)[]
 
-Empty array, or one finding of type `"homoglyph"` (the
-  first matched lookalike).
+Empty array, or a single finding of type `"homoglyph"`.

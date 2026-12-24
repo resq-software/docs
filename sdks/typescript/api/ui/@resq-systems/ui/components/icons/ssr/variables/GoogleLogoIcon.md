@@ -1,6 +1,6 @@
 # Variable: GoogleLogoIcon
 
-&gt; `const` **GoogleLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GoogleLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/GoogleLogo.d.ts:10
 

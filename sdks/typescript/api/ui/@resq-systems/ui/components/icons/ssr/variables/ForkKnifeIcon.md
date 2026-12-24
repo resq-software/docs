@@ -1,6 +1,6 @@
 # Variable: ForkKnifeIcon
 
-&gt; `const` **ForkKnifeIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ForkKnifeIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ForkKnife.d.ts:10
 

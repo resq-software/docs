@@ -1,6 +1,6 @@
 # Variable: CampfireIcon
 
-&gt; `const` **CampfireIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CampfireIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Campfire.d.ts:10
 

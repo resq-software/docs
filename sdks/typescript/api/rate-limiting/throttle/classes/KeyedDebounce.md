@@ -1,15 +1,18 @@
 # Class: KeyedDebounce\<T\>
 
-Defined in: [throttle.ts:419](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L419)
+Defined in: [throttle.ts:509](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L509)
 
 Per-key debounce manager — wraps [debounce](../functions/debounce) with a `Map` keyed
 by user-supplied identifiers so different keys debounce
 independently.
 
 Typical use: per-input search-as-you-type, per-form auto-save,
-per-resource validation. Memory grows with the number of distinct
-keys; call [cancel](#cancel), [flush](#flush), or [cancelAll](#cancelall) to
-release resources.
+per-resource validation. Memory is bounded by `maxKeys` (default 10000, must
+be a positive integer): the least-recently-used key is evicted when the bound
+is exceeded, and **eviction cancels that key's pending call without invoking
+it** (it is dropped, not flushed). With more than `maxKeys` distinct keys
+pending at once, the earliest keys' calls never run. Call [cancel](#cancel),
+[flush](#flush), or [cancelAll](#cancelall) to release resources explicitly.
 
 ## Example
 
@@ -31,9 +34,9 @@ Function being debounced.
 
 ### Constructor
 
-&gt; **new KeyedDebounce**\<`T`\>(`func`, `wait`, `options?`): `KeyedDebounce`\<`T`\>
+> **new KeyedDebounce**\<`T`\>(`func`, `wait`, `options?`): `KeyedDebounce`\<`T`\>
 
-Defined in: [throttle.ts:435](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L435)
+Defined in: [throttle.ts:527](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L527)
 
 #### Parameters
 
@@ -55,19 +58,24 @@ Quiet window in milliseconds before firing.
 `object` & `object` = `{}`
 
 Forwarded to [debounce](../functions/debounce) for each key's
-  internal debounced wrapper. Supports `maxKeys` configuration.
+  internal debounced wrapper. `maxKeys` (default 10000) bounds the number
+  of tracked keys.
 
 #### Returns
 
 `KeyedDebounce`\<`T`\>
 
+#### Throws
+
+If `maxKeys` is not a positive integer.
+
 ## Methods
 
 ### cancel()
 
-&gt; **cancel**(`key`): `void`
+> **cancel**(`key`): `void`
 
-Defined in: [throttle.ts:467](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L467)
+Defined in: [throttle.ts:560](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L560)
 
 Cancel any pending fire for `key` and drop the bucket from the map.
 The next `execute(key, …)` will start fresh.
@@ -86,9 +94,9 @@ The next `execute(key, …)` will start fresh.
 
 ### cancelAll()
 
-&gt; **cancelAll**(): `void`
+> **cancelAll**(): `void`
 
-Defined in: [throttle.ts:491](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L491)
+Defined in: [throttle.ts:581](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L581)
 
 Cancel and drop every bucket.
 
@@ -100,9 +108,9 @@ Cancel and drop every bucket.
 
 ### execute()
 
-&gt; **execute**(`key`, ...`args`): `void`
+> **execute**(`key`, ...`args`): `void`
 
-Defined in: [throttle.ts:452](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L452)
+Defined in: [throttle.ts:545](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L545)
 
 Push a new call for `key`, lazily creating the debounce bucket on
 first invocation. Resets the quiet timer for that key.
@@ -125,16 +133,13 @@ first invocation. Resets the quiet timer for that key.
 
 ### flush()
 
-&gt; **flush**(`key`): `void`
+> **flush**(`key`): `void`
 
-Defined in: [throttle.ts:483](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L483)
+Defined in: [throttle.ts:573](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L573)
 
-Cancel any pending timer for `key` without firing it. The bucket
-stays alive — future `execute(key, …)` calls are still debounced.
-
-(The wrapped `debounce(...).flush()` from this implementation
-cancels rather than forces — see the `debounce` source for
-specifics.)
+Invoke `key`'s pending call immediately with its latest arguments
+(see [debounce](../functions/debounce)'s `flush`); a no-op when nothing is pending. The
+bucket stays alive — future `execute(key, …)` calls are still debounced.
 
 #### Parameters
 
@@ -150,15 +155,23 @@ specifics.)
 
 ### getStats()
 
-&gt; **getStats**(): [`KeyedStats`](../type-aliases/KeyedStats)
+> **getStats**(): `object`
 
-Defined in: [throttle.ts:504](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L504)
+Defined in: [throttle.ts:594](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L594)
 
 Snapshot of currently-tracked keys.
 
 #### Returns
 
-[`KeyedStats`](../type-aliases/KeyedStats)
+`object`
 
 `{ activeKeys, keys }`. The `keys` array is a one-shot
   copy and not kept in sync with future mutations.
+
+##### activeKeys
+
+> `readonly` **activeKeys**: `number` = `S.Number`
+
+##### keys
+
+> `readonly` **keys**: readonly `string`[]

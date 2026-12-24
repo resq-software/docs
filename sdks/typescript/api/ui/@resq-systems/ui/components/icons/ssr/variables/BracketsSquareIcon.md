@@ -1,6 +1,6 @@
 # Variable: BracketsSquareIcon
 
-&gt; `const` **BracketsSquareIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BracketsSquareIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/BracketsSquare.d.ts:10
 

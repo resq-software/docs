@@ -1,6 +1,6 @@
 # Variable: FadersIcon
 
-&gt; `const` **FadersIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FadersIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Faders.d.ts:10
 

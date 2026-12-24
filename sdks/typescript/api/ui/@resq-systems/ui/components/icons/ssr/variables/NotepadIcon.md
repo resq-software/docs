@@ -1,6 +1,6 @@
 # Variable: NotepadIcon
 
-&gt; `const` **NotepadIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **NotepadIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Notepad.d.ts:10
 

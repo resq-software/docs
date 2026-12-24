@@ -1,8 +1,8 @@
 # Function: sortByMaybeIndex()
 
-&gt; **sortByMaybeIndex**\<`T`\>(`a`, `b`): `number`
+> **sortByMaybeIndex**\<`T`\>(`a`, `b`): `number`
 
-Defined in: [reordering.ts:222](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/reordering.ts#L222)
+Defined in: [reordering.ts:223](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/reordering.ts#L223)
 
 Comparator ordering objects whose `index` may be missing. Items with an
 index sort ascending among themselves; an item without an index (`null` or

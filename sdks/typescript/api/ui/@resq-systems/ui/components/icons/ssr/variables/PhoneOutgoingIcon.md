@@ -1,6 +1,6 @@
 # Variable: PhoneOutgoingIcon
 
-&gt; `const` **PhoneOutgoingIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PhoneOutgoingIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PhoneOutgoing.d.ts:10
 

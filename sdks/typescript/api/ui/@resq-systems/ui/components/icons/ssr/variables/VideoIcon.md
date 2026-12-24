@@ -1,6 +1,6 @@
 # Variable: VideoIcon
 
-&gt; `const` **VideoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **VideoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Video.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ShapesIcon
 
-&gt; `const` **ShapesIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ShapesIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Shapes.d.ts:10
 

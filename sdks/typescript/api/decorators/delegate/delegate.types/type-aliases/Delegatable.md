@@ -1,8 +1,8 @@
 # Type Alias: Delegatable\<T, D\>
 
-&gt; **Delegatable**\<`T`, `D`\> = (`target`, `propertyName`, `descriptor`) =&gt; `TypedPropertyDescriptor`\<[`AsyncMethod`](../../../types/type-aliases/AsyncMethod)\<`D`\>\>
+> **Delegatable**\<`T`, `D`\> = (`target`, `propertyName`, `descriptor`) =&gt; `TypedPropertyDescriptor`\<[`AsyncMethod`](../../../types/type-aliases/AsyncMethod)\<`D`\>\>
 
-Defined in: [delegate/delegate.types.ts:52](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/delegate/delegate.types.ts#L52)
+Defined in: [delegate/delegate.types.ts:53](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/delegate/delegate.types.ts#L53)
 
 Type for the
 

@@ -1,6 +1,6 @@
 # Interface: PriorityQueueStats
 
-Defined in: [priority-queue.ts:81](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L81)
+Defined in: [priority-queue.ts:82](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L82)
 
 Priority-queue statistics snapshot.
 
@@ -8,9 +8,9 @@ Priority-queue statistics snapshot.
 
 ### capacity
 
-&gt; **capacity**: `number`
+> **capacity**: `number`
 
-Defined in: [priority-queue.ts:85](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L85)
+Defined in: [priority-queue.ts:86](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L86)
 
 Current capacity of underlying array
 
@@ -18,9 +18,9 @@ Current capacity of underlying array
 
 ### isEmpty
 
-&gt; **isEmpty**: `boolean`
+> **isEmpty**: `boolean`
 
-Defined in: [priority-queue.ts:87](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L87)
+Defined in: [priority-queue.ts:88](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L88)
 
 Whether the queue is empty
 
@@ -28,8 +28,8 @@ Whether the queue is empty
 
 ### size
 
-&gt; **size**: `number`
+> **size**: `number`
 
-Defined in: [priority-queue.ts:83](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L83)
+Defined in: [priority-queue.ts:84](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L84)
 
 Current number of elements

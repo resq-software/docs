@@ -1,6 +1,6 @@
 # Variable: BowlSteamIcon
 
-&gt; `const` **BowlSteamIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BowlSteamIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/BowlSteam.d.ts:10
 

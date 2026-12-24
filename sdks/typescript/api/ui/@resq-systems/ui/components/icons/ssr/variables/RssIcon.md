@@ -1,6 +1,6 @@
 # Variable: RssIcon
 
-&gt; `const` **RssIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **RssIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Rss.d.ts:10
 

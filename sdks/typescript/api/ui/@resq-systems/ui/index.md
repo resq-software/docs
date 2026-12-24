@@ -2,7 +2,7 @@
 
 ## Fileoverview
 
-Public API for `@resq-systems/ui` — 57-component React
+Public API for `@resq-systems/ui` — a React component
 library built on Radix UI primitives and Tailwind CSS v4 with a
 dark-first oklch color system.
 
@@ -151,6 +151,24 @@ Re-exports [AlertDialogTrigger](./components/alert-dialog/alert-dialog/functions
 
 ***
 
+### AlertList
+
+Re-exports [AlertList](../../components/alert-list/alert-list/functions/AlertList)
+
+***
+
+### AlertListProps
+
+Re-exports [AlertListProps](../../components/alert-list/alert-list/interfaces/AlertListProps)
+
+***
+
+### AlertSeverity
+
+Re-exports [AlertSeverity](../../components/alert-list/alert-list/type-aliases/AlertSeverity)
+
+***
+
 ### AlertTitle
 
 Re-exports [AlertTitle](../../components/alert/alert/functions/AlertTitle)
@@ -166,6 +184,12 @@ Re-exports [Altimeter](../../components/altimeter/altimeter/functions/Altimeter)
 ### AltimeterProps
 
 Re-exports [AltimeterProps](../../components/altimeter/altimeter/interfaces/AltimeterProps)
+
+***
+
+### AnnouncementUrgency
+
+Re-exports [AnnouncementUrgency](../../components/status-announcer/status-announcer/type-aliases/AnnouncementUrgency)
 
 ***
 
@@ -232,6 +256,18 @@ Re-exports [Badge](../../components/badge/badge/functions/Badge)
 ### badgeVariants
 
 Re-exports [badgeVariants](../../components/badge/badge/variables/badgeVariants)
+
+***
+
+### BatteryGauge
+
+Re-exports [BatteryGauge](../../components/battery-gauge/battery-gauge/functions/BatteryGauge)
+
+***
+
+### BatteryGaugeProps
+
+Re-exports [BatteryGaugeProps](../../components/battery-gauge/battery-gauge/interfaces/BatteryGaugeProps)
 
 ***
 
@@ -322,6 +358,30 @@ Re-exports [Calendar](../../components/calendar/calendar/functions/Calendar)
 ### CalendarDayButton
 
 Re-exports [CalendarDayButton](../../components/calendar/calendar/functions/CalendarDayButton)
+
+***
+
+### CameraFeed
+
+Re-exports [CameraFeed](../../components/camera-feed/camera-feed/functions/CameraFeed)
+
+***
+
+### CameraFeedProps
+
+Re-exports [CameraFeedProps](../../components/camera-feed/camera-feed/interfaces/CameraFeedProps)
+
+***
+
+### CameraKind
+
+Re-exports [CameraKind](../../components/camera-feed/camera-feed/type-aliases/CameraKind)
+
+***
+
+### CameraStatus
+
+Re-exports [CameraStatus](../../components/camera-feed/camera-feed/type-aliases/CameraStatus)
 
 ***
 
@@ -430,6 +490,12 @@ Re-exports [ChartLegend](../../components/chart/chart/variables/ChartLegend)
 ### ChartLegendContent
 
 Re-exports [ChartLegendContent](../../components/chart/chart/functions/ChartLegendContent)
+
+***
+
+### ChartSample
+
+Re-exports [ChartSample](../../components/telemetry-chart/telemetry-chart/interfaces/ChartSample)
 
 ***
 
@@ -577,6 +643,18 @@ Re-exports [Command](../../components/command/command/functions/Command)
 
 ***
 
+### CommandButton
+
+Re-exports [CommandButton](../../components/command-button/command-button/functions/CommandButton)
+
+***
+
+### CommandButtonProps
+
+Re-exports [CommandButtonProps](../../components/command-button/command-button/interfaces/CommandButtonProps)
+
+***
+
 ### CommandDialog
 
 Re-exports [CommandDialog](../../components/command/command/functions/CommandDialog)
@@ -622,6 +700,42 @@ Re-exports [CommandSeparator](../../components/command/command/functions/Command
 ### CommandShortcut
 
 Re-exports [CommandShortcut](../../components/command/command/functions/CommandShortcut)
+
+***
+
+### CommandState
+
+Re-exports [CommandState](../../components/command-button/command-button/type-aliases/CommandState)
+
+***
+
+### CompassRose
+
+Re-exports [CompassRose](../../components/compass-rose/compass-rose/functions/CompassRose)
+
+***
+
+### CompassRoseProps
+
+Re-exports [CompassRoseProps](../../components/compass-rose/compass-rose/interfaces/CompassRoseProps)
+
+***
+
+### ConsoleAlert
+
+Re-exports [ConsoleAlert](../../components/alert-list/alert-list/interfaces/ConsoleAlert)
+
+***
+
+### ContactScope
+
+Re-exports [ContactScope](../../components/contact-scope/contact-scope/functions/ContactScope)
+
+***
+
+### ContactScopeProps
+
+Re-exports [ContactScopeProps](../../components/contact-scope/contact-scope/interfaces/ContactScopeProps)
 
 ***
 
@@ -712,6 +826,66 @@ Re-exports [ContextMenuSubTrigger](../../components/context-menu/context-menu/fu
 ### ContextMenuTrigger
 
 Re-exports [ContextMenuTrigger](../../components/context-menu/context-menu/functions/ContextMenuTrigger)
+
+***
+
+### CopyButton
+
+Re-exports [CopyButton](../../components/copy-button/copy-button/functions/CopyButton)
+
+***
+
+### CopyButtonProps
+
+Re-exports [CopyButtonProps](../../components/copy-button/copy-button/interfaces/CopyButtonProps)
+
+***
+
+### DataTable
+
+Re-exports [DataTable](../../components/data-table/data-table/functions/DataTable)
+
+***
+
+### DataTableColumn
+
+Re-exports [DataTableColumn](../../components/data-table/data-table-types/type-aliases/DataTableColumn)
+
+***
+
+### DataTableColumnMeta
+
+Re-exports [DataTableColumnMeta](../../components/data-table/data-table-types/interfaces/DataTableColumnMeta)
+
+***
+
+### DataTableDensity
+
+Re-exports [DataTableDensity](../../components/data-table/data-table-types/type-aliases/DataTableDensity)
+
+***
+
+### DataTableFlags
+
+Re-exports [DataTableFlags](../../components/data-table/data-table-types/type-aliases/DataTableFlags)
+
+***
+
+### DataTableProps
+
+Re-exports [DataTableProps](../../components/data-table/data-table/interfaces/DataTableProps)
+
+***
+
+### DepthGauge
+
+Re-exports [DepthGauge](../../components/depth-gauge/depth-gauge/functions/DepthGauge)
+
+***
+
+### DepthGaugeProps
+
+Re-exports [DepthGaugeProps](../../components/depth-gauge/depth-gauge/interfaces/DepthGaugeProps)
 
 ***
 
@@ -1039,6 +1213,24 @@ Re-exports [getContrastingColor](../../lib/get-contrasting-color/functions/getCo
 
 ***
 
+### GnssFix
+
+Re-exports [GnssFix](../../components/link-quality/link-quality/type-aliases/GnssFix)
+
+***
+
+### GridPoint
+
+Re-exports [GridPoint](../../components/occupancy-grid/occupancy-grid/interfaces/GridPoint)
+
+***
+
+### GridPose
+
+Re-exports [GridPose](../../components/occupancy-grid/occupancy-grid/interfaces/GridPose)
+
+***
+
 ### HeadingIndicator
 
 Re-exports [HeadingIndicator](../../components/heading-indicator/heading-indicator/functions/HeadingIndicator)
@@ -1210,6 +1402,36 @@ Re-exports [KbdGroup](../../components/kbd/kbd/functions/KbdGroup)
 ### Label
 
 Re-exports [Label](../../components/label/label/functions/Label)
+
+***
+
+### LidarScan
+
+Re-exports [LidarScan](../../components/lidar-scan/lidar-scan/functions/LidarScan)
+
+***
+
+### LidarScanProps
+
+Re-exports [LidarScanProps](../../components/lidar-scan/lidar-scan/interfaces/LidarScanProps)
+
+***
+
+### LinkGrade
+
+Re-exports [LinkGrade](../../components/link-quality/link-quality/type-aliases/LinkGrade)
+
+***
+
+### LinkQuality
+
+Re-exports [LinkQuality](../../components/link-quality/link-quality/functions/LinkQuality)
+
+***
+
+### LinkQualityProps
+
+Re-exports [LinkQualityProps](../../components/link-quality/link-quality/interfaces/LinkQualityProps)
 
 ***
 
@@ -1393,6 +1615,18 @@ Re-exports [NavigationMenuViewport](../../components/navigation-menu/navigation-
 
 ***
 
+### OccupancyGrid
+
+Re-exports [OccupancyGrid](../../components/occupancy-grid/occupancy-grid/functions/OccupancyGrid)
+
+***
+
+### OccupancyGridProps
+
+Re-exports [OccupancyGridProps](../../components/occupancy-grid/occupancy-grid/interfaces/OccupancyGridProps)
+
+***
+
 ### Overwrite
 
 Re-exports [Overwrite](../../components/picture/types/type-aliases/Overwrite)
@@ -1438,6 +1672,24 @@ Re-exports [PaginationNext](../../components/pagination/pagination/functions/Pag
 ### PaginationPrevious
 
 Re-exports [PaginationPrevious](../../components/pagination/pagination/functions/PaginationPrevious)
+
+***
+
+### PanelFrame
+
+Re-exports [PanelFrame](../../components/panel-frame/panel-frame/functions/PanelFrame)
+
+***
+
+### PanelFrameProps
+
+Re-exports [PanelFrameProps](../../components/panel-frame/panel-frame/interfaces/PanelFrameProps)
+
+***
+
+### PanelPriority
+
+Re-exports [PanelPriority](../../components/panel-frame/panel-frame/type-aliases/PanelPriority)
 
 ***
 
@@ -1540,6 +1792,12 @@ Re-exports [Rgb](../../lib/get-contrasting-color.types/interfaces/Rgb)
 ### RGB
 
 Re-exports [RGB](../../lib/get-contrasting-color.types/type-aliases/RGB)
+
+***
+
+### ScopeContact
+
+Re-exports [ScopeContact](../../components/contact-scope/contact-scope/interfaces/ScopeContact)
 
 ***
 
@@ -1837,6 +2095,18 @@ Re-exports [Spinner](../../components/spinner/spinner/functions/Spinner)
 
 ***
 
+### StatusAnnouncer
+
+Re-exports [StatusAnnouncer](../../components/status-announcer/status-announcer/functions/StatusAnnouncer)
+
+***
+
+### StatusAnnouncerProps
+
+Re-exports [StatusAnnouncerProps](../../components/status-announcer/status-announcer/interfaces/StatusAnnouncerProps)
+
+***
+
 ### Switch
 
 Re-exports [Switch](../../components/switch/switch/functions/Switch)
@@ -1921,9 +2191,75 @@ Re-exports [TabsTrigger](../../components/tabs/tabs/functions/TabsTrigger)
 
 ***
 
+### TelemetryChart
+
+Re-exports [TelemetryChart](../../components/telemetry-chart/telemetry-chart/functions/TelemetryChart)
+
+***
+
+### TelemetryChartProps
+
+Re-exports [TelemetryChartProps](../../components/telemetry-chart/telemetry-chart/interfaces/TelemetryChartProps)
+
+***
+
+### TeleopPad
+
+Re-exports [TeleopPad](../../components/teleop-pad/teleop-pad/functions/TeleopPad)
+
+***
+
+### TeleopPadProps
+
+Re-exports [TeleopPadProps](../../components/teleop-pad/teleop-pad/interfaces/TeleopPadProps)
+
+***
+
+### TeleopVector
+
+Re-exports [TeleopVector](../../components/teleop-pad/teleop-pad/interfaces/TeleopVector)
+
+***
+
 ### Textarea
 
 Re-exports [Textarea](../../components/textarea/textarea/functions/Textarea)
+
+***
+
+### ThresholdBand
+
+Re-exports [ThresholdBand](../../components/telemetry-chart/telemetry-chart/interfaces/ThresholdBand)
+
+***
+
+### ThrusterReading
+
+Re-exports [ThrusterReading](../../components/thruster-ring/thruster-ring/interfaces/ThrusterReading)
+
+***
+
+### ThrusterRing
+
+Re-exports [ThrusterRing](../../components/thruster-ring/thruster-ring/functions/ThrusterRing)
+
+***
+
+### ThrusterRingProps
+
+Re-exports [ThrusterRingProps](../../components/thruster-ring/thruster-ring/interfaces/ThrusterRingProps)
+
+***
+
+### TiltIndicator
+
+Re-exports [TiltIndicator](../../components/tilt-indicator/tilt-indicator/functions/TiltIndicator)
+
+***
+
+### TiltIndicatorProps
+
+Re-exports [TiltIndicatorProps](../../components/tilt-indicator/tilt-indicator/interfaces/TiltIndicatorProps)
 
 ***
 
@@ -2032,3 +2368,21 @@ Re-exports [VerticalSpeedIndicator](../../components/vertical-speed-indicator/ve
 ### VerticalSpeedIndicatorProps
 
 Re-exports [VerticalSpeedIndicatorProps](../../components/vertical-speed-indicator/vertical-speed-indicator/interfaces/VerticalSpeedIndicatorProps)
+
+***
+
+### WheelOdometer
+
+Re-exports [WheelOdometer](../../components/wheel-odometer/wheel-odometer/functions/WheelOdometer)
+
+***
+
+### WheelOdometerProps
+
+Re-exports [WheelOdometerProps](../../components/wheel-odometer/wheel-odometer/interfaces/WheelOdometerProps)
+
+***
+
+### WheelReading
+
+Re-exports [WheelReading](../../components/wheel-odometer/wheel-odometer/interfaces/WheelReading)

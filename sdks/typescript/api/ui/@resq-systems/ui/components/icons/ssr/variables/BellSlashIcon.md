@@ -1,6 +1,6 @@
 # Variable: BellSlashIcon
 
-&gt; `const` **BellSlashIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BellSlashIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/BellSlash.d.ts:10
 

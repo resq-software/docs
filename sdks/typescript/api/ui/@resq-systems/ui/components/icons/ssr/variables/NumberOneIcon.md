@@ -1,6 +1,6 @@
 # Variable: NumberOneIcon
 
-&gt; `const` **NumberOneIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **NumberOneIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/NumberOne.d.ts:10
 

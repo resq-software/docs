@@ -11,8 +11,6 @@
 
 ## Variables
 
-- [assert](./variables/assert)
-- [assertExists](./variables/assertExists)
 - [~~Result~~](./variables/Result)
 
 ## Functions
@@ -20,3 +18,15 @@
 - [exhaustiveSwitchError](./functions/exhaustiveSwitchError)
 - [promiseWithResolve](./functions/promiseWithResolve)
 - [sleep](./functions/sleep)
+
+## References
+
+### assert
+
+Re-exports [assert](../../index/functions/assert)
+
+***
+
+### assertExists
+
+Re-exports [assertExists](../../index/functions/assertExists)

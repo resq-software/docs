@@ -1,6 +1,6 @@
 # Variable: BarcodeIcon
 
-&gt; `const` **BarcodeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BarcodeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Barcode.d.ts:10
 

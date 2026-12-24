@@ -1,6 +1,6 @@
 # Variable: MouseLeftClickIcon
 
-&gt; `const` **MouseLeftClickIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MouseLeftClickIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/MouseLeftClick.d.ts:10
 

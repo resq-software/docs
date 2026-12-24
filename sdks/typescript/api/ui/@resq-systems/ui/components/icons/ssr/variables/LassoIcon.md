@@ -1,6 +1,6 @@
 # Variable: LassoIcon
 
-&gt; `const` **LassoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LassoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Lasso.d.ts:10
 

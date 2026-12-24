@@ -1,8 +1,8 @@
 # Function: omit()
 
-&gt; **omit**(`obj`, `keys`): `Record`\<`string`, `unknown`\>
+> **omit**(`obj`, `keys`): `Record`\<`string`, `unknown`\>
 
-Defined in: [packages/helpers/src/utils/object.ts:339](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/object.ts#L339)
+Defined in: [packages/helpers/src/utils/object.ts:374](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/object.ts#L374)
 
 **`Internal`**
 

@@ -7,5 +7,6 @@
 ## Variables
 
 - [emailColors](./variables/emailColors)
+- [emailDarkColors](./variables/emailDarkColors)
 - [emailFonts](./variables/emailFonts)
 - [emailOrg](./variables/emailOrg)

@@ -1,6 +1,6 @@
 # Variable: ThermometerIcon
 
-&gt; `const` **ThermometerIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ThermometerIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Thermometer.d.ts:10
 

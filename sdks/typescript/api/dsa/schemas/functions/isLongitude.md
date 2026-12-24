@@ -1,8 +1,8 @@
 # Function: isLongitude()
 
-&gt; **isLongitude**(`value`): `value is number & Brand<"Longitude">`
+> **isLongitude**(`value`): `value is number & Brand<"Longitude">`
 
-Defined in: [schemas.ts:316](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/schemas.ts#L316)
+Defined in: [schemas.ts:317](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/schemas.ts#L317)
 
 Non-throwing type guard narrowing `value` to [Longitude](../type-aliases/Longitude).
 

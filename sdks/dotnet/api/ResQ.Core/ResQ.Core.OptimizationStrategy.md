@@ -6,7 +6,7 @@ sidebarTitle: 'OptimizationStrategy'
 
 ## OptimizationStrategy Class
 
-Represents an optimization strategy from DTSOP \(simulation and optimization\)\.
+Represents an optimization strategy\.
 
 ```csharp
 public record OptimizationStrategy : System.IEquatable<ResQ.Core.OptimizationStrategy>

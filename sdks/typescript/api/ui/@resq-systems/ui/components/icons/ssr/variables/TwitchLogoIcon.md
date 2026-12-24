@@ -1,6 +1,6 @@
 # Variable: TwitchLogoIcon
 
-&gt; `const` **TwitchLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TwitchLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TwitchLogo.d.ts:10
 

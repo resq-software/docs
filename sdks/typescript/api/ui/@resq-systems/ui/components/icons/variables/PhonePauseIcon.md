@@ -1,6 +1,6 @@
 # Variable: PhonePauseIcon
 
-&gt; `const` **PhonePauseIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PhonePauseIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PhonePause.d.ts:10
 

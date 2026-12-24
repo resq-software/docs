@@ -7,7 +7,6 @@
 - [getChangedKeys](./functions/getChangedKeys)
 - [getOwnProperty](./functions/getOwnProperty)
 - [groupBy](./functions/groupBy)
-- [hasOwnProperty](./functions/hasOwnProperty)
 - [isEqualAllowingForFloatingPointErrors](./functions/isEqualAllowingForFloatingPointErrors)
 - [mapObjectMapValues](./functions/mapObjectMapValues)
 - [objectMapEntries](./functions/objectMapEntries)
@@ -16,3 +15,9 @@
 - [objectMapKeys](./functions/objectMapKeys)
 - [objectMapValues](./functions/objectMapValues)
 - [omit](./functions/omit)
+
+## References
+
+### hasOwnProperty
+
+Re-exports [hasOwnProperty](../../index/functions/hasOwnProperty)

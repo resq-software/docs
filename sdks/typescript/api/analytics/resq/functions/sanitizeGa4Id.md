@@ -1,8 +1,8 @@
 # Function: sanitizeGa4Id()
 
-&gt; **sanitizeGa4Id**(`id`): `any`
+> **sanitizeGa4Id**(`id`): [`Ga4MeasurementId`](../type-aliases/Ga4MeasurementId) \| `null`
 
-Defined in: [resq.ts:105](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/resq.ts#L105)
+Defined in: [resq.ts:105](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/resq.ts#L105)
 
 Validate a GA4 Measurement ID against [GA4\_ID\_PATTERN](../variables/GA4_ID_PATTERN).
 
@@ -22,7 +22,7 @@ The candidate ID, typically `import.meta.env.VITE_GA4_ID`
 
 ## Returns
 
-`any`
+[`Ga4MeasurementId`](../type-aliases/Ga4MeasurementId) \| `null`
 
 The validated [Ga4MeasurementId](../type-aliases/Ga4MeasurementId) when `id` matches Google's
   format, otherwise the `null` sentinel (also returned for empty, `null`, or

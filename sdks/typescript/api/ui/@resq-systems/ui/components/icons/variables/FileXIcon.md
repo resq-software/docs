@@ -1,6 +1,6 @@
 # Variable: FileXIcon
 
-&gt; `const` **FileXIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FileXIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FileX.d.ts:10
 

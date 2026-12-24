@@ -1,6 +1,6 @@
 # object
 
-## Type Aliases
+## Other
 
 - [DeepMutable](./type-aliases/DeepMutable)
 - [DeepNonNullable](./type-aliases/DeepNonNullable)
@@ -19,3 +19,9 @@
 - [ValueOf](./type-aliases/ValueOf)
 - [Without](./type-aliases/Without)
 - [XOR](./type-aliases/XOR)
+
+## utility types
+
+- [NoExcessProperties](./type-aliases/NoExcessProperties)
+- [OptionalKeys](./type-aliases/OptionalKeys)
+- [RequiredKeys](./type-aliases/RequiredKeys)

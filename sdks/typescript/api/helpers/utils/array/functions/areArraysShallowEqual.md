@@ -1,8 +1,8 @@
 # Function: areArraysShallowEqual()
 
-&gt; **areArraysShallowEqual**\<`T`\>(`arr1`, `arr2`): `boolean`
+> **areArraysShallowEqual**\<`T`\>(`arr1`, `arr2`): `boolean`
 
-Defined in: [packages/helpers/src/utils/array.ts:273](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/array.ts#L273)
+Defined in: [packages/helpers/src/utils/array.ts:316](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/array.ts#L316)
 
 **`Internal`**
 
@@ -50,3 +50,13 @@ const obj = {x: 1}
 areArraysShallowEqual([obj], [obj]) // true (same reference)
 areArraysShallowEqual([{x: 1}], [{x: 1}]) // false (different objects)
 ```
+
+## See
+
+[\`@resq-systems/types/equivalence\`](https://www.npmjs.com/package/@resq-systems/types)
+  — this function is exactly `arrayOf(eqSameValue())` from that module, with a
+  reference-identity fast path in front. Because it compares with `Object.is`
+  rather than `===`, `eqSameValue` (not `eqStrict`) is its element relation:
+  `NaN` elements compare equal and `0` / `-0` compare unequal. Kept here as a
+  plain `export function` so the emitted declaration form does not change; a
+  future consolidation onto `arrayOf(eqSameValue())` is mechanical.

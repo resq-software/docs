@@ -9,7 +9,7 @@ sidebarTitle: 'Core'
 | [DeploymentRecommendation](./ResQ.Core.DeploymentRecommendation.md 'ResQ\.Core\.DeploymentRecommendation') | Represents a single drone deployment recommendation\. |
 | [Detection](./ResQ.Core.Detection.md 'ResQ\.Core\.Detection') | Represents a detection result from drone sensors\. |
 | [Location](./ResQ.Core.Location.md 'ResQ\.Core\.Location') | Represents a geographic location with latitude, longitude, and optional altitude\. |
-| [OptimizationStrategy](./ResQ.Core.OptimizationStrategy.md 'ResQ\.Core\.OptimizationStrategy') | Represents an optimization strategy from DTSOP \(simulation and optimization\)\. |
+| [OptimizationStrategy](./ResQ.Core.OptimizationStrategy.md 'ResQ\.Core\.OptimizationStrategy') | Represents an optimization strategy\. |
 | [ResQExtensions](./ResQ.Core.ResQExtensions.md 'ResQ\.Core\.ResQExtensions') | Provides extension methods for ResQ domain types\. |
 | [TelemetryPacket](./ResQ.Core.TelemetryPacket.md 'ResQ\.Core\.TelemetryPacket') | Represents a complete telemetry packet from a drone\. |
 | [Velocity](./ResQ.Core.Velocity.md 'ResQ\.Core\.Velocity') | Represents a velocity vector in NED \(North\-East\-Down\) coordinate frame\. |

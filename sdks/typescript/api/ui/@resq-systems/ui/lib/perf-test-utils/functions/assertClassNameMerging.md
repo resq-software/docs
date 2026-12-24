@@ -1,8 +1,8 @@
 # Function: assertClassNameMerging()
 
-&gt; **assertClassNameMerging**(`source`, `file`): `void`
+> **assertClassNameMerging**(`source`, `file`): `void`
 
-Defined in: [packages/ui/src/lib/perf-test-utils.ts:1026](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/perf-test-utils.ts#L1026)
+Defined in: [packages/ui/src/lib/perf-test-utils.ts:1067](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/perf-test-utils.ts#L1067)
 
 Throw when a component file uses `className` somewhere but never
 calls `cn()` to merge incoming `className` with internal classes.

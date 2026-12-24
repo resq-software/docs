@@ -1,8 +1,8 @@
 # Function: Log()
 
-&gt; **Log**(`options?`): `MethodDecorator`
+> **Log**(`options?`): `MethodDecorator`
 
-Defined in: [logger.decorators.ts:58](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.decorators.ts#L58)
+Defined in: [logger.decorators.ts:59](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.decorators.ts#L59)
 
 Decorator that logs method entry and exit, optionally including the arguments
 and return value. Async methods are awaited so completion and failure are

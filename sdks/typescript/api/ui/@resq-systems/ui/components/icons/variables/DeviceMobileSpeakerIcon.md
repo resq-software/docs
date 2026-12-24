@@ -1,6 +1,6 @@
 # Variable: DeviceMobileSpeakerIcon
 
-&gt; `const` **DeviceMobileSpeakerIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **DeviceMobileSpeakerIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/DeviceMobileSpeaker.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ScanSmileyIcon
 
-&gt; `const` **ScanSmileyIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ScanSmileyIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ScanSmiley.d.ts:10
 

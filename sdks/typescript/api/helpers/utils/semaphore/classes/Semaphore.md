@@ -1,6 +1,6 @@
 # Class: Semaphore
 
-Defined in: [packages/helpers/src/utils/semaphore.ts:57](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/semaphore.ts#L57)
+Defined in: [packages/helpers/src/utils/semaphore.ts:66](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/semaphore.ts#L66)
 
 An async counting semaphore that caps how many holders may proceed
 concurrently. A caller `await`s [acquire](#acquire) before
@@ -29,9 +29,9 @@ await Promise.all(
 
 ### Constructor
 
-&gt; **new Semaphore**(`max`): `Semaphore`
+> **new Semaphore**(`max`): `Semaphore`
 
-Defined in: [packages/helpers/src/utils/semaphore.ts:66](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/semaphore.ts#L66)
+Defined in: [packages/helpers/src/utils/semaphore.ts:79](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/semaphore.ts#L79)
 
 #### Parameters
 
@@ -39,20 +39,27 @@ Defined in: [packages/helpers/src/utils/semaphore.ts:66](https://github.com/resq
 
 `number`
 
-Maximum number of holders allowed at once. Values `<= 0` block
-  every acquirer until [setMax](#setmax) raises the limit.
+Maximum number of holders allowed at once: an integer or
+  `Infinity` (unbounded). Integers `<= 0` block every acquirer until
+  [setMax](#setmax) raises the limit.
 
 #### Returns
 
 `Semaphore`
 
+#### Throws
+
+If `max` is `NaN`, fractional or `-Infinity` — such a
+  limit would either block forever (`NaN`) or admit a surprising number of
+  holders (`1.5` admits two).
+
 ## Methods
 
 ### acquire()
 
-&gt; **acquire**(): `Promise`\<`void`\>
+> **acquire**(): `Promise`\<`void`\>
 
-Defined in: [packages/helpers/src/utils/semaphore.ts:80](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/semaphore.ts#L80)
+Defined in: [packages/helpers/src/utils/semaphore.ts:98](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/semaphore.ts#L98)
 
 Acquire a slot; the returned promise resolves once one is available.
 
@@ -64,9 +71,9 @@ Acquire a slot; the returned promise resolves once one is available.
 
 ### release()
 
-&gt; **release**(): `void`
+> **release**(): `void`
 
-Defined in: [packages/helpers/src/utils/semaphore.ts:95](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/semaphore.ts#L95)
+Defined in: [packages/helpers/src/utils/semaphore.ts:117](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/semaphore.ts#L117)
 
 Release a previously-acquired slot, letting the next waiter proceed.
 
@@ -74,6 +81,10 @@ Guarded against underflow: a stray release with no matching acquire is
 ignored rather than driving the counter negative, which would silently
 admit more than `max` concurrent holders. Ignoring (instead of throwing)
 keeps `release()` safe to call from a `finally` block.
+
+The semaphore cannot tell holders apart, so a *double* release by a holder
+that did acquire frees a slot that belongs to another holder. Call it
+exactly once per successful `acquire()`.
 
 #### Returns
 
@@ -83,9 +94,9 @@ keeps `release()` safe to call from a `finally` block.
 
 ### setMax()
 
-&gt; **setMax**(`max`): `void`
+> **setMax**(`max`): `void`
 
-Defined in: [packages/helpers/src/utils/semaphore.ts:74](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/semaphore.ts#L74)
+Defined in: [packages/helpers/src/utils/semaphore.ts:91](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/semaphore.ts#L91)
 
 Change the maximum concurrency. Raising it flushes any waiters that now
 fit; lowering it only takes effect as in-flight holders release.
@@ -99,3 +110,8 @@ fit; lowering it only takes effect as in-flight holders release.
 #### Returns
 
 `void`
+
+#### Throws
+
+If `max` is `NaN`, fractional or `-Infinity`; the
+  previous limit is kept.

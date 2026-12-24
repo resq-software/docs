@@ -1,8 +1,8 @@
 # Function: NewDeviceLoginEmail()
 
-&gt; **NewDeviceLoginEmail**(`__namedParameters`): `Element`
+> **NewDeviceLoginEmail**(`__namedParameters`): `Element`
 
-Defined in: [packages/email-templates/src/emails/new-device-login.tsx:30](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/new-device-login.tsx#L30)
+Defined in: [packages/email-templates/src/emails/new-device-login.tsx:31](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/new-device-login.tsx#L31)
 
 Security alert: a new device or location signed in to the account.
 

@@ -1,6 +1,6 @@
 # Variable: ColumnsPlusRightIcon
 
-&gt; `const` **ColumnsPlusRightIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ColumnsPlusRightIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ColumnsPlusRight.d.ts:10
 

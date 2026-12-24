@@ -1,8 +1,8 @@
 # Function: isGIF()
 
-&gt; **isGIF**(`buffer`): `boolean`
+> **isGIF**(`buffer`): `boolean`
 
-Defined in: [packages/helpers/src/browser/media/gif.ts:50](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/media/gif.ts#L50)
+Defined in: [packages/helpers/src/browser/media/gif.ts:51](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/media/gif.ts#L51)
 
 Checks if buffer contains GIF image by examining the file header.
 

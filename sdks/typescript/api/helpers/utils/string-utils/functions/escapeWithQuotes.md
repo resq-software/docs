@@ -1,8 +1,8 @@
 # Function: escapeWithQuotes()
 
-&gt; **escapeWithQuotes**(`text`, `char?`): `string`
+> **escapeWithQuotes**(`text`, `char?`): `string`
 
-Defined in: [packages/helpers/src/utils/string-utils.ts:40](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/string-utils.ts#L40)
+Defined in: [packages/helpers/src/utils/string-utils.ts:41](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/string-utils.ts#L41)
 
 Quote and escape `text` with the given quote character (`'`, `"`, or `` ` ``).
 

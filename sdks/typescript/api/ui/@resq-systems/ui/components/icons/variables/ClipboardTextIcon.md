@@ -1,6 +1,6 @@
 # Variable: ClipboardTextIcon
 
-&gt; `const` **ClipboardTextIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ClipboardTextIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ClipboardText.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: DiscoBallIcon
 
-&gt; `const` **DiscoBallIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DiscoBallIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/DiscoBall.d.ts:10
 

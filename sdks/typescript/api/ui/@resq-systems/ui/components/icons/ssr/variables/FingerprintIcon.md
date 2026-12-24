@@ -1,6 +1,6 @@
 # Variable: FingerprintIcon
 
-&gt; `const` **FingerprintIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FingerprintIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Fingerprint.d.ts:10
 

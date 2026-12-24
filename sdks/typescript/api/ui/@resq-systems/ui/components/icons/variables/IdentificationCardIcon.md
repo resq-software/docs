@@ -1,6 +1,6 @@
 # Variable: IdentificationCardIcon
 
-&gt; `const` **IdentificationCardIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **IdentificationCardIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/IdentificationCard.d.ts:10
 

@@ -1,10 +1,15 @@
 # Function: ComboboxTrigger()
 
-&gt; **ComboboxTrigger**(`__namedParameters`): `Element`
+> **ComboboxTrigger**(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/combobox/combobox.tsx:283](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/combobox/combobox.tsx#L283)
+Defined in: [packages/ui/src/components/combobox/combobox.tsx:297](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/combobox/combobox.tsx#L297)
 
 Button that toggles the combobox popup open or closed.
+
+`ComboboxInput` renders this with no children, leaving only a caret glyph —
+so an unnamed button is the default case, not the exception. The fallback
+label applies only when nothing else can name the button: pass children (a
+`ComboboxValue`, say) or an explicit `aria-label` and that wins instead.
 
 ## Parameters
 

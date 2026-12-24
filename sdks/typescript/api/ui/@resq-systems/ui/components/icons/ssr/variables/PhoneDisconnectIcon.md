@@ -1,6 +1,6 @@
 # Variable: PhoneDisconnectIcon
 
-&gt; `const` **PhoneDisconnectIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PhoneDisconnectIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PhoneDisconnect.d.ts:10
 

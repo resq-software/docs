@@ -1,6 +1,6 @@
 # Variable: GitDiffIcon
 
-&gt; `const` **GitDiffIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GitDiffIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/GitDiff.d.ts:10
 

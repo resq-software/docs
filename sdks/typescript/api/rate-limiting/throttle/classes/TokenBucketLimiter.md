@@ -1,6 +1,6 @@
 # Class: TokenBucketLimiter
 
-Defined in: [throttle.ts:601](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L601)
+Defined in: [throttle.ts:691](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L691)
 
 Token-bucket rate limiter.
 
@@ -31,9 +31,9 @@ fetch("/api/data");
 
 ### Constructor
 
-&gt; **new TokenBucketLimiter**(`capacity`, `windowMs`): `TokenBucketLimiter`
+> **new TokenBucketLimiter**(`capacity`, `windowMs`): `TokenBucketLimiter`
 
-Defined in: [throttle.ts:618](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L618)
+Defined in: [throttle.ts:710](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L710)
 
 #### Parameters
 
@@ -62,21 +62,23 @@ Time window over which one full bucket of
 
 ### acquire()
 
-&gt; **acquire**(): `Promise`\<`void`\>
+> **acquire**(): `Promise`\<`void`\>
 
-Defined in: [throttle.ts:656](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L656)
+Defined in: [throttle.ts:750](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L750)
 
 Take one token, awaiting future refills if the bucket is empty.
 
-Calls are released in FIFO order. Resolved promises consume one
-token each — the resolver `await`s and proceeds with the protected
-work without further bookkeeping.
+Calls are released in FIFO order: a call made while others are still
+queued waits behind them even if a token happens to be available.
+Resolved promises consume one token each — the resolver `await`s and
+proceeds with the protected work without further bookkeeping.
 
 Never rejects and is **not cancellable**: there is no `AbortSignal`
 hook, so a waiter enqueued while the bucket is empty resolves only
 once a token refills — or, if [reset](#reset) runs in the meantime,
-**never** (see [reset](#reset)). Reads the wall clock and arms a
-`setTimeout` per queued waiter.
+**never** (see [reset](#reset)). Reads the wall clock and keeps at most
+one `setTimeout` armed while any waiter is queued; every queued waiter
+is eventually released, none is dropped.
 
 #### Returns
 
@@ -90,19 +92,31 @@ once a token refills — or, if [reset](#reset) runs in the meantime,
 
 ### getStats()
 
-&gt; **getStats**(): [`RateLimiterStats`](../type-aliases/RateLimiterStats)
+> **getStats**(): `object`
 
-Defined in: [throttle.ts:719](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L719)
+Defined in: [throttle.ts:827](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L827)
 
 Snapshot of bucket state.
 
 #### Returns
 
-[`RateLimiterStats`](../type-aliases/RateLimiterStats)
+`object`
 
 `{ availableTokens, queueSize, capacity }` —
   `availableTokens` is rounded down so it never claims more
   tokens than a caller could actually withdraw.
+
+##### availableTokens
+
+> `readonly` **availableTokens**: `number` = `S.Number`
+
+##### capacity
+
+> `readonly` **capacity**: `number` = `S.Number`
+
+##### queueSize
+
+> `readonly` **queueSize**: `number` = `S.Number`
 
 #### Implementation of
 
@@ -112,9 +126,9 @@ Snapshot of bucket state.
 
 ### reset()
 
-&gt; **reset**(): `void`
+> **reset**(): `void`
 
-Defined in: [throttle.ts:736](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L736)
+Defined in: [throttle.ts:844](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L844)
 
 Refill the bucket to capacity and abandon any queued waiters.
 
@@ -135,19 +149,23 @@ with care in long-running services; prefer plumbing an
 
 ### tryAcquire()
 
-&gt; **tryAcquire**(): `boolean`
+> **tryAcquire**(): `boolean`
 
-Defined in: [throttle.ts:678](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L678)
+Defined in: [throttle.ts:776](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L776)
 
 Non-blocking variant of [acquire](#acquire).
+
+Honors the FIFO queue: while any [acquire](#acquire) caller is waiting it
+returns `false` even if a token has just accrued, so a probe can never take
+a token ahead of a queued waiter.
 
 #### Returns
 
 `boolean`
 
 `true` if a token was consumed, `false` if the bucket
-  was empty (the caller should drop the request, return 429, or
-  apply its own back-pressure).
+  was empty or callers are queued (the caller should drop the request,
+  return 429, or apply its own back-pressure).
 
 #### Implementation of
 

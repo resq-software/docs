@@ -1,6 +1,6 @@
 # Variable: LinuxLogoIcon
 
-&gt; `const` **LinuxLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LinuxLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/LinuxLogo.d.ts:10
 

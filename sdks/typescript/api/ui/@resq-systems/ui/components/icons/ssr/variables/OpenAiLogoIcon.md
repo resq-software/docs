@@ -1,6 +1,6 @@
 # Variable: OpenAiLogoIcon
 
-&gt; `const` **OpenAiLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **OpenAiLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/OpenAiLogo.d.ts:10
 

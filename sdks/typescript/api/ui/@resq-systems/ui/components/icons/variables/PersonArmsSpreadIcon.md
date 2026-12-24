@@ -1,6 +1,6 @@
 # Variable: PersonArmsSpreadIcon
 
-&gt; `const` **PersonArmsSpreadIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PersonArmsSpreadIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PersonArmsSpread.d.ts:10
 

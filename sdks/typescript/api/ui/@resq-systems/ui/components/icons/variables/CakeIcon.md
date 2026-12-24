@@ -1,6 +1,6 @@
 # Variable: CakeIcon
 
-&gt; `const` **CakeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CakeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Cake.d.ts:10
 

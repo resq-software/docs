@@ -1,6 +1,6 @@
 # Interface: RabinKarpOptions
 
-Defined in: [rabin-karp.ts:54](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L54)
+Defined in: [rabin-karp.ts:55](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L55)
 
 Options for Rabin-Karp search.
 
@@ -8,9 +8,9 @@ Options for Rabin-Karp search.
 
 ### caseInsensitive?
 
-&gt; `optional` **caseInsensitive?**: `boolean`
+> `optional` **caseInsensitive?**: `boolean`
 
-Defined in: [rabin-karp.ts:56](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L56)
+Defined in: [rabin-karp.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L57)
 
 Whether to perform case-insensitive search (default: false)
 
@@ -18,9 +18,9 @@ Whether to perform case-insensitive search (default: false)
 
 ### includeLineInfo?
 
-&gt; `optional` **includeLineInfo?**: `boolean`
+> `optional` **includeLineInfo?**: `boolean`
 
-Defined in: [rabin-karp.ts:60](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L60)
+Defined in: [rabin-karp.ts:61](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L61)
 
 Include line/column information (default: true)
 
@@ -28,8 +28,8 @@ Include line/column information (default: true)
 
 ### maxMatches?
 
-&gt; `optional` **maxMatches?**: `number`
+> `optional` **maxMatches?**: `number`
 
-Defined in: [rabin-karp.ts:58](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L58)
+Defined in: [rabin-karp.ts:59](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L59)
 
 Maximum number of matches to return (default: unlimited)

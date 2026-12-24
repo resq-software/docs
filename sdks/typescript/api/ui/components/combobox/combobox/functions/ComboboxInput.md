@@ -1,8 +1,8 @@
 # Function: ComboboxInput()
 
-&gt; **ComboboxInput**(`__namedParameters`): `Element`
+> **ComboboxInput**(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/combobox/combobox.tsx:189](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/combobox/combobox.tsx#L189)
+Defined in: [packages/ui/src/components/combobox/combobox.tsx:196](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/combobox/combobox.tsx#L196)
 
 Single-select text input that filters the option list.
 

@@ -1,6 +1,6 @@
 # Interface: PriorityQueueOptions\<T\>
 
-Defined in: [priority-queue.ts:43](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L43)
+Defined in: [priority-queue.ts:44](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L44)
 
 Options for priority-queue configuration.
 
@@ -14,9 +14,9 @@ Options for priority-queue configuration.
 
 ### compareFn?
 
-&gt; `optional` **compareFn?**: [`CompareFn`](../type-aliases/CompareFn)\<`T`\>
+> `optional` **compareFn?**: [`CompareFn`](../type-aliases/CompareFn)\<`T`\>
 
-Defined in: [priority-queue.ts:45](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L45)
+Defined in: [priority-queue.ts:46](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L46)
 
 Custom comparison function (default: min-heap with numeric comparison)
 
@@ -24,8 +24,8 @@ Custom comparison function (default: min-heap with numeric comparison)
 
 ### initialCapacity?
 
-&gt; `optional` **initialCapacity?**: `number`
+> `optional` **initialCapacity?**: `number`
 
-Defined in: [priority-queue.ts:47](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L47)
+Defined in: [priority-queue.ts:48](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L48)
 
 Initial capacity for the underlying array

@@ -1,6 +1,6 @@
 # Variable: MouseSimpleIcon
 
-&gt; `const` **MouseSimpleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MouseSimpleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/MouseSimple.d.ts:10
 

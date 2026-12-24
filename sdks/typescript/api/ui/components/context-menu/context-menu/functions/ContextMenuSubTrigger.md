@@ -1,8 +1,8 @@
 # Function: ContextMenuSubTrigger()
 
-&gt; **ContextMenuSubTrigger**(`__namedParameters`): `Element`
+> **ContextMenuSubTrigger**(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/context-menu/context-menu.tsx:245](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/context-menu/context-menu.tsx#L245)
+Defined in: [packages/ui/src/components/context-menu/context-menu.tsx:246](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/context-menu/context-menu.tsx#L246)
 
 Menu row that opens its submenu on hover or focus.
 

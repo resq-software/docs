@@ -1,6 +1,6 @@
 # Variable: FileMdIcon
 
-&gt; `const` **FileMdIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FileMdIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FileMd.d.ts:10
 

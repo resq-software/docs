@@ -1,6 +1,6 @@
 # Interface: CUnaryExpr
 
-Defined in: [packages/math/src/ast.ts:191](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L191)
+Defined in: [packages/math/src/ast.ts:192](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L192)
 
 Compiled unary operator application.
 
@@ -8,22 +8,22 @@ Compiled unary operator application.
 
 ### arg
 
-&gt; `readonly` **arg**: [`CompiledExpr`](../type-aliases/CompiledExpr)
+> `readonly` **arg**: [`CompiledExpr`](../type-aliases/CompiledExpr)
 
-Defined in: [packages/math/src/ast.ts:194](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L194)
+Defined in: [packages/math/src/ast.ts:195](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L195)
 
 ***
 
 ### kind
 
-&gt; `readonly` **kind**: `"unary"`
+> `readonly` **kind**: `"unary"`
 
-Defined in: [packages/math/src/ast.ts:192](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L192)
+Defined in: [packages/math/src/ast.ts:193](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L193)
 
 ***
 
 ### op
 
-&gt; `readonly` **op**: [`UnaryOp`](../type-aliases/UnaryOp)
+> `readonly` **op**: [`UnaryOp`](../type-aliases/UnaryOp)
 
-Defined in: [packages/math/src/ast.ts:193](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L193)
+Defined in: [packages/math/src/ast.ts:194](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L194)

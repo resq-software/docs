@@ -1,6 +1,6 @@
 # Variable: CubeFocusIcon
 
-&gt; `const` **CubeFocusIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CubeFocusIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CubeFocus.d.ts:10
 

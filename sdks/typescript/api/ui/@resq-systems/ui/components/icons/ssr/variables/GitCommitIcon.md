@@ -1,6 +1,6 @@
 # Variable: GitCommitIcon
 
-&gt; `const` **GitCommitIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GitCommitIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/GitCommit.d.ts:10
 

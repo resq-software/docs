@@ -2,9 +2,9 @@
 
 ## Call Signature
 
-&gt; **railway**\<`TInput`, `T1`, `E`\>(`input`, `fn1`): `Result`\<`T1`, `E`\>
+> **railway**\<`TInput`, `T1`, `E`\>(`input`, `fn1`): `Result`\<`T1`, `E`\>
 
-Defined in: [packages/helpers/src/helpers.ts:282](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/helpers.ts#L282)
+Defined in: [packages/helpers/src/helpers.ts:283](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/helpers.ts#L283)
 
 Compose up to five `Result`-returning steps over an input value,
 short-circuiting on the first Failure.
@@ -58,9 +58,9 @@ railway(
 
 ## Call Signature
 
-&gt; **railway**\<`TInput`, `T1`, `T2`, `E`\>(`input`, `fn1`, `fn2`): `Result`\<`T2`, `E`\>
+> **railway**\<`TInput`, `T1`, `T2`, `E`\>(`input`, `fn1`, `fn2`): `Result`\<`T2`, `E`\>
 
-Defined in: [packages/helpers/src/helpers.ts:286](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/helpers.ts#L286)
+Defined in: [packages/helpers/src/helpers.ts:287](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/helpers.ts#L287)
 
 Compose up to five `Result`-returning steps over an input value,
 short-circuiting on the first Failure.
@@ -122,9 +122,9 @@ railway(
 
 ## Call Signature
 
-&gt; **railway**\<`TInput`, `T1`, `T2`, `T3`, `E`\>(`input`, `fn1`, `fn2`, `fn3`): `Result`\<`T3`, `E`\>
+> **railway**\<`TInput`, `T1`, `T2`, `T3`, `E`\>(`input`, `fn1`, `fn2`, `fn3`): `Result`\<`T3`, `E`\>
 
-Defined in: [packages/helpers/src/helpers.ts:291](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/helpers.ts#L291)
+Defined in: [packages/helpers/src/helpers.ts:292](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/helpers.ts#L292)
 
 Compose up to five `Result`-returning steps over an input value,
 short-circuiting on the first Failure.
@@ -194,9 +194,9 @@ railway(
 
 ## Call Signature
 
-&gt; **railway**\<`TInput`, `T1`, `T2`, `T3`, `T4`, `E`\>(`input`, `fn1`, `fn2`, `fn3`, `fn4`): `Result`\<`T4`, `E`\>
+> **railway**\<`TInput`, `T1`, `T2`, `T3`, `T4`, `E`\>(`input`, `fn1`, `fn2`, `fn3`, `fn4`): `Result`\<`T4`, `E`\>
 
-Defined in: [packages/helpers/src/helpers.ts:297](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/helpers.ts#L297)
+Defined in: [packages/helpers/src/helpers.ts:298](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/helpers.ts#L298)
 
 Compose up to five `Result`-returning steps over an input value,
 short-circuiting on the first Failure.
@@ -274,9 +274,9 @@ railway(
 
 ## Call Signature
 
-&gt; **railway**\<`TInput`, `T1`, `T2`, `T3`, `T4`, `T5`, `E`\>(`input`, `fn1`, `fn2`, `fn3`, `fn4`, `fn5`): `Result`\<`T5`, `E`\>
+> **railway**\<`TInput`, `T1`, `T2`, `T3`, `T4`, `T5`, `E`\>(`input`, `fn1`, `fn2`, `fn3`, `fn4`, `fn5`): `Result`\<`T5`, `E`\>
 
-Defined in: [packages/helpers/src/helpers.ts:304](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/helpers.ts#L304)
+Defined in: [packages/helpers/src/helpers.ts:305](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/helpers.ts#L305)
 
 Compose up to five `Result`-returning steps over an input value,
 short-circuiting on the first Failure.

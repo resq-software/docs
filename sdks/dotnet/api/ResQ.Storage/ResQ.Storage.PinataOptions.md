@@ -21,7 +21,7 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 {
   "PinataOptions": {
     "ApiUrl": "https://api.pinata.cloud",
-    "GatewayUrl": "https://gateway.pinata.cloud/ipfs",
+    "GatewayUrl": "https://gateway.pinata.cloud",
     "JwtToken": "${PINATA_JWT}",
     "MockMode": false,
     "MaxFileSizeBytes": 104857600,

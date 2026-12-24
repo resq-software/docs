@@ -1,6 +1,6 @@
 # Interface: Cache\<D\>
 
-Defined in: [memoize/memoize.types.ts:66](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize/memoize.types.ts#L66)
+Defined in: [memoize/memoize.types.ts:67](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize/memoize.types.ts#L67)
 
 Cache contract used by the `@memoize` decorator. Any store with these four
 synchronous operations (a plain `Map`, an LRU, etc.) can back the cache.
@@ -34,9 +34,9 @@ The type of values stored in the cache.
 
 ### delete
 
-&gt; **delete**: (`key`) =&gt; `void`
+> **delete**: (`key`) =&gt; `void`
 
-Defined in: [memoize/memoize.types.ts:75](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize/memoize.types.ts#L75)
+Defined in: [memoize/memoize.types.ts:76](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize/memoize.types.ts#L76)
 
 Remove the entry for `key`; a no-op when the key is absent.
 
@@ -54,9 +54,9 @@ Remove the entry for `key`; a no-op when the key is absent.
 
 ### get
 
-&gt; **get**: (`key`) =&gt; `D` \| `null` \| `undefined`
+> **get**: (`key`) =&gt; `D` \| `null` \| `undefined`
 
-Defined in: [memoize/memoize.types.ts:73](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize/memoize.types.ts#L73)
+Defined in: [memoize/memoize.types.ts:74](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize/memoize.types.ts#L74)
 
 Retrieve a value for `key`. A `null`/`undefined` result is ambiguous — it may
 be an absent key or a stored nullish value — so callers must gate on `has`.
@@ -75,9 +75,9 @@ be an absent key or a stored nullish value — so callers must gate on `has`.
 
 ### has
 
-&gt; **has**: (`key`) =&gt; `boolean`
+> **has**: (`key`) =&gt; `boolean`
 
-Defined in: [memoize/memoize.types.ts:77](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize/memoize.types.ts#L77)
+Defined in: [memoize/memoize.types.ts:78](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize/memoize.types.ts#L78)
 
 Whether an entry exists for `key`; the authoritative presence check.
 
@@ -95,9 +95,9 @@ Whether an entry exists for `key`; the authoritative presence check.
 
 ### set
 
-&gt; **set**: (`key`, `value`) =&gt; `void`
+> **set**: (`key`, `value`) =&gt; `void`
 
-Defined in: [memoize/memoize.types.ts:68](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize/memoize.types.ts#L68)
+Defined in: [memoize/memoize.types.ts:69](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize/memoize.types.ts#L69)
 
 Store a value in the cache, overwriting any existing entry for `key`.
 

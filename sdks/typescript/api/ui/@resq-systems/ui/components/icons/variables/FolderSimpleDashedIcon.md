@@ -1,6 +1,6 @@
 # Variable: FolderSimpleDashedIcon
 
-&gt; `const` **FolderSimpleDashedIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FolderSimpleDashedIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FolderSimpleDashed.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: StopIcon
 
-&gt; `const` **StopIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **StopIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Stop.d.ts:10
 

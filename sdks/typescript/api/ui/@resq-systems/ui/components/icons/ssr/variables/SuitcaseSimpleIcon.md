@@ -1,6 +1,6 @@
 # Variable: SuitcaseSimpleIcon
 
-&gt; `const` **SuitcaseSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SuitcaseSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SuitcaseSimple.d.ts:10
 

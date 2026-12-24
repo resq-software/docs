@@ -1,8 +1,8 @@
 # Function: maskPII()
 
-&gt; **maskPII**(`data`): `Brand`
+> **maskPII**(`data`): [`Masked`](../type-aliases/Masked)
 
-Defined in: [crypto.ts:296](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/crypto.ts#L296)
+Defined in: [crypto.ts:297](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/crypto.ts#L297)
 
 Mask an arbitrary PII string for safe logging — keeps the first two
 and last two characters and replaces everything in between with
@@ -18,7 +18,7 @@ Raw PII string.
 
 ## Returns
 
-`Brand`
+[`Masked`](../type-aliases/Masked)
 
 Masked representation safe for logs.
 

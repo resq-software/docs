@@ -1,6 +1,6 @@
 # Variable: SketchLogoIcon
 
-&gt; `const` **SketchLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SketchLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SketchLogo.d.ts:10
 

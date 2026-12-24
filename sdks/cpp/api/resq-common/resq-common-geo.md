@@ -70,15 +70,15 @@ Returns 0.0 if both points are identical
 
 Returns approximately 20,000,000 meters for antipodal points
 
-:::note
+<Note>
 Uses Earth radius of 6,371,000 meters (mean radius) 
 
-:::
+</Note>
 
-:::note
+<Note>
 Accuracy degrades for very large distances due to Earth's ellipsoidal shape
 
-:::
+</Note>
 
 ## Example:
 

@@ -1,6 +1,6 @@
 # Variable: RedditLogoIcon
 
-&gt; `const` **RedditLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **RedditLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/RedditLogo.d.ts:10
 

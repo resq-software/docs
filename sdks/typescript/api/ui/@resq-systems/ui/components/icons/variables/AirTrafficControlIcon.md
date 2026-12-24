@@ -1,6 +1,6 @@
 # Variable: AirTrafficControlIcon
 
-&gt; `const` **AirTrafficControlIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **AirTrafficControlIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/AirTrafficControl.d.ts:10
 

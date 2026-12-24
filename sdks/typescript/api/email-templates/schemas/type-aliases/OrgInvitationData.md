@@ -1,5 +1,5 @@
 # Type Alias: OrgInvitationData
 
-&gt; **OrgInvitationData** = *typeof* `orgInvitationData.Type`
+> **OrgInvitationData** = *typeof* `orgInvitationData.Type`
 
-Defined in: [packages/email-templates/src/schemas.ts:169](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/schemas.ts#L169)
+Defined in: [packages/email-templates/src/schemas.ts:203](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/schemas.ts#L203)

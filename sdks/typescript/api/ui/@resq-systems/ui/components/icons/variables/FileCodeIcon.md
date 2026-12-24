@@ -1,6 +1,6 @@
 # Variable: FileCodeIcon
 
-&gt; `const` **FileCodeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FileCodeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FileCode.d.ts:10
 

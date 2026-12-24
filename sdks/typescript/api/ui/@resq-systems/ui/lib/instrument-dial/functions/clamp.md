@@ -1,8 +1,8 @@
 # Function: clamp()
 
-&gt; **clamp**(`value`, `min`, `max`): `number`
+> **clamp**(`value`, `min`, `max`): `number`
 
-Defined in: [packages/ui/src/lib/instrument-dial.ts:29](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/instrument-dial.ts#L29)
+Defined in: [packages/ui/src/lib/instrument-dial.ts:29](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/instrument-dial.ts#L29)
 
 Clamp `value` into the inclusive `[min, max]` range.
 

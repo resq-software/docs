@@ -1,6 +1,6 @@
 # Variable: ExamIcon
 
-&gt; `const` **ExamIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ExamIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Exam.d.ts:10
 

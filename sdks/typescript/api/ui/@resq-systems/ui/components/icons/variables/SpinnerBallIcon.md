@@ -1,6 +1,6 @@
 # Variable: SpinnerBallIcon
 
-&gt; `const` **SpinnerBallIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SpinnerBallIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SpinnerBall.d.ts:10
 

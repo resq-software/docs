@@ -1,6 +1,6 @@
 # Interface: BinaryExpr
 
-Defined in: [packages/math/src/ast.ts:73](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L73)
+Defined in: [packages/math/src/ast.ts:74](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L74)
 
 Binary (arithmetic or set) operator over two operands.
 
@@ -8,30 +8,30 @@ Binary (arithmetic or set) operator over two operands.
 
 ### kind
 
-&gt; `readonly` **kind**: `"binary"`
+> `readonly` **kind**: `"binary"`
 
-Defined in: [packages/math/src/ast.ts:74](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L74)
+Defined in: [packages/math/src/ast.ts:75](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L75)
 
 ***
 
 ### left
 
-&gt; `readonly` **left**: [`Expr`](../type-aliases/Expr)
+> `readonly` **left**: [`Expr`](../type-aliases/Expr)
 
-Defined in: [packages/math/src/ast.ts:76](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L76)
+Defined in: [packages/math/src/ast.ts:77](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L77)
 
 ***
 
 ### op
 
-&gt; `readonly` **op**: [`BinaryOp`](../type-aliases/BinaryOp)
+> `readonly` **op**: [`BinaryOp`](../type-aliases/BinaryOp)
 
-Defined in: [packages/math/src/ast.ts:75](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L75)
+Defined in: [packages/math/src/ast.ts:76](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L76)
 
 ***
 
 ### right
 
-&gt; `readonly` **right**: [`Expr`](../type-aliases/Expr)
+> `readonly` **right**: [`Expr`](../type-aliases/Expr)
 
-Defined in: [packages/math/src/ast.ts:77](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L77)
+Defined in: [packages/math/src/ast.ts:78](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L78)

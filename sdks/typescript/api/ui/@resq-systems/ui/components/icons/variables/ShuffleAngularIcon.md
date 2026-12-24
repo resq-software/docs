@@ -1,6 +1,6 @@
 # Variable: ShuffleAngularIcon
 
-&gt; `const` **ShuffleAngularIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ShuffleAngularIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ShuffleAngular.d.ts:10
 

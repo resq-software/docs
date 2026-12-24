@@ -38,7 +38,7 @@ including location, confidence, and evidence links\.
 | [Confidence](./ResQ.Core.Detection.Confidence.md 'ResQ\.Core\.Detection\.Confidence') | Confidence score \(0\.0 to 1\.0\)\. |
 | [DetectedAt](./ResQ.Core.Detection.DetectedAt.md 'ResQ\.Core\.Detection\.DetectedAt') | UTC timestamp when the detection was made\. |
 | [DetectionId](./ResQ.Core.Detection.DetectionId.md 'ResQ\.Core\.Detection\.DetectionId') | Unique identifier for this detection\. |
-| [EvidenceCid](./ResQ.Core.Detection.EvidenceCid.md 'ResQ\.Core\.Detection\.EvidenceCid') | IPFS CID of the evidence file, if uploaded\. |
+| [EvidenceCid](./ResQ.Core.Detection.EvidenceCid.md 'ResQ\.Core\.Detection\.EvidenceCid') | IPFS CID of the attached file, if uploaded\. |
 | [EvidenceUploaded](./ResQ.Core.Detection.EvidenceUploaded.md 'ResQ\.Core\.Detection\.EvidenceUploaded') | True if evidence has been uploaded to storage\. |
 | [Location](./ResQ.Core.Detection.Location.md 'ResQ\.Core\.Detection\.Location') | Geographic location of the detection\. |
 | [Type](./ResQ.Core.Detection.Type.md 'ResQ\.Core\.Detection\.Type') | Type of object or phenomenon detected\. |

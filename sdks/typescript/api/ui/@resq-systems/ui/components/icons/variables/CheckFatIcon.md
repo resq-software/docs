@@ -1,6 +1,6 @@
 # Variable: CheckFatIcon
 
-&gt; `const` **CheckFatIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CheckFatIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CheckFat.d.ts:10
 

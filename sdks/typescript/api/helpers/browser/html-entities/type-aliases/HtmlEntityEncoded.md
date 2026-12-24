@@ -1,8 +1,8 @@
 # Type Alias: HtmlEntityEncoded
 
-&gt; **HtmlEntityEncoded** = `Brand`\<`string`, `"HtmlEntityEncoded"`\>
+> **HtmlEntityEncoded** = `Brand`\<`string`, `"HtmlEntityEncoded"`\>
 
-Defined in: [packages/helpers/src/browser/html-entities.ts:38](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/html-entities.ts#L38)
+Defined in: [packages/helpers/src/browser/html-entities.ts:39](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/html-entities.ts#L39)
 
 A string whose every character has been replaced by its decimal HTML
 character reference (e.g. `"a"` → `"&#97;"`); safe to embed as text content

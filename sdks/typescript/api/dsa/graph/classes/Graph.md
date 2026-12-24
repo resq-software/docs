@@ -1,6 +1,6 @@
 # Class: Graph\<T, M\>
 
-Defined in: [graph.ts:150](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L150)
+Defined in: [graph.ts:152](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L152)
 
 Weighted Graph with Adjacency List representation
 
@@ -50,9 +50,9 @@ Shape of the optional structured metadata attached to
 
 ### Constructor
 
-&gt; **new Graph**\<`T`, `M`\>(`options?`): `Graph`\<`T`, `M`\>
+> **new Graph**\<`T`, `M`\>(`options?`): `Graph`\<`T`, `M`\>
 
-Defined in: [graph.ts:160](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L160)
+Defined in: [graph.ts:162](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L162)
 
 Creates a new graph.
 
@@ -78,11 +78,13 @@ If options validation fails.
 
 #### Get Signature
 
-&gt; **get** **edgeCount**(): `number`
+> **get** **edgeCount**(): `number`
 
-Defined in: [graph.ts:180](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L180)
+Defined in: [graph.ts:184](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L184)
 
-Returns the total number of edges in the graph.
+Returns the total number of edges in the graph. In an undirected graph
+each edge is stored twice, except a self-loop which is stored once; both
+are counted as one edge, so the result is always an integer.
 
 ##### Returns
 
@@ -94,9 +96,9 @@ Returns the total number of edges in the graph.
 
 #### Get Signature
 
-&gt; **get** **vertexCount**(): `number`
+> **get** **vertexCount**(): `number`
 
-Defined in: [graph.ts:173](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L173)
+Defined in: [graph.ts:175](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L175)
 
 Returns the number of vertices in the graph.
 
@@ -108,9 +110,9 @@ Returns the number of vertices in the graph.
 
 ### addEdge()
 
-&gt; **addEdge**(`source`, `target`, `weight?`, `metadata?`): `this`
+> **addEdge**(`source`, `target`, `weight?`, `metadata?`): `this`
 
-Defined in: [graph.ts:235](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L235)
+Defined in: [graph.ts:245](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L245)
 
 Adds (or updates) a weighted edge between two vertices, creating either
 endpoint if it is missing. For an undirected graph the reverse edge is
@@ -144,9 +146,9 @@ This graph, for chaining.
 
 ### addVertex()
 
-&gt; **addVertex**(`vertex`, `metadata?`): `this`
+> **addVertex**(`vertex`, `metadata?`): `this`
 
-Defined in: [graph.ts:209](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L209)
+Defined in: [graph.ts:219](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L219)
 
 Adds a vertex to the graph. A no-op if the vertex already exists.
 
@@ -170,9 +172,9 @@ This graph, for chaining.
 
 ### addVertices()
 
-&gt; **addVertices**(`vertices`): `this`
+> **addVertices**(`vertices`): `this`
 
-Defined in: [graph.ts:221](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L221)
+Defined in: [graph.ts:231](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L231)
 
 Adds multiple vertices at once.
 
@@ -192,9 +194,9 @@ This graph, for chaining.
 
 ### astar()
 
-&gt; **astar**(`start`, `end`, `h`): \{ `cost`: `number`; `path`: `T`[]; \} \| `null`
+> **astar**(`start`, `end`, `h`): \{ `cost`: `number`; `path`: `T`[]; \} \| `null`
 
-Defined in: [graph.ts:481](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L481)
+Defined in: [graph.ts:512](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L512)
 
 Finds the shortest path using A* search guided by a heuristic. Returns an
 optimal path when `h` is admissible (never overestimates the true cost).
@@ -229,9 +231,9 @@ The path and its cost, or `null` if no path exists.
 
 ### bfs()
 
-&gt; **bfs**(`start`): [`TraversalResult`](../interfaces/TraversalResult)\<`T`\>
+> **bfs**(`start`): [`TraversalResult`](../interfaces/TraversalResult)\<`T`\>
 
-Defined in: [graph.ts:330](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L330)
+Defined in: [graph.ts:343](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L343)
 
 Breadth-first traversal from `start`, visiting nearer vertices first.
 
@@ -254,9 +256,9 @@ Traversal result with vertices, parents, and hop distances. All
 
 ### clear()
 
-&gt; **clear**(): `void`
+> **clear**(): `void`
 
-Defined in: [graph.ts:681](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L681)
+Defined in: [graph.ts:739](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L739)
 
 Clears all vertices and edges.
 
@@ -268,9 +270,9 @@ Clears all vertices and edges.
 
 ### dfs()
 
-&gt; **dfs**(`start`): [`TraversalResult`](../interfaces/TraversalResult)\<`T`\>
+> **dfs**(`start`): [`TraversalResult`](../interfaces/TraversalResult)\<`T`\>
 
-Defined in: [graph.ts:373](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L373)
+Defined in: [graph.ts:387](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L387)
 
 Depth-first traversal from `start`, following each branch to its end
 before backtracking.
@@ -294,9 +296,9 @@ Traversal result with vertices, parents, and depth per vertex.
 
 ### findAllPaths()
 
-&gt; **findAllPaths**(`start`, `end`, `maxDepth?`): `T`[][]
+> **findAllPaths**(`start`, `end`, `maxDepth?`): `T`[][]
 
-Defined in: [graph.ts:528](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L528)
+Defined in: [graph.ts:569](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L569)
 
 Finds every simple path between two vertices, bounded by `maxDepth` to
 keep the search finite on large or cyclic graphs.
@@ -331,9 +333,9 @@ All paths found, each an ordered list of vertices.
 
 ### findShortestPath()
 
-&gt; **findShortestPath**(`start`, `end`): [`PathResult`](../interfaces/PathResult)\<`T`\>
+> **findShortestPath**(`start`, `end`): [`PathResult`](../interfaces/PathResult)\<`T`\>
 
-Defined in: [graph.ts:411](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L411)
+Defined in: [graph.ts:436](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L436)
 
 Finds the shortest path between two vertices with Dijkstra's algorithm.
 Assumes non-negative edge weights.
@@ -363,9 +365,9 @@ A path result; `found` is `false` with an empty path and
 
 ### getConnectedComponents()
 
-&gt; **getConnectedComponents**(): `T`[][]
+> **getConnectedComponents**(): `T`[][]
 
-Defined in: [graph.ts:650](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L650)
+Defined in: [graph.ts:691](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L691)
 
 Groups vertices into connected components. Intended for undirected
 graphs; on a directed graph it treats edges as bidirectional and so
@@ -381,9 +383,9 @@ One array of vertices per component.
 
 ### getNeighbors()
 
-&gt; **getNeighbors**(`vertex`): [`Edge`](../interfaces/Edge)\<`T`, `M`\>[]
+> **getNeighbors**(`vertex`): [`Edge`](../interfaces/Edge)\<`T`, `M`\>[]
 
-Defined in: [graph.ts:305](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L305)
+Defined in: [graph.ts:318](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L318)
 
 Gets the outgoing edges of a vertex, or an empty array if it is unknown.
 
@@ -401,9 +403,9 @@ Gets the outgoing edges of a vertex, or an empty array if it is unknown.
 
 ### getVertexMetadata()
 
-&gt; **getVertexMetadata**(`vertex`): `M` \| `undefined`
+> **getVertexMetadata**(`vertex`): `M` \| `undefined`
 
-Defined in: [graph.ts:319](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L319)
+Defined in: [graph.ts:332](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L332)
 
 Gets vertex metadata, typed as `M`.
 
@@ -421,9 +423,9 @@ Gets vertex metadata, typed as `M`.
 
 ### getVertices()
 
-&gt; **getVertices**(): `T`[]
+> **getVertices**(): `T`[]
 
-Defined in: [graph.ts:312](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L312)
+Defined in: [graph.ts:325](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L325)
 
 Gets all vertices in the graph.
 
@@ -435,9 +437,9 @@ Gets all vertices in the graph.
 
 ### hasCycle()
 
-&gt; **hasCycle**(): `boolean`
+> **hasCycle**(): `boolean`
 
-Defined in: [graph.ts:613](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L613)
+Defined in: [graph.ts:654](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L654)
 
 Detects whether the graph contains a cycle. Uses topological sorting for
 directed graphs and a parent-aware DFS for undirected ones.
@@ -450,9 +452,9 @@ directed graphs and a parent-aware DFS for undirected ones.
 
 ### hasEdge()
 
-&gt; **hasEdge**(`source`, `target`): `boolean`
+> **hasEdge**(`source`, `target`): `boolean`
 
-Defined in: [graph.ts:198](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L198)
+Defined in: [graph.ts:208](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L208)
 
 Checks whether an edge exists from `source` to `target`.
 
@@ -474,9 +476,9 @@ Checks whether an edge exists from `source` to `target`.
 
 ### hasVertex()
 
-&gt; **hasVertex**(`vertex`): `boolean`
+> **hasVertex**(`vertex`): `boolean`
 
-Defined in: [graph.ts:191](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L191)
+Defined in: [graph.ts:201](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L201)
 
 Checks whether the graph contains a vertex.
 
@@ -494,9 +496,9 @@ Checks whether the graph contains a vertex.
 
 ### removeEdge()
 
-&gt; **removeEdge**(`source`, `target`): `boolean`
+> **removeEdge**(`source`, `target`): `boolean`
 
-Defined in: [graph.ts:285](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L285)
+Defined in: [graph.ts:298](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L298)
 
 Removes the edge from `source` to `target` (and its reverse in an
 undirected graph).
@@ -521,9 +523,9 @@ undirected graph).
 
 ### removeVertex()
 
-&gt; **removeVertex**(`vertex`): `boolean`
+> **removeVertex**(`vertex`): `boolean`
 
-Defined in: [graph.ts:268](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L268)
+Defined in: [graph.ts:281](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L281)
 
 Removes a vertex and every edge that touches it.
 
@@ -543,12 +545,14 @@ Removes a vertex and every edge that touches it.
 
 ### toAdjacencyMatrix()
 
-&gt; **toAdjacencyMatrix**(): `object`
+> **toAdjacencyMatrix**(): `object`
 
-Defined in: [graph.ts:691](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L691)
+Defined in: [graph.ts:751](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L751)
 
 Converts the graph to a dense adjacency-matrix representation. Absent
-edges are `Infinity` and the diagonal is `0`.
+edges are `Infinity` and the diagonal is always `0`; self-loop edges are
+not reflected in the matrix (0 is the shortest-path convention for a
+vertex reaching itself).
 
 #### Returns
 
@@ -558,19 +562,19 @@ The vertex order and the corresponding weight matrix.
 
 ##### matrix
 
-&gt; **matrix**: `number`[][]
+> **matrix**: `number`[][]
 
 ##### vertices
 
-&gt; **vertices**: `T`[]
+> **vertices**: `T`[]
 
 ***
 
 ### topologicalSort()
 
-&gt; **topologicalSort**(): `T`[] \| `null`
+> **topologicalSort**(): `T`[] \| `null`
 
-Defined in: [graph.ts:568](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L568)
+Defined in: [graph.ts:609](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L609)
 
 Performs a topological sort (Kahn's algorithm) of a directed acyclic
 graph.

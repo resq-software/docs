@@ -1,6 +1,6 @@
 # Variable: SunDimIcon
 
-&gt; `const` **SunDimIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SunDimIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SunDim.d.ts:10
 

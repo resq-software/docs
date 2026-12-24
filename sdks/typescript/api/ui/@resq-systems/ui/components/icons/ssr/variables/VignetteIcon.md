@@ -1,6 +1,6 @@
 # Variable: VignetteIcon
 
-&gt; `const` **VignetteIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **VignetteIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Vignette.d.ts:10
 

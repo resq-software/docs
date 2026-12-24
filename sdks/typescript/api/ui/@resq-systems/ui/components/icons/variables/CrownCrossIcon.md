@@ -1,6 +1,6 @@
 # Variable: CrownCrossIcon
 
-&gt; `const` **CrownCrossIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CrownCrossIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CrownCross.d.ts:10
 

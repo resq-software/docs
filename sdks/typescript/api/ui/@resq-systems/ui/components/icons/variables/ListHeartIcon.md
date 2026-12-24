@@ -1,6 +1,6 @@
 # Variable: ListHeartIcon
 
-&gt; `const` **ListHeartIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ListHeartIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ListHeart.d.ts:10
 

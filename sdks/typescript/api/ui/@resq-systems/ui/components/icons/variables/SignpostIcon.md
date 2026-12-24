@@ -1,6 +1,6 @@
 # Variable: SignpostIcon
 
-&gt; `const` **SignpostIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SignpostIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Signpost.d.ts:10
 

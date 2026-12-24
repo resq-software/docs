@@ -1,6 +1,6 @@
 # Variable: WarningOctagonIcon
 
-&gt; `const` **WarningOctagonIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **WarningOctagonIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/WarningOctagon.d.ts:10
 

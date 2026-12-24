@@ -1,6 +1,6 @@
 # Variable: PinwheelIcon
 
-&gt; `const` **PinwheelIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PinwheelIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Pinwheel.d.ts:10
 

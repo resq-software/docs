@@ -1,6 +1,6 @@
 # Variable: PasswordIcon
 
-&gt; `const` **PasswordIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PasswordIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Password.d.ts:10
 

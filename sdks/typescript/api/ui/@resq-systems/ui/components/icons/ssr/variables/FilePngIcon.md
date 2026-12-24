@@ -1,6 +1,6 @@
 # Variable: FilePngIcon
 
-&gt; `const` **FilePngIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FilePngIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FilePng.d.ts:10
 

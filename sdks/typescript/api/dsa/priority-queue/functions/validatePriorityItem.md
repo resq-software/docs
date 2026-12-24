@@ -1,8 +1,8 @@
 # Function: validatePriorityItem()
 
-&gt; **validatePriorityItem**(`input`): \{ `dueDate`: `string`; `id`: `string`; `priority?`: `number`; \} \| `null`
+> **validatePriorityItem**(`input`): \{ `dueDate`: `string`; `id`: `string`; `priority?`: `number`; \} \| `null`
 
-Defined in: [priority-queue.ts:547](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L547)
+Defined in: [priority-queue.ts:548](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L548)
 
 Validates and decodes a priority-item input object against its schema.
 

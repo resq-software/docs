@@ -1,6 +1,6 @@
 # Variable: SpotifyLogoIcon
 
-&gt; `const` **SpotifyLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SpotifyLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SpotifyLogo.d.ts:10
 

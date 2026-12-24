@@ -1,8 +1,8 @@
 # Function: getIndexBetween()
 
-&gt; **getIndexBetween**(`below`, `above`): [`IndexKey`](../type-aliases/IndexKey)
+> **getIndexBetween**(`below`, `above`): [`IndexKey`](../type-aliases/IndexKey)
 
-Defined in: [reordering.ts:140](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/reordering.ts#L140)
+Defined in: [reordering.ts:141](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/reordering.ts#L141)
 
 Mint a single key that sorts strictly between two bounds.
 

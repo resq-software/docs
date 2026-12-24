@@ -1,7 +1,17 @@
 # Variable: isEncryptionKey
 
-&gt; `const` **isEncryptionKey**: `any` = `EncryptionKeyBrand.is`
+> `const` **isEncryptionKey**: (`value`) =&gt; `value is Brand<string, "EncryptionKey">` = `EncryptionKeyBrand.is`
 
-Defined in: [crypto.ts:93](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/crypto.ts#L93)
+Defined in: [crypto.ts:94](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/crypto.ts#L94)
 
 Type guard: `true` when `value` is a usable [EncryptionKey](../type-aliases/EncryptionKey).
+
+## Parameters
+
+### value
+
+`string`
+
+## Returns
+
+`value is Brand<string, "EncryptionKey">`

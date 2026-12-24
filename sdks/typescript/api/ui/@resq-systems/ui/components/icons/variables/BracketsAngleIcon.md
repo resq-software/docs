@@ -1,6 +1,6 @@
 # Variable: BracketsAngleIcon
 
-&gt; `const` **BracketsAngleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BracketsAngleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/BracketsAngle.d.ts:10
 

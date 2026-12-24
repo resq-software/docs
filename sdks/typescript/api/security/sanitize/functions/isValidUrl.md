@@ -1,8 +1,8 @@
 # Function: isValidUrl()
 
-&gt; **isValidUrl**(`url`): `url is Brand<string, "SafeUrl">`
+> **isValidUrl**(`url`): `url is SafeUrl`
 
-Defined in: [sanitize.ts:875](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L875)
+Defined in: [sanitize.ts:1022](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L1022)
 
 Validates if a string is a safe URL using Effect Schema.
 
@@ -18,6 +18,6 @@ The string to validate.
 
 ## Returns
 
-`url is Brand<string, "SafeUrl">`
+`url is SafeUrl`
 
 true if valid and safe URL, false otherwise.

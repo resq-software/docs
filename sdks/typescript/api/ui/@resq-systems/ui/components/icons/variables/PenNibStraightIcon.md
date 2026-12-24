@@ -1,6 +1,6 @@
 # Variable: PenNibStraightIcon
 
-&gt; `const` **PenNibStraightIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PenNibStraightIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PenNibStraight.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: EyeClosedIcon
 
-&gt; `const` **EyeClosedIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **EyeClosedIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/EyeClosed.d.ts:10
 

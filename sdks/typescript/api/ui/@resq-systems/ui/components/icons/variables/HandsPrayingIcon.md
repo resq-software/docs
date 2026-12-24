@@ -1,6 +1,6 @@
 # Variable: HandsPrayingIcon
 
-&gt; `const` **HandsPrayingIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HandsPrayingIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/HandsPraying.d.ts:10
 

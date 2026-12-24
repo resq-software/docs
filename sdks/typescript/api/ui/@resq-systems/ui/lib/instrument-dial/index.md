@@ -19,7 +19,10 @@ angles are degrees measured clockwise from the top (12 o'clock).
 
 - [clamp](./functions/clamp)
 - [describeArc](./functions/describeArc)
+- [isReading](./functions/isReading)
 - [linearTicks](./functions/linearTicks)
 - [polar](./functions/polar)
+- [safePositive](./functions/safePositive)
 - [toFinite](./functions/toFinite)
 - [valueToAngle](./functions/valueToAngle)
+- [withStaleness](./functions/withStaleness)

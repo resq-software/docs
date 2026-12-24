@@ -1,6 +1,6 @@
 # Variable: SmileyStickerIcon
 
-&gt; `const` **SmileyStickerIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SmileyStickerIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SmileySticker.d.ts:10
 

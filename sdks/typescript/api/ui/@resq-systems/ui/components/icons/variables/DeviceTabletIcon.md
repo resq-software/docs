@@ -1,6 +1,6 @@
 # Variable: DeviceTabletIcon
 
-&gt; `const` **DeviceTabletIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **DeviceTabletIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/DeviceTablet.d.ts:10
 

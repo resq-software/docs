@@ -1,6 +1,6 @@
 # Variable: BalloonIcon
 
-&gt; `const` **BalloonIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BalloonIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Balloon.d.ts:10
 

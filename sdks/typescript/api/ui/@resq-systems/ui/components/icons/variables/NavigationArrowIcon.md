@@ -1,6 +1,6 @@
 # Variable: NavigationArrowIcon
 
-&gt; `const` **NavigationArrowIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **NavigationArrowIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/NavigationArrow.d.ts:10
 

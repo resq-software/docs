@@ -1,8 +1,8 @@
 # Function: compile()
 
-&gt; **compile**(`expr`, `scope?`): [`CompiledExpr`](../../ast/type-aliases/CompiledExpr)
+> **compile**(`expr`, `scope?`): [`CompiledExpr`](../../ast/type-aliases/CompiledExpr)
 
-Defined in: [packages/math/src/compile.ts:45](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/compile.ts#L45)
+Defined in: [packages/math/src/compile.ts:46](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/compile.ts#L46)
 
 Compile a named mathematical expression AST into an index-based executable AST.
 

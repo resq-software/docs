@@ -1,8 +1,8 @@
 # Function: print()
 
-&gt; **print**(`expr`, `options?`): `string`
+> **print**(`expr`, `options?`): `string`
 
-Defined in: [packages/math/src/print.ts:224](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/print.ts#L224)
+Defined in: [packages/math/src/print.ts:225](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/print.ts#L225)
 
 Render an expression AST to readable mathematical notation.
 

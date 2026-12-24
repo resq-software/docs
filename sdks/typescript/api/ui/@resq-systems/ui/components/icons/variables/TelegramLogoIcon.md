@@ -1,6 +1,6 @@
 # Variable: TelegramLogoIcon
 
-&gt; `const` **TelegramLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TelegramLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TelegramLogo.d.ts:10
 

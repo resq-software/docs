@@ -1,6 +1,6 @@
 # Variable: SkipForwardIcon
 
-&gt; `const` **SkipForwardIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SkipForwardIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SkipForward.d.ts:10
 

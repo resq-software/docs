@@ -1,6 +1,6 @@
 # Variable: BicycleIcon
 
-&gt; `const` **BicycleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BicycleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Bicycle.d.ts:10
 

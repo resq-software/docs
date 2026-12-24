@@ -1,6 +1,6 @@
 # Variable: AlignCenterVerticalSimpleIcon
 
-&gt; `const` **AlignCenterVerticalSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **AlignCenterVerticalSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/AlignCenterVerticalSimple.d.ts:10
 

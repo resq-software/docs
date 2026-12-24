@@ -1,6 +1,6 @@
 # Variable: ArrowCircleDownLeftIcon
 
-&gt; `const` **ArrowCircleDownLeftIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ArrowCircleDownLeftIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ArrowCircleDownLeft.d.ts:10
 

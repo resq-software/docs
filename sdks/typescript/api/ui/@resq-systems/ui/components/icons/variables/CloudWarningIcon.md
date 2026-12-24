@@ -1,6 +1,6 @@
 # Variable: CloudWarningIcon
 
-&gt; `const` **CloudWarningIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CloudWarningIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CloudWarning.d.ts:10
 

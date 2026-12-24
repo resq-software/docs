@@ -1,8 +1,8 @@
 # Type Alias: Mutable\<T\>
 
-&gt; **Mutable**\<`T`\> = `{ -readonly [K in keyof T]: T[K] }`
+> **Mutable**\<`T`\> = `{ -readonly [K in keyof T]: T[K] }`
 
-Defined in: [object.ts:34](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/object.ts#L34)
+Defined in: [packages/types/src/object.ts:35](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/object.ts#L35)
 
 Non-recursively strip `readonly` from every property. The dual of the
 built-in `Readonly`.

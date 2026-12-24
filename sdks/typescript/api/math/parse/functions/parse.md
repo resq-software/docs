@@ -1,8 +1,8 @@
 # Function: parse()
 
-&gt; **parse**(`input`): [`Expr`](../../ast/type-aliases/Expr)
+> **parse**(`input`): [`Expr`](../../ast/type-aliases/Expr)
 
-Defined in: [packages/math/src/parse.ts:357](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/parse.ts#L357)
+Defined in: [packages/math/src/parse.ts:405](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/parse.ts#L405)
 
 Parse a math expression string into an [Expr](../../ast/type-aliases/Expr) AST.
 

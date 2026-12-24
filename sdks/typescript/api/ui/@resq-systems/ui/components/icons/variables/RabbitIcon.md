@@ -1,6 +1,6 @@
 # Variable: RabbitIcon
 
-&gt; `const` **RabbitIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **RabbitIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Rabbit.d.ts:10
 

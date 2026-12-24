@@ -1,6 +1,6 @@
 # Interface: ObfuscatedLink
 
-Defined in: [packages/helpers/src/browser/html-entities.ts:65](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/html-entities.ts#L65)
+Defined in: [packages/helpers/src/browser/html-entities.ts:111](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/html-entities.ts#L111)
 
 Result of [obfuscateLink](../functions/obfuscateLink): a RAW (un-encoded) `href` suitable for
 an anchor's `href` attribute, paired with entity-encoded visible text.
@@ -13,9 +13,9 @@ obfuscated to deter naive scrapers of the rendered DOM.
 
 ### encodedText
 
-&gt; **encodedText**: `Brand`
+> **encodedText**: [`HtmlEntityEncoded`](../type-aliases/HtmlEntityEncoded)
 
-Defined in: [packages/helpers/src/browser/html-entities.ts:69](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/html-entities.ts#L69)
+Defined in: [packages/helpers/src/browser/html-entities.ts:115](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/html-entities.ts#L115)
 
 Entity-encoded visible link text (see [HtmlEntityEncoded](../type-aliases/HtmlEntityEncoded)).
 
@@ -23,8 +23,8 @@ Entity-encoded visible link text (see [HtmlEntityEncoded](../type-aliases/HtmlEn
 
 ### href
 
-&gt; **href**: `string`
+> **href**: `string`
 
-Defined in: [packages/helpers/src/browser/html-entities.ts:67](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/html-entities.ts#L67)
+Defined in: [packages/helpers/src/browser/html-entities.ts:113](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/html-entities.ts#L113)
 
 RAW, un-encoded URI for the anchor `href` attribute.

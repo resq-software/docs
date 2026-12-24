@@ -1,8 +1,8 @@
 # Function: debounce()
 
-&gt; **debounce**\<`T`, `U`\>(`callback`, `wait`): \{(...`args`): `Promise`\<`U`\>; `cancel`: `void`; \}
+> **debounce**\<`T`, `U`\>(`callback`, `wait`): \{(...`args`): `Promise`\<`U`\>; `cancel`(): `void`; \}
 
-Defined in: [packages/helpers/src/utils/debounce.ts:83](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/debounce.ts#L83)
+Defined in: [packages/helpers/src/utils/debounce.ts:84](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/debounce.ts#L84)
 
 ## Type Parameters
 
@@ -26,11 +26,11 @@ Defined in: [packages/helpers/src/utils/debounce.ts:83](https://github.com/resq-
 
 ## Returns
 
-\{(...`args`): `Promise`\<`U`\>; `cancel`: `void`; \}
+\{(...`args`): `Promise`\<`U`\>; `cancel`(): `void`; \}
 
 ### cancel()
 
-&gt; **cancel**(): `void`
+> **cancel**(): `void`
 
 #### Returns
 

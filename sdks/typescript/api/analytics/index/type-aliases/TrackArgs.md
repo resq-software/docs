@@ -1,8 +1,8 @@
 # Type Alias: TrackArgs\<E\>
 
-&gt; **TrackArgs**\<`E`\> = `E` *extends* keyof [`AnalyticsEvents`](../interfaces/AnalyticsEvents) ? `undefined` *extends* [`AnalyticsEvents`](../interfaces/AnalyticsEvents)\[`E`\] ? \[[`AnalyticsEvents`](../interfaces/AnalyticsEvents)\[`E`\]\] : `object` *extends* [`AnalyticsEvents`](../interfaces/AnalyticsEvents)\[`E`\] ? \[[`AnalyticsEvents`](../interfaces/AnalyticsEvents)\[`E`\]\] : \[[`AnalyticsEvents`](../interfaces/AnalyticsEvents)\[`E`\]\] : \[`Record`\<`string`, `unknown`\>\]
+> **TrackArgs**\<`E`\> = `E` *extends* keyof [`AnalyticsEvents`](../interfaces/AnalyticsEvents) ? `undefined` *extends* [`AnalyticsEvents`](../interfaces/AnalyticsEvents)\[`E`\] ? \[`properties?`: [`AnalyticsEvents`](../interfaces/AnalyticsEvents)\[`E`\]\] : `object` *extends* [`AnalyticsEvents`](../interfaces/AnalyticsEvents)\[`E`\] ? \[`properties?`: [`AnalyticsEvents`](../interfaces/AnalyticsEvents)\[`E`\]\] : \[`properties`: [`AnalyticsEvents`](../interfaces/AnalyticsEvents)\[`E`\]\] : \[`properties?`: `Record`\<`string`, `unknown`\>\]
 
-Defined in: [index.ts:132](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/index.ts#L132)
+Defined in: [index.ts:154](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/index.ts#L154)
 
 Arguments accepted by [Analytics.track](../classes/Analytics#track) after the event name, as a
 rest tuple. For a registered event the payload arg is **required** exactly

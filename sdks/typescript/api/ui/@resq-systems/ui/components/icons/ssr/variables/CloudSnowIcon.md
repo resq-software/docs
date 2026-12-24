@@ -1,6 +1,6 @@
 # Variable: CloudSnowIcon
 
-&gt; `const` **CloudSnowIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CloudSnowIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CloudSnow.d.ts:10
 

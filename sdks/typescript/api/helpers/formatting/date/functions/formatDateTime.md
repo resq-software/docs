@@ -1,8 +1,8 @@
 # Function: formatDateTime()
 
-&gt; **formatDateTime**(`date`): `string`
+> **formatDateTime**(`date`): `string`
 
-Defined in: [packages/helpers/src/formatting/date.ts:122](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/formatting/date.ts#L122)
+Defined in: [packages/helpers/src/formatting/date.ts:123](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/formatting/date.ts#L123)
 
 Formats a full date with time for display.
 

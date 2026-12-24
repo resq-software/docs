@@ -1,8 +1,8 @@
 # Type Alias: Readonlyable\<T\>
 
-&gt; **Readonlyable**\<`T`\> = \<`F`\>(`target`, `propertyName`, `descriptor`) =&gt; `TypedPropertyDescriptor`\<`F`\>
+> **Readonlyable**\<`T`\> = \<`F`\>(`target`, `propertyName`, `descriptor`) =&gt; `TypedPropertyDescriptor`\<`F`\>
 
-Defined in: [readonly/readonly.types.ts:46](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/readonly/readonly.types.ts#L46)
+Defined in: [readonly/readonly.types.ts:47](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/readonly/readonly.types.ts#L47)
 
 Signature for decorators that make a method read-only.
 

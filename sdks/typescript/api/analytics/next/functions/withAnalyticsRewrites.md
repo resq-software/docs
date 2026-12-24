@@ -1,8 +1,8 @@
 # Function: withAnalyticsRewrites()
 
-&gt; **withAnalyticsRewrites**\<`T`\>(`nextConfig`, `options?`): `T` & `Required`\<`Pick`\<`MinimalNextConfig`, `"rewrites"` \| `"skipTrailingSlashRedirect"`\>\>
+> **withAnalyticsRewrites**\<`T`\>(`nextConfig`, `options?`): `T` & `Required`\<`Pick`\<`MinimalNextConfig`, `"rewrites"` \| `"skipTrailingSlashRedirect"`\>\>
 
-Defined in: [next/index.ts:102](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/next/index.ts#L102)
+Defined in: [next/index.ts:103](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/next/index.ts#L103)
 
 Wrap a Next.js config to add reverse-proxy rewrites for
 `@resq-systems/analytics`.

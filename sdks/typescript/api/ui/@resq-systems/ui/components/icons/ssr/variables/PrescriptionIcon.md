@@ -1,6 +1,6 @@
 # Variable: PrescriptionIcon
 
-&gt; `const` **PrescriptionIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PrescriptionIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Prescription.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: CreditCardIcon
 
-&gt; `const` **CreditCardIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CreditCardIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CreditCard.d.ts:10
 

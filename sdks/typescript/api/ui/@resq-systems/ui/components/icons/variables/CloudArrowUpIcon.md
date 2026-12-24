@@ -1,6 +1,6 @@
 # Variable: CloudArrowUpIcon
 
-&gt; `const` **CloudArrowUpIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CloudArrowUpIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CloudArrowUp.d.ts:10
 

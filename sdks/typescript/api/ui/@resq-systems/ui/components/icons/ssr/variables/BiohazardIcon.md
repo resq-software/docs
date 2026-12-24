@@ -1,6 +1,6 @@
 # Variable: BiohazardIcon
 
-&gt; `const` **BiohazardIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BiohazardIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Biohazard.d.ts:10
 

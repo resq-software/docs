@@ -1,8 +1,8 @@
 # Function: mkSet()
 
-&gt; **mkSet**(`xs`): [`Value`](../type-aliases/Value)
+> **mkSet**(`xs`): [`Value`](../type-aliases/Value)
 
-Defined in: [packages/math/src/value.ts:83](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/value.ts#L83)
+Defined in: [packages/math/src/value.ts:84](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/value.ts#L84)
 
 Wrap an iterable of numbers as a `set`-sorted value.
 

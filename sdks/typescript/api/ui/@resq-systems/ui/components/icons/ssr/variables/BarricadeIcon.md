@@ -1,6 +1,6 @@
 # Variable: BarricadeIcon
 
-&gt; `const` **BarricadeIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BarricadeIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Barricade.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ControlIcon
 
-&gt; `const` **ControlIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ControlIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Control.d.ts:10
 

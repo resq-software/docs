@@ -1,6 +1,6 @@
 # Variable: MaskSadIcon
 
-&gt; `const` **MaskSadIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MaskSadIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/MaskSad.d.ts:10
 

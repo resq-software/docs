@@ -2,9 +2,9 @@
 
 ## Call Signature
 
-&gt; **execTimeFn**\<`D`, `A`\>(`originalMethod`, `arg?`): [`AsyncMethod`](../../../types/type-aliases/AsyncMethod)\<`D`, `A`\>
+> **execTimeFn**\<`D`, `A`\>(`originalMethod`, `arg?`): [`AsyncMethod`](../../../types/type-aliases/AsyncMethod)\<`D`, `A`\>
 
-Defined in: [exec-time/exec-time.fn.ts:93](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/exec-time/exec-time.fn.ts#L93)
+Defined in: [exec-time/exec-time.fn.ts:94](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/exec-time/exec-time.fn.ts#L94)
 
 Wraps a method to measure and report its execution time.
 Handles both synchronous and asynchronous methods.
@@ -92,9 +92,9 @@ await custom(40); // Logs: "Took 450ms for n=40"
 
 ## Call Signature
 
-&gt; **execTimeFn**\<`D`, `A`\>(`originalMethod`, `arg?`): [`Method`](../../../types/type-aliases/Method)\<`D`, `A`\>
+> **execTimeFn**\<`D`, `A`\>(`originalMethod`, `arg?`): [`Method`](../../../types/type-aliases/Method)\<`D`, `A`\>
 
-Defined in: [exec-time/exec-time.fn.ts:97](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/exec-time/exec-time.fn.ts#L97)
+Defined in: [exec-time/exec-time.fn.ts:98](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/exec-time/exec-time.fn.ts#L98)
 
 Wraps a method to measure and report its execution time.
 Handles both synchronous and asynchronous methods.

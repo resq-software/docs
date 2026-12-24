@@ -1,6 +1,6 @@
 # Variable: BedIcon
 
-&gt; `const` **BedIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BedIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Bed.d.ts:10
 

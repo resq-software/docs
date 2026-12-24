@@ -1,6 +1,6 @@
 # Variable: DoorIcon
 
-&gt; `const` **DoorIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DoorIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Door.d.ts:10
 

@@ -1,8 +1,8 @@
 # Type Alias: KeyedStats
 
-&gt; **KeyedStats** = *typeof* `KeyedStatsSchema.Type`
+> **KeyedStats** = *typeof* `KeyedStatsSchema.Type`
 
-Defined in: [throttle.ts:101](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L101)
+Defined in: [throttle.ts:102](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L102)
 
 Key snapshot for a keyed limiter/manager, inferred from
 [KeyedStatsSchema](../variables/KeyedStatsSchema).

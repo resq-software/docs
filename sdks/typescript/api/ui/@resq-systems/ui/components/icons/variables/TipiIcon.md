@@ -1,6 +1,6 @@
 # Variable: TipiIcon
 
-&gt; `const` **TipiIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TipiIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Tipi.d.ts:10
 

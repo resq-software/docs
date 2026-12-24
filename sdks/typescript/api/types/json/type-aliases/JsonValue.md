@@ -1,8 +1,8 @@
 # Type Alias: JsonValue
 
-&gt; **JsonValue** = [`JsonPrimitive`](./JsonPrimitive) \| [`JsonArray`](./JsonArray) \| [`JsonObject`](../interfaces/JsonObject)
+> **JsonValue** = [`JsonPrimitive`](./JsonPrimitive) \| [`JsonArray`](./JsonArray) \| [`JsonObject`](../interfaces/JsonObject)
 
-Defined in: [json.ts:61](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/json.ts#L61)
+Defined in: [packages/types/src/json.ts:62](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/json.ts#L62)
 
 Any valid JSON value: a primitive, an array, or an object. This is the closed
 set that survives a `JSON.parse(JSON.stringify(x))` round-trip — it excludes

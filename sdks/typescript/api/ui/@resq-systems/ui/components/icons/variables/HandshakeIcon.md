@@ -1,6 +1,6 @@
 # Variable: HandshakeIcon
 
-&gt; `const` **HandshakeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HandshakeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Handshake.d.ts:10
 

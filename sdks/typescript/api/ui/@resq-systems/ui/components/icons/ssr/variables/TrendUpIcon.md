@@ -1,6 +1,6 @@
 # Variable: TrendUpIcon
 
-&gt; `const` **TrendUpIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TrendUpIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TrendUp.d.ts:10
 

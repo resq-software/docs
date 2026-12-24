@@ -1,6 +1,6 @@
 # Variable: UmbrellaSimpleIcon
 
-&gt; `const` **UmbrellaSimpleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **UmbrellaSimpleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/UmbrellaSimple.d.ts:10
 

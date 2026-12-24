@@ -1,6 +1,6 @@
 # Variable: BabyCarriageIcon
 
-&gt; `const` **BabyCarriageIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BabyCarriageIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/BabyCarriage.d.ts:10
 

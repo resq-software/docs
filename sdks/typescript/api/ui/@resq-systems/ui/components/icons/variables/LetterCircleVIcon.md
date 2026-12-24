@@ -1,6 +1,6 @@
 # Variable: LetterCircleVIcon
 
-&gt; `const` **LetterCircleVIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **LetterCircleVIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/LetterCircleV.d.ts:10
 

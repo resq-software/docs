@@ -1,6 +1,6 @@
 # Class: Logger
 
-Defined in: [logger.ts:73](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L73)
+Defined in: [logger.ts:74](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L74)
 
 A versatile logging utility that works in both browser and Node.js environments.
 Supports multiple log levels, colorized output, and structured data logging.
@@ -9,9 +9,9 @@ Supports multiple log levels, colorized output, and structured data logging.
 
 ### Constructor
 
-&gt; **new Logger**(`context`, `options?`): `Logger`
+> **new Logger**(`context`, `options?`): `Logger`
 
-Defined in: [logger.ts:135](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L135)
+Defined in: [logger.ts:136](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L136)
 
 Create a new logger for the given context. Prefer [Logger.getLogger](#getlogger)
 to reuse a shared instance per context.
@@ -38,9 +38,9 @@ Optional logger configuration.
 
 ### action()
 
-&gt; **action**(`message`, `data?`): `void`
+> **action**(`message`, `data?`): `void`
 
-Defined in: [logger.ts:407](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L407)
+Defined in: [logger.ts:420](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L420)
 
 Log an action message (for server actions or important user interactions).
 
@@ -66,9 +66,9 @@ Optional structured data to include.
 
 ### debug()
 
-&gt; **debug**(`message`, `data?`): `void`
+> **debug**(`message`, `data?`): `void`
 
-Defined in: [logger.ts:385](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L385)
+Defined in: [logger.ts:398](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L398)
 
 Log a debug message.
 
@@ -94,9 +94,9 @@ Optional structured data to include.
 
 ### error()
 
-&gt; **error**(`message`, `error?`, `data?`): `void`
+> **error**(`message`, `error?`, `data?`): `void`
 
-Defined in: [logger.ts:354](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L354)
+Defined in: [logger.ts:367](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L367)
 
 Log an error message. An `Error` value is flattened to `{ name, message,
 stack &#125;` (falling back to `error.cause.message` when the top-level message
@@ -130,9 +130,9 @@ Optional additional structured data.
 
 ### group()
 
-&gt; **group**(`label`): `void`
+> **group**(`label`): `void`
 
-Defined in: [logger.ts:428](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L428)
+Defined in: [logger.ts:441](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L441)
 
 Open a console group for related log messages (a `console.group` wrapper).
 
@@ -152,9 +152,9 @@ The group label.
 
 ### groupEnd()
 
-&gt; **groupEnd**(): `void`
+> **groupEnd**(): `void`
 
-Defined in: [logger.ts:436](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L436)
+Defined in: [logger.ts:449](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L449)
 
 Close the current console group (a `console.groupEnd` wrapper).
 
@@ -166,9 +166,9 @@ Close the current console group (a `console.groupEnd` wrapper).
 
 ### info()
 
-&gt; **info**(`message`, `data?`): `void`
+> **info**(`message`, `data?`): `void`
 
-Defined in: [logger.ts:340](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L340)
+Defined in: [logger.ts:353](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L353)
 
 Log an informational message.
 
@@ -194,9 +194,9 @@ Optional structured data to include.
 
 ### success()
 
-&gt; **success**(`message`, `data?`): `void`
+> **success**(`message`, `data?`): `void`
 
-Defined in: [logger.ts:418](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L418)
+Defined in: [logger.ts:431](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L431)
 
 Log a success message.
 
@@ -222,9 +222,9 @@ Optional structured data to include.
 
 ### time()
 
-&gt; **time**\<`T`\>(`label`, `fn`): `Promise`\<`T`\>
+> **time**\<`T`\>(`label`, `fn`): `Promise`\<`T`\>
 
-Defined in: [logger.ts:456](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L456)
+Defined in: [logger.ts:469](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L469)
 
 Run a function and log how long it took. Below `DEBUG` level the timing is
 skipped and the function is still invoked. On failure the elapsed time is
@@ -270,9 +270,9 @@ The exact error `fn` threw or rejected with, re-thrown after logging.
 
 ### trace()
 
-&gt; **trace**(`message`, `data?`): `void`
+> **trace**(`message`, `data?`): `void`
 
-Defined in: [logger.ts:396](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L396)
+Defined in: [logger.ts:409](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L409)
 
 Log a trace message (the most verbose level).
 
@@ -298,9 +298,9 @@ Optional structured data to include.
 
 ### warn()
 
-&gt; **warn**(`message`, `data?`): `void`
+> **warn**(`message`, `data?`): `void`
 
-Defined in: [logger.ts:374](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L374)
+Defined in: [logger.ts:387](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L387)
 
 Log a warning message.
 
@@ -326,9 +326,9 @@ Optional structured data to include.
 
 ### addTransport()
 
-&gt; `static` **addTransport**(`transport`): () =&gt; `void`
+> `static` **addTransport**(`transport`): () =&gt; `void`
 
-Defined in: [logger.ts:214](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L214)
+Defined in: [logger.ts:215](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L215)
 
 Register a [LogTransport](../../logger.types/interfaces/LogTransport) to receive a structured [LogEntry](../../logger.types/interfaces/LogEntry) for
 every log emitted by any logger instance (after level filtering).
@@ -365,9 +365,9 @@ off();
 
 ### clearTransports()
 
-&gt; `static` **clearTransports**(): `void`
+> `static` **clearTransports**(): `void`
 
-Defined in: [logger.ts:242](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L242)
+Defined in: [logger.ts:243](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L243)
 
 Remove every registered transport.
 
@@ -379,9 +379,9 @@ Remove every registered transport.
 
 ### getLogger()
 
-&gt; `static` **getLogger**(`context`, `options?`): `Logger`
+> `static` **getLogger**(`context`, `options?`): `Logger`
 
-Defined in: [logger.ts:161](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L161)
+Defined in: [logger.ts:162](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L162)
 
 Get the shared logger instance for the given context, creating it on first
 use. Subsequent calls with the same context return the same instance, so
@@ -414,9 +414,9 @@ The logger instance for the specified context.
 
 ### getTransports()
 
-&gt; `static` **getTransports**(): readonly [`LogTransport`](../../logger.types/interfaces/LogTransport)[]
+> `static` **getTransports**(): readonly [`LogTransport`](../../logger.types/interfaces/LogTransport)[]
 
-Defined in: [logger.ts:247](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L247)
+Defined in: [logger.ts:248](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L248)
 
 A read-only snapshot of the currently-registered transports.
 
@@ -428,9 +428,9 @@ readonly [`LogTransport`](../../logger.types/interfaces/LogTransport)[]
 
 ### removeTransport()
 
-&gt; `static` **removeTransport**(`transport`): `void`
+> `static` **removeTransport**(`transport`): `void`
 
-Defined in: [logger.ts:232](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L232)
+Defined in: [logger.ts:233](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L233)
 
 Remove a previously-registered transport, matched by identity or by its
 `name`. No-op if it is not registered.
@@ -454,9 +454,9 @@ The transport instance to remove, or the `name` to match.
 
 ### setGlobalLogLevel()
 
-&gt; `static` **setGlobalLogLevel**(`level`): `void`
+> `static` **setGlobalLogLevel**(`level`): `void`
 
-Defined in: [logger.ts:181](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L181)
+Defined in: [logger.ts:182](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L182)
 
 Set the global minimum log level across every existing logger instance.
 

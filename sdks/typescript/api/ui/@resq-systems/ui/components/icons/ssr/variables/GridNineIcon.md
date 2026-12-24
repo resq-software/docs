@@ -1,6 +1,6 @@
 # Variable: GridNineIcon
 
-&gt; `const` **GridNineIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GridNineIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/GridNine.d.ts:10
 

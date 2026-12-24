@@ -1,6 +1,6 @@
 # Variable: ShowerIcon
 
-&gt; `const` **ShowerIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ShowerIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Shower.d.ts:10
 

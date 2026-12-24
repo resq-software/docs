@@ -1,6 +1,6 @@
 # Interface: AfterConfig\<T, D\>
 
-Defined in: [after/after.types.ts:73](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/after/after.types.ts#L73)
+Defined in: [after/after.types.ts:74](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/after/after.types.ts#L74)
 
 Configuration options for the `@after` decorator.
 
@@ -46,9 +46,9 @@ The decorated method's resolved return type, forwarded to the
 
 ### func
 
-&gt; **func**: [`AfterFunc`](../type-aliases/AfterFunc)\<`D`\> \| keyof `T`
+> **func**: [`AfterFunc`](../type-aliases/AfterFunc)\<`D`\> \| keyof `T`
 
-Defined in: [after/after.types.ts:75](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/after/after.types.ts#L75)
+Defined in: [after/after.types.ts:76](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/after/after.types.ts#L76)
 
 The after function to execute, or the name of a method on the instance.
 
@@ -56,10 +56,13 @@ The after function to execute, or the name of a method on the instance.
 
 ### wait?
 
-&gt; `optional` **wait?**: `boolean`
+> `optional` **wait?**: `boolean`
 
-Defined in: [after/after.types.ts:81](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/after/after.types.ts#L81)
+Defined in: [after/after.types.ts:85](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/after/after.types.ts#L85)
 
 When `true`, the wrapper awaits the hook (and any promise it returns) before
 resolving to the method's value; when `false` or absent (the default), the
-hook is fired without awaiting, so its rejection goes unobserved.
+hook is fired without awaiting and its failure cannot change the method's
+outcome: a synchronous throw or an async rejection is reported to
+`console.error` (never re-raised, so it cannot crash the process) and the
+method still resolves with its value.

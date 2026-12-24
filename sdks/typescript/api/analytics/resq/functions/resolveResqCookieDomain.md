@@ -1,8 +1,8 @@
 # Function: resolveResqCookieDomain()
 
-&gt; **resolveResqCookieDomain**(`host?`): `any`
+> **resolveResqCookieDomain**(`host?`): [`CookieDomain`](../type-aliases/CookieDomain) \| `undefined`
 
-Defined in: [resq.ts:224](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/resq.ts#L224)
+Defined in: [resq.ts:224](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/resq.ts#L224)
 
 Resolve the production ResQ cookie domain only when the current host
 actually lives under `resq.software`.
@@ -34,7 +34,7 @@ The current hostname. In a browser, pass
 
 ## Returns
 
-`any`
+[`CookieDomain`](../type-aliases/CookieDomain) \| `undefined`
 
 the branded `".resq.software"` [CookieDomain](../type-aliases/CookieDomain) when `host`
   belongs to that registrable root, otherwise the `undefined` sentinel —

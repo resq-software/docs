@@ -1,6 +1,6 @@
 # Variable: OvenIcon
 
-&gt; `const` **OvenIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **OvenIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Oven.d.ts:10
 

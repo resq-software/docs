@@ -1,6 +1,6 @@
 # Variable: TiktokLogoIcon
 
-&gt; `const` **TiktokLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TiktokLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TiktokLogo.d.ts:10
 

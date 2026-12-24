@@ -1,6 +1,6 @@
 # Variable: FirstAidKitIcon
 
-&gt; `const` **FirstAidKitIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FirstAidKitIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FirstAidKit.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: WifiXIcon
 
-&gt; `const` **WifiXIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WifiXIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/WifiX.d.ts:10
 

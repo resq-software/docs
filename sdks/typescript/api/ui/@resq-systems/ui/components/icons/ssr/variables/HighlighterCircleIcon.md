@@ -1,6 +1,6 @@
 # Variable: HighlighterCircleIcon
 
-&gt; `const` **HighlighterCircleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HighlighterCircleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HighlighterCircle.d.ts:10
 

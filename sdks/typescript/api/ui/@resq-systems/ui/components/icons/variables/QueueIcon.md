@@ -1,6 +1,6 @@
 # Variable: QueueIcon
 
-&gt; `const` **QueueIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **QueueIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Queue.d.ts:10
 

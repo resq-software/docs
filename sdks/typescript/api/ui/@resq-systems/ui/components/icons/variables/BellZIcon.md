@@ -1,6 +1,6 @@
 # Variable: BellZIcon
 
-&gt; `const` **BellZIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BellZIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/BellZ.d.ts:10
 

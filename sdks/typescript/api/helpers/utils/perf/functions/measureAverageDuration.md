@@ -1,8 +1,8 @@
 # Function: measureAverageDuration()
 
-&gt; **measureAverageDuration**(`_target`, `propertyKey`, `descriptor`): `PropertyDescriptor`
+> **measureAverageDuration**(`_target`, `propertyKey`, `descriptor`): `PropertyDescriptor`
 
-Defined in: [packages/helpers/src/utils/perf.ts:173](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/perf.ts#L173)
+Defined in: [packages/helpers/src/utils/perf.ts:174](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/perf.ts#L174)
 
 **`Internal`**
 

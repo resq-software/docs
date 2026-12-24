@@ -1,6 +1,6 @@
 # Variable: HandPalmIcon
 
-&gt; `const` **HandPalmIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HandPalmIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HandPalm.d.ts:10
 

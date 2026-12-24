@@ -1,6 +1,6 @@
 # Variable: SubtitlesSlashIcon
 
-&gt; `const` **SubtitlesSlashIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SubtitlesSlashIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SubtitlesSlash.d.ts:10
 

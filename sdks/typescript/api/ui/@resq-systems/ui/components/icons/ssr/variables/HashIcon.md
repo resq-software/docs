@@ -1,6 +1,6 @@
 # Variable: HashIcon
 
-&gt; `const` **HashIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HashIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Hash.d.ts:10
 

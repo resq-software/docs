@@ -1,5 +1,7 @@
 # @resq-systems/math
 
+> **Version:** `v0.2.2` · **Ref:** `@resq-systems/math@0.2.2` · **Source:** [`resq-software/npm`](https://github.com/resq-software/npm)
+
 ## Modules
 
 - [\_assert](./assert)

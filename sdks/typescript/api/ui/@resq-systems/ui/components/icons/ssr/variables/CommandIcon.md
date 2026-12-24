@@ -1,6 +1,6 @@
 # Variable: CommandIcon
 
-&gt; `const` **CommandIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CommandIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Command.d.ts:10
 

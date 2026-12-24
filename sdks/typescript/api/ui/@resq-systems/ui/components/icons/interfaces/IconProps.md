@@ -4,15 +4,16 @@ Defined in: node\_modules/@phosphor-icons/react/dist/lib/types.d.ts:3
 
 ## Extends
 
-- `ComponentPropsWithoutRef`\<`"svg"`\>.`RefAttributes`\<`SVGSVGElement`\>
+- `ComponentPropsWithoutRef`\<`"svg"`\>
+- `RefAttributes`\<`SVGSVGElement`\>
 
 ## Properties
 
 ### accentHeight?
 
-&gt; `optional` **accentHeight?**: `string` \| `number`
+> `optional` **accentHeight?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3624
+Defined in: node\_modules/@types/react/index.d.ts:3726
 
 #### Inherited from
 
@@ -22,9 +23,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3624
 
 ### accumulate?
 
-&gt; `optional` **accumulate?**: `"none"` \| `"sum"`
+> `optional` **accumulate?**: `"none"` \| `"sum"`
 
-Defined in: node\_modules/@types/react/index.d.ts:3625
+Defined in: node\_modules/@types/react/index.d.ts:3727
 
 #### Inherited from
 
@@ -34,9 +35,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3625
 
 ### additive?
 
-&gt; `optional` **additive?**: `"sum"` \| `"replace"`
+> `optional` **additive?**: `"sum"` \| `"replace"`
 
-Defined in: node\_modules/@types/react/index.d.ts:3626
+Defined in: node\_modules/@types/react/index.d.ts:3728
 
 #### Inherited from
 
@@ -46,9 +47,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3626
 
 ### alignmentBaseline?
 
-&gt; `optional` **alignmentBaseline?**: `"inherit"` \| `"auto"` \| `"alphabetic"` \| `"hanging"` \| `"ideographic"` \| `"mathematical"` \| `"baseline"` \| `"before-edge"` \| `"text-before-edge"` \| `"middle"` \| `"central"` \| `"after-edge"` \| `"text-after-edge"`
+> `optional` **alignmentBaseline?**: `"inherit"` \| `"auto"` \| `"alphabetic"` \| `"hanging"` \| `"ideographic"` \| `"mathematical"` \| `"baseline"` \| `"before-edge"` \| `"text-before-edge"` \| `"middle"` \| `"central"` \| `"after-edge"` \| `"text-after-edge"`
 
-Defined in: node\_modules/@types/react/index.d.ts:3627
+Defined in: node\_modules/@types/react/index.d.ts:3729
 
 #### Inherited from
 
@@ -58,9 +59,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3627
 
 ### allowReorder?
 
-&gt; `optional` **allowReorder?**: `"yes"` \| `"no"`
+> `optional` **allowReorder?**: `"yes"` \| `"no"`
 
-Defined in: node\_modules/@types/react/index.d.ts:3642
+Defined in: node\_modules/@types/react/index.d.ts:3744
 
 #### Inherited from
 
@@ -70,9 +71,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3642
 
 ### alphabetic?
 
-&gt; `optional` **alphabetic?**: `string` \| `number`
+> `optional` **alphabetic?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3643
+Defined in: node\_modules/@types/react/index.d.ts:3745
 
 #### Inherited from
 
@@ -82,7 +83,7 @@ Defined in: node\_modules/@types/react/index.d.ts:3643
 
 ### alt?
 
-&gt; `optional` **alt?**: `string`
+> `optional` **alt?**: `string`
 
 Defined in: node\_modules/@phosphor-icons/react/dist/lib/types.d.ts:4
 
@@ -90,9 +91,9 @@ Defined in: node\_modules/@phosphor-icons/react/dist/lib/types.d.ts:4
 
 ### amplitude?
 
-&gt; `optional` **amplitude?**: `string` \| `number`
+> `optional` **amplitude?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3644
+Defined in: node\_modules/@types/react/index.d.ts:3746
 
 #### Inherited from
 
@@ -102,9 +103,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3644
 
 ### arabicForm?
 
-&gt; `optional` **arabicForm?**: `"initial"` \| `"medial"` \| `"terminal"` \| `"isolated"`
+> `optional` **arabicForm?**: `"initial"` \| `"medial"` \| `"terminal"` \| `"isolated"`
 
-Defined in: node\_modules/@types/react/index.d.ts:3645
+Defined in: node\_modules/@types/react/index.d.ts:3747
 
 #### Inherited from
 
@@ -114,9 +115,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3645
 
 ### aria-activedescendant?
 
-&gt; `optional` **aria-activedescendant?**: `string`
+> `optional` **aria-activedescendant?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2491
+Defined in: node\_modules/@types/react/index.d.ts:2585
 
 Identifies the currently active element when DOM focus is on a composite widget, textbox, group, or application.
 
@@ -128,9 +129,9 @@ Identifies the currently active element when DOM focus is on a composite widget,
 
 ### aria-atomic?
 
-&gt; `optional` **aria-atomic?**: `Booleanish`
+> `optional` **aria-atomic?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:2493
+Defined in: node\_modules/@types/react/index.d.ts:2587
 
 Indicates whether assistive technologies will present all, or only parts of, the changed region based on the change notifications defined by the aria-relevant attribute.
 
@@ -142,9 +143,9 @@ Indicates whether assistive technologies will present all, or only parts of, the
 
 ### aria-autocomplete?
 
-&gt; `optional` **aria-autocomplete?**: `"none"` \| `"list"` \| `"inline"` \| `"both"`
+> `optional` **aria-autocomplete?**: `"none"` \| `"list"` \| `"inline"` \| `"both"`
 
-Defined in: node\_modules/@types/react/index.d.ts:2498
+Defined in: node\_modules/@types/react/index.d.ts:2592
 
 Indicates whether inputting text could trigger display of one or more predictions of the user's intended value for an input and specifies how predictions would be
 presented if they are made.
@@ -157,9 +158,9 @@ presented if they are made.
 
 ### aria-braillelabel?
 
-&gt; `optional` **aria-braillelabel?**: `string`
+> `optional` **aria-braillelabel?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2504
+Defined in: node\_modules/@types/react/index.d.ts:2598
 
 Defines a string value that labels the current element, which is intended to be converted into Braille.
 
@@ -175,9 +176,9 @@ aria-label.
 
 ### aria-brailleroledescription?
 
-&gt; `optional` **aria-brailleroledescription?**: `string`
+> `optional` **aria-brailleroledescription?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2509
+Defined in: node\_modules/@types/react/index.d.ts:2603
 
 Defines a human-readable, author-localized abbreviated description for the role of an element, which is intended to be converted into Braille.
 
@@ -193,9 +194,9 @@ aria-roledescription.
 
 ### aria-busy?
 
-&gt; `optional` **aria-busy?**: `Booleanish`
+> `optional` **aria-busy?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:2510
+Defined in: node\_modules/@types/react/index.d.ts:2604
 
 #### Inherited from
 
@@ -205,9 +206,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2510
 
 ### aria-checked?
 
-&gt; `optional` **aria-checked?**: `boolean` \| `"true"` \| `"false"` \| `"mixed"`
+> `optional` **aria-checked?**: `boolean` \| `"true"` \| `"false"` \| `"mixed"`
 
-Defined in: node\_modules/@types/react/index.d.ts:2515
+Defined in: node\_modules/@types/react/index.d.ts:2609
 
 Indicates the current "checked" state of checkboxes, radio buttons, and other widgets.
 
@@ -224,9 +225,9 @@ Indicates the current "checked" state of checkboxes, radio buttons, and other wi
 
 ### aria-colcount?
 
-&gt; `optional` **aria-colcount?**: `number`
+> `optional` **aria-colcount?**: `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:2520
+Defined in: node\_modules/@types/react/index.d.ts:2614
 
 Defines the total number of columns in a table, grid, or treegrid.
 
@@ -242,9 +243,9 @@ aria-colindex.
 
 ### aria-colindex?
 
-&gt; `optional` **aria-colindex?**: `number`
+> `optional` **aria-colindex?**: `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:2525
+Defined in: node\_modules/@types/react/index.d.ts:2619
 
 Defines an element's column index or position with respect to the total number of columns within a table, grid, or treegrid.
 
@@ -261,9 +262,9 @@ Defines an element's column index or position with respect to the total number o
 
 ### aria-colindextext?
 
-&gt; `optional` **aria-colindextext?**: `string`
+> `optional` **aria-colindextext?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2530
+Defined in: node\_modules/@types/react/index.d.ts:2624
 
 Defines a human readable text alternative of aria-colindex.
 
@@ -279,9 +280,9 @@ aria-rowindextext.
 
 ### aria-colspan?
 
-&gt; `optional` **aria-colspan?**: `number`
+> `optional` **aria-colspan?**: `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:2535
+Defined in: node\_modules/@types/react/index.d.ts:2629
 
 Defines the number of columns spanned by a cell or gridcell within a table, grid, or treegrid.
 
@@ -298,9 +299,9 @@ Defines the number of columns spanned by a cell or gridcell within a table, grid
 
 ### aria-controls?
 
-&gt; `optional` **aria-controls?**: `string`
+> `optional` **aria-controls?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2540
+Defined in: node\_modules/@types/react/index.d.ts:2634
 
 Identifies the element (or elements) whose contents or presence are controlled by the current element.
 
@@ -316,9 +317,9 @@ aria-owns.
 
 ### aria-current?
 
-&gt; `optional` **aria-current?**: `boolean` \| `"time"` \| `"true"` \| `"false"` \| `"page"` \| `"step"` \| `"location"` \| `"date"`
+> `optional` **aria-current?**: `boolean` \| `"time"` \| `"true"` \| `"false"` \| `"page"` \| `"step"` \| `"location"` \| `"date"`
 
-Defined in: node\_modules/@types/react/index.d.ts:2542
+Defined in: node\_modules/@types/react/index.d.ts:2636
 
 Indicates the element that represents the current item within a container or set of related elements.
 
@@ -330,9 +331,9 @@ Indicates the element that represents the current item within a container or set
 
 ### aria-describedby?
 
-&gt; `optional` **aria-describedby?**: `string`
+> `optional` **aria-describedby?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2547
+Defined in: node\_modules/@types/react/index.d.ts:2641
 
 Identifies the element (or elements) that describes the object.
 
@@ -348,9 +349,9 @@ aria-labelledby
 
 ### aria-description?
 
-&gt; `optional` **aria-description?**: `string`
+> `optional` **aria-description?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2552
+Defined in: node\_modules/@types/react/index.d.ts:2646
 
 Defines a string value that describes or annotates the current element.
 
@@ -366,9 +367,9 @@ related aria-describedby.
 
 ### aria-details?
 
-&gt; `optional` **aria-details?**: `string`
+> `optional` **aria-details?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2557
+Defined in: node\_modules/@types/react/index.d.ts:2651
 
 Identifies the element that provides a detailed, extended description for the object.
 
@@ -384,9 +385,9 @@ aria-describedby.
 
 ### aria-disabled?
 
-&gt; `optional` **aria-disabled?**: `Booleanish`
+> `optional` **aria-disabled?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:2562
+Defined in: node\_modules/@types/react/index.d.ts:2656
 
 Indicates that the element is perceivable but disabled, so it is not editable or otherwise operable.
 
@@ -403,9 +404,9 @@ Indicates that the element is perceivable but disabled, so it is not editable or
 
 ### ~~aria-dropeffect?~~
 
-&gt; `optional` **aria-dropeffect?**: `"link"` \| `"none"` \| `"copy"` \| `"execute"` \| `"move"` \| `"popup"`
+> `optional` **aria-dropeffect?**: `"link"` \| `"none"` \| `"copy"` \| `"execute"` \| `"move"` \| `"popup"`
 
-Defined in: node\_modules/@types/react/index.d.ts:2567
+Defined in: node\_modules/@types/react/index.d.ts:2661
 
 Indicates what functions can be performed when a dragged object is released on the drop target.
 
@@ -421,9 +422,9 @@ in ARIA 1.1
 
 ### aria-errormessage?
 
-&gt; `optional` **aria-errormessage?**: `string`
+> `optional` **aria-errormessage?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2572
+Defined in: node\_modules/@types/react/index.d.ts:2666
 
 Identifies the element that provides an error message for the object.
 
@@ -440,9 +441,9 @@ Identifies the element that provides an error message for the object.
 
 ### aria-expanded?
 
-&gt; `optional` **aria-expanded?**: `Booleanish`
+> `optional` **aria-expanded?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:2574
+Defined in: node\_modules/@types/react/index.d.ts:2668
 
 Indicates whether the element, or another grouping element it controls, is currently expanded or collapsed.
 
@@ -454,9 +455,9 @@ Indicates whether the element, or another grouping element it controls, is curre
 
 ### aria-flowto?
 
-&gt; `optional` **aria-flowto?**: `string`
+> `optional` **aria-flowto?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2579
+Defined in: node\_modules/@types/react/index.d.ts:2673
 
 Identifies the next element (or elements) in an alternate reading order of content which, at the user's discretion,
 allows assistive technology to override the general default of reading in document source order.
@@ -469,9 +470,9 @@ allows assistive technology to override the general default of reading in docume
 
 ### ~~aria-grabbed?~~
 
-&gt; `optional` **aria-grabbed?**: `Booleanish`
+> `optional` **aria-grabbed?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:2584
+Defined in: node\_modules/@types/react/index.d.ts:2678
 
 Indicates an element's "grabbed" state in a drag-and-drop operation.
 
@@ -487,9 +488,9 @@ in ARIA 1.1
 
 ### aria-haspopup?
 
-&gt; `optional` **aria-haspopup?**: `boolean` \| `"dialog"` \| `"menu"` \| `"true"` \| `"false"` \| `"grid"` \| `"listbox"` \| `"tree"`
+> `optional` **aria-haspopup?**: `boolean` \| `"dialog"` \| `"menu"` \| `"true"` \| `"false"` \| `"grid"` \| `"listbox"` \| `"tree"`
 
-Defined in: node\_modules/@types/react/index.d.ts:2586
+Defined in: node\_modules/@types/react/index.d.ts:2680
 
 Indicates the availability and type of interactive popup element, such as menu or dialog, that can be triggered by an element.
 
@@ -501,9 +502,9 @@ Indicates the availability and type of interactive popup element, such as menu o
 
 ### aria-hidden?
 
-&gt; `optional` **aria-hidden?**: `Booleanish`
+> `optional` **aria-hidden?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:2591
+Defined in: node\_modules/@types/react/index.d.ts:2685
 
 Indicates whether the element is exposed to an accessibility API.
 
@@ -519,9 +520,9 @@ aria-disabled.
 
 ### aria-invalid?
 
-&gt; `optional` **aria-invalid?**: `boolean` \| `"true"` \| `"false"` \| `"grammar"` \| `"spelling"`
+> `optional` **aria-invalid?**: `boolean` \| `"true"` \| `"false"` \| `"grammar"` \| `"spelling"`
 
-Defined in: node\_modules/@types/react/index.d.ts:2596
+Defined in: node\_modules/@types/react/index.d.ts:2690
 
 Indicates the entered value does not conform to the format expected by the application.
 
@@ -537,9 +538,9 @@ aria-errormessage.
 
 ### aria-keyshortcuts?
 
-&gt; `optional` **aria-keyshortcuts?**: `string`
+> `optional` **aria-keyshortcuts?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2598
+Defined in: node\_modules/@types/react/index.d.ts:2692
 
 Indicates keyboard shortcuts that an author has implemented to activate or give focus to an element.
 
@@ -551,9 +552,9 @@ Indicates keyboard shortcuts that an author has implemented to activate or give 
 
 ### aria-label?
 
-&gt; `optional` **aria-label?**: `string`
+> `optional` **aria-label?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2603
+Defined in: node\_modules/@types/react/index.d.ts:2697
 
 Defines a string value that labels the current element.
 
@@ -569,9 +570,9 @@ aria-labelledby.
 
 ### aria-labelledby?
 
-&gt; `optional` **aria-labelledby?**: `string`
+> `optional` **aria-labelledby?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2608
+Defined in: node\_modules/@types/react/index.d.ts:2702
 
 Identifies the element (or elements) that labels the current element.
 
@@ -587,9 +588,9 @@ aria-describedby.
 
 ### aria-level?
 
-&gt; `optional` **aria-level?**: `number`
+> `optional` **aria-level?**: `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:2610
+Defined in: node\_modules/@types/react/index.d.ts:2704
 
 Defines the hierarchical level of an element within a structure.
 
@@ -601,9 +602,9 @@ Defines the hierarchical level of an element within a structure.
 
 ### aria-live?
 
-&gt; `optional` **aria-live?**: `"off"` \| `"assertive"` \| `"polite"`
+> `optional` **aria-live?**: `"off"` \| `"assertive"` \| `"polite"`
 
-Defined in: node\_modules/@types/react/index.d.ts:2612
+Defined in: node\_modules/@types/react/index.d.ts:2706
 
 Indicates that an element will be updated, and describes the types of updates the user agents, assistive technologies, and user can expect from the live region.
 
@@ -615,9 +616,9 @@ Indicates that an element will be updated, and describes the types of updates th
 
 ### aria-modal?
 
-&gt; `optional` **aria-modal?**: `Booleanish`
+> `optional` **aria-modal?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:2614
+Defined in: node\_modules/@types/react/index.d.ts:2708
 
 Indicates whether an element is modal when displayed.
 
@@ -629,9 +630,9 @@ Indicates whether an element is modal when displayed.
 
 ### aria-multiline?
 
-&gt; `optional` **aria-multiline?**: `Booleanish`
+> `optional` **aria-multiline?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:2616
+Defined in: node\_modules/@types/react/index.d.ts:2710
 
 Indicates whether a text box accepts multiple lines of input or only a single line.
 
@@ -643,9 +644,9 @@ Indicates whether a text box accepts multiple lines of input or only a single li
 
 ### aria-multiselectable?
 
-&gt; `optional` **aria-multiselectable?**: `Booleanish`
+> `optional` **aria-multiselectable?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:2618
+Defined in: node\_modules/@types/react/index.d.ts:2712
 
 Indicates that the user may select more than one item from the current selectable descendants.
 
@@ -657,9 +658,9 @@ Indicates that the user may select more than one item from the current selectabl
 
 ### aria-orientation?
 
-&gt; `optional` **aria-orientation?**: `"horizontal"` \| `"vertical"`
+> `optional` **aria-orientation?**: `"horizontal"` \| `"vertical"`
 
-Defined in: node\_modules/@types/react/index.d.ts:2620
+Defined in: node\_modules/@types/react/index.d.ts:2714
 
 Indicates whether the element's orientation is horizontal, vertical, or unknown/ambiguous.
 
@@ -671,9 +672,9 @@ Indicates whether the element's orientation is horizontal, vertical, or unknown/
 
 ### aria-owns?
 
-&gt; `optional` **aria-owns?**: `string`
+> `optional` **aria-owns?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2626
+Defined in: node\_modules/@types/react/index.d.ts:2720
 
 Identifies an element (or elements) in order to define a visual, functional, or contextual parent/child relationship
 between DOM elements where the DOM hierarchy cannot be used to represent the relationship.
@@ -690,9 +691,9 @@ aria-controls.
 
 ### aria-placeholder?
 
-&gt; `optional` **aria-placeholder?**: `string`
+> `optional` **aria-placeholder?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2631
+Defined in: node\_modules/@types/react/index.d.ts:2725
 
 Defines a short hint (a word or short phrase) intended to aid the user with data entry when the control has no value.
 A hint could be a sample value or a brief description of the expected format.
@@ -705,9 +706,9 @@ A hint could be a sample value or a brief description of the expected format.
 
 ### aria-posinset?
 
-&gt; `optional` **aria-posinset?**: `number`
+> `optional` **aria-posinset?**: `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:2636
+Defined in: node\_modules/@types/react/index.d.ts:2730
 
 Defines an element's number or position in the current set of listitems or treeitems. Not required if all elements in the set are present in the DOM.
 
@@ -723,9 +724,9 @@ aria-setsize.
 
 ### aria-pressed?
 
-&gt; `optional` **aria-pressed?**: `boolean` \| `"true"` \| `"false"` \| `"mixed"`
+> `optional` **aria-pressed?**: `boolean` \| `"true"` \| `"false"` \| `"mixed"`
 
-Defined in: node\_modules/@types/react/index.d.ts:2641
+Defined in: node\_modules/@types/react/index.d.ts:2735
 
 Indicates the current "pressed" state of toggle buttons.
 
@@ -742,9 +743,9 @@ Indicates the current "pressed" state of toggle buttons.
 
 ### aria-readonly?
 
-&gt; `optional` **aria-readonly?**: `Booleanish`
+> `optional` **aria-readonly?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:2646
+Defined in: node\_modules/@types/react/index.d.ts:2740
 
 Indicates that the element is not editable, but is otherwise operable.
 
@@ -760,9 +761,9 @@ aria-disabled.
 
 ### aria-relevant?
 
-&gt; `optional` **aria-relevant?**: `"text"` \| `"additions"` \| `"additions removals"` \| `"additions text"` \| `"all"` \| `"removals"` \| `"removals additions"` \| `"removals text"` \| `"text additions"` \| `"text removals"`
+> `optional` **aria-relevant?**: `"text"` \| `"additions"` \| `"additions removals"` \| `"additions text"` \| `"all"` \| `"removals"` \| `"removals additions"` \| `"removals text"` \| `"text additions"` \| `"text removals"`
 
-Defined in: node\_modules/@types/react/index.d.ts:2651
+Defined in: node\_modules/@types/react/index.d.ts:2745
 
 Indicates what notifications the user agent will trigger when the accessibility tree within a live region is modified.
 
@@ -778,9 +779,9 @@ aria-atomic.
 
 ### aria-required?
 
-&gt; `optional` **aria-required?**: `Booleanish`
+> `optional` **aria-required?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:2664
+Defined in: node\_modules/@types/react/index.d.ts:2758
 
 Indicates that user input is required on the element before a form may be submitted.
 
@@ -792,9 +793,9 @@ Indicates that user input is required on the element before a form may be submit
 
 ### aria-roledescription?
 
-&gt; `optional` **aria-roledescription?**: `string`
+> `optional` **aria-roledescription?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2666
+Defined in: node\_modules/@types/react/index.d.ts:2760
 
 Defines a human-readable, author-localized description for the role of an element.
 
@@ -806,9 +807,9 @@ Defines a human-readable, author-localized description for the role of an elemen
 
 ### aria-rowcount?
 
-&gt; `optional` **aria-rowcount?**: `number`
+> `optional` **aria-rowcount?**: `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:2671
+Defined in: node\_modules/@types/react/index.d.ts:2765
 
 Defines the total number of rows in a table, grid, or treegrid.
 
@@ -824,9 +825,9 @@ aria-rowindex.
 
 ### aria-rowindex?
 
-&gt; `optional` **aria-rowindex?**: `number`
+> `optional` **aria-rowindex?**: `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:2676
+Defined in: node\_modules/@types/react/index.d.ts:2770
 
 Defines an element's row index or position with respect to the total number of rows within a table, grid, or treegrid.
 
@@ -843,9 +844,9 @@ Defines an element's row index or position with respect to the total number of r
 
 ### aria-rowindextext?
 
-&gt; `optional` **aria-rowindextext?**: `string`
+> `optional` **aria-rowindextext?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2681
+Defined in: node\_modules/@types/react/index.d.ts:2775
 
 Defines a human readable text alternative of aria-rowindex.
 
@@ -861,9 +862,9 @@ aria-colindextext.
 
 ### aria-rowspan?
 
-&gt; `optional` **aria-rowspan?**: `number`
+> `optional` **aria-rowspan?**: `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:2686
+Defined in: node\_modules/@types/react/index.d.ts:2780
 
 Defines the number of rows spanned by a cell or gridcell within a table, grid, or treegrid.
 
@@ -880,9 +881,9 @@ Defines the number of rows spanned by a cell or gridcell within a table, grid, o
 
 ### aria-selected?
 
-&gt; `optional` **aria-selected?**: `Booleanish`
+> `optional` **aria-selected?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:2691
+Defined in: node\_modules/@types/react/index.d.ts:2785
 
 Indicates the current "selected" state of various widgets.
 
@@ -899,9 +900,9 @@ Indicates the current "selected" state of various widgets.
 
 ### aria-setsize?
 
-&gt; `optional` **aria-setsize?**: `number`
+> `optional` **aria-setsize?**: `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:2696
+Defined in: node\_modules/@types/react/index.d.ts:2790
 
 Defines the number of items in the current set of listitems or treeitems. Not required if all elements in the set are present in the DOM.
 
@@ -917,9 +918,9 @@ aria-posinset.
 
 ### aria-sort?
 
-&gt; `optional` **aria-sort?**: `"none"` \| `"ascending"` \| `"descending"` \| `"other"`
+> `optional` **aria-sort?**: `"none"` \| `"ascending"` \| `"descending"` \| `"other"`
 
-Defined in: node\_modules/@types/react/index.d.ts:2698
+Defined in: node\_modules/@types/react/index.d.ts:2792
 
 Indicates if items in a table or grid are sorted in ascending or descending order.
 
@@ -931,9 +932,9 @@ Indicates if items in a table or grid are sorted in ascending or descending orde
 
 ### aria-valuemax?
 
-&gt; `optional` **aria-valuemax?**: `number`
+> `optional` **aria-valuemax?**: `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:2700
+Defined in: node\_modules/@types/react/index.d.ts:2794
 
 Defines the maximum allowed value for a range widget.
 
@@ -945,9 +946,9 @@ Defines the maximum allowed value for a range widget.
 
 ### aria-valuemin?
 
-&gt; `optional` **aria-valuemin?**: `number`
+> `optional` **aria-valuemin?**: `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:2702
+Defined in: node\_modules/@types/react/index.d.ts:2796
 
 Defines the minimum allowed value for a range widget.
 
@@ -959,9 +960,9 @@ Defines the minimum allowed value for a range widget.
 
 ### aria-valuenow?
 
-&gt; `optional` **aria-valuenow?**: `number`
+> `optional` **aria-valuenow?**: `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:2707
+Defined in: node\_modules/@types/react/index.d.ts:2801
 
 Defines the current value for a range widget.
 
@@ -977,9 +978,9 @@ aria-valuetext.
 
 ### aria-valuetext?
 
-&gt; `optional` **aria-valuetext?**: `string`
+> `optional` **aria-valuetext?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:2709
+Defined in: node\_modules/@types/react/index.d.ts:2803
 
 Defines the human readable text alternative of aria-valuenow for a range widget.
 
@@ -991,9 +992,9 @@ Defines the human readable text alternative of aria-valuenow for a range widget.
 
 ### ascent?
 
-&gt; `optional` **ascent?**: `string` \| `number`
+> `optional` **ascent?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3646
+Defined in: node\_modules/@types/react/index.d.ts:3748
 
 #### Inherited from
 
@@ -1003,9 +1004,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3646
 
 ### attributeName?
 
-&gt; `optional` **attributeName?**: `string`
+> `optional` **attributeName?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3647
+Defined in: node\_modules/@types/react/index.d.ts:3749
 
 #### Inherited from
 
@@ -1015,9 +1016,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3647
 
 ### attributeType?
 
-&gt; `optional` **attributeType?**: `string`
+> `optional` **attributeType?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3648
+Defined in: node\_modules/@types/react/index.d.ts:3750
 
 #### Inherited from
 
@@ -1027,9 +1028,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3648
 
 ### autoReverse?
 
-&gt; `optional` **autoReverse?**: `Booleanish`
+> `optional` **autoReverse?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:3649
+Defined in: node\_modules/@types/react/index.d.ts:3751
 
 #### Inherited from
 
@@ -1039,9 +1040,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3649
 
 ### azimuth?
 
-&gt; `optional` **azimuth?**: `string` \| `number`
+> `optional` **azimuth?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3650
+Defined in: node\_modules/@types/react/index.d.ts:3752
 
 #### Inherited from
 
@@ -1051,9 +1052,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3650
 
 ### baseFrequency?
 
-&gt; `optional` **baseFrequency?**: `string` \| `number`
+> `optional` **baseFrequency?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3651
+Defined in: node\_modules/@types/react/index.d.ts:3753
 
 #### Inherited from
 
@@ -1063,9 +1064,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3651
 
 ### baselineShift?
 
-&gt; `optional` **baselineShift?**: `string` \| `number`
+> `optional` **baselineShift?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3652
+Defined in: node\_modules/@types/react/index.d.ts:3754
 
 #### Inherited from
 
@@ -1075,9 +1076,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3652
 
 ### baseProfile?
 
-&gt; `optional` **baseProfile?**: `string` \| `number`
+> `optional` **baseProfile?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3653
+Defined in: node\_modules/@types/react/index.d.ts:3755
 
 #### Inherited from
 
@@ -1087,9 +1088,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3653
 
 ### bbox?
 
-&gt; `optional` **bbox?**: `string` \| `number`
+> `optional` **bbox?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3654
+Defined in: node\_modules/@types/react/index.d.ts:3756
 
 #### Inherited from
 
@@ -1099,9 +1100,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3654
 
 ### begin?
 
-&gt; `optional` **begin?**: `string` \| `number`
+> `optional` **begin?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3655
+Defined in: node\_modules/@types/react/index.d.ts:3757
 
 #### Inherited from
 
@@ -1111,9 +1112,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3655
 
 ### bias?
 
-&gt; `optional` **bias?**: `string` \| `number`
+> `optional` **bias?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3656
+Defined in: node\_modules/@types/react/index.d.ts:3758
 
 #### Inherited from
 
@@ -1123,9 +1124,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3656
 
 ### by?
 
-&gt; `optional` **by?**: `string` \| `number`
+> `optional` **by?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3657
+Defined in: node\_modules/@types/react/index.d.ts:3759
 
 #### Inherited from
 
@@ -1135,9 +1136,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3657
 
 ### calcMode?
 
-&gt; `optional` **calcMode?**: `string` \| `number`
+> `optional` **calcMode?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3658
+Defined in: node\_modules/@types/react/index.d.ts:3760
 
 #### Inherited from
 
@@ -1147,9 +1148,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3658
 
 ### capHeight?
 
-&gt; `optional` **capHeight?**: `string` \| `number`
+> `optional` **capHeight?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3659
+Defined in: node\_modules/@types/react/index.d.ts:3761
 
 #### Inherited from
 
@@ -1159,9 +1160,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3659
 
 ### children?
 
-&gt; `optional` **children?**: `ReactNode`
+> `optional` **children?**: `ReactNode`
 
-Defined in: node\_modules/@types/react/index.d.ts:2267
+Defined in: node\_modules/@types/react/index.d.ts:2361
 
 #### Inherited from
 
@@ -1171,9 +1172,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2267
 
 ### className?
 
-&gt; `optional` **className?**: `string`
+> `optional` **className?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3600
+Defined in: node\_modules/@types/react/index.d.ts:3702
 
 #### Inherited from
 
@@ -1183,9 +1184,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3600
 
 ### clip?
 
-&gt; `optional` **clip?**: `string` \| `number`
+> `optional` **clip?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3660
+Defined in: node\_modules/@types/react/index.d.ts:3762
 
 #### Inherited from
 
@@ -1195,9 +1196,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3660
 
 ### clipPath?
 
-&gt; `optional` **clipPath?**: `string`
+> `optional` **clipPath?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3661
+Defined in: node\_modules/@types/react/index.d.ts:3763
 
 #### Inherited from
 
@@ -1207,9 +1208,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3661
 
 ### clipPathUnits?
 
-&gt; `optional` **clipPathUnits?**: `string` \| `number`
+> `optional` **clipPathUnits?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3662
+Defined in: node\_modules/@types/react/index.d.ts:3764
 
 #### Inherited from
 
@@ -1219,9 +1220,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3662
 
 ### clipRule?
 
-&gt; `optional` **clipRule?**: `string` \| `number`
+> `optional` **clipRule?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3663
+Defined in: node\_modules/@types/react/index.d.ts:3765
 
 #### Inherited from
 
@@ -1231,7 +1232,7 @@ Defined in: node\_modules/@types/react/index.d.ts:3663
 
 ### color?
 
-&gt; `optional` **color?**: `string`
+> `optional` **color?**: `string`
 
 Defined in: node\_modules/@phosphor-icons/react/dist/lib/types.d.ts:5
 
@@ -1243,9 +1244,9 @@ Defined in: node\_modules/@phosphor-icons/react/dist/lib/types.d.ts:5
 
 ### colorInterpolation?
 
-&gt; `optional` **colorInterpolation?**: `string` \| `number`
+> `optional` **colorInterpolation?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3664
+Defined in: node\_modules/@types/react/index.d.ts:3766
 
 #### Inherited from
 
@@ -1255,9 +1256,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3664
 
 ### colorInterpolationFilters?
 
-&gt; `optional` **colorInterpolationFilters?**: `"inherit"` \| `"auto"` \| `"sRGB"` \| `"linearRGB"`
+> `optional` **colorInterpolationFilters?**: `"inherit"` \| `"auto"` \| `"sRGB"` \| `"linearRGB"`
 
-Defined in: node\_modules/@types/react/index.d.ts:3665
+Defined in: node\_modules/@types/react/index.d.ts:3767
 
 #### Inherited from
 
@@ -1267,9 +1268,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3665
 
 ### colorProfile?
 
-&gt; `optional` **colorProfile?**: `string` \| `number`
+> `optional` **colorProfile?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3666
+Defined in: node\_modules/@types/react/index.d.ts:3768
 
 #### Inherited from
 
@@ -1279,9 +1280,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3666
 
 ### colorRendering?
 
-&gt; `optional` **colorRendering?**: `string` \| `number`
+> `optional` **colorRendering?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3667
+Defined in: node\_modules/@types/react/index.d.ts:3769
 
 #### Inherited from
 
@@ -1291,9 +1292,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3667
 
 ### contentScriptType?
 
-&gt; `optional` **contentScriptType?**: `string` \| `number`
+> `optional` **contentScriptType?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3668
+Defined in: node\_modules/@types/react/index.d.ts:3770
 
 #### Inherited from
 
@@ -1303,9 +1304,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3668
 
 ### contentStyleType?
 
-&gt; `optional` **contentStyleType?**: `string` \| `number`
+> `optional` **contentStyleType?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3669
+Defined in: node\_modules/@types/react/index.d.ts:3771
 
 #### Inherited from
 
@@ -1315,9 +1316,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3669
 
 ### crossOrigin?
 
-&gt; `optional` **crossOrigin?**: `CrossOrigin`
+> `optional` **crossOrigin?**: `CrossOrigin`
 
-Defined in: node\_modules/@types/react/index.d.ts:3621
+Defined in: node\_modules/@types/react/index.d.ts:3723
 
 #### Inherited from
 
@@ -1327,9 +1328,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3621
 
 ### cursor?
 
-&gt; `optional` **cursor?**: `string` \| `number`
+> `optional` **cursor?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3670
+Defined in: node\_modules/@types/react/index.d.ts:3772
 
 #### Inherited from
 
@@ -1339,9 +1340,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3670
 
 ### cx?
 
-&gt; `optional` **cx?**: `string` \| `number`
+> `optional` **cx?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3671
+Defined in: node\_modules/@types/react/index.d.ts:3773
 
 #### Inherited from
 
@@ -1351,9 +1352,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3671
 
 ### cy?
 
-&gt; `optional` **cy?**: `string` \| `number`
+> `optional` **cy?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3672
+Defined in: node\_modules/@types/react/index.d.ts:3774
 
 #### Inherited from
 
@@ -1363,9 +1364,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3672
 
 ### d?
 
-&gt; `optional` **d?**: `string`
+> `optional` **d?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3673
+Defined in: node\_modules/@types/react/index.d.ts:3775
 
 #### Inherited from
 
@@ -1375,13 +1376,13 @@ Defined in: node\_modules/@types/react/index.d.ts:3673
 
 ### dangerouslySetInnerHTML?
 
-&gt; `optional` **dangerouslySetInnerHTML?**: `object`
+> `optional` **dangerouslySetInnerHTML?**: `object`
 
-Defined in: node\_modules/@types/react/index.d.ts:2268
+Defined in: node\_modules/@types/react/index.d.ts:2362
 
 #### \_\_html
 
-&gt; **\_\_html**: `string` \| `TrustedHTML`
+> **\_\_html**: `string` \| `TrustedHTML`
 
 #### Inherited from
 
@@ -1391,9 +1392,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2268
 
 ### decelerate?
 
-&gt; `optional` **decelerate?**: `string` \| `number`
+> `optional` **decelerate?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3674
+Defined in: node\_modules/@types/react/index.d.ts:3776
 
 #### Inherited from
 
@@ -1403,9 +1404,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3674
 
 ### descent?
 
-&gt; `optional` **descent?**: `string` \| `number`
+> `optional` **descent?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3675
+Defined in: node\_modules/@types/react/index.d.ts:3777
 
 #### Inherited from
 
@@ -1415,9 +1416,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3675
 
 ### diffuseConstant?
 
-&gt; `optional` **diffuseConstant?**: `string` \| `number`
+> `optional` **diffuseConstant?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3676
+Defined in: node\_modules/@types/react/index.d.ts:3778
 
 #### Inherited from
 
@@ -1427,9 +1428,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3676
 
 ### direction?
 
-&gt; `optional` **direction?**: `string` \| `number`
+> `optional` **direction?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3677
+Defined in: node\_modules/@types/react/index.d.ts:3779
 
 #### Inherited from
 
@@ -1439,9 +1440,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3677
 
 ### display?
 
-&gt; `optional` **display?**: `string` \| `number`
+> `optional` **display?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3678
+Defined in: node\_modules/@types/react/index.d.ts:3780
 
 #### Inherited from
 
@@ -1451,9 +1452,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3678
 
 ### divisor?
 
-&gt; `optional` **divisor?**: `string` \| `number`
+> `optional` **divisor?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3679
+Defined in: node\_modules/@types/react/index.d.ts:3781
 
 #### Inherited from
 
@@ -1463,9 +1464,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3679
 
 ### dominantBaseline?
 
-&gt; `optional` **dominantBaseline?**: `"inherit"` \| `"auto"` \| `"alphabetic"` \| `"hanging"` \| `"ideographic"` \| `"mathematical"` \| `"text-before-edge"` \| `"middle"` \| `"central"` \| `"text-after-edge"` \| `"use-script"` \| `"no-change"` \| `"reset-size"`
+> `optional` **dominantBaseline?**: `"inherit"` \| `"auto"` \| `"alphabetic"` \| `"hanging"` \| `"ideographic"` \| `"mathematical"` \| `"text-before-edge"` \| `"middle"` \| `"central"` \| `"text-after-edge"` \| `"use-script"` \| `"no-change"` \| `"reset-size"`
 
-Defined in: node\_modules/@types/react/index.d.ts:3680
+Defined in: node\_modules/@types/react/index.d.ts:3782
 
 #### Inherited from
 
@@ -1475,9 +1476,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3680
 
 ### dur?
 
-&gt; `optional` **dur?**: `string` \| `number`
+> `optional` **dur?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3695
+Defined in: node\_modules/@types/react/index.d.ts:3797
 
 #### Inherited from
 
@@ -1487,9 +1488,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3695
 
 ### dx?
 
-&gt; `optional` **dx?**: `string` \| `number`
+> `optional` **dx?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3696
+Defined in: node\_modules/@types/react/index.d.ts:3798
 
 #### Inherited from
 
@@ -1499,9 +1500,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3696
 
 ### dy?
 
-&gt; `optional` **dy?**: `string` \| `number`
+> `optional` **dy?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3697
+Defined in: node\_modules/@types/react/index.d.ts:3799
 
 #### Inherited from
 
@@ -1511,9 +1512,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3697
 
 ### edgeMode?
 
-&gt; `optional` **edgeMode?**: `string` \| `number`
+> `optional` **edgeMode?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3698
+Defined in: node\_modules/@types/react/index.d.ts:3800
 
 #### Inherited from
 
@@ -1523,9 +1524,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3698
 
 ### elevation?
 
-&gt; `optional` **elevation?**: `string` \| `number`
+> `optional` **elevation?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3699
+Defined in: node\_modules/@types/react/index.d.ts:3801
 
 #### Inherited from
 
@@ -1535,9 +1536,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3699
 
 ### enableBackground?
 
-&gt; `optional` **enableBackground?**: `string` \| `number`
+> `optional` **enableBackground?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3700
+Defined in: node\_modules/@types/react/index.d.ts:3802
 
 #### Inherited from
 
@@ -1547,9 +1548,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3700
 
 ### end?
 
-&gt; `optional` **end?**: `string` \| `number`
+> `optional` **end?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3701
+Defined in: node\_modules/@types/react/index.d.ts:3803
 
 #### Inherited from
 
@@ -1559,9 +1560,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3701
 
 ### exponent?
 
-&gt; `optional` **exponent?**: `string` \| `number`
+> `optional` **exponent?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3702
+Defined in: node\_modules/@types/react/index.d.ts:3804
 
 #### Inherited from
 
@@ -1571,9 +1572,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3702
 
 ### externalResourcesRequired?
 
-&gt; `optional` **externalResourcesRequired?**: `Booleanish`
+> `optional` **externalResourcesRequired?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:3703
+Defined in: node\_modules/@types/react/index.d.ts:3805
 
 #### Inherited from
 
@@ -1583,9 +1584,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3703
 
 ### fill?
 
-&gt; `optional` **fill?**: `string`
+> `optional` **fill?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3704
+Defined in: node\_modules/@types/react/index.d.ts:3806
 
 #### Inherited from
 
@@ -1595,9 +1596,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3704
 
 ### fillOpacity?
 
-&gt; `optional` **fillOpacity?**: `string` \| `number`
+> `optional` **fillOpacity?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3705
+Defined in: node\_modules/@types/react/index.d.ts:3807
 
 #### Inherited from
 
@@ -1607,9 +1608,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3705
 
 ### fillRule?
 
-&gt; `optional` **fillRule?**: `"inherit"` \| `"nonzero"` \| `"evenodd"`
+> `optional` **fillRule?**: `"inherit"` \| `"nonzero"` \| `"evenodd"`
 
-Defined in: node\_modules/@types/react/index.d.ts:3706
+Defined in: node\_modules/@types/react/index.d.ts:3808
 
 #### Inherited from
 
@@ -1619,9 +1620,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3706
 
 ### filter?
 
-&gt; `optional` **filter?**: `string`
+> `optional` **filter?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3707
+Defined in: node\_modules/@types/react/index.d.ts:3809
 
 #### Inherited from
 
@@ -1631,9 +1632,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3707
 
 ### filterRes?
 
-&gt; `optional` **filterRes?**: `string` \| `number`
+> `optional` **filterRes?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3708
+Defined in: node\_modules/@types/react/index.d.ts:3810
 
 #### Inherited from
 
@@ -1643,9 +1644,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3708
 
 ### filterUnits?
 
-&gt; `optional` **filterUnits?**: `string` \| `number`
+> `optional` **filterUnits?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3709
+Defined in: node\_modules/@types/react/index.d.ts:3811
 
 #### Inherited from
 
@@ -1655,9 +1656,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3709
 
 ### floodColor?
 
-&gt; `optional` **floodColor?**: `string` \| `number`
+> `optional` **floodColor?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3710
+Defined in: node\_modules/@types/react/index.d.ts:3812
 
 #### Inherited from
 
@@ -1667,9 +1668,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3710
 
 ### floodOpacity?
 
-&gt; `optional` **floodOpacity?**: `string` \| `number`
+> `optional` **floodOpacity?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3711
+Defined in: node\_modules/@types/react/index.d.ts:3813
 
 #### Inherited from
 
@@ -1679,9 +1680,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3711
 
 ### focusable?
 
-&gt; `optional` **focusable?**: `Booleanish` \| `"auto"`
+> `optional` **focusable?**: `Booleanish` \| `"auto"`
 
-Defined in: node\_modules/@types/react/index.d.ts:3712
+Defined in: node\_modules/@types/react/index.d.ts:3814
 
 #### Inherited from
 
@@ -1691,9 +1692,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3712
 
 ### fontFamily?
 
-&gt; `optional` **fontFamily?**: `string`
+> `optional` **fontFamily?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3713
+Defined in: node\_modules/@types/react/index.d.ts:3815
 
 #### Inherited from
 
@@ -1703,9 +1704,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3713
 
 ### fontSize?
 
-&gt; `optional` **fontSize?**: `string` \| `number`
+> `optional` **fontSize?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3714
+Defined in: node\_modules/@types/react/index.d.ts:3816
 
 #### Inherited from
 
@@ -1715,9 +1716,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3714
 
 ### fontSizeAdjust?
 
-&gt; `optional` **fontSizeAdjust?**: `string` \| `number`
+> `optional` **fontSizeAdjust?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3715
+Defined in: node\_modules/@types/react/index.d.ts:3817
 
 #### Inherited from
 
@@ -1727,9 +1728,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3715
 
 ### fontStretch?
 
-&gt; `optional` **fontStretch?**: `string` \| `number`
+> `optional` **fontStretch?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3716
+Defined in: node\_modules/@types/react/index.d.ts:3818
 
 #### Inherited from
 
@@ -1739,9 +1740,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3716
 
 ### fontStyle?
 
-&gt; `optional` **fontStyle?**: `string` \| `number`
+> `optional` **fontStyle?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3717
+Defined in: node\_modules/@types/react/index.d.ts:3819
 
 #### Inherited from
 
@@ -1751,9 +1752,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3717
 
 ### fontVariant?
 
-&gt; `optional` **fontVariant?**: `string` \| `number`
+> `optional` **fontVariant?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3718
+Defined in: node\_modules/@types/react/index.d.ts:3820
 
 #### Inherited from
 
@@ -1763,9 +1764,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3718
 
 ### fontWeight?
 
-&gt; `optional` **fontWeight?**: `string` \| `number`
+> `optional` **fontWeight?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3719
+Defined in: node\_modules/@types/react/index.d.ts:3821
 
 #### Inherited from
 
@@ -1775,9 +1776,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3719
 
 ### format?
 
-&gt; `optional` **format?**: `string` \| `number`
+> `optional` **format?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3720
+Defined in: node\_modules/@types/react/index.d.ts:3822
 
 #### Inherited from
 
@@ -1787,9 +1788,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3720
 
 ### fr?
 
-&gt; `optional` **fr?**: `string` \| `number`
+> `optional` **fr?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3721
+Defined in: node\_modules/@types/react/index.d.ts:3823
 
 #### Inherited from
 
@@ -1799,9 +1800,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3721
 
 ### from?
 
-&gt; `optional` **from?**: `string` \| `number`
+> `optional` **from?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3722
+Defined in: node\_modules/@types/react/index.d.ts:3824
 
 #### Inherited from
 
@@ -1811,9 +1812,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3722
 
 ### fx?
 
-&gt; `optional` **fx?**: `string` \| `number`
+> `optional` **fx?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3723
+Defined in: node\_modules/@types/react/index.d.ts:3825
 
 #### Inherited from
 
@@ -1823,9 +1824,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3723
 
 ### fy?
 
-&gt; `optional` **fy?**: `string` \| `number`
+> `optional` **fy?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3724
+Defined in: node\_modules/@types/react/index.d.ts:3826
 
 #### Inherited from
 
@@ -1835,9 +1836,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3724
 
 ### g1?
 
-&gt; `optional` **g1?**: `string` \| `number`
+> `optional` **g1?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3725
+Defined in: node\_modules/@types/react/index.d.ts:3827
 
 #### Inherited from
 
@@ -1847,9 +1848,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3725
 
 ### g2?
 
-&gt; `optional` **g2?**: `string` \| `number`
+> `optional` **g2?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3726
+Defined in: node\_modules/@types/react/index.d.ts:3828
 
 #### Inherited from
 
@@ -1859,9 +1860,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3726
 
 ### glyphName?
 
-&gt; `optional` **glyphName?**: `string` \| `number`
+> `optional` **glyphName?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3727
+Defined in: node\_modules/@types/react/index.d.ts:3829
 
 #### Inherited from
 
@@ -1871,9 +1872,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3727
 
 ### glyphOrientationHorizontal?
 
-&gt; `optional` **glyphOrientationHorizontal?**: `string` \| `number`
+> `optional` **glyphOrientationHorizontal?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3728
+Defined in: node\_modules/@types/react/index.d.ts:3830
 
 #### Inherited from
 
@@ -1883,9 +1884,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3728
 
 ### glyphOrientationVertical?
 
-&gt; `optional` **glyphOrientationVertical?**: `string` \| `number`
+> `optional` **glyphOrientationVertical?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3729
+Defined in: node\_modules/@types/react/index.d.ts:3831
 
 #### Inherited from
 
@@ -1895,9 +1896,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3729
 
 ### glyphRef?
 
-&gt; `optional` **glyphRef?**: `string` \| `number`
+> `optional` **glyphRef?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3730
+Defined in: node\_modules/@types/react/index.d.ts:3832
 
 #### Inherited from
 
@@ -1907,9 +1908,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3730
 
 ### gradientTransform?
 
-&gt; `optional` **gradientTransform?**: `string`
+> `optional` **gradientTransform?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3731
+Defined in: node\_modules/@types/react/index.d.ts:3833
 
 #### Inherited from
 
@@ -1919,9 +1920,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3731
 
 ### gradientUnits?
 
-&gt; `optional` **gradientUnits?**: `string`
+> `optional` **gradientUnits?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3732
+Defined in: node\_modules/@types/react/index.d.ts:3834
 
 #### Inherited from
 
@@ -1931,9 +1932,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3732
 
 ### hanging?
 
-&gt; `optional` **hanging?**: `string` \| `number`
+> `optional` **hanging?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3733
+Defined in: node\_modules/@types/react/index.d.ts:3835
 
 #### Inherited from
 
@@ -1943,9 +1944,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3733
 
 ### height?
 
-&gt; `optional` **height?**: `string` \| `number`
+> `optional` **height?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3602
+Defined in: node\_modules/@types/react/index.d.ts:3704
 
 #### Inherited from
 
@@ -1955,9 +1956,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3602
 
 ### horizAdvX?
 
-&gt; `optional` **horizAdvX?**: `string` \| `number`
+> `optional` **horizAdvX?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3734
+Defined in: node\_modules/@types/react/index.d.ts:3836
 
 #### Inherited from
 
@@ -1967,9 +1968,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3734
 
 ### horizOriginX?
 
-&gt; `optional` **horizOriginX?**: `string` \| `number`
+> `optional` **horizOriginX?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3735
+Defined in: node\_modules/@types/react/index.d.ts:3837
 
 #### Inherited from
 
@@ -1979,9 +1980,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3735
 
 ### href?
 
-&gt; `optional` **href?**: `string`
+> `optional` **href?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3736
+Defined in: node\_modules/@types/react/index.d.ts:3838
 
 #### Inherited from
 
@@ -1991,9 +1992,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3736
 
 ### id?
 
-&gt; `optional` **id?**: `string`
+> `optional` **id?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3603
+Defined in: node\_modules/@types/react/index.d.ts:3705
 
 #### Inherited from
 
@@ -2003,9 +2004,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3603
 
 ### ideographic?
 
-&gt; `optional` **ideographic?**: `string` \| `number`
+> `optional` **ideographic?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3737
+Defined in: node\_modules/@types/react/index.d.ts:3839
 
 #### Inherited from
 
@@ -2015,9 +2016,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3737
 
 ### imageRendering?
 
-&gt; `optional` **imageRendering?**: `string` \| `number`
+> `optional` **imageRendering?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3738
+Defined in: node\_modules/@types/react/index.d.ts:3840
 
 #### Inherited from
 
@@ -2027,9 +2028,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3738
 
 ### in?
 
-&gt; `optional` **in?**: `string`
+> `optional` **in?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3740
+Defined in: node\_modules/@types/react/index.d.ts:3842
 
 #### Inherited from
 
@@ -2039,9 +2040,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3740
 
 ### in2?
 
-&gt; `optional` **in2?**: `string` \| `number`
+> `optional` **in2?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3739
+Defined in: node\_modules/@types/react/index.d.ts:3841
 
 #### Inherited from
 
@@ -2051,9 +2052,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3739
 
 ### intercept?
 
-&gt; `optional` **intercept?**: `string` \| `number`
+> `optional` **intercept?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3741
+Defined in: node\_modules/@types/react/index.d.ts:3843
 
 #### Inherited from
 
@@ -2063,9 +2064,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3741
 
 ### k?
 
-&gt; `optional` **k?**: `string` \| `number`
+> `optional` **k?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3746
+Defined in: node\_modules/@types/react/index.d.ts:3848
 
 #### Inherited from
 
@@ -2075,9 +2076,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3746
 
 ### k1?
 
-&gt; `optional` **k1?**: `string` \| `number`
+> `optional` **k1?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3742
+Defined in: node\_modules/@types/react/index.d.ts:3844
 
 #### Inherited from
 
@@ -2087,9 +2088,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3742
 
 ### k2?
 
-&gt; `optional` **k2?**: `string` \| `number`
+> `optional` **k2?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3743
+Defined in: node\_modules/@types/react/index.d.ts:3845
 
 #### Inherited from
 
@@ -2099,9 +2100,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3743
 
 ### k3?
 
-&gt; `optional` **k3?**: `string` \| `number`
+> `optional` **k3?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3744
+Defined in: node\_modules/@types/react/index.d.ts:3846
 
 #### Inherited from
 
@@ -2111,9 +2112,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3744
 
 ### k4?
 
-&gt; `optional` **k4?**: `string` \| `number`
+> `optional` **k4?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3745
+Defined in: node\_modules/@types/react/index.d.ts:3847
 
 #### Inherited from
 
@@ -2123,9 +2124,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3745
 
 ### kernelMatrix?
 
-&gt; `optional` **kernelMatrix?**: `string` \| `number`
+> `optional` **kernelMatrix?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3747
+Defined in: node\_modules/@types/react/index.d.ts:3849
 
 #### Inherited from
 
@@ -2135,9 +2136,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3747
 
 ### kernelUnitLength?
 
-&gt; `optional` **kernelUnitLength?**: `string` \| `number`
+> `optional` **kernelUnitLength?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3748
+Defined in: node\_modules/@types/react/index.d.ts:3850
 
 #### Inherited from
 
@@ -2147,9 +2148,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3748
 
 ### kerning?
 
-&gt; `optional` **kerning?**: `string` \| `number`
+> `optional` **kerning?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3749
+Defined in: node\_modules/@types/react/index.d.ts:3851
 
 #### Inherited from
 
@@ -2159,7 +2160,7 @@ Defined in: node\_modules/@types/react/index.d.ts:3749
 
 ### key?
 
-&gt; `optional` **key?**: `Key` \| `null`
+> `optional` **key?**: `Key` \| `null`
 
 Defined in: node\_modules/@types/react/index.d.ts:259
 
@@ -2171,9 +2172,9 @@ Defined in: node\_modules/@types/react/index.d.ts:259
 
 ### keyPoints?
 
-&gt; `optional` **keyPoints?**: `string` \| `number`
+> `optional` **keyPoints?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3750
+Defined in: node\_modules/@types/react/index.d.ts:3852
 
 #### Inherited from
 
@@ -2183,9 +2184,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3750
 
 ### keySplines?
 
-&gt; `optional` **keySplines?**: `string` \| `number`
+> `optional` **keySplines?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3751
+Defined in: node\_modules/@types/react/index.d.ts:3853
 
 #### Inherited from
 
@@ -2195,9 +2196,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3751
 
 ### keyTimes?
 
-&gt; `optional` **keyTimes?**: `string` \| `number`
+> `optional` **keyTimes?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3752
+Defined in: node\_modules/@types/react/index.d.ts:3854
 
 #### Inherited from
 
@@ -2207,9 +2208,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3752
 
 ### lang?
 
-&gt; `optional` **lang?**: `string`
+> `optional` **lang?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3604
+Defined in: node\_modules/@types/react/index.d.ts:3706
 
 #### Inherited from
 
@@ -2219,9 +2220,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3604
 
 ### lengthAdjust?
 
-&gt; `optional` **lengthAdjust?**: `string` \| `number`
+> `optional` **lengthAdjust?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3753
+Defined in: node\_modules/@types/react/index.d.ts:3855
 
 #### Inherited from
 
@@ -2231,9 +2232,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3753
 
 ### letterSpacing?
 
-&gt; `optional` **letterSpacing?**: `string` \| `number`
+> `optional` **letterSpacing?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3754
+Defined in: node\_modules/@types/react/index.d.ts:3856
 
 #### Inherited from
 
@@ -2243,9 +2244,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3754
 
 ### lightingColor?
 
-&gt; `optional` **lightingColor?**: `string` \| `number`
+> `optional` **lightingColor?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3755
+Defined in: node\_modules/@types/react/index.d.ts:3857
 
 #### Inherited from
 
@@ -2255,9 +2256,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3755
 
 ### limitingConeAngle?
 
-&gt; `optional` **limitingConeAngle?**: `string` \| `number`
+> `optional` **limitingConeAngle?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3756
+Defined in: node\_modules/@types/react/index.d.ts:3858
 
 #### Inherited from
 
@@ -2267,9 +2268,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3756
 
 ### local?
 
-&gt; `optional` **local?**: `string` \| `number`
+> `optional` **local?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3757
+Defined in: node\_modules/@types/react/index.d.ts:3859
 
 #### Inherited from
 
@@ -2279,9 +2280,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3757
 
 ### markerEnd?
 
-&gt; `optional` **markerEnd?**: `string`
+> `optional` **markerEnd?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3758
+Defined in: node\_modules/@types/react/index.d.ts:3860
 
 #### Inherited from
 
@@ -2291,9 +2292,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3758
 
 ### markerHeight?
 
-&gt; `optional` **markerHeight?**: `string` \| `number`
+> `optional` **markerHeight?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3759
+Defined in: node\_modules/@types/react/index.d.ts:3861
 
 #### Inherited from
 
@@ -2303,9 +2304,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3759
 
 ### markerMid?
 
-&gt; `optional` **markerMid?**: `string`
+> `optional` **markerMid?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3760
+Defined in: node\_modules/@types/react/index.d.ts:3862
 
 #### Inherited from
 
@@ -2315,9 +2316,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3760
 
 ### markerStart?
 
-&gt; `optional` **markerStart?**: `string`
+> `optional` **markerStart?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3761
+Defined in: node\_modules/@types/react/index.d.ts:3863
 
 #### Inherited from
 
@@ -2327,9 +2328,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3761
 
 ### markerUnits?
 
-&gt; `optional` **markerUnits?**: `string` \| `number`
+> `optional` **markerUnits?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3762
+Defined in: node\_modules/@types/react/index.d.ts:3864
 
 #### Inherited from
 
@@ -2339,9 +2340,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3762
 
 ### markerWidth?
 
-&gt; `optional` **markerWidth?**: `string` \| `number`
+> `optional` **markerWidth?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3763
+Defined in: node\_modules/@types/react/index.d.ts:3865
 
 #### Inherited from
 
@@ -2351,9 +2352,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3763
 
 ### mask?
 
-&gt; `optional` **mask?**: `string`
+> `optional` **mask?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3764
+Defined in: node\_modules/@types/react/index.d.ts:3866
 
 #### Inherited from
 
@@ -2363,9 +2364,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3764
 
 ### maskContentUnits?
 
-&gt; `optional` **maskContentUnits?**: `string` \| `number`
+> `optional` **maskContentUnits?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3765
+Defined in: node\_modules/@types/react/index.d.ts:3867
 
 #### Inherited from
 
@@ -2375,9 +2376,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3765
 
 ### maskUnits?
 
-&gt; `optional` **maskUnits?**: `string` \| `number`
+> `optional` **maskUnits?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3766
+Defined in: node\_modules/@types/react/index.d.ts:3868
 
 #### Inherited from
 
@@ -2387,9 +2388,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3766
 
 ### mathematical?
 
-&gt; `optional` **mathematical?**: `string` \| `number`
+> `optional` **mathematical?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3767
+Defined in: node\_modules/@types/react/index.d.ts:3869
 
 #### Inherited from
 
@@ -2399,9 +2400,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3767
 
 ### max?
 
-&gt; `optional` **max?**: `string` \| `number`
+> `optional` **max?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3605
+Defined in: node\_modules/@types/react/index.d.ts:3707
 
 #### Inherited from
 
@@ -2411,9 +2412,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3605
 
 ### media?
 
-&gt; `optional` **media?**: `string`
+> `optional` **media?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3606
+Defined in: node\_modules/@types/react/index.d.ts:3708
 
 #### Inherited from
 
@@ -2423,9 +2424,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3606
 
 ### method?
 
-&gt; `optional` **method?**: `string`
+> `optional` **method?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3607
+Defined in: node\_modules/@types/react/index.d.ts:3709
 
 #### Inherited from
 
@@ -2435,9 +2436,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3607
 
 ### min?
 
-&gt; `optional` **min?**: `string` \| `number`
+> `optional` **min?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3608
+Defined in: node\_modules/@types/react/index.d.ts:3710
 
 #### Inherited from
 
@@ -2447,7 +2448,7 @@ Defined in: node\_modules/@types/react/index.d.ts:3608
 
 ### mirrored?
 
-&gt; `optional` **mirrored?**: `boolean`
+> `optional` **mirrored?**: `boolean`
 
 Defined in: node\_modules/@phosphor-icons/react/dist/lib/types.d.ts:8
 
@@ -2455,9 +2456,9 @@ Defined in: node\_modules/@phosphor-icons/react/dist/lib/types.d.ts:8
 
 ### mode?
 
-&gt; `optional` **mode?**: `string` \| `number`
+> `optional` **mode?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3768
+Defined in: node\_modules/@types/react/index.d.ts:3870
 
 #### Inherited from
 
@@ -2467,9 +2468,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3768
 
 ### name?
 
-&gt; `optional` **name?**: `string`
+> `optional` **name?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3609
+Defined in: node\_modules/@types/react/index.d.ts:3711
 
 #### Inherited from
 
@@ -2479,9 +2480,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3609
 
 ### nonce?
 
-&gt; `optional` **nonce?**: `string`
+> `optional` **nonce?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3610
+Defined in: node\_modules/@types/react/index.d.ts:3712
 
 #### Inherited from
 
@@ -2491,9 +2492,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3610
 
 ### numOctaves?
 
-&gt; `optional` **numOctaves?**: `string` \| `number`
+> `optional` **numOctaves?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3769
+Defined in: node\_modules/@types/react/index.d.ts:3871
 
 #### Inherited from
 
@@ -2503,9 +2504,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3769
 
 ### offset?
 
-&gt; `optional` **offset?**: `string` \| `number`
+> `optional` **offset?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3770
+Defined in: node\_modules/@types/react/index.d.ts:3872
 
 #### Inherited from
 
@@ -2515,9 +2516,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3770
 
 ### onAbort?
 
-&gt; `optional` **onAbort?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onAbort?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2327
+Defined in: node\_modules/@types/react/index.d.ts:2421
 
 #### Inherited from
 
@@ -2527,9 +2528,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2327
 
 ### onAbortCapture?
 
-&gt; `optional` **onAbortCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onAbortCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2328
+Defined in: node\_modules/@types/react/index.d.ts:2422
 
 #### Inherited from
 
@@ -2539,9 +2540,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2328
 
 ### onAnimationEnd?
 
-&gt; `optional` **onAnimationEnd?**: `AnimationEventHandler`\<`SVGSVGElement`\>
+> `optional` **onAnimationEnd?**: `AnimationEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2457
+Defined in: node\_modules/@types/react/index.d.ts:2551
 
 #### Inherited from
 
@@ -2551,9 +2552,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2457
 
 ### onAnimationEndCapture?
 
-&gt; `optional` **onAnimationEndCapture?**: `AnimationEventHandler`\<`SVGSVGElement`\>
+> `optional` **onAnimationEndCapture?**: `AnimationEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2458
+Defined in: node\_modules/@types/react/index.d.ts:2552
 
 #### Inherited from
 
@@ -2563,9 +2564,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2458
 
 ### onAnimationIteration?
 
-&gt; `optional` **onAnimationIteration?**: `AnimationEventHandler`\<`SVGSVGElement`\>
+> `optional` **onAnimationIteration?**: `AnimationEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2459
+Defined in: node\_modules/@types/react/index.d.ts:2553
 
 #### Inherited from
 
@@ -2575,9 +2576,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2459
 
 ### onAnimationIterationCapture?
 
-&gt; `optional` **onAnimationIterationCapture?**: `AnimationEventHandler`\<`SVGSVGElement`\>
+> `optional` **onAnimationIterationCapture?**: `AnimationEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2460
+Defined in: node\_modules/@types/react/index.d.ts:2554
 
 #### Inherited from
 
@@ -2587,9 +2588,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2460
 
 ### onAnimationStart?
 
-&gt; `optional` **onAnimationStart?**: `AnimationEventHandler`\<`SVGSVGElement`\>
+> `optional` **onAnimationStart?**: `AnimationEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2455
+Defined in: node\_modules/@types/react/index.d.ts:2549
 
 #### Inherited from
 
@@ -2599,9 +2600,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2455
 
 ### onAnimationStartCapture?
 
-&gt; `optional` **onAnimationStartCapture?**: `AnimationEventHandler`\<`SVGSVGElement`\>
+> `optional` **onAnimationStartCapture?**: `AnimationEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2456
+Defined in: node\_modules/@types/react/index.d.ts:2550
 
 #### Inherited from
 
@@ -2611,9 +2612,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2456
 
 ### onAuxClick?
 
-&gt; `optional` **onAuxClick?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onAuxClick?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2373
+Defined in: node\_modules/@types/react/index.d.ts:2467
 
 #### Inherited from
 
@@ -2623,9 +2624,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2373
 
 ### onAuxClickCapture?
 
-&gt; `optional` **onAuxClickCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onAuxClickCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2374
+Defined in: node\_modules/@types/react/index.d.ts:2468
 
 #### Inherited from
 
@@ -2635,9 +2636,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2374
 
 ### onBeforeInput?
 
-&gt; `optional` **onBeforeInput?**: `InputEventHandler`\<`SVGSVGElement`\>
+> `optional` **onBeforeInput?**: `InputEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2299
+Defined in: node\_modules/@types/react/index.d.ts:2393
 
 #### Inherited from
 
@@ -2647,9 +2648,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2299
 
 ### onBeforeInputCapture?
 
-&gt; `optional` **onBeforeInputCapture?**: `InputEventHandler`\<`SVGSVGElement`\>
+> `optional` **onBeforeInputCapture?**: `InputEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2300
+Defined in: node\_modules/@types/react/index.d.ts:2394
 
 #### Inherited from
 
@@ -2659,9 +2660,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2300
 
 ### onBeforeToggle?
 
-&gt; `optional` **onBeforeToggle?**: `ToggleEventHandler`\<`SVGSVGElement`\>
+> `optional` **onBeforeToggle?**: `ToggleEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2464
+Defined in: node\_modules/@types/react/index.d.ts:2558
 
 #### Inherited from
 
@@ -2671,9 +2672,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2464
 
 ### onBlur?
 
-&gt; `optional` **onBlur?**: `FocusEventHandler`\<`SVGSVGElement`\>
+> `optional` **onBlur?**: `FocusEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2293
+Defined in: node\_modules/@types/react/index.d.ts:2387
 
 #### Inherited from
 
@@ -2683,9 +2684,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2293
 
 ### onBlurCapture?
 
-&gt; `optional` **onBlurCapture?**: `FocusEventHandler`\<`SVGSVGElement`\>
+> `optional` **onBlurCapture?**: `FocusEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2294
+Defined in: node\_modules/@types/react/index.d.ts:2388
 
 #### Inherited from
 
@@ -2695,9 +2696,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2294
 
 ### onCanPlay?
 
-&gt; `optional` **onCanPlay?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCanPlay?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2329
+Defined in: node\_modules/@types/react/index.d.ts:2423
 
 #### Inherited from
 
@@ -2707,9 +2708,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2329
 
 ### onCanPlayCapture?
 
-&gt; `optional` **onCanPlayCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCanPlayCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2330
+Defined in: node\_modules/@types/react/index.d.ts:2424
 
 #### Inherited from
 
@@ -2719,9 +2720,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2330
 
 ### onCanPlayThrough?
 
-&gt; `optional` **onCanPlayThrough?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCanPlayThrough?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2331
+Defined in: node\_modules/@types/react/index.d.ts:2425
 
 #### Inherited from
 
@@ -2731,9 +2732,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2331
 
 ### onCanPlayThroughCapture?
 
-&gt; `optional` **onCanPlayThroughCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCanPlayThroughCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2332
+Defined in: node\_modules/@types/react/index.d.ts:2426
 
 #### Inherited from
 
@@ -2743,9 +2744,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2332
 
 ### onChange?
 
-&gt; `optional` **onChange?**: `ChangeEventHandler`\<`SVGSVGElement`, `Element`\>
+> `optional` **onChange?**: `ChangeEventHandler`\<`SVGSVGElement`, `Element`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2297
+Defined in: node\_modules/@types/react/index.d.ts:2391
 
 #### Inherited from
 
@@ -2755,9 +2756,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2297
 
 ### onChangeCapture?
 
-&gt; `optional` **onChangeCapture?**: `ChangeEventHandler`\<`SVGSVGElement`, `Element`\>
+> `optional` **onChangeCapture?**: `ChangeEventHandler`\<`SVGSVGElement`, `Element`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2298
+Defined in: node\_modules/@types/react/index.d.ts:2392
 
 #### Inherited from
 
@@ -2767,9 +2768,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2298
 
 ### onClick?
 
-&gt; `optional` **onClick?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onClick?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2375
+Defined in: node\_modules/@types/react/index.d.ts:2469
 
 #### Inherited from
 
@@ -2779,9 +2780,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2375
 
 ### onClickCapture?
 
-&gt; `optional` **onClickCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onClickCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2376
+Defined in: node\_modules/@types/react/index.d.ts:2470
 
 #### Inherited from
 
@@ -2791,9 +2792,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2376
 
 ### onCompositionEnd?
 
-&gt; `optional` **onCompositionEnd?**: `CompositionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCompositionEnd?**: `CompositionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2283
+Defined in: node\_modules/@types/react/index.d.ts:2377
 
 #### Inherited from
 
@@ -2803,9 +2804,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2283
 
 ### onCompositionEndCapture?
 
-&gt; `optional` **onCompositionEndCapture?**: `CompositionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCompositionEndCapture?**: `CompositionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2284
+Defined in: node\_modules/@types/react/index.d.ts:2378
 
 #### Inherited from
 
@@ -2815,9 +2816,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2284
 
 ### onCompositionStart?
 
-&gt; `optional` **onCompositionStart?**: `CompositionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCompositionStart?**: `CompositionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2285
+Defined in: node\_modules/@types/react/index.d.ts:2379
 
 #### Inherited from
 
@@ -2827,9 +2828,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2285
 
 ### onCompositionStartCapture?
 
-&gt; `optional` **onCompositionStartCapture?**: `CompositionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCompositionStartCapture?**: `CompositionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2286
+Defined in: node\_modules/@types/react/index.d.ts:2380
 
 #### Inherited from
 
@@ -2839,9 +2840,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2286
 
 ### onCompositionUpdate?
 
-&gt; `optional` **onCompositionUpdate?**: `CompositionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCompositionUpdate?**: `CompositionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2287
+Defined in: node\_modules/@types/react/index.d.ts:2381
 
 #### Inherited from
 
@@ -2851,9 +2852,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2287
 
 ### onCompositionUpdateCapture?
 
-&gt; `optional` **onCompositionUpdateCapture?**: `CompositionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCompositionUpdateCapture?**: `CompositionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2288
+Defined in: node\_modules/@types/react/index.d.ts:2382
 
 #### Inherited from
 
@@ -2863,9 +2864,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2288
 
 ### onContextMenu?
 
-&gt; `optional` **onContextMenu?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onContextMenu?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2377
+Defined in: node\_modules/@types/react/index.d.ts:2471
 
 #### Inherited from
 
@@ -2875,9 +2876,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2377
 
 ### onContextMenuCapture?
 
-&gt; `optional` **onContextMenuCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onContextMenuCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2378
+Defined in: node\_modules/@types/react/index.d.ts:2472
 
 #### Inherited from
 
@@ -2887,9 +2888,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2378
 
 ### onCopy?
 
-&gt; `optional` **onCopy?**: `ClipboardEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCopy?**: `ClipboardEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2275
+Defined in: node\_modules/@types/react/index.d.ts:2369
 
 #### Inherited from
 
@@ -2899,9 +2900,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2275
 
 ### onCopyCapture?
 
-&gt; `optional` **onCopyCapture?**: `ClipboardEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCopyCapture?**: `ClipboardEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2276
+Defined in: node\_modules/@types/react/index.d.ts:2370
 
 #### Inherited from
 
@@ -2911,9 +2912,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2276
 
 ### onCut?
 
-&gt; `optional` **onCut?**: `ClipboardEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCut?**: `ClipboardEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2277
+Defined in: node\_modules/@types/react/index.d.ts:2371
 
 #### Inherited from
 
@@ -2923,9 +2924,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2277
 
 ### onCutCapture?
 
-&gt; `optional` **onCutCapture?**: `ClipboardEventHandler`\<`SVGSVGElement`\>
+> `optional` **onCutCapture?**: `ClipboardEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2278
+Defined in: node\_modules/@types/react/index.d.ts:2372
 
 #### Inherited from
 
@@ -2935,9 +2936,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2278
 
 ### onDoubleClick?
 
-&gt; `optional` **onDoubleClick?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDoubleClick?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2379
+Defined in: node\_modules/@types/react/index.d.ts:2473
 
 #### Inherited from
 
@@ -2947,9 +2948,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2379
 
 ### onDoubleClickCapture?
 
-&gt; `optional` **onDoubleClickCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDoubleClickCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2380
+Defined in: node\_modules/@types/react/index.d.ts:2474
 
 #### Inherited from
 
@@ -2959,9 +2960,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2380
 
 ### onDrag?
 
-&gt; `optional` **onDrag?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDrag?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2381
+Defined in: node\_modules/@types/react/index.d.ts:2475
 
 #### Inherited from
 
@@ -2971,9 +2972,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2381
 
 ### onDragCapture?
 
-&gt; `optional` **onDragCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDragCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2382
+Defined in: node\_modules/@types/react/index.d.ts:2476
 
 #### Inherited from
 
@@ -2983,9 +2984,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2382
 
 ### onDragEnd?
 
-&gt; `optional` **onDragEnd?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDragEnd?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2383
+Defined in: node\_modules/@types/react/index.d.ts:2477
 
 #### Inherited from
 
@@ -2995,9 +2996,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2383
 
 ### onDragEndCapture?
 
-&gt; `optional` **onDragEndCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDragEndCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2384
+Defined in: node\_modules/@types/react/index.d.ts:2478
 
 #### Inherited from
 
@@ -3007,9 +3008,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2384
 
 ### onDragEnter?
 
-&gt; `optional` **onDragEnter?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDragEnter?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2385
+Defined in: node\_modules/@types/react/index.d.ts:2479
 
 #### Inherited from
 
@@ -3019,9 +3020,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2385
 
 ### onDragEnterCapture?
 
-&gt; `optional` **onDragEnterCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDragEnterCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2386
+Defined in: node\_modules/@types/react/index.d.ts:2480
 
 #### Inherited from
 
@@ -3031,9 +3032,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2386
 
 ### onDragExit?
 
-&gt; `optional` **onDragExit?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDragExit?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2387
+Defined in: node\_modules/@types/react/index.d.ts:2481
 
 #### Inherited from
 
@@ -3043,9 +3044,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2387
 
 ### onDragExitCapture?
 
-&gt; `optional` **onDragExitCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDragExitCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2388
+Defined in: node\_modules/@types/react/index.d.ts:2482
 
 #### Inherited from
 
@@ -3055,9 +3056,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2388
 
 ### onDragLeave?
 
-&gt; `optional` **onDragLeave?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDragLeave?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2389
+Defined in: node\_modules/@types/react/index.d.ts:2483
 
 #### Inherited from
 
@@ -3067,9 +3068,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2389
 
 ### onDragLeaveCapture?
 
-&gt; `optional` **onDragLeaveCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDragLeaveCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2390
+Defined in: node\_modules/@types/react/index.d.ts:2484
 
 #### Inherited from
 
@@ -3079,9 +3080,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2390
 
 ### onDragOver?
 
-&gt; `optional` **onDragOver?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDragOver?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2391
+Defined in: node\_modules/@types/react/index.d.ts:2485
 
 #### Inherited from
 
@@ -3091,9 +3092,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2391
 
 ### onDragOverCapture?
 
-&gt; `optional` **onDragOverCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDragOverCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2392
+Defined in: node\_modules/@types/react/index.d.ts:2486
 
 #### Inherited from
 
@@ -3103,9 +3104,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2392
 
 ### onDragStart?
 
-&gt; `optional` **onDragStart?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDragStart?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2393
+Defined in: node\_modules/@types/react/index.d.ts:2487
 
 #### Inherited from
 
@@ -3115,9 +3116,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2393
 
 ### onDragStartCapture?
 
-&gt; `optional` **onDragStartCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDragStartCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2394
+Defined in: node\_modules/@types/react/index.d.ts:2488
 
 #### Inherited from
 
@@ -3127,9 +3128,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2394
 
 ### onDrop?
 
-&gt; `optional` **onDrop?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDrop?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2395
+Defined in: node\_modules/@types/react/index.d.ts:2489
 
 #### Inherited from
 
@@ -3139,9 +3140,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2395
 
 ### onDropCapture?
 
-&gt; `optional` **onDropCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDropCapture?**: `DragEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2396
+Defined in: node\_modules/@types/react/index.d.ts:2490
 
 #### Inherited from
 
@@ -3151,9 +3152,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2396
 
 ### onDurationChange?
 
-&gt; `optional` **onDurationChange?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDurationChange?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2333
+Defined in: node\_modules/@types/react/index.d.ts:2427
 
 #### Inherited from
 
@@ -3163,9 +3164,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2333
 
 ### onDurationChangeCapture?
 
-&gt; `optional` **onDurationChangeCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onDurationChangeCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2334
+Defined in: node\_modules/@types/react/index.d.ts:2428
 
 #### Inherited from
 
@@ -3175,9 +3176,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2334
 
 ### onEmptied?
 
-&gt; `optional` **onEmptied?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onEmptied?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2335
+Defined in: node\_modules/@types/react/index.d.ts:2429
 
 #### Inherited from
 
@@ -3187,9 +3188,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2335
 
 ### onEmptiedCapture?
 
-&gt; `optional` **onEmptiedCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onEmptiedCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2336
+Defined in: node\_modules/@types/react/index.d.ts:2430
 
 #### Inherited from
 
@@ -3199,9 +3200,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2336
 
 ### onEncrypted?
 
-&gt; `optional` **onEncrypted?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onEncrypted?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2337
+Defined in: node\_modules/@types/react/index.d.ts:2431
 
 #### Inherited from
 
@@ -3211,9 +3212,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2337
 
 ### onEncryptedCapture?
 
-&gt; `optional` **onEncryptedCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onEncryptedCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2338
+Defined in: node\_modules/@types/react/index.d.ts:2432
 
 #### Inherited from
 
@@ -3223,9 +3224,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2338
 
 ### onEnded?
 
-&gt; `optional` **onEnded?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onEnded?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2339
+Defined in: node\_modules/@types/react/index.d.ts:2433
 
 #### Inherited from
 
@@ -3235,9 +3236,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2339
 
 ### onEndedCapture?
 
-&gt; `optional` **onEndedCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onEndedCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2340
+Defined in: node\_modules/@types/react/index.d.ts:2434
 
 #### Inherited from
 
@@ -3247,9 +3248,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2340
 
 ### onError?
 
-&gt; `optional` **onError?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onError?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2313
+Defined in: node\_modules/@types/react/index.d.ts:2407
 
 #### Inherited from
 
@@ -3259,9 +3260,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2313
 
 ### onErrorCapture?
 
-&gt; `optional` **onErrorCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onErrorCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2314
+Defined in: node\_modules/@types/react/index.d.ts:2408
 
 #### Inherited from
 
@@ -3271,9 +3272,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2314
 
 ### onFocus?
 
-&gt; `optional` **onFocus?**: `FocusEventHandler`\<`SVGSVGElement`\>
+> `optional` **onFocus?**: `FocusEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2291
+Defined in: node\_modules/@types/react/index.d.ts:2385
 
 #### Inherited from
 
@@ -3283,9 +3284,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2291
 
 ### onFocusCapture?
 
-&gt; `optional` **onFocusCapture?**: `FocusEventHandler`\<`SVGSVGElement`\>
+> `optional` **onFocusCapture?**: `FocusEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2292
+Defined in: node\_modules/@types/react/index.d.ts:2386
 
 #### Inherited from
 
@@ -3295,9 +3296,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2292
 
 ### onGotPointerCapture?
 
-&gt; `optional` **onGotPointerCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onGotPointerCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2439
+Defined in: node\_modules/@types/react/index.d.ts:2533
 
 #### Inherited from
 
@@ -3307,9 +3308,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2439
 
 ### onGotPointerCaptureCapture?
 
-&gt; `optional` **onGotPointerCaptureCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onGotPointerCaptureCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2440
+Defined in: node\_modules/@types/react/index.d.ts:2534
 
 #### Inherited from
 
@@ -3319,9 +3320,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2440
 
 ### onInput?
 
-&gt; `optional` **onInput?**: `InputEventHandler`\<`SVGSVGElement`\>
+> `optional` **onInput?**: `InputEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2301
+Defined in: node\_modules/@types/react/index.d.ts:2395
 
 #### Inherited from
 
@@ -3331,9 +3332,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2301
 
 ### onInputCapture?
 
-&gt; `optional` **onInputCapture?**: `InputEventHandler`\<`SVGSVGElement`\>
+> `optional` **onInputCapture?**: `InputEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2302
+Defined in: node\_modules/@types/react/index.d.ts:2396
 
 #### Inherited from
 
@@ -3343,9 +3344,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2302
 
 ### onInvalid?
 
-&gt; `optional` **onInvalid?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onInvalid?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2307
+Defined in: node\_modules/@types/react/index.d.ts:2401
 
 #### Inherited from
 
@@ -3355,9 +3356,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2307
 
 ### onInvalidCapture?
 
-&gt; `optional` **onInvalidCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onInvalidCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2308
+Defined in: node\_modules/@types/react/index.d.ts:2402
 
 #### Inherited from
 
@@ -3367,9 +3368,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2308
 
 ### onKeyDown?
 
-&gt; `optional` **onKeyDown?**: `KeyboardEventHandler`\<`SVGSVGElement`\>
+> `optional` **onKeyDown?**: `KeyboardEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2317
+Defined in: node\_modules/@types/react/index.d.ts:2411
 
 #### Inherited from
 
@@ -3379,9 +3380,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2317
 
 ### onKeyDownCapture?
 
-&gt; `optional` **onKeyDownCapture?**: `KeyboardEventHandler`\<`SVGSVGElement`\>
+> `optional` **onKeyDownCapture?**: `KeyboardEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2318
+Defined in: node\_modules/@types/react/index.d.ts:2412
 
 #### Inherited from
 
@@ -3391,9 +3392,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2318
 
 ### ~~onKeyPress?~~
 
-&gt; `optional` **onKeyPress?**: `KeyboardEventHandler`\<`SVGSVGElement`\>
+> `optional` **onKeyPress?**: `KeyboardEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2320
+Defined in: node\_modules/@types/react/index.d.ts:2414
 
 #### Deprecated
 
@@ -3407,9 +3408,9 @@ Use `onKeyUp` or `onKeyDown` instead
 
 ### ~~onKeyPressCapture?~~
 
-&gt; `optional` **onKeyPressCapture?**: `KeyboardEventHandler`\<`SVGSVGElement`\>
+> `optional` **onKeyPressCapture?**: `KeyboardEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2322
+Defined in: node\_modules/@types/react/index.d.ts:2416
 
 #### Deprecated
 
@@ -3423,9 +3424,9 @@ Use `onKeyUpCapture` or `onKeyDownCapture` instead
 
 ### onKeyUp?
 
-&gt; `optional` **onKeyUp?**: `KeyboardEventHandler`\<`SVGSVGElement`\>
+> `optional` **onKeyUp?**: `KeyboardEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2323
+Defined in: node\_modules/@types/react/index.d.ts:2417
 
 #### Inherited from
 
@@ -3435,9 +3436,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2323
 
 ### onKeyUpCapture?
 
-&gt; `optional` **onKeyUpCapture?**: `KeyboardEventHandler`\<`SVGSVGElement`\>
+> `optional` **onKeyUpCapture?**: `KeyboardEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2324
+Defined in: node\_modules/@types/react/index.d.ts:2418
 
 #### Inherited from
 
@@ -3447,9 +3448,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2324
 
 ### onLoad?
 
-&gt; `optional` **onLoad?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onLoad?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2311
+Defined in: node\_modules/@types/react/index.d.ts:2405
 
 #### Inherited from
 
@@ -3459,9 +3460,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2311
 
 ### onLoadCapture?
 
-&gt; `optional` **onLoadCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onLoadCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2312
+Defined in: node\_modules/@types/react/index.d.ts:2406
 
 #### Inherited from
 
@@ -3471,9 +3472,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2312
 
 ### onLoadedData?
 
-&gt; `optional` **onLoadedData?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onLoadedData?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2341
+Defined in: node\_modules/@types/react/index.d.ts:2435
 
 #### Inherited from
 
@@ -3483,9 +3484,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2341
 
 ### onLoadedDataCapture?
 
-&gt; `optional` **onLoadedDataCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onLoadedDataCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2342
+Defined in: node\_modules/@types/react/index.d.ts:2436
 
 #### Inherited from
 
@@ -3495,9 +3496,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2342
 
 ### onLoadedMetadata?
 
-&gt; `optional` **onLoadedMetadata?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onLoadedMetadata?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2343
+Defined in: node\_modules/@types/react/index.d.ts:2437
 
 #### Inherited from
 
@@ -3507,9 +3508,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2343
 
 ### onLoadedMetadataCapture?
 
-&gt; `optional` **onLoadedMetadataCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onLoadedMetadataCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2344
+Defined in: node\_modules/@types/react/index.d.ts:2438
 
 #### Inherited from
 
@@ -3519,9 +3520,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2344
 
 ### onLoadStart?
 
-&gt; `optional` **onLoadStart?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onLoadStart?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2345
+Defined in: node\_modules/@types/react/index.d.ts:2439
 
 #### Inherited from
 
@@ -3531,9 +3532,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2345
 
 ### onLoadStartCapture?
 
-&gt; `optional` **onLoadStartCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onLoadStartCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2346
+Defined in: node\_modules/@types/react/index.d.ts:2440
 
 #### Inherited from
 
@@ -3543,9 +3544,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2346
 
 ### onLostPointerCapture?
 
-&gt; `optional` **onLostPointerCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onLostPointerCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2441
+Defined in: node\_modules/@types/react/index.d.ts:2535
 
 #### Inherited from
 
@@ -3555,9 +3556,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2441
 
 ### onLostPointerCaptureCapture?
 
-&gt; `optional` **onLostPointerCaptureCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onLostPointerCaptureCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2442
+Defined in: node\_modules/@types/react/index.d.ts:2536
 
 #### Inherited from
 
@@ -3567,9 +3568,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2442
 
 ### onMouseDown?
 
-&gt; `optional` **onMouseDown?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onMouseDown?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2397
+Defined in: node\_modules/@types/react/index.d.ts:2491
 
 #### Inherited from
 
@@ -3579,9 +3580,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2397
 
 ### onMouseDownCapture?
 
-&gt; `optional` **onMouseDownCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onMouseDownCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2398
+Defined in: node\_modules/@types/react/index.d.ts:2492
 
 #### Inherited from
 
@@ -3591,9 +3592,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2398
 
 ### onMouseEnter?
 
-&gt; `optional` **onMouseEnter?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onMouseEnter?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2399
+Defined in: node\_modules/@types/react/index.d.ts:2493
 
 #### Inherited from
 
@@ -3603,9 +3604,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2399
 
 ### onMouseLeave?
 
-&gt; `optional` **onMouseLeave?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onMouseLeave?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2400
+Defined in: node\_modules/@types/react/index.d.ts:2494
 
 #### Inherited from
 
@@ -3615,9 +3616,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2400
 
 ### onMouseMove?
 
-&gt; `optional` **onMouseMove?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onMouseMove?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2401
+Defined in: node\_modules/@types/react/index.d.ts:2495
 
 #### Inherited from
 
@@ -3627,9 +3628,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2401
 
 ### onMouseMoveCapture?
 
-&gt; `optional` **onMouseMoveCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onMouseMoveCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2402
+Defined in: node\_modules/@types/react/index.d.ts:2496
 
 #### Inherited from
 
@@ -3639,9 +3640,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2402
 
 ### onMouseOut?
 
-&gt; `optional` **onMouseOut?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onMouseOut?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2403
+Defined in: node\_modules/@types/react/index.d.ts:2497
 
 #### Inherited from
 
@@ -3651,9 +3652,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2403
 
 ### onMouseOutCapture?
 
-&gt; `optional` **onMouseOutCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onMouseOutCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2404
+Defined in: node\_modules/@types/react/index.d.ts:2498
 
 #### Inherited from
 
@@ -3663,9 +3664,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2404
 
 ### onMouseOver?
 
-&gt; `optional` **onMouseOver?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onMouseOver?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2405
+Defined in: node\_modules/@types/react/index.d.ts:2499
 
 #### Inherited from
 
@@ -3675,9 +3676,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2405
 
 ### onMouseOverCapture?
 
-&gt; `optional` **onMouseOverCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onMouseOverCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2406
+Defined in: node\_modules/@types/react/index.d.ts:2500
 
 #### Inherited from
 
@@ -3687,9 +3688,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2406
 
 ### onMouseUp?
 
-&gt; `optional` **onMouseUp?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onMouseUp?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2407
+Defined in: node\_modules/@types/react/index.d.ts:2501
 
 #### Inherited from
 
@@ -3699,9 +3700,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2407
 
 ### onMouseUpCapture?
 
-&gt; `optional` **onMouseUpCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
+> `optional` **onMouseUpCapture?**: `MouseEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2408
+Defined in: node\_modules/@types/react/index.d.ts:2502
 
 #### Inherited from
 
@@ -3711,9 +3712,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2408
 
 ### onPaste?
 
-&gt; `optional` **onPaste?**: `ClipboardEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPaste?**: `ClipboardEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2279
+Defined in: node\_modules/@types/react/index.d.ts:2373
 
 #### Inherited from
 
@@ -3723,9 +3724,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2279
 
 ### onPasteCapture?
 
-&gt; `optional` **onPasteCapture?**: `ClipboardEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPasteCapture?**: `ClipboardEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2280
+Defined in: node\_modules/@types/react/index.d.ts:2374
 
 #### Inherited from
 
@@ -3735,9 +3736,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2280
 
 ### onPause?
 
-&gt; `optional` **onPause?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPause?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2347
+Defined in: node\_modules/@types/react/index.d.ts:2441
 
 #### Inherited from
 
@@ -3747,9 +3748,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2347
 
 ### onPauseCapture?
 
-&gt; `optional` **onPauseCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPauseCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2348
+Defined in: node\_modules/@types/react/index.d.ts:2442
 
 #### Inherited from
 
@@ -3759,9 +3760,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2348
 
 ### onPlay?
 
-&gt; `optional` **onPlay?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPlay?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2349
+Defined in: node\_modules/@types/react/index.d.ts:2443
 
 #### Inherited from
 
@@ -3771,9 +3772,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2349
 
 ### onPlayCapture?
 
-&gt; `optional` **onPlayCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPlayCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2350
+Defined in: node\_modules/@types/react/index.d.ts:2444
 
 #### Inherited from
 
@@ -3783,9 +3784,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2350
 
 ### onPlaying?
 
-&gt; `optional` **onPlaying?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPlaying?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2351
+Defined in: node\_modules/@types/react/index.d.ts:2445
 
 #### Inherited from
 
@@ -3795,9 +3796,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2351
 
 ### onPlayingCapture?
 
-&gt; `optional` **onPlayingCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPlayingCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2352
+Defined in: node\_modules/@types/react/index.d.ts:2446
 
 #### Inherited from
 
@@ -3807,9 +3808,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2352
 
 ### onPointerCancel?
 
-&gt; `optional` **onPointerCancel?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerCancel?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2431
+Defined in: node\_modules/@types/react/index.d.ts:2525
 
 #### Inherited from
 
@@ -3819,9 +3820,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2431
 
 ### onPointerCancelCapture?
 
-&gt; `optional` **onPointerCancelCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerCancelCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2432
+Defined in: node\_modules/@types/react/index.d.ts:2526
 
 #### Inherited from
 
@@ -3831,9 +3832,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2432
 
 ### onPointerDown?
 
-&gt; `optional` **onPointerDown?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerDown?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2425
+Defined in: node\_modules/@types/react/index.d.ts:2519
 
 #### Inherited from
 
@@ -3843,9 +3844,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2425
 
 ### onPointerDownCapture?
 
-&gt; `optional` **onPointerDownCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerDownCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2426
+Defined in: node\_modules/@types/react/index.d.ts:2520
 
 #### Inherited from
 
@@ -3855,9 +3856,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2426
 
 ### onPointerEnter?
 
-&gt; `optional` **onPointerEnter?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerEnter?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2433
+Defined in: node\_modules/@types/react/index.d.ts:2527
 
 #### Inherited from
 
@@ -3867,9 +3868,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2433
 
 ### onPointerLeave?
 
-&gt; `optional` **onPointerLeave?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerLeave?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2434
+Defined in: node\_modules/@types/react/index.d.ts:2528
 
 #### Inherited from
 
@@ -3879,9 +3880,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2434
 
 ### onPointerMove?
 
-&gt; `optional` **onPointerMove?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerMove?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2427
+Defined in: node\_modules/@types/react/index.d.ts:2521
 
 #### Inherited from
 
@@ -3891,9 +3892,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2427
 
 ### onPointerMoveCapture?
 
-&gt; `optional` **onPointerMoveCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerMoveCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2428
+Defined in: node\_modules/@types/react/index.d.ts:2522
 
 #### Inherited from
 
@@ -3903,9 +3904,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2428
 
 ### onPointerOut?
 
-&gt; `optional` **onPointerOut?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerOut?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2437
+Defined in: node\_modules/@types/react/index.d.ts:2531
 
 #### Inherited from
 
@@ -3915,9 +3916,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2437
 
 ### onPointerOutCapture?
 
-&gt; `optional` **onPointerOutCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerOutCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2438
+Defined in: node\_modules/@types/react/index.d.ts:2532
 
 #### Inherited from
 
@@ -3927,9 +3928,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2438
 
 ### onPointerOver?
 
-&gt; `optional` **onPointerOver?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerOver?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2435
+Defined in: node\_modules/@types/react/index.d.ts:2529
 
 #### Inherited from
 
@@ -3939,9 +3940,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2435
 
 ### onPointerOverCapture?
 
-&gt; `optional` **onPointerOverCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerOverCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2436
+Defined in: node\_modules/@types/react/index.d.ts:2530
 
 #### Inherited from
 
@@ -3951,9 +3952,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2436
 
 ### onPointerUp?
 
-&gt; `optional` **onPointerUp?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerUp?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2429
+Defined in: node\_modules/@types/react/index.d.ts:2523
 
 #### Inherited from
 
@@ -3963,9 +3964,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2429
 
 ### onPointerUpCapture?
 
-&gt; `optional` **onPointerUpCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
+> `optional` **onPointerUpCapture?**: `PointerEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2430
+Defined in: node\_modules/@types/react/index.d.ts:2524
 
 #### Inherited from
 
@@ -3975,9 +3976,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2430
 
 ### onProgress?
 
-&gt; `optional` **onProgress?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onProgress?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2353
+Defined in: node\_modules/@types/react/index.d.ts:2447
 
 #### Inherited from
 
@@ -3987,9 +3988,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2353
 
 ### onProgressCapture?
 
-&gt; `optional` **onProgressCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onProgressCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2354
+Defined in: node\_modules/@types/react/index.d.ts:2448
 
 #### Inherited from
 
@@ -3999,9 +4000,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2354
 
 ### onRateChange?
 
-&gt; `optional` **onRateChange?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onRateChange?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2355
+Defined in: node\_modules/@types/react/index.d.ts:2449
 
 #### Inherited from
 
@@ -4011,9 +4012,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2355
 
 ### onRateChangeCapture?
 
-&gt; `optional` **onRateChangeCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onRateChangeCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2356
+Defined in: node\_modules/@types/react/index.d.ts:2450
 
 #### Inherited from
 
@@ -4023,9 +4024,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2356
 
 ### onReset?
 
-&gt; `optional` **onReset?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onReset?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2303
+Defined in: node\_modules/@types/react/index.d.ts:2397
 
 #### Inherited from
 
@@ -4035,9 +4036,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2303
 
 ### onResetCapture?
 
-&gt; `optional` **onResetCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onResetCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2304
+Defined in: node\_modules/@types/react/index.d.ts:2398
 
 #### Inherited from
 
@@ -4047,9 +4048,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2304
 
 ### onScroll?
 
-&gt; `optional` **onScroll?**: `UIEventHandler`\<`SVGSVGElement`\>
+> `optional` **onScroll?**: `UIEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2445
+Defined in: node\_modules/@types/react/index.d.ts:2539
 
 #### Inherited from
 
@@ -4059,9 +4060,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2445
 
 ### onScrollCapture?
 
-&gt; `optional` **onScrollCapture?**: `UIEventHandler`\<`SVGSVGElement`\>
+> `optional` **onScrollCapture?**: `UIEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2446
+Defined in: node\_modules/@types/react/index.d.ts:2540
 
 #### Inherited from
 
@@ -4071,9 +4072,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2446
 
 ### onScrollEnd?
 
-&gt; `optional` **onScrollEnd?**: `UIEventHandler`\<`SVGSVGElement`\>
+> `optional` **onScrollEnd?**: `UIEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2447
+Defined in: node\_modules/@types/react/index.d.ts:2541
 
 #### Inherited from
 
@@ -4083,9 +4084,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2447
 
 ### onScrollEndCapture?
 
-&gt; `optional` **onScrollEndCapture?**: `UIEventHandler`\<`SVGSVGElement`\>
+> `optional` **onScrollEndCapture?**: `UIEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2448
+Defined in: node\_modules/@types/react/index.d.ts:2542
 
 #### Inherited from
 
@@ -4095,9 +4096,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2448
 
 ### onSeeked?
 
-&gt; `optional` **onSeeked?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onSeeked?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2357
+Defined in: node\_modules/@types/react/index.d.ts:2451
 
 #### Inherited from
 
@@ -4107,9 +4108,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2357
 
 ### onSeekedCapture?
 
-&gt; `optional` **onSeekedCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onSeekedCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2358
+Defined in: node\_modules/@types/react/index.d.ts:2452
 
 #### Inherited from
 
@@ -4119,9 +4120,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2358
 
 ### onSeeking?
 
-&gt; `optional` **onSeeking?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onSeeking?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2359
+Defined in: node\_modules/@types/react/index.d.ts:2453
 
 #### Inherited from
 
@@ -4131,9 +4132,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2359
 
 ### onSeekingCapture?
 
-&gt; `optional` **onSeekingCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onSeekingCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2360
+Defined in: node\_modules/@types/react/index.d.ts:2454
 
 #### Inherited from
 
@@ -4143,9 +4144,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2360
 
 ### onSelect?
 
-&gt; `optional` **onSelect?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onSelect?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2411
+Defined in: node\_modules/@types/react/index.d.ts:2505
 
 #### Inherited from
 
@@ -4155,9 +4156,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2411
 
 ### onSelectCapture?
 
-&gt; `optional` **onSelectCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onSelectCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2412
+Defined in: node\_modules/@types/react/index.d.ts:2506
 
 #### Inherited from
 
@@ -4167,9 +4168,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2412
 
 ### onStalled?
 
-&gt; `optional` **onStalled?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onStalled?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2361
+Defined in: node\_modules/@types/react/index.d.ts:2455
 
 #### Inherited from
 
@@ -4179,9 +4180,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2361
 
 ### onStalledCapture?
 
-&gt; `optional` **onStalledCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onStalledCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2362
+Defined in: node\_modules/@types/react/index.d.ts:2456
 
 #### Inherited from
 
@@ -4191,9 +4192,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2362
 
 ### onSubmit?
 
-&gt; `optional` **onSubmit?**: `SubmitEventHandler`\<`SVGSVGElement`\>
+> `optional` **onSubmit?**: `SubmitEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2305
+Defined in: node\_modules/@types/react/index.d.ts:2399
 
 #### Inherited from
 
@@ -4203,9 +4204,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2305
 
 ### onSubmitCapture?
 
-&gt; `optional` **onSubmitCapture?**: `SubmitEventHandler`\<`SVGSVGElement`\>
+> `optional` **onSubmitCapture?**: `SubmitEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2306
+Defined in: node\_modules/@types/react/index.d.ts:2400
 
 #### Inherited from
 
@@ -4215,9 +4216,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2306
 
 ### onSuspend?
 
-&gt; `optional` **onSuspend?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onSuspend?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2363
+Defined in: node\_modules/@types/react/index.d.ts:2457
 
 #### Inherited from
 
@@ -4227,9 +4228,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2363
 
 ### onSuspendCapture?
 
-&gt; `optional` **onSuspendCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onSuspendCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2364
+Defined in: node\_modules/@types/react/index.d.ts:2458
 
 #### Inherited from
 
@@ -4239,9 +4240,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2364
 
 ### onTimeUpdate?
 
-&gt; `optional` **onTimeUpdate?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTimeUpdate?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2365
+Defined in: node\_modules/@types/react/index.d.ts:2459
 
 #### Inherited from
 
@@ -4251,9 +4252,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2365
 
 ### onTimeUpdateCapture?
 
-&gt; `optional` **onTimeUpdateCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTimeUpdateCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2366
+Defined in: node\_modules/@types/react/index.d.ts:2460
 
 #### Inherited from
 
@@ -4263,9 +4264,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2366
 
 ### onToggle?
 
-&gt; `optional` **onToggle?**: `ToggleEventHandler`\<`SVGSVGElement`\>
+> `optional` **onToggle?**: `ToggleEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2463
+Defined in: node\_modules/@types/react/index.d.ts:2557
 
 #### Inherited from
 
@@ -4275,9 +4276,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2463
 
 ### onTouchCancel?
 
-&gt; `optional` **onTouchCancel?**: `TouchEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTouchCancel?**: `TouchEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2415
+Defined in: node\_modules/@types/react/index.d.ts:2509
 
 #### Inherited from
 
@@ -4287,9 +4288,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2415
 
 ### onTouchCancelCapture?
 
-&gt; `optional` **onTouchCancelCapture?**: `TouchEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTouchCancelCapture?**: `TouchEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2416
+Defined in: node\_modules/@types/react/index.d.ts:2510
 
 #### Inherited from
 
@@ -4299,9 +4300,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2416
 
 ### onTouchEnd?
 
-&gt; `optional` **onTouchEnd?**: `TouchEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTouchEnd?**: `TouchEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2417
+Defined in: node\_modules/@types/react/index.d.ts:2511
 
 #### Inherited from
 
@@ -4311,9 +4312,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2417
 
 ### onTouchEndCapture?
 
-&gt; `optional` **onTouchEndCapture?**: `TouchEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTouchEndCapture?**: `TouchEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2418
+Defined in: node\_modules/@types/react/index.d.ts:2512
 
 #### Inherited from
 
@@ -4323,9 +4324,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2418
 
 ### onTouchMove?
 
-&gt; `optional` **onTouchMove?**: `TouchEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTouchMove?**: `TouchEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2419
+Defined in: node\_modules/@types/react/index.d.ts:2513
 
 #### Inherited from
 
@@ -4335,9 +4336,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2419
 
 ### onTouchMoveCapture?
 
-&gt; `optional` **onTouchMoveCapture?**: `TouchEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTouchMoveCapture?**: `TouchEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2420
+Defined in: node\_modules/@types/react/index.d.ts:2514
 
 #### Inherited from
 
@@ -4347,9 +4348,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2420
 
 ### onTouchStart?
 
-&gt; `optional` **onTouchStart?**: `TouchEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTouchStart?**: `TouchEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2421
+Defined in: node\_modules/@types/react/index.d.ts:2515
 
 #### Inherited from
 
@@ -4359,9 +4360,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2421
 
 ### onTouchStartCapture?
 
-&gt; `optional` **onTouchStartCapture?**: `TouchEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTouchStartCapture?**: `TouchEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2422
+Defined in: node\_modules/@types/react/index.d.ts:2516
 
 #### Inherited from
 
@@ -4371,9 +4372,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2422
 
 ### onTransitionCancel?
 
-&gt; `optional` **onTransitionCancel?**: `TransitionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTransitionCancel?**: `TransitionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2467
+Defined in: node\_modules/@types/react/index.d.ts:2561
 
 #### Inherited from
 
@@ -4383,9 +4384,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2467
 
 ### onTransitionCancelCapture?
 
-&gt; `optional` **onTransitionCancelCapture?**: `TransitionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTransitionCancelCapture?**: `TransitionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2468
+Defined in: node\_modules/@types/react/index.d.ts:2562
 
 #### Inherited from
 
@@ -4395,9 +4396,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2468
 
 ### onTransitionEnd?
 
-&gt; `optional` **onTransitionEnd?**: `TransitionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTransitionEnd?**: `TransitionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2469
+Defined in: node\_modules/@types/react/index.d.ts:2563
 
 #### Inherited from
 
@@ -4407,9 +4408,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2469
 
 ### onTransitionEndCapture?
 
-&gt; `optional` **onTransitionEndCapture?**: `TransitionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTransitionEndCapture?**: `TransitionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2470
+Defined in: node\_modules/@types/react/index.d.ts:2564
 
 #### Inherited from
 
@@ -4419,9 +4420,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2470
 
 ### onTransitionRun?
 
-&gt; `optional` **onTransitionRun?**: `TransitionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTransitionRun?**: `TransitionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2471
+Defined in: node\_modules/@types/react/index.d.ts:2565
 
 #### Inherited from
 
@@ -4431,9 +4432,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2471
 
 ### onTransitionRunCapture?
 
-&gt; `optional` **onTransitionRunCapture?**: `TransitionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTransitionRunCapture?**: `TransitionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2472
+Defined in: node\_modules/@types/react/index.d.ts:2566
 
 #### Inherited from
 
@@ -4443,9 +4444,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2472
 
 ### onTransitionStart?
 
-&gt; `optional` **onTransitionStart?**: `TransitionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTransitionStart?**: `TransitionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2473
+Defined in: node\_modules/@types/react/index.d.ts:2567
 
 #### Inherited from
 
@@ -4455,9 +4456,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2473
 
 ### onTransitionStartCapture?
 
-&gt; `optional` **onTransitionStartCapture?**: `TransitionEventHandler`\<`SVGSVGElement`\>
+> `optional` **onTransitionStartCapture?**: `TransitionEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2474
+Defined in: node\_modules/@types/react/index.d.ts:2568
 
 #### Inherited from
 
@@ -4467,9 +4468,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2474
 
 ### onVolumeChange?
 
-&gt; `optional` **onVolumeChange?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onVolumeChange?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2367
+Defined in: node\_modules/@types/react/index.d.ts:2461
 
 #### Inherited from
 
@@ -4479,9 +4480,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2367
 
 ### onVolumeChangeCapture?
 
-&gt; `optional` **onVolumeChangeCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onVolumeChangeCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2368
+Defined in: node\_modules/@types/react/index.d.ts:2462
 
 #### Inherited from
 
@@ -4491,9 +4492,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2368
 
 ### onWaiting?
 
-&gt; `optional` **onWaiting?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onWaiting?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2369
+Defined in: node\_modules/@types/react/index.d.ts:2463
 
 #### Inherited from
 
@@ -4503,9 +4504,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2369
 
 ### onWaitingCapture?
 
-&gt; `optional` **onWaitingCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
+> `optional` **onWaitingCapture?**: `ReactEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2370
+Defined in: node\_modules/@types/react/index.d.ts:2464
 
 #### Inherited from
 
@@ -4515,9 +4516,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2370
 
 ### onWheel?
 
-&gt; `optional` **onWheel?**: `WheelEventHandler`\<`SVGSVGElement`\>
+> `optional` **onWheel?**: `WheelEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2451
+Defined in: node\_modules/@types/react/index.d.ts:2545
 
 #### Inherited from
 
@@ -4527,9 +4528,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2451
 
 ### onWheelCapture?
 
-&gt; `optional` **onWheelCapture?**: `WheelEventHandler`\<`SVGSVGElement`\>
+> `optional` **onWheelCapture?**: `WheelEventHandler`\<`SVGSVGElement`\>
 
-Defined in: node\_modules/@types/react/index.d.ts:2452
+Defined in: node\_modules/@types/react/index.d.ts:2546
 
 #### Inherited from
 
@@ -4539,9 +4540,9 @@ Defined in: node\_modules/@types/react/index.d.ts:2452
 
 ### opacity?
 
-&gt; `optional` **opacity?**: `string` \| `number`
+> `optional` **opacity?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3771
+Defined in: node\_modules/@types/react/index.d.ts:3873
 
 #### Inherited from
 
@@ -4551,9 +4552,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3771
 
 ### operator?
 
-&gt; `optional` **operator?**: `string` \| `number`
+> `optional` **operator?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3772
+Defined in: node\_modules/@types/react/index.d.ts:3874
 
 #### Inherited from
 
@@ -4563,9 +4564,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3772
 
 ### order?
 
-&gt; `optional` **order?**: `string` \| `number`
+> `optional` **order?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3773
+Defined in: node\_modules/@types/react/index.d.ts:3875
 
 #### Inherited from
 
@@ -4575,9 +4576,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3773
 
 ### orient?
 
-&gt; `optional` **orient?**: `string` \| `number`
+> `optional` **orient?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3774
+Defined in: node\_modules/@types/react/index.d.ts:3876
 
 #### Inherited from
 
@@ -4587,9 +4588,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3774
 
 ### orientation?
 
-&gt; `optional` **orientation?**: `string` \| `number`
+> `optional` **orientation?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3775
+Defined in: node\_modules/@types/react/index.d.ts:3877
 
 #### Inherited from
 
@@ -4599,9 +4600,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3775
 
 ### origin?
 
-&gt; `optional` **origin?**: `string` \| `number`
+> `optional` **origin?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3776
+Defined in: node\_modules/@types/react/index.d.ts:3878
 
 #### Inherited from
 
@@ -4611,9 +4612,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3776
 
 ### overflow?
 
-&gt; `optional` **overflow?**: `string` \| `number`
+> `optional` **overflow?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3777
+Defined in: node\_modules/@types/react/index.d.ts:3879
 
 #### Inherited from
 
@@ -4623,9 +4624,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3777
 
 ### overlinePosition?
 
-&gt; `optional` **overlinePosition?**: `string` \| `number`
+> `optional` **overlinePosition?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3778
+Defined in: node\_modules/@types/react/index.d.ts:3880
 
 #### Inherited from
 
@@ -4635,9 +4636,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3778
 
 ### overlineThickness?
 
-&gt; `optional` **overlineThickness?**: `string` \| `number`
+> `optional` **overlineThickness?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3779
+Defined in: node\_modules/@types/react/index.d.ts:3881
 
 #### Inherited from
 
@@ -4647,9 +4648,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3779
 
 ### paintOrder?
 
-&gt; `optional` **paintOrder?**: `string` \| `number`
+> `optional` **paintOrder?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3780
+Defined in: node\_modules/@types/react/index.d.ts:3882
 
 #### Inherited from
 
@@ -4659,9 +4660,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3780
 
 ### panose1?
 
-&gt; `optional` **panose1?**: `string` \| `number`
+> `optional` **panose1?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3781
+Defined in: node\_modules/@types/react/index.d.ts:3883
 
 #### Inherited from
 
@@ -4671,9 +4672,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3781
 
 ### part?
 
-&gt; `optional` **part?**: `string`
+> `optional` **part?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3611
+Defined in: node\_modules/@types/react/index.d.ts:3713
 
 #### Inherited from
 
@@ -4683,9 +4684,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3611
 
 ### path?
 
-&gt; `optional` **path?**: `string`
+> `optional` **path?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3782
+Defined in: node\_modules/@types/react/index.d.ts:3884
 
 #### Inherited from
 
@@ -4695,9 +4696,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3782
 
 ### pathLength?
 
-&gt; `optional` **pathLength?**: `string` \| `number`
+> `optional` **pathLength?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3783
+Defined in: node\_modules/@types/react/index.d.ts:3885
 
 #### Inherited from
 
@@ -4707,9 +4708,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3783
 
 ### patternContentUnits?
 
-&gt; `optional` **patternContentUnits?**: `string`
+> `optional` **patternContentUnits?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3784
+Defined in: node\_modules/@types/react/index.d.ts:3886
 
 #### Inherited from
 
@@ -4719,9 +4720,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3784
 
 ### patternTransform?
 
-&gt; `optional` **patternTransform?**: `string` \| `number`
+> `optional` **patternTransform?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3785
+Defined in: node\_modules/@types/react/index.d.ts:3887
 
 #### Inherited from
 
@@ -4731,9 +4732,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3785
 
 ### patternUnits?
 
-&gt; `optional` **patternUnits?**: `string`
+> `optional` **patternUnits?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3786
+Defined in: node\_modules/@types/react/index.d.ts:3888
 
 #### Inherited from
 
@@ -4743,9 +4744,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3786
 
 ### pointerEvents?
 
-&gt; `optional` **pointerEvents?**: `string` \| `number`
+> `optional` **pointerEvents?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3787
+Defined in: node\_modules/@types/react/index.d.ts:3889
 
 #### Inherited from
 
@@ -4755,9 +4756,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3787
 
 ### points?
 
-&gt; `optional` **points?**: `string`
+> `optional` **points?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3788
+Defined in: node\_modules/@types/react/index.d.ts:3890
 
 #### Inherited from
 
@@ -4767,9 +4768,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3788
 
 ### pointsAtX?
 
-&gt; `optional` **pointsAtX?**: `string` \| `number`
+> `optional` **pointsAtX?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3789
+Defined in: node\_modules/@types/react/index.d.ts:3891
 
 #### Inherited from
 
@@ -4779,9 +4780,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3789
 
 ### pointsAtY?
 
-&gt; `optional` **pointsAtY?**: `string` \| `number`
+> `optional` **pointsAtY?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3790
+Defined in: node\_modules/@types/react/index.d.ts:3892
 
 #### Inherited from
 
@@ -4791,9 +4792,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3790
 
 ### pointsAtZ?
 
-&gt; `optional` **pointsAtZ?**: `string` \| `number`
+> `optional` **pointsAtZ?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3791
+Defined in: node\_modules/@types/react/index.d.ts:3893
 
 #### Inherited from
 
@@ -4803,9 +4804,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3791
 
 ### preserveAlpha?
 
-&gt; `optional` **preserveAlpha?**: `Booleanish`
+> `optional` **preserveAlpha?**: `Booleanish`
 
-Defined in: node\_modules/@types/react/index.d.ts:3792
+Defined in: node\_modules/@types/react/index.d.ts:3894
 
 #### Inherited from
 
@@ -4815,9 +4816,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3792
 
 ### preserveAspectRatio?
 
-&gt; `optional` **preserveAspectRatio?**: `string`
+> `optional` **preserveAspectRatio?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3793
+Defined in: node\_modules/@types/react/index.d.ts:3895
 
 #### Inherited from
 
@@ -4827,9 +4828,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3793
 
 ### primitiveUnits?
 
-&gt; `optional` **primitiveUnits?**: `string` \| `number`
+> `optional` **primitiveUnits?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3794
+Defined in: node\_modules/@types/react/index.d.ts:3896
 
 #### Inherited from
 
@@ -4839,9 +4840,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3794
 
 ### r?
 
-&gt; `optional` **r?**: `string` \| `number`
+> `optional` **r?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3795
+Defined in: node\_modules/@types/react/index.d.ts:3897
 
 #### Inherited from
 
@@ -4851,9 +4852,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3795
 
 ### radius?
 
-&gt; `optional` **radius?**: `string` \| `number`
+> `optional` **radius?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3796
+Defined in: node\_modules/@types/react/index.d.ts:3898
 
 #### Inherited from
 
@@ -4863,7 +4864,7 @@ Defined in: node\_modules/@types/react/index.d.ts:3796
 
 ### ref?
 
-&gt; `optional` **ref?**: `Ref`\<`SVGSVGElement`\>
+> `optional` **ref?**: `Ref`\<`SVGSVGElement`\>
 
 Defined in: node\_modules/@types/react/index.d.ts:301
 
@@ -4883,9 +4884,9 @@ Once the component unmounts, React will set `ref.current` to `null`
 
 ### refX?
 
-&gt; `optional` **refX?**: `string` \| `number`
+> `optional` **refX?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3797
+Defined in: node\_modules/@types/react/index.d.ts:3899
 
 #### Inherited from
 
@@ -4895,9 +4896,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3797
 
 ### refY?
 
-&gt; `optional` **refY?**: `string` \| `number`
+> `optional` **refY?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3798
+Defined in: node\_modules/@types/react/index.d.ts:3900
 
 #### Inherited from
 
@@ -4907,9 +4908,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3798
 
 ### renderingIntent?
 
-&gt; `optional` **renderingIntent?**: `string` \| `number`
+> `optional` **renderingIntent?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3799
+Defined in: node\_modules/@types/react/index.d.ts:3901
 
 #### Inherited from
 
@@ -4919,9 +4920,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3799
 
 ### repeatCount?
 
-&gt; `optional` **repeatCount?**: `string` \| `number`
+> `optional` **repeatCount?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3800
+Defined in: node\_modules/@types/react/index.d.ts:3902
 
 #### Inherited from
 
@@ -4931,9 +4932,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3800
 
 ### repeatDur?
 
-&gt; `optional` **repeatDur?**: `string` \| `number`
+> `optional` **repeatDur?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3801
+Defined in: node\_modules/@types/react/index.d.ts:3903
 
 #### Inherited from
 
@@ -4943,9 +4944,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3801
 
 ### requiredExtensions?
 
-&gt; `optional` **requiredExtensions?**: `string` \| `number`
+> `optional` **requiredExtensions?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3802
+Defined in: node\_modules/@types/react/index.d.ts:3904
 
 #### Inherited from
 
@@ -4955,9 +4956,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3802
 
 ### requiredFeatures?
 
-&gt; `optional` **requiredFeatures?**: `string` \| `number`
+> `optional` **requiredFeatures?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3803
+Defined in: node\_modules/@types/react/index.d.ts:3905
 
 #### Inherited from
 
@@ -4967,9 +4968,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3803
 
 ### restart?
 
-&gt; `optional` **restart?**: `string` \| `number`
+> `optional` **restart?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3804
+Defined in: node\_modules/@types/react/index.d.ts:3906
 
 #### Inherited from
 
@@ -4979,9 +4980,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3804
 
 ### result?
 
-&gt; `optional` **result?**: `string`
+> `optional` **result?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3805
+Defined in: node\_modules/@types/react/index.d.ts:3907
 
 #### Inherited from
 
@@ -4991,9 +4992,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3805
 
 ### role?
 
-&gt; `optional` **role?**: `AriaRole`
+> `optional` **role?**: `AriaRole`
 
-Defined in: node\_modules/@types/react/index.d.ts:3619
+Defined in: node\_modules/@types/react/index.d.ts:3721
 
 #### Inherited from
 
@@ -5003,9 +5004,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3619
 
 ### rotate?
 
-&gt; `optional` **rotate?**: `string` \| `number`
+> `optional` **rotate?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3806
+Defined in: node\_modules/@types/react/index.d.ts:3908
 
 #### Inherited from
 
@@ -5015,9 +5016,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3806
 
 ### rx?
 
-&gt; `optional` **rx?**: `string` \| `number`
+> `optional` **rx?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3807
+Defined in: node\_modules/@types/react/index.d.ts:3909
 
 #### Inherited from
 
@@ -5027,9 +5028,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3807
 
 ### ry?
 
-&gt; `optional` **ry?**: `string` \| `number`
+> `optional` **ry?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3808
+Defined in: node\_modules/@types/react/index.d.ts:3910
 
 #### Inherited from
 
@@ -5039,9 +5040,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3808
 
 ### scale?
 
-&gt; `optional` **scale?**: `string` \| `number`
+> `optional` **scale?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3809
+Defined in: node\_modules/@types/react/index.d.ts:3911
 
 #### Inherited from
 
@@ -5051,9 +5052,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3809
 
 ### seed?
 
-&gt; `optional` **seed?**: `string` \| `number`
+> `optional` **seed?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3810
+Defined in: node\_modules/@types/react/index.d.ts:3912
 
 #### Inherited from
 
@@ -5063,9 +5064,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3810
 
 ### shapeRendering?
 
-&gt; `optional` **shapeRendering?**: `string` \| `number`
+> `optional` **shapeRendering?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3811
+Defined in: node\_modules/@types/react/index.d.ts:3913
 
 #### Inherited from
 
@@ -5075,7 +5076,7 @@ Defined in: node\_modules/@types/react/index.d.ts:3811
 
 ### size?
 
-&gt; `optional` **size?**: `string` \| `number`
+> `optional` **size?**: `string` \| `number`
 
 Defined in: node\_modules/@phosphor-icons/react/dist/lib/types.d.ts:6
 
@@ -5083,9 +5084,9 @@ Defined in: node\_modules/@phosphor-icons/react/dist/lib/types.d.ts:6
 
 ### slope?
 
-&gt; `optional` **slope?**: `string` \| `number`
+> `optional` **slope?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3812
+Defined in: node\_modules/@types/react/index.d.ts:3914
 
 #### Inherited from
 
@@ -5095,9 +5096,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3812
 
 ### slot?
 
-&gt; `optional` **slot?**: `string`
+> `optional` **slot?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3612
+Defined in: node\_modules/@types/react/index.d.ts:3714
 
 #### Inherited from
 
@@ -5107,9 +5108,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3612
 
 ### spacing?
 
-&gt; `optional` **spacing?**: `string` \| `number`
+> `optional` **spacing?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3813
+Defined in: node\_modules/@types/react/index.d.ts:3915
 
 #### Inherited from
 
@@ -5119,9 +5120,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3813
 
 ### specularConstant?
 
-&gt; `optional` **specularConstant?**: `string` \| `number`
+> `optional` **specularConstant?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3814
+Defined in: node\_modules/@types/react/index.d.ts:3916
 
 #### Inherited from
 
@@ -5131,9 +5132,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3814
 
 ### specularExponent?
 
-&gt; `optional` **specularExponent?**: `string` \| `number`
+> `optional` **specularExponent?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3815
+Defined in: node\_modules/@types/react/index.d.ts:3917
 
 #### Inherited from
 
@@ -5143,9 +5144,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3815
 
 ### speed?
 
-&gt; `optional` **speed?**: `string` \| `number`
+> `optional` **speed?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3816
+Defined in: node\_modules/@types/react/index.d.ts:3918
 
 #### Inherited from
 
@@ -5155,9 +5156,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3816
 
 ### spreadMethod?
 
-&gt; `optional` **spreadMethod?**: `string`
+> `optional` **spreadMethod?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3817
+Defined in: node\_modules/@types/react/index.d.ts:3919
 
 #### Inherited from
 
@@ -5167,9 +5168,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3817
 
 ### startOffset?
 
-&gt; `optional` **startOffset?**: `string` \| `number`
+> `optional` **startOffset?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3818
+Defined in: node\_modules/@types/react/index.d.ts:3920
 
 #### Inherited from
 
@@ -5179,9 +5180,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3818
 
 ### stdDeviation?
 
-&gt; `optional` **stdDeviation?**: `string` \| `number`
+> `optional` **stdDeviation?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3819
+Defined in: node\_modules/@types/react/index.d.ts:3921
 
 #### Inherited from
 
@@ -5191,9 +5192,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3819
 
 ### stemh?
 
-&gt; `optional` **stemh?**: `string` \| `number`
+> `optional` **stemh?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3820
+Defined in: node\_modules/@types/react/index.d.ts:3922
 
 #### Inherited from
 
@@ -5203,9 +5204,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3820
 
 ### stemv?
 
-&gt; `optional` **stemv?**: `string` \| `number`
+> `optional` **stemv?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3821
+Defined in: node\_modules/@types/react/index.d.ts:3923
 
 #### Inherited from
 
@@ -5215,9 +5216,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3821
 
 ### stitchTiles?
 
-&gt; `optional` **stitchTiles?**: `string` \| `number`
+> `optional` **stitchTiles?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3822
+Defined in: node\_modules/@types/react/index.d.ts:3924
 
 #### Inherited from
 
@@ -5227,9 +5228,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3822
 
 ### stopColor?
 
-&gt; `optional` **stopColor?**: `string`
+> `optional` **stopColor?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3823
+Defined in: node\_modules/@types/react/index.d.ts:3925
 
 #### Inherited from
 
@@ -5239,9 +5240,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3823
 
 ### stopOpacity?
 
-&gt; `optional` **stopOpacity?**: `string` \| `number`
+> `optional` **stopOpacity?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3824
+Defined in: node\_modules/@types/react/index.d.ts:3926
 
 #### Inherited from
 
@@ -5251,9 +5252,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3824
 
 ### strikethroughPosition?
 
-&gt; `optional` **strikethroughPosition?**: `string` \| `number`
+> `optional` **strikethroughPosition?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3825
+Defined in: node\_modules/@types/react/index.d.ts:3927
 
 #### Inherited from
 
@@ -5263,9 +5264,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3825
 
 ### strikethroughThickness?
 
-&gt; `optional` **strikethroughThickness?**: `string` \| `number`
+> `optional` **strikethroughThickness?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3826
+Defined in: node\_modules/@types/react/index.d.ts:3928
 
 #### Inherited from
 
@@ -5275,9 +5276,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3826
 
 ### string?
 
-&gt; `optional` **string?**: `string` \| `number`
+> `optional` **string?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3827
+Defined in: node\_modules/@types/react/index.d.ts:3929
 
 #### Inherited from
 
@@ -5287,9 +5288,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3827
 
 ### stroke?
 
-&gt; `optional` **stroke?**: `string`
+> `optional` **stroke?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3828
+Defined in: node\_modules/@types/react/index.d.ts:3930
 
 #### Inherited from
 
@@ -5299,9 +5300,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3828
 
 ### strokeDasharray?
 
-&gt; `optional` **strokeDasharray?**: `string` \| `number`
+> `optional` **strokeDasharray?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3829
+Defined in: node\_modules/@types/react/index.d.ts:3931
 
 #### Inherited from
 
@@ -5311,9 +5312,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3829
 
 ### strokeDashoffset?
 
-&gt; `optional` **strokeDashoffset?**: `string` \| `number`
+> `optional` **strokeDashoffset?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3830
+Defined in: node\_modules/@types/react/index.d.ts:3932
 
 #### Inherited from
 
@@ -5323,9 +5324,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3830
 
 ### strokeLinecap?
 
-&gt; `optional` **strokeLinecap?**: `"inherit"` \| `"butt"` \| `"round"` \| `"square"`
+> `optional` **strokeLinecap?**: `"inherit"` \| `"butt"` \| `"round"` \| `"square"`
 
-Defined in: node\_modules/@types/react/index.d.ts:3831
+Defined in: node\_modules/@types/react/index.d.ts:3933
 
 #### Inherited from
 
@@ -5335,9 +5336,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3831
 
 ### strokeLinejoin?
 
-&gt; `optional` **strokeLinejoin?**: `"inherit"` \| `"round"` \| `"miter"` \| `"bevel"`
+> `optional` **strokeLinejoin?**: `"inherit"` \| `"round"` \| `"miter"` \| `"bevel"`
 
-Defined in: node\_modules/@types/react/index.d.ts:3832
+Defined in: node\_modules/@types/react/index.d.ts:3934
 
 #### Inherited from
 
@@ -5347,9 +5348,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3832
 
 ### strokeMiterlimit?
 
-&gt; `optional` **strokeMiterlimit?**: `string` \| `number`
+> `optional` **strokeMiterlimit?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3833
+Defined in: node\_modules/@types/react/index.d.ts:3935
 
 #### Inherited from
 
@@ -5359,9 +5360,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3833
 
 ### strokeOpacity?
 
-&gt; `optional` **strokeOpacity?**: `string` \| `number`
+> `optional` **strokeOpacity?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3834
+Defined in: node\_modules/@types/react/index.d.ts:3936
 
 #### Inherited from
 
@@ -5371,9 +5372,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3834
 
 ### strokeWidth?
 
-&gt; `optional` **strokeWidth?**: `string` \| `number`
+> `optional` **strokeWidth?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3835
+Defined in: node\_modules/@types/react/index.d.ts:3937
 
 #### Inherited from
 
@@ -5383,9 +5384,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3835
 
 ### style?
 
-&gt; `optional` **style?**: `CSSProperties`
+> `optional` **style?**: `CSSProperties`
 
-Defined in: node\_modules/@types/react/index.d.ts:3613
+Defined in: node\_modules/@types/react/index.d.ts:3715
 
 #### Inherited from
 
@@ -5395,9 +5396,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3613
 
 ### suppressHydrationWarning?
 
-&gt; `optional` **suppressHydrationWarning?**: `boolean`
+> `optional` **suppressHydrationWarning?**: `boolean`
 
-Defined in: node\_modules/@types/react/index.d.ts:3596
+Defined in: node\_modules/@types/react/index.d.ts:3698
 
 #### Inherited from
 
@@ -5407,9 +5408,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3596
 
 ### surfaceScale?
 
-&gt; `optional` **surfaceScale?**: `string` \| `number`
+> `optional` **surfaceScale?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3836
+Defined in: node\_modules/@types/react/index.d.ts:3938
 
 #### Inherited from
 
@@ -5419,9 +5420,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3836
 
 ### systemLanguage?
 
-&gt; `optional` **systemLanguage?**: `string` \| `number`
+> `optional` **systemLanguage?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3837
+Defined in: node\_modules/@types/react/index.d.ts:3939
 
 #### Inherited from
 
@@ -5431,9 +5432,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3837
 
 ### tabIndex?
 
-&gt; `optional` **tabIndex?**: `number`
+> `optional` **tabIndex?**: `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3620
+Defined in: node\_modules/@types/react/index.d.ts:3722
 
 #### Inherited from
 
@@ -5443,9 +5444,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3620
 
 ### tableValues?
 
-&gt; `optional` **tableValues?**: `string` \| `number`
+> `optional` **tableValues?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3838
+Defined in: node\_modules/@types/react/index.d.ts:3940
 
 #### Inherited from
 
@@ -5455,9 +5456,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3838
 
 ### target?
 
-&gt; `optional` **target?**: `string`
+> `optional` **target?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3614
+Defined in: node\_modules/@types/react/index.d.ts:3716
 
 #### Inherited from
 
@@ -5467,9 +5468,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3614
 
 ### targetX?
 
-&gt; `optional` **targetX?**: `string` \| `number`
+> `optional` **targetX?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3839
+Defined in: node\_modules/@types/react/index.d.ts:3941
 
 #### Inherited from
 
@@ -5479,9 +5480,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3839
 
 ### targetY?
 
-&gt; `optional` **targetY?**: `string` \| `number`
+> `optional` **targetY?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3840
+Defined in: node\_modules/@types/react/index.d.ts:3942
 
 #### Inherited from
 
@@ -5491,9 +5492,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3840
 
 ### textAnchor?
 
-&gt; `optional` **textAnchor?**: `"inherit"` \| `"end"` \| `"middle"` \| `"start"`
+> `optional` **textAnchor?**: `"inherit"` \| `"start"` \| `"end"` \| `"middle"`
 
-Defined in: node\_modules/@types/react/index.d.ts:3841
+Defined in: node\_modules/@types/react/index.d.ts:3943
 
 #### Inherited from
 
@@ -5503,9 +5504,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3841
 
 ### textDecoration?
 
-&gt; `optional` **textDecoration?**: `string` \| `number`
+> `optional` **textDecoration?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3842
+Defined in: node\_modules/@types/react/index.d.ts:3944
 
 #### Inherited from
 
@@ -5515,9 +5516,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3842
 
 ### textLength?
 
-&gt; `optional` **textLength?**: `string` \| `number`
+> `optional` **textLength?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3843
+Defined in: node\_modules/@types/react/index.d.ts:3945
 
 #### Inherited from
 
@@ -5527,9 +5528,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3843
 
 ### textRendering?
 
-&gt; `optional` **textRendering?**: `string` \| `number`
+> `optional` **textRendering?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3844
+Defined in: node\_modules/@types/react/index.d.ts:3946
 
 #### Inherited from
 
@@ -5539,9 +5540,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3844
 
 ### to?
 
-&gt; `optional` **to?**: `string` \| `number`
+> `optional` **to?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3845
+Defined in: node\_modules/@types/react/index.d.ts:3947
 
 #### Inherited from
 
@@ -5551,9 +5552,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3845
 
 ### transform?
 
-&gt; `optional` **transform?**: `string`
+> `optional` **transform?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3846
+Defined in: node\_modules/@types/react/index.d.ts:3948
 
 #### Inherited from
 
@@ -5563,9 +5564,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3846
 
 ### type?
 
-&gt; `optional` **type?**: `string`
+> `optional` **type?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3615
+Defined in: node\_modules/@types/react/index.d.ts:3717
 
 #### Inherited from
 
@@ -5575,9 +5576,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3615
 
 ### u1?
 
-&gt; `optional` **u1?**: `string` \| `number`
+> `optional` **u1?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3847
+Defined in: node\_modules/@types/react/index.d.ts:3949
 
 #### Inherited from
 
@@ -5587,9 +5588,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3847
 
 ### u2?
 
-&gt; `optional` **u2?**: `string` \| `number`
+> `optional` **u2?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3848
+Defined in: node\_modules/@types/react/index.d.ts:3950
 
 #### Inherited from
 
@@ -5599,9 +5600,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3848
 
 ### underlinePosition?
 
-&gt; `optional` **underlinePosition?**: `string` \| `number`
+> `optional` **underlinePosition?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3849
+Defined in: node\_modules/@types/react/index.d.ts:3951
 
 #### Inherited from
 
@@ -5611,9 +5612,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3849
 
 ### underlineThickness?
 
-&gt; `optional` **underlineThickness?**: `string` \| `number`
+> `optional` **underlineThickness?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3850
+Defined in: node\_modules/@types/react/index.d.ts:3952
 
 #### Inherited from
 
@@ -5623,9 +5624,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3850
 
 ### unicode?
 
-&gt; `optional` **unicode?**: `string` \| `number`
+> `optional` **unicode?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3851
+Defined in: node\_modules/@types/react/index.d.ts:3953
 
 #### Inherited from
 
@@ -5635,9 +5636,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3851
 
 ### unicodeBidi?
 
-&gt; `optional` **unicodeBidi?**: `string` \| `number`
+> `optional` **unicodeBidi?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3852
+Defined in: node\_modules/@types/react/index.d.ts:3954
 
 #### Inherited from
 
@@ -5647,9 +5648,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3852
 
 ### unicodeRange?
 
-&gt; `optional` **unicodeRange?**: `string` \| `number`
+> `optional` **unicodeRange?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3853
+Defined in: node\_modules/@types/react/index.d.ts:3955
 
 #### Inherited from
 
@@ -5659,9 +5660,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3853
 
 ### unitsPerEm?
 
-&gt; `optional` **unitsPerEm?**: `string` \| `number`
+> `optional` **unitsPerEm?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3854
+Defined in: node\_modules/@types/react/index.d.ts:3956
 
 #### Inherited from
 
@@ -5671,9 +5672,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3854
 
 ### vAlphabetic?
 
-&gt; `optional` **vAlphabetic?**: `string` \| `number`
+> `optional` **vAlphabetic?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3855
+Defined in: node\_modules/@types/react/index.d.ts:3957
 
 #### Inherited from
 
@@ -5683,9 +5684,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3855
 
 ### values?
 
-&gt; `optional` **values?**: `string`
+> `optional` **values?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3856
+Defined in: node\_modules/@types/react/index.d.ts:3958
 
 #### Inherited from
 
@@ -5695,9 +5696,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3856
 
 ### vectorEffect?
 
-&gt; `optional` **vectorEffect?**: `string` \| `number`
+> `optional` **vectorEffect?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3857
+Defined in: node\_modules/@types/react/index.d.ts:3959
 
 #### Inherited from
 
@@ -5707,9 +5708,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3857
 
 ### version?
 
-&gt; `optional` **version?**: `string`
+> `optional` **version?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3858
+Defined in: node\_modules/@types/react/index.d.ts:3960
 
 #### Inherited from
 
@@ -5719,9 +5720,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3858
 
 ### vertAdvY?
 
-&gt; `optional` **vertAdvY?**: `string` \| `number`
+> `optional` **vertAdvY?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3859
+Defined in: node\_modules/@types/react/index.d.ts:3961
 
 #### Inherited from
 
@@ -5731,9 +5732,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3859
 
 ### vertOriginX?
 
-&gt; `optional` **vertOriginX?**: `string` \| `number`
+> `optional` **vertOriginX?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3860
+Defined in: node\_modules/@types/react/index.d.ts:3962
 
 #### Inherited from
 
@@ -5743,9 +5744,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3860
 
 ### vertOriginY?
 
-&gt; `optional` **vertOriginY?**: `string` \| `number`
+> `optional` **vertOriginY?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3861
+Defined in: node\_modules/@types/react/index.d.ts:3963
 
 #### Inherited from
 
@@ -5755,9 +5756,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3861
 
 ### vHanging?
 
-&gt; `optional` **vHanging?**: `string` \| `number`
+> `optional` **vHanging?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3862
+Defined in: node\_modules/@types/react/index.d.ts:3964
 
 #### Inherited from
 
@@ -5767,9 +5768,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3862
 
 ### vIdeographic?
 
-&gt; `optional` **vIdeographic?**: `string` \| `number`
+> `optional` **vIdeographic?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3863
+Defined in: node\_modules/@types/react/index.d.ts:3965
 
 #### Inherited from
 
@@ -5779,9 +5780,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3863
 
 ### viewBox?
 
-&gt; `optional` **viewBox?**: `string`
+> `optional` **viewBox?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3864
+Defined in: node\_modules/@types/react/index.d.ts:3966
 
 #### Inherited from
 
@@ -5791,9 +5792,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3864
 
 ### viewTarget?
 
-&gt; `optional` **viewTarget?**: `string` \| `number`
+> `optional` **viewTarget?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3865
+Defined in: node\_modules/@types/react/index.d.ts:3967
 
 #### Inherited from
 
@@ -5803,9 +5804,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3865
 
 ### visibility?
 
-&gt; `optional` **visibility?**: `string` \| `number`
+> `optional` **visibility?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3866
+Defined in: node\_modules/@types/react/index.d.ts:3968
 
 #### Inherited from
 
@@ -5815,9 +5816,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3866
 
 ### vMathematical?
 
-&gt; `optional` **vMathematical?**: `string` \| `number`
+> `optional` **vMathematical?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3867
+Defined in: node\_modules/@types/react/index.d.ts:3969
 
 #### Inherited from
 
@@ -5827,7 +5828,7 @@ Defined in: node\_modules/@types/react/index.d.ts:3867
 
 ### weight?
 
-&gt; `optional` **weight?**: [`IconWeight`](../type-aliases/IconWeight)
+> `optional` **weight?**: [`IconWeight`](../type-aliases/IconWeight)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/lib/types.d.ts:7
 
@@ -5835,9 +5836,9 @@ Defined in: node\_modules/@phosphor-icons/react/dist/lib/types.d.ts:7
 
 ### width?
 
-&gt; `optional` **width?**: `string` \| `number`
+> `optional` **width?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3616
+Defined in: node\_modules/@types/react/index.d.ts:3718
 
 #### Inherited from
 
@@ -5847,9 +5848,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3616
 
 ### widths?
 
-&gt; `optional` **widths?**: `string` \| `number`
+> `optional` **widths?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3868
+Defined in: node\_modules/@types/react/index.d.ts:3970
 
 #### Inherited from
 
@@ -5859,9 +5860,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3868
 
 ### wordSpacing?
 
-&gt; `optional` **wordSpacing?**: `string` \| `number`
+> `optional` **wordSpacing?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3869
+Defined in: node\_modules/@types/react/index.d.ts:3971
 
 #### Inherited from
 
@@ -5871,9 +5872,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3869
 
 ### writingMode?
 
-&gt; `optional` **writingMode?**: `string` \| `number`
+> `optional` **writingMode?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3870
+Defined in: node\_modules/@types/react/index.d.ts:3972
 
 #### Inherited from
 
@@ -5883,9 +5884,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3870
 
 ### x?
 
-&gt; `optional` **x?**: `string` \| `number`
+> `optional` **x?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3873
+Defined in: node\_modules/@types/react/index.d.ts:3975
 
 #### Inherited from
 
@@ -5895,9 +5896,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3873
 
 ### x1?
 
-&gt; `optional` **x1?**: `string` \| `number`
+> `optional` **x1?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3871
+Defined in: node\_modules/@types/react/index.d.ts:3973
 
 #### Inherited from
 
@@ -5907,9 +5908,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3871
 
 ### x2?
 
-&gt; `optional` **x2?**: `string` \| `number`
+> `optional` **x2?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3872
+Defined in: node\_modules/@types/react/index.d.ts:3974
 
 #### Inherited from
 
@@ -5919,9 +5920,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3872
 
 ### xChannelSelector?
 
-&gt; `optional` **xChannelSelector?**: `string`
+> `optional` **xChannelSelector?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3874
+Defined in: node\_modules/@types/react/index.d.ts:3976
 
 #### Inherited from
 
@@ -5931,9 +5932,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3874
 
 ### xHeight?
 
-&gt; `optional` **xHeight?**: `string` \| `number`
+> `optional` **xHeight?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3875
+Defined in: node\_modules/@types/react/index.d.ts:3977
 
 #### Inherited from
 
@@ -5943,9 +5944,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3875
 
 ### xlinkActuate?
 
-&gt; `optional` **xlinkActuate?**: `string`
+> `optional` **xlinkActuate?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3876
+Defined in: node\_modules/@types/react/index.d.ts:3978
 
 #### Inherited from
 
@@ -5955,9 +5956,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3876
 
 ### xlinkArcrole?
 
-&gt; `optional` **xlinkArcrole?**: `string`
+> `optional` **xlinkArcrole?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3877
+Defined in: node\_modules/@types/react/index.d.ts:3979
 
 #### Inherited from
 
@@ -5967,9 +5968,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3877
 
 ### xlinkHref?
 
-&gt; `optional` **xlinkHref?**: `string`
+> `optional` **xlinkHref?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3878
+Defined in: node\_modules/@types/react/index.d.ts:3980
 
 #### Inherited from
 
@@ -5979,9 +5980,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3878
 
 ### xlinkRole?
 
-&gt; `optional` **xlinkRole?**: `string`
+> `optional` **xlinkRole?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3879
+Defined in: node\_modules/@types/react/index.d.ts:3981
 
 #### Inherited from
 
@@ -5991,9 +5992,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3879
 
 ### xlinkShow?
 
-&gt; `optional` **xlinkShow?**: `string`
+> `optional` **xlinkShow?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3880
+Defined in: node\_modules/@types/react/index.d.ts:3982
 
 #### Inherited from
 
@@ -6003,9 +6004,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3880
 
 ### xlinkTitle?
 
-&gt; `optional` **xlinkTitle?**: `string`
+> `optional` **xlinkTitle?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3881
+Defined in: node\_modules/@types/react/index.d.ts:3983
 
 #### Inherited from
 
@@ -6015,9 +6016,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3881
 
 ### xlinkType?
 
-&gt; `optional` **xlinkType?**: `string`
+> `optional` **xlinkType?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3882
+Defined in: node\_modules/@types/react/index.d.ts:3984
 
 #### Inherited from
 
@@ -6027,9 +6028,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3882
 
 ### xmlBase?
 
-&gt; `optional` **xmlBase?**: `string`
+> `optional` **xmlBase?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3883
+Defined in: node\_modules/@types/react/index.d.ts:3985
 
 #### Inherited from
 
@@ -6039,9 +6040,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3883
 
 ### xmlLang?
 
-&gt; `optional` **xmlLang?**: `string`
+> `optional` **xmlLang?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3884
+Defined in: node\_modules/@types/react/index.d.ts:3986
 
 #### Inherited from
 
@@ -6051,9 +6052,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3884
 
 ### xmlns?
 
-&gt; `optional` **xmlns?**: `string`
+> `optional` **xmlns?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3885
+Defined in: node\_modules/@types/react/index.d.ts:3987
 
 #### Inherited from
 
@@ -6063,9 +6064,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3885
 
 ### xmlnsXlink?
 
-&gt; `optional` **xmlnsXlink?**: `string`
+> `optional` **xmlnsXlink?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3886
+Defined in: node\_modules/@types/react/index.d.ts:3988
 
 #### Inherited from
 
@@ -6075,9 +6076,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3886
 
 ### xmlSpace?
 
-&gt; `optional` **xmlSpace?**: `string`
+> `optional` **xmlSpace?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3887
+Defined in: node\_modules/@types/react/index.d.ts:3989
 
 #### Inherited from
 
@@ -6087,9 +6088,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3887
 
 ### y?
 
-&gt; `optional` **y?**: `string` \| `number`
+> `optional` **y?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3890
+Defined in: node\_modules/@types/react/index.d.ts:3992
 
 #### Inherited from
 
@@ -6099,9 +6100,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3890
 
 ### y1?
 
-&gt; `optional` **y1?**: `string` \| `number`
+> `optional` **y1?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3888
+Defined in: node\_modules/@types/react/index.d.ts:3990
 
 #### Inherited from
 
@@ -6111,9 +6112,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3888
 
 ### y2?
 
-&gt; `optional` **y2?**: `string` \| `number`
+> `optional` **y2?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3889
+Defined in: node\_modules/@types/react/index.d.ts:3991
 
 #### Inherited from
 
@@ -6123,9 +6124,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3889
 
 ### yChannelSelector?
 
-&gt; `optional` **yChannelSelector?**: `string`
+> `optional` **yChannelSelector?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3891
+Defined in: node\_modules/@types/react/index.d.ts:3993
 
 #### Inherited from
 
@@ -6135,9 +6136,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3891
 
 ### z?
 
-&gt; `optional` **z?**: `string` \| `number`
+> `optional` **z?**: `string` \| `number`
 
-Defined in: node\_modules/@types/react/index.d.ts:3892
+Defined in: node\_modules/@types/react/index.d.ts:3994
 
 #### Inherited from
 
@@ -6147,9 +6148,9 @@ Defined in: node\_modules/@types/react/index.d.ts:3892
 
 ### zoomAndPan?
 
-&gt; `optional` **zoomAndPan?**: `string`
+> `optional` **zoomAndPan?**: `string`
 
-Defined in: node\_modules/@types/react/index.d.ts:3893
+Defined in: node\_modules/@types/react/index.d.ts:3995
 
 #### Inherited from
 

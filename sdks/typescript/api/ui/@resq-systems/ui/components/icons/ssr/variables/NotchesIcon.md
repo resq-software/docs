@@ -1,6 +1,6 @@
 # Variable: NotchesIcon
 
-&gt; `const` **NotchesIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **NotchesIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Notches.d.ts:10
 

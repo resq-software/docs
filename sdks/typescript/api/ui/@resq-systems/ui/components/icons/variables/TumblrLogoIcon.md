@@ -1,6 +1,6 @@
 # Variable: TumblrLogoIcon
 
-&gt; `const` **TumblrLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TumblrLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TumblrLogo.d.ts:10
 

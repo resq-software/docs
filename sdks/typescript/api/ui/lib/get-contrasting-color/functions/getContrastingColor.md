@@ -1,12 +1,12 @@
 # Function: getContrastingColor()
 
-&gt; **getContrastingColor**(`col`): `"#000000"` \| `"#ffffff"` \| `undefined`
+> **getContrastingColor**(`col`): `"#000000"` \| `"#ffffff"` \| `undefined`
 
-Defined in: [packages/ui/src/lib/get-contrasting-color.ts:60](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/get-contrasting-color.ts#L60)
+Defined in: [packages/ui/src/lib/get-contrasting-color.ts:61](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/get-contrasting-color.ts#L61)
 
-Returns a highly contrasting color (`"#000000"` or `"#ffffff"`) for a given
-input color string, useful for ensuring text or UI elements remain visible
-against varying backgrounds.
+Returns whichever of `"#000000"` and `"#ffffff"` has the higher WCAG 2.x
+contrast ratio against the input color, useful for ensuring text or UI
+elements remain visible against varying backgrounds.
 
 Requires a DOM: it normalizes `col` through a detached `<canvas>` 2D context
 (`document.createElement`), so it returns `undefined` in any non-browser
@@ -43,4 +43,4 @@ getContrastingColor('navy');    // → "#ffffff"
 
 ## See
 
-https://www.w3.org/WAI/ER/WD-AERT/#color-contrast
+https://www.w3.org/TR/WCAG21/#dfn-contrast-ratio

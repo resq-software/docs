@@ -1,6 +1,6 @@
 # Variable: AlignRightSimpleIcon
 
-&gt; `const` **AlignRightSimpleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **AlignRightSimpleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/AlignRightSimple.d.ts:10
 

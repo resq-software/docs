@@ -1,8 +1,8 @@
 # Function: isValidPhone()
 
-&gt; **isValidPhone**(`phone`): `phone is Brand<string, "PhoneNumber">`
+> **isValidPhone**(`phone`): `phone is PhoneNumber`
 
-Defined in: [sanitize.ts:851](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L851)
+Defined in: [sanitize.ts:998](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L998)
 
 Validates if a string is a valid phone number using Effect Schema.
 
@@ -18,6 +18,6 @@ The string to validate.
 
 ## Returns
 
-`phone is Brand<string, "PhoneNumber">`
+`phone is PhoneNumber`
 
 true if valid phone number, false otherwise.

@@ -1,6 +1,6 @@
 # Variable: GitlabLogoSimpleIcon
 
-&gt; `const` **GitlabLogoSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GitlabLogoSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/GitlabLogoSimple.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ToothIcon
 
-&gt; `const` **ToothIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ToothIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Tooth.d.ts:10
 

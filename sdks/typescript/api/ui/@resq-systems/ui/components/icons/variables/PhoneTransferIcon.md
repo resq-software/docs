@@ -1,6 +1,6 @@
 # Variable: PhoneTransferIcon
 
-&gt; `const` **PhoneTransferIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PhoneTransferIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PhoneTransfer.d.ts:10
 

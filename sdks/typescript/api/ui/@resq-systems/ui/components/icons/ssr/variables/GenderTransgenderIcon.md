@@ -1,6 +1,6 @@
 # Variable: GenderTransgenderIcon
 
-&gt; `const` **GenderTransgenderIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GenderTransgenderIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/GenderTransgender.d.ts:10
 

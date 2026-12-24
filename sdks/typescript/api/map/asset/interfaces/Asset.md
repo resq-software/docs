@@ -1,6 +1,6 @@
 # Interface: Asset
 
-Defined in: [asset.ts:28](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/asset.ts#L28)
+Defined in: [asset.ts:33](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/asset.ts#L33)
 
 A positional entity to place on the map.
 
@@ -8,9 +8,9 @@ A positional entity to place on the map.
 
 ### altitude?
 
-&gt; `optional` **altitude?**: `number`
+> `optional` **altitude?**: `number`
 
-Defined in: [asset.ts:38](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/asset.ts#L38)
+Defined in: [asset.ts:49](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/asset.ts#L49)
 
 Altitude, when present.
 
@@ -18,29 +18,33 @@ Altitude, when present.
 
 ### battery?
 
-&gt; `optional` **battery?**: `number`
+> `optional` **battery?**: `number`
 
-Defined in: [asset.ts:40](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/asset.ts#L40)
+Defined in: [asset.ts:51](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/asset.ts#L51)
 
 Battery percentage, when present.
 
 ***
 
-### heading
+### heading?
 
-&gt; **heading**: `number`
+> `optional` **heading?**: `number`
 
-Defined in: [asset.ts:36](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/asset.ts#L36)
+Defined in: [asset.ts:47](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/asset.ts#L47)
 
-Heading in degrees, clockwise from north (0 when unknown).
+Heading in degrees clockwise from north, normalised to `[0, 360)`.
+
+Absent when the frame did not report one. It is deliberately not defaulted to `0`:
+that is a real bearing — due north — and a marker drawn from it points confidently
+in a direction nothing ever measured.
 
 ***
 
 ### id
 
-&gt; **id**: `string`
+> **id**: `string`
 
-Defined in: [asset.ts:30](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/asset.ts#L30)
+Defined in: [asset.ts:35](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/asset.ts#L35)
 
 Stable identifier.
 
@@ -48,9 +52,9 @@ Stable identifier.
 
 ### latitude
 
-&gt; **latitude**: `number`
+> **latitude**: `number`
 
-Defined in: [asset.ts:34](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/asset.ts#L34)
+Defined in: [asset.ts:39](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/asset.ts#L39)
 
 Latitude in degrees.
 
@@ -58,9 +62,9 @@ Latitude in degrees.
 
 ### longitude
 
-&gt; **longitude**: `number`
+> **longitude**: `number`
 
-Defined in: [asset.ts:32](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/asset.ts#L32)
+Defined in: [asset.ts:37](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/asset.ts#L37)
 
 Longitude in degrees.
 
@@ -68,8 +72,8 @@ Longitude in degrees.
 
 ### status?
 
-&gt; `optional` **status?**: `string`
+> `optional` **status?**: `string`
 
-Defined in: [asset.ts:42](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/asset.ts#L42)
+Defined in: [asset.ts:53](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/asset.ts#L53)
 
 Free-form status, when present.

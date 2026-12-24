@@ -1,8 +1,8 @@
 # Function: isString()
 
-&gt; **isString**(`value`): `value is string`
+> **isString**(`value`): `value is string`
 
-Defined in: [\_utils.ts:49](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/_utils.ts#L49)
+Defined in: [\_utils.ts:50](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/_utils.ts#L50)
 
 Narrow `value` to a string.
 

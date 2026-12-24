@@ -26,13 +26,13 @@ public ScenarioRunner(ResQ.Clients.CoordinationHceClient hce, ResQ.Clients.Infra
 
 `hce` ResQ\.Clients\.CoordinationHceClient
 
-Client for the coordination\-hce service\.
+Client for a backend service\.
 
 <a name='ResQ.Simulation.ScenarioRunner.ScenarioRunner(ResQ.Clients.CoordinationHceClient,ResQ.Clients.InfrastructureApiClient).infra'></a>
 
 `infra` ResQ\.Clients\.InfrastructureApiClient
 
-Client for the infrastructure\-api service\.
+Client for a backend service\.
 
 <a name='ResQ.Simulation.ScenarioRunner.ScenarioRunner(string,string)'></a>
 
@@ -49,10 +49,10 @@ public ScenarioRunner(string hceUrl="http://localhost:3000", string infraUrl="ht
 
 `hceUrl` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-Base URL of the coordination\-hce service\.
+Base URL of a backend service\.
 
 <a name='ResQ.Simulation.ScenarioRunner.ScenarioRunner(string,string).infraUrl'></a>
 
 `infraUrl` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
-Base URL of the infrastructure\-api service\.
+Base URL of a backend service\.

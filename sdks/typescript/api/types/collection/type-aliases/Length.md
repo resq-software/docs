@@ -1,8 +1,8 @@
 # Type Alias: Length\<T\>
 
-&gt; **Length**\<`T`\> = `T`\[`"length"`\]
+> **Length**\<`T`\> = `T`\[`"length"`\]
 
-Defined in: [collection.ts:44](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/collection.ts#L44)
+Defined in: [packages/types/src/collection.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/collection.ts#L45)
 
 The compile-time length of a tuple as a numeric literal.
 

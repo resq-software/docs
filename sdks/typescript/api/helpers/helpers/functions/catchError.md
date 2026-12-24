@@ -1,8 +1,8 @@
 # Function: catchError()
 
-&gt; **catchError**\<`Args`, `R`\>(`asyncFunction`, ...`args`): `Promise`\<`Result`\<`R`, `Error`\>\>
+> **catchError**\<`Args`, `R`\>(`asyncFunction`, ...`args`): `Promise`\<`Result`\<`R`, `Error`\>\>
 
-Defined in: [packages/helpers/src/helpers.ts:204](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/helpers.ts#L204)
+Defined in: [packages/helpers/src/helpers.ts:205](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/helpers.ts#L205)
 
 Run an async function and convert thrown errors into a Failure
 branch instead of rejecting the returned promise.

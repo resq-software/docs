@@ -1,6 +1,6 @@
 # Variable: CactusIcon
 
-&gt; `const` **CactusIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CactusIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Cactus.d.ts:10
 

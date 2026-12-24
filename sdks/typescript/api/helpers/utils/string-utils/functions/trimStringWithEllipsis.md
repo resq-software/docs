@@ -1,8 +1,8 @@
 # Function: trimStringWithEllipsis()
 
-&gt; **trimStringWithEllipsis**(`input`, `cap`): `string`
+> **trimStringWithEllipsis**(`input`, `cap`): `string`
 
-Defined in: [packages/helpers/src/utils/string-utils.ts:85](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/string-utils.ts#L85)
+Defined in: [packages/helpers/src/utils/string-utils.ts:86](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/string-utils.ts#L86)
 
 Truncate `input` to `cap` code points, appending an ellipsis (`…`) when truncated.
 

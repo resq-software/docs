@@ -1,17 +1,15 @@
 # Function: containsCommandInjection()
 
-&gt; **containsCommandInjection**(`input`): [`ThreatFinding`](../interfaces/ThreatFinding)[]
+> **containsCommandInjection**(`input`): [`ThreatFinding`](../../threats/types/interfaces/ThreatFinding)[]
 
-Defined in: [validators.ts:320](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L320)
+Defined in: [validators.ts:205](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L205)
 
-Detect shell command-injection patterns: command substitution
-(`$(...)`, backticks), chained dangerous commands (`; rm`, `; curl`,
-…) and shell-piped exec (`| sh`, `| bash`).
+Detect shell command-injection patterns — command substitution, chained commands,
+pipes into an interpreter.
 
-**Off by default in [detectThreatPatterns](./detectThreatPatterns)** — these patterns
-occasionally fire on legitimate user content. Enable explicitly
-(`checkCommandInjection: true`) only when input flows into a child
-process or shell.
+**Off by default in [detectThreatPatterns](./detectThreatPatterns)**, because these patterns fire on
+ordinary prose. Enable only when the value reaches a child process, and prefer
+spawning with an argv array and `shell: false`, which makes the category moot.
 
 ## Parameters
 
@@ -23,6 +21,6 @@ String to scan. Truncated at 100 000 characters.
 
 ## Returns
 
-[`ThreatFinding`](../interfaces/ThreatFinding)[]
+[`ThreatFinding`](../../threats/types/interfaces/ThreatFinding)[]
 
 Empty array, or one finding of type `"command_injection"`.

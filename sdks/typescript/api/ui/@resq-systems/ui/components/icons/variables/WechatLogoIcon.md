@@ -1,6 +1,6 @@
 # Variable: WechatLogoIcon
 
-&gt; `const` **WechatLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **WechatLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/WechatLogo.d.ts:10
 

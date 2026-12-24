@@ -1,8 +1,8 @@
 # Function: encryptData()
 
-&gt; **encryptData**(`plaintext`, `encryptionKey`): `Promise`\<`Brand`\<`string`, `"Ciphertext"`\>\>
+> **encryptData**(`plaintext`, `encryptionKey`): `Promise`\<[`Ciphertext`](../type-aliases/Ciphertext)\>
 
-Defined in: [crypto.ts:177](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/crypto.ts#L177)
+Defined in: [crypto.ts:178](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/crypto.ts#L178)
 
 Encrypt a UTF-8 string with AES-256-GCM authenticated encryption.
 
@@ -23,7 +23,7 @@ UTF-8 string to encrypt.
 
 ### encryptionKey
 
-`Brand`
+[`EncryptionKey`](../type-aliases/EncryptionKey)
 
 Caller-supplied secret. Treated as a password
   and stretched into a 256-bit AES key via scrypt; can be any length,
@@ -31,7 +31,7 @@ Caller-supplied secret. Treated as a password
 
 ## Returns
 
-`Promise`\<`Brand`\<`string`, `"Ciphertext"`\>\>
+`Promise`\<[`Ciphertext`](../type-aliases/Ciphertext)\>
 
 A self-contained base64 string. Store or transmit verbatim;
   the salt/IV are recovered on decryption.

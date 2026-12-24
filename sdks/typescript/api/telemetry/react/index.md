@@ -2,6 +2,18 @@
 
 ## References
 
+### CoalescedChannel
+
+Re-exports [CoalescedChannel](./use-coalesced-channel/interfaces/CoalescedChannel)
+
+***
+
+### CoalescedChannelOptions
+
+Re-exports [CoalescedChannelOptions](./use-coalesced-channel/interfaces/CoalescedChannelOptions)
+
+***
+
 ### TelemetryChannel
 
 Re-exports [TelemetryChannel](./use-telemetry/interfaces/TelemetryChannel)
@@ -29,6 +41,12 @@ Re-exports [TelemetryProvider](./telemetry-provider/functions/TelemetryProvider)
 ### TelemetryProviderProps
 
 Re-exports [TelemetryProviderProps](./telemetry-provider/interfaces/TelemetryProviderProps)
+
+***
+
+### useCoalescedChannel
+
+Re-exports [useCoalescedChannel](./use-coalesced-channel/functions/useCoalescedChannel)
 
 ***
 

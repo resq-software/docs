@@ -1,6 +1,6 @@
 # Interface: PatternMatch
 
-Defined in: [rabin-karp.ts:40](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L40)
+Defined in: [rabin-karp.ts:41](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L41)
 
 A single pattern occurrence within the searched text.
 
@@ -11,9 +11,9 @@ A single pattern occurrence within the searched text.
 
 ### column?
 
-&gt; `optional` **column?**: `number`
+> `optional` **column?**: `number`
 
-Defined in: [rabin-karp.ts:48](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L48)
+Defined in: [rabin-karp.ts:49](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L49)
 
 One-based column within [line](#line); absent when line info is disabled.
 
@@ -21,9 +21,9 @@ One-based column within [line](#line); absent when line info is disabled.
 
 ### index
 
-&gt; **index**: `number`
+> **index**: `number`
 
-Defined in: [rabin-karp.ts:42](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L42)
+Defined in: [rabin-karp.ts:43](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L43)
 
 Zero-based character offset of the match's first character in the text.
 
@@ -31,9 +31,9 @@ Zero-based character offset of the match's first character in the text.
 
 ### line?
 
-&gt; `optional` **line?**: `number`
+> `optional` **line?**: `number`
 
-Defined in: [rabin-karp.ts:46](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L46)
+Defined in: [rabin-karp.ts:47](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L47)
 
 One-based line number of the match; absent when line info is disabled.
 
@@ -41,8 +41,8 @@ One-based line number of the match; absent when line info is disabled.
 
 ### match
 
-&gt; **match**: `string`
+> **match**: `string`
 
-Defined in: [rabin-karp.ts:44](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L44)
+Defined in: [rabin-karp.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L45)
 
 The matched substring, sliced from the original (case-preserved) text.

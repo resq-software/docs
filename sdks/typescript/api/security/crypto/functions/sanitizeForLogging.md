@@ -1,8 +1,8 @@
 # Function: sanitizeForLogging()
 
-&gt; **sanitizeForLogging**(`obj`, `sensitiveFields?`): `Record`\<`string`, `unknown`\>
+> **sanitizeForLogging**(`obj`, `sensitiveFields?`): `Record`\<`string`, `unknown`\>
 
-Defined in: [crypto.ts:370](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/crypto.ts#L370)
+Defined in: [crypto.ts:376](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/crypto.ts#L376)
 
 Recursively shallow-copy an object, replacing any field whose key
 contains a sensitive substring (case-insensitive) with `[REDACTED]`,
@@ -41,10 +41,15 @@ A new object with sensitive fields redacted and emails
   instances / `Date`s lose their prototype. Only primitives, `null`,
   and `undefined` pass through unchanged.
 
+  Own keys named `__proto__` are kept as own keys of the result (the
+  result's prototype is never replaced). Nesting deeper than 256 levels is
+  replaced by the string `"[Truncated]"` rather than recursed into.
+
 ## Throws
 
-On a circular reference — recursion has no cycle
-  guard, so a self-referential object overflows the call stack.
+On a circular reference (an object that contains
+  itself, directly or through descendants). Shared non-cyclic references
+  are fine.
 
 ## Example
 

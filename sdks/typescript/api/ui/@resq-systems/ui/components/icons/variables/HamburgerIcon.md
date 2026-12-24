@@ -1,6 +1,6 @@
 # Variable: HamburgerIcon
 
-&gt; `const` **HamburgerIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HamburgerIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Hamburger.d.ts:10
 

@@ -1,10 +1,12 @@
 # Function: AnalyticsProvider()
 
-&gt; **AnalyticsProvider**(`__namedParameters`): `ReactNode`
+> **AnalyticsProvider**(`__namedParameters`): `ReactNode`
 
-Defined in: [react/index.ts:109](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/react/index.ts#L109)
+Defined in: [react/index.ts:126](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/react/index.ts#L126)
 
-Boot the analytics singleton once on mount and render `children`.
+Record the analytics config once on mount and render `children`. Providers
+boot only once the visitor has accepted analytics — either earlier (a stored
+decision) or later through [useConsent](./useConsent) / [useConsentBanner](./useConsentBanner).
 
 Idempotent — repeat mounts (e.g. fast-refresh, tree-rebuild) are
 detected via a ref guard and do not re-initialise PostHog / GA4.

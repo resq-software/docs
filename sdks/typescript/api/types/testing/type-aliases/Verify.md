@@ -1,8 +1,8 @@
 # Type Alias: Verify\<T, U\>
 
-&gt; **Verify**\<`T`, `U`\> = `U`
+> **Verify**\<`T`, `U`\> = `U`
 
-Defined in: [testing.ts:74](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/testing.ts#L74)
+Defined in: [packages/types/src/testing.ts:75](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/testing.ts#L75)
 
 Assert that `U` is assignable to `T` (a one-way subtype/constraint check) and
 pass `U` through. Unlike [Equal](./Equal), which demands exact identity, this

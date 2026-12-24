@@ -1,6 +1,6 @@
 # Variable: TagSimpleIcon
 
-&gt; `const` **TagSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TagSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TagSimple.d.ts:10
 

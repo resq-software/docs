@@ -1,6 +1,6 @@
 # Variable: ChartBarHorizontalIcon
 
-&gt; `const` **ChartBarHorizontalIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ChartBarHorizontalIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ChartBarHorizontal.d.ts:10
 

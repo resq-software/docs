@@ -1,6 +1,6 @@
 # Variable: ArrowLeftIcon
 
-&gt; `const` **ArrowLeftIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ArrowLeftIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ArrowLeft.d.ts:10
 

@@ -1,8 +1,8 @@
 # Function: partition()
 
-&gt; **partition**\<`T`\>(`arr`, `predicate`): \[`T`[], `T`[]\]
+> **partition**\<`T`\>(`arr`, `predicate`): \[`T`[], `T`[]\]
 
-Defined in: [packages/helpers/src/utils/array.ts:236](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/array.ts#L236)
+Defined in: [packages/helpers/src/utils/array.ts:271](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/array.ts#L271)
 
 **`Internal`**
 
@@ -10,6 +10,14 @@ Split an array into two arrays based on a predicate function.
 
 Partitions an array into two arrays: one containing items that satisfy
 the predicate, and another containing items that do not. The original array order is preserved.
+
+`predicate` is typed as a `Predicate<T>` — structurally just
+`(value: T) => boolean`, so any existing callback still fits — which makes
+this the workspace's partition over the guard algebra in
+`@resq-systems/types/predicate`: `partition(xs, allOf(isA, isB))`,
+`partition(xs, not(isBlank))`, `partition(xs, someOf(rules))` all compose
+without an adapter. The predicate is applied to the element only; unlike
+`Array.prototype.filter` it never receives an index.
 
 ## Type Parameters
 
@@ -27,7 +35,7 @@ The array to partition
 
 ### predicate
 
-(`item`) =&gt; `boolean`
+`Predicate`\<`T`\>
 
 The predicate function to test each item
 
@@ -49,3 +57,9 @@ const [adults, minors] = partition(
 )
 // adults: [{name: 'Alice', age: 30}], minors: [{name: 'Bob', age: 17}]
 ```
+
+## See
+
+[\`@resq-systems/types/predicate\`](https://www.npmjs.com/package/@resq-systems/types)
+  for `Predicate` and the `allOf` / `anyOf` / `noneOf` / `and` / `or`
+  combinators that feed it.

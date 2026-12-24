@@ -1,6 +1,6 @@
 # Variable: CraneIcon
 
-&gt; `const` **CraneIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CraneIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Crane.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: MosqueIcon
 
-&gt; `const` **MosqueIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MosqueIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Mosque.d.ts:10
 

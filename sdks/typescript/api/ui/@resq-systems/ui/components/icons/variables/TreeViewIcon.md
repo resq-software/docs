@@ -1,6 +1,6 @@
 # Variable: TreeViewIcon
 
-&gt; `const` **TreeViewIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TreeViewIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TreeView.d.ts:10
 

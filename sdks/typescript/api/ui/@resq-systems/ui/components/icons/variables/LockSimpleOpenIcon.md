@@ -1,6 +1,6 @@
 # Variable: LockSimpleOpenIcon
 
-&gt; `const` **LockSimpleOpenIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **LockSimpleOpenIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/LockSimpleOpen.d.ts:10
 
