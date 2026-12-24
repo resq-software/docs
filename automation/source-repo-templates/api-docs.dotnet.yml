@@ -36,10 +36,9 @@ permissions:
   contents: read
 
 concurrency:
-  # Each run force-pushes the same auto/dotnet-api-<ref> branch in
-  # the docs repo. Cancel any earlier run still in flight so we do
-  # not race on that push.
-  group: api-docs-${{ inputs.ref || github.ref }}
+  # Every run rewrites the whole reference on one docs branch, so only
+  # the newest run may finish.
+  group: api-docs
   cancel-in-progress: true
 
 jobs:
@@ -51,9 +50,8 @@ jobs:
       SOLUTION: ResQ.Sdk.sln
       OUTPUT_DIR: generated-docs
       DOCS_TARGET: sdks/dotnet/api
-      # Public, packable projects to document. Keep this list in
-      # sync with <IsPackable>true</IsPackable> in the .csproj
-      # files; tests and internal helpers should NOT be listed.
+      # Projects to document. This list is explicit on purpose: it
+      # does not follow <IsPackable>.
       PUBLIC_PROJECTS: >-
         ResQ.Core
         ResQ.Protocols
@@ -65,7 +63,6 @@ jobs:
         # Single source of truth for the ref this run documents.
         # workflow_dispatch can pass an alternate ref via inputs.ref;
         # fall back to github.ref_name (already stripped of refs/...).
-        # DOCS_REF_SLUG is branch-safe for use in PR/branch names.
         #
         # The ref is routed through env: instead of being inlined via
         # ${{ }}. Inlining at template-expansion time would interpolate
@@ -79,9 +76,7 @@ jobs:
           raw="$REF_RAW"
           raw="${raw#refs/tags/}"
           raw="${raw#refs/heads/}"
-          slug="${raw//\//-}"
           echo "DOCS_REF_NAME=$raw" >> "$GITHUB_ENV"
-          echo "DOCS_REF_SLUG=$slug" >> "$GITHUB_ENV"
 
       - name: Checkout source repo
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
@@ -97,6 +92,20 @@ jobs:
           # Verified: the same tree at depth 1 resolves 0.0.0-alpha.0
           # where full history resolves the real tag version.
           fetch-depth: 0
+
+      - name: Default to the latest release
+        # A manual run from a branch would document unreleased code
+        # and print a MinVer prerelease version that was never
+        # published. Use the newest vX.Y.Z tag unless a ref is given.
+        if: github.event_name == 'workflow_dispatch' && inputs.ref == '' && github.ref_type == 'branch'
+        run: |
+          set -euo pipefail
+          tag="$(git tag --list 'v[0-9]*' --sort=-v:refname | grep -v -e '-' | sed -n 1p)"
+          test -n "$tag"
+          git checkout --detach "$tag"
+          {
+            echo "DOCS_REF_NAME=$tag"
+          } >> "$GITHUB_ENV"
 
       - name: Setup .NET
         uses: actions/setup-dotnet@3e891b0cb619bf60e2c25674b222b8940e2c1c25 # v4.1.0
@@ -263,6 +272,11 @@ jobs:
               return ""
 
           def read_version(proj: str) -> str:
+              # Packages are released under the tag's version, which the
+              # literal <Version> in a .csproj does not always follow.
+              tag = re.fullmatch(r"v(\d+\.\d+\.\d+)", ref_name)
+              if tag:
+                  return tag.group(1)
               # .csproj files are usually <ProjectName>/<ProjectName>.csproj
               # but DefaultDocumentation expects the assembly name as the
               # output dir, so search for a .csproj matching the project.
@@ -499,6 +513,108 @@ jobs:
                   p.write_text(new, encoding="utf-8")
           PY
 
+      - name: Apply public docs overrides
+        # Keep the generated text to neutral, functional wording so the
+        # edit survives regeneration. Runs after the link rewriting
+        # steps and before the pages index is built.
+        working-directory: ${{ env.OUTPUT_DIR }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import pathlib
+          import re
+
+          SKIPPED = (
+              "BlockchainEvent|BlockchainEventType|DtsopClient|HceClient|"
+              "NeoClient|NeoConfig|PdieClient|PreAlert|TransactionResult|"
+              "TransactionStatus"
+          )
+          skipped_page = re.compile(rf"ResQ\.Core\.(?:{SKIPPED})\.(?:.*\.)?md")
+          skipped_row = re.compile(
+              rf"(?m)^\| \[(?:{SKIPPED})\]\(.*\n"
+          )
+
+          RULES = [
+              (r"\bAI confidence score", "Confidence score"),
+              (r"\ban AI detection result", "a detection result"),
+              (r"\bAI detections", "detections"),
+              (
+                  r"about objects or phenomena identified(\s+)by the AI vision system, ",
+                  "about a detected object or phenomenon,\n",
+              ),
+              (
+                  r"objects and phenomena detectable by AI systems",
+                  "detectable objects and phenomena",
+              ),
+              (r" that can be identified by drone sensors and AI systems", ""),
+              (
+                  r"(?m)^### Remarks\nThese (?:detection|mission) types .*\n(?:.+(?:\n|\Z))*",
+                  "",
+              ),
+              (r"telemetry, detection, and blockchain recording",
+               "telemetry and detection"),
+              (r"Swarm of N drones coordinated search",
+               "N simulated drones running a coordinated search"),
+              (r"autonomous return to home", "automatic return to home"),
+              (r"IPFS CID of the evidence file", "IPFS CID of the attached file"),
+              # Links into packages that have no reference here.
+              (r"\[([^\]]*)\]\(\.\./ResQ\.(?:Blockchain|Clients)/[^)]*\)", r"\1"),
+              (r" the ResQ system can respond to", ""),
+              # Describe backend services by role.
+              (r"(optimization strategy) from [A-Z]+ \\\(.+?\\\)", r"\1"),
+              (r"sends telemetry to [A-Z]+ and", "sends telemetry and"),
+              (r"both [a-z]+\\-[a-z]+ and [a-z]+\\-[a-z]+ services", "both backend services"),
+              (r"(Client for|Base URL of) the [a-z]+\\-[a-z]+ service", r"\1 a backend service"),
+              (
+                  r"Optional swarm identifier if the drone is part of a swarm",
+                  r"Optional fleet\\-group identifier for the drone",
+              ),
+              # The 0.6.0 client appends /ipfs itself, so this example value
+              # would add it twice. Remove once the source is fixed.
+              (r'("GatewayUrl": "https://gateway\.pinata\.cloud)/ipfs"', r'\1"'),
+          ]
+
+          # DefaultDocumentation links every type that it does not know to
+          # learn.microsoft.com, which has no page for ResQ or Polly types.
+          MISLINKED = re.compile(
+              r"\[((?:[^\[\]\\]|\\.)*)\]"
+              r"\(https://learn\.microsoft\.com/en-us/dotnet/api/"
+              r"(?:resq|polly)\.[^ )]* '([^']*)'\)"
+          )
+          pages = {
+              path.name: path
+              for path in pathlib.Path(".").rglob("*.md")
+              if not skipped_page.fullmatch(path.name)
+          }
+
+          def relink(match, here):
+              text, title = match.groups()
+              name = title.replace("\\", "").replace("`", "-")
+              if name.startswith("Polly."):
+                  url = f"https://www.pollydocs.org/api/{name}.html"
+              elif f"{name}.md" in pages:
+                  target = pages[f"{name}.md"]
+                  url = pathlib.PurePath(
+                      os.path.relpath(target, here.parent)
+                  ).as_posix()
+                  url = url if url.startswith("../") else f"./{url}"
+              else:
+                  return text
+              return f"[{text}]({url} '{title}')"
+
+          for path in sorted(pathlib.Path(".").rglob("*.md")):
+              if skipped_page.fullmatch(path.name):
+                  path.unlink()
+                  continue
+              before = path.read_text(encoding="utf-8")
+              text = skipped_row.sub("", before)
+              for pattern, replacement in RULES:
+                  text = re.sub(pattern, replacement, text)
+              text = MISLINKED.sub(lambda m, here=path: relink(m, here), text)
+              if text != before:
+                  path.write_text(text, encoding="utf-8")
+          PY
+
       - name: Escape curly braces outside code regions (MDX safety)
         # Mintlify parses .md as MDX. Any literal `{ ... }` in prose
         # is interpreted as a JSX expression and trips the
@@ -727,7 +843,7 @@ jobs:
 
             Regenerated files under `sdks/dotnet/api/`. Review the
             diff for unintended exports and merge to publish.
-          branch: auto/dotnet-api-${{ env.DOCS_REF_SLUG }}
+          branch: auto/dotnet-api
           base: main
           delete-branch: true
           add-paths: |

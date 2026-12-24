@@ -14,17 +14,17 @@ on:
         required: false
         type: string
   push:
+    # vcpkg tags each port as <port>@vX.Y.Z. '*' does not match '/'.
     tags:
-      - 'v*'
-      - '*-v*'
+      - '*@v*'
 
 permissions:
   contents: read
 
 concurrency:
-  # Tag pushes can trigger workflow_dispatch in flight; cancel in
-  # progress so the docs PR always reflects the most recent ref.
-  group: api-docs-${{ github.ref }}
+  # Every run rewrites the whole reference on one docs branch, so only
+  # the newest run may finish.
+  group: api-docs
   cancel-in-progress: true
 
 jobs:
@@ -58,11 +58,8 @@ jobs:
           raw="$REF_RAW"
           raw="${raw#refs/tags/}"
           raw="${raw#refs/heads/}"
-          slug="${raw//\//-}"
-          slug="${slug//\@/-}"
           {
             echo "DOCS_REF_NAME=$raw"
-            echo "DOCS_REF_SLUG=$slug"
           } >> "$GITHUB_ENV"
 
       - name: Checkout source repo
@@ -124,17 +121,12 @@ jobs:
             doxygen "$xml_dir/Doxyfile"
             # moxygen takes the XML dir and writes one .md file per
             # class via --classes; the output template uses %s as
-            # the class name.
+            # the class name. A failure stops the run: the sync step
+            # replaces the whole target directory, so a stub here would
+            # delete the published reference.
             moxygen --classes \
                     --output "$out_dir/%s.md" \
-                    "$xml_dir/xml/" || {
-              echo "::warning ::moxygen failed for $pkg; emitting stub"
-              {
-                echo "# $pkg"
-                echo
-                echo "_Doxygen extraction failed for this package._"
-              } > "$out_dir/README.md"
-            }
+                    "$xml_dir/xml/"
             rm -rf "$xml_dir"
             generated=$((generated + 1))
           done
@@ -285,6 +277,61 @@ jobs:
               }
             ' "$f" > "$f.tmp" && mv "$f.tmp" "$f"
           done
+
+      - name: Apply public docs overrides
+        # Keep the generated text to neutral, functional wording so the
+        # edit survives regeneration.
+        working-directory: ${{ env.OUTPUT_DIR }}
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import re
+
+          RULES = [
+              (r"drone swarm coordination", "drone coordination"),
+              (r"(?m)^This module implements AV-\d+ .*\n\n?", ""),
+          ]
+
+          for path in pathlib.Path(".").rglob("*.md"):
+              before = path.read_text(encoding="utf-8")
+              text = before
+              for pattern, replacement in RULES:
+                  text = re.sub(pattern, replacement, text)
+              if text != before:
+                  path.write_text(text, encoding="utf-8")
+          PY
+
+      - name: Convert note blocks to Mintlify callouts
+        # moxygen writes Docusaurus admonitions (`:::note` ... `:::`), which
+        # Mintlify prints as literal text. Runs after the MDX escaping step,
+        # which would escape the component tags.
+        working-directory: ${{ env.OUTPUT_DIR }}
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import re
+
+          TAGS = {"note": "Note", "warning": "Warning"}
+
+          for path in pathlib.Path(".").rglob("*.md"):
+              before = path.read_text(encoding="utf-8")
+              out, tag, fenced = [], None, False
+              for line in before.split("\n"):
+                  if line.lstrip().startswith("```"):
+                      fenced = not fenced
+                  mark = None if fenced else re.fullmatch(r"\s*:::(\w*)\s*", line)
+                  if mark and mark[1]:
+                      tag = TAGS.get(mark[1], "Note")
+                      line = f"<{tag}>"
+                  elif mark and tag:
+                      line, tag = f"</{tag}>", None
+                  out.append(line)
+              if tag:
+                  raise SystemExit(f"unclosed note block in {path}")
+              text = "\n".join(out)
+              if text != before:
+                  path.write_text(text, encoding="utf-8")
+          PY
 
       - name: Write top-level index
         # Stitch a small README.mdx at the top of the api/ folder
@@ -437,7 +484,7 @@ jobs:
             Regenerated files under `sdks/cpp/api/`. Doxygen extracted
             declarations from each package's `include/` headers; moxygen
             converted them to Markdown.
-          branch: auto/cpp-api-${{ env.DOCS_REF_SLUG }}
+          branch: auto/cpp-api
           base: main
           delete-branch: true
           add-paths: |

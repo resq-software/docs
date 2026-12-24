@@ -4,7 +4,8 @@ The changelog has two parts:
 
 - Everything above the `AUTOGEN:START` marker is hand-maintained (the intro).
 - The region between the markers is produced here from GitHub release data,
-  so version tables can never drift from what was actually published.
+  completed from the package registries, so version tables can never drift from
+  what was actually published.
 
 Editorial prose lives in `automation/changelog-notes.md`, keyed by month. The
 generator splices each month's note into that month's entry. This keeps the
@@ -14,12 +15,18 @@ other.
 Release data comes from `gh api` by default, or from `--releases-file` (a JSON
 array of {repo, published_at, tag_name, body}) for offline runs and tests.
 
+A GitHub release is not the publication itself: some versions reach a registry
+without one, and some releases are backfilled months later. So for every package
+with a registry, each stable version the registry lists is added, dated by the
+registry. Offline runs skip this.
+
     python3 scripts/build_changelog.py            # rewrite changelog.mdx
     python3 scripts/build_changelog.py --check     # exit 1 if it would change
     python3 scripts/build_changelog.py --releases-file dump.json
 """
 
 import argparse
+import datetime
 import json
 import pathlib
 import re
@@ -33,15 +40,38 @@ import urllib.request
 #   "scoped"   -> @scope/name@version   (npm)
 #   "suffixed" -> name-vversion         (crates)
 #   "at"       -> name@vversion         (vcpkg)
-#   "single"   -> vversion, one package named by the third field (or None)
+#   "single"   -> vversion, one package named by the third field (or None);
+#                 name@vversion names another package in the same repo
 REPOS = {
     "npm": ("TypeScript", "scoped", None),
     "pypi": ("Python", "single", "resq-mcp"),
     "crates": ("Rust", "suffixed", None),
     "dotnet-sdk": (".NET", "single", None),
     "vcpkg": ("C++", "at", None),
+    "dotnet": (".NET building blocks", "at", None),
 }
-ECOSYSTEM_ORDER = ["npm", "pypi", "crates", "dotnet-sdk", "vcpkg"]
+ECOSYSTEM_ORDER = ["npm", "pypi", "crates", "dotnet-sdk", "dotnet", "vcpkg"]
+# Sidebar filter tag, where it differs from the table heading.
+FILTER_TAGS = {"dotnet": ".NET"}
+
+# Packages listed from the registry alone: the repo's GitHub releases do not
+# name them, so they cannot be discovered from tags.
+REGISTRY_ONLY = {
+    "dotnet": [
+        f"ResQ.BuildingBlocks.{name}"
+        for name in (
+            "Adapters.Messaging",
+            "Adapters.Persistence",
+            "Adapters.Web",
+            "Application",
+            "Domain",
+            "ServiceDefaults",
+            "Templates",
+            "Testing",
+            "Testing.Integration",
+        )
+    ],
+}
 
 # repo -> (registry, package to query for "single"-mode repos)
 #
@@ -59,6 +89,7 @@ REGISTRY = {
     "crates": ("crates", None),
     "dotnet-sdk": ("nuget", "ResQ.Core"),
     "vcpkg": (None, None),
+    "dotnet": ("nuget", None),
 }
 
 # Scope renames: a package under the old scope is dropped from a month's table
@@ -109,10 +140,10 @@ def parse_tag(
         m = re.match(r"(.+)-v(\d.*)", tag)
     elif kind == "at":
         m = re.match(r"(.+)@v(\d.*)", tag)
-    else:  # single package, tag is just the version
-        m = re.match(r"v?(\d.*)", tag)
-        if m and SAFE.match(m.group(1)):
-            return (default_pkg, m.group(1))
+    else:  # tag is the version, optionally prefixed with another package's name
+        m = re.match(r"(?:([\w.-]+)@)?v?(\d.*)", tag)
+        if m and SAFE.match(m.group(2)):
+            return (m.group(1) or default_pkg, m.group(2))
         return None
 
     if not m:
@@ -276,11 +307,90 @@ def is_published(repo: str, pkg: str | None, ver: str) -> bool:
     return False
 
 
+def _utc_date(stamp: str) -> str:
+    """ISO 8601 timestamp -> the same instant in UTC, so months split at UTC midnight."""
+    stamp = re.sub(r"\.\d+", "", stamp).replace("Z", "+00:00")
+    return datetime.datetime.fromisoformat(stamp).astimezone(datetime.UTC).isoformat()
+
+
+def _require(url: str) -> dict:
+    """Like _fetch, but stop the run: a partial history would silently drop rows."""
+    data = _fetch(url)
+    if data is None:
+        raise SystemExit(f"cannot build the changelog without {url}")
+    return data
+
+
+def version_dates(registry: str, pkg: str) -> dict[str, str]:
+    """Stable, not-withdrawn versions of pkg -> UTC publication time."""
+    name = urllib.parse.quote(pkg, safe="@")
+    found: dict[str, str] = {}
+    if registry == "npm":
+        d = _require(f"https://registry.npmjs.org/{name}")
+        found = {v: d["time"][v] for v in d.get("versions", {})}
+    elif registry == "pypi":
+        d = _require(f"https://pypi.org/pypi/{name}/json")
+        for v, files in d.get("releases", {}).items():
+            times = [f["upload_time_iso_8601"] for f in files if not f["yanked"]]
+            if times:
+                found[v] = min(times)
+    elif registry == "crates":
+        d = _require(f"https://crates.io/api/v1/crates/{name}")
+        found = {
+            v["num"]: v["created_at"] for v in d.get("versions", []) if not v["yanked"]
+        }
+    elif registry == "nuget":
+        url = f"https://api.nuget.org/v3/registration5-semver1/{name.lower()}/index.json"
+        for page in _require(url).get("items", []):
+            for leaf in page.get("items") or _require(page["@id"])["items"]:
+                entry = leaf["catalogEntry"]
+                if entry.get("listed", True):
+                    found[entry["version"]] = entry["published"]
+    return {v: _utc_date(t) for v, t in found.items() if "-" not in v}
+
+
+def with_registry_history(releases: list[dict]) -> list[dict]:
+    """Add each registry version of each known package, dated by the registry.
+
+    Returns a new list. A GitHub release for a version the registry dates is
+    replaced, because backfilled releases carry the wrong month.
+    """
+    packages = {(repo, pkg) for repo, pkgs in REGISTRY_ONLY.items() for pkg in pkgs}
+    tagged = []
+    for rel in releases:
+        repo = rel["repo"]
+        parsed = repo in REPOS and parse_tag(repo, rel["tag_name"], REPOS[repo][2])
+        if parsed:
+            packages.add((repo, parsed[0]))
+            tagged.append((repo, *parsed, rel))
+
+    history: dict[tuple, dict] = {}
+    for repo, pkg in packages:
+        registry, probe = REGISTRY[repo]
+        if registry is None:
+            continue
+        dates = version_dates(registry, pkg or probe)
+        if not dates and pkg in REGISTRY_ONLY.get(repo, []):
+            raise SystemExit(f"{pkg}: no versions in {registry}; check REGISTRY_ONLY")
+        for ver, date in dates.items():
+            sep = "-v" if REPOS[repo][1] == "suffixed" else "@v"
+            tag = ver if pkg is None else f"{pkg}{sep}{ver}"
+            history[(repo, pkg, ver)] = {
+                "repo": repo,
+                "published_at": date,
+                "tag_name": tag,
+            }
+    others = [rel for repo, pkg, ver, rel in tagged if (repo, pkg, ver) not in history]
+    return others + list(history.values())
+
+
 def latest_by_month(
     releases: list[dict], verify: bool = True
 ) -> dict[str, dict[str, dict[str, str]]]:
     """month 'YYYY-MM' -> repo -> package -> highest version released that month."""
     tree: dict[str, dict[str, dict[str, str]]] = {}
+    if verify:
+        releases = with_registry_history(releases)
     for rel in releases:
         repo = rel["repo"]
         if repo not in REPOS:
@@ -358,7 +468,8 @@ def render(tree: dict, notes: dict[str, str]) -> str:
     blocks = []
     for month in sorted(tree, reverse=True):
         repos_present = [r for r in ECOSYSTEM_ORDER if r in tree[month]]
-        tag_list = ", ".join(f'"{REPOS[r][0]}"' for r in repos_present)
+        tags = dict.fromkeys(FILTER_TAGS.get(r, REPOS[r][0]) for r in repos_present)
+        tag_list = ", ".join(f'"{t}"' for t in tags)
         year, mon = month.split("-")
         label = f"{MONTHS[int(mon)]} {year}"
 

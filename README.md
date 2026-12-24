@@ -10,7 +10,7 @@
 This repository is **two things at once**:
 
 1. **A Mintlify docs site** — hand-written prose, design assets, all five locales.
-2. **An auto-doc orchestrator** — workflow templates that live here, deploy to each SDK repo, and open PRs back here whenever a release tag fires.
+2. **An auto-doc orchestrator** — workflow templates that live here, deploy to each SDK repo, and open PRs back here after each release.
 
 ```mermaid
 flowchart LR
@@ -40,13 +40,13 @@ flowchart LR
     TPL -- sync-templates.sh --> CRATES
     TPL -- sync-templates.sh --> VCPKG
 
-    NPM -. tag push .-> AUTOPR["auto/<lang>-api-* PR"]
-    PYPI -. tag push .-> AUTOPR
+    NPM -. release run .-> AUTOPR["auto/<lang>-api PR"]
+    PYPI -. manual run .-> AUTOPR
     DOTNET -. tag push .-> AUTOPR
     CRATES -. tag push .-> AUTOPR
     VCPKG -. tag push .-> AUTOPR
 
-    NPM & PYPI & DOTNET & CRATES & VCPKG -. releases .-> CLGEN
+    NPM & PYPI & DOTNET & CRATES & VCPKG -. releases + registries .-> CLGEN
     CLGEN -- "changelog sync<br/>(weekly)" --> CHANGELOG
 
     AUTOPR -- merge --> DOCSJSON
@@ -65,7 +65,7 @@ flowchart LR
 | `automation/source-repo-templates/` | Canonical workflow YAML for each SDK pipeline |
 | `automation/sync-templates.sh` | Pushes the canonical templates into every SDK repo |
 | `scripts/splice-sdk-nav.py` | Local helper to rebuild `docs.json`'s SDK nav from `_pages.json` artifacts |
-| `scripts/build_changelog.py` | Regenerates `changelog.mdx` version tables from published SDK releases |
+| `scripts/build_changelog.py` | Regenerates `changelog.mdx` version tables from GitHub releases and package registry data (npm, PyPI, crates.io, NuGet), including the `ResQ.BuildingBlocks` packages |
 | `scripts/i18n_parity.py` | Locale parity check (missing + structurally short translations) |
 | `changelog.mdx` | SDK release changelog — the version tables are **generated** |
 | `automation/changelog-notes.md` | Hand-written editorial notes spliced into the changelog, keyed by month |
@@ -77,7 +77,7 @@ flowchart LR
 
 ## Local development
 
-**Prerequisites:** Node.js v19+ (Mintlify's `mint` CLI requires it).
+**Prerequisites:** a Node.js LTS release, such as v22. Mintlify's `mint` CLI does not run on Node.js 25 or later.
 
 ```bash
 # Install the Mintlify CLI
@@ -105,7 +105,7 @@ mint broken-links      # flags any nav-registered page or in-content link that 4
 
 The five SDK source repos each carry a copy of the workflow at `automation/source-repo-templates/api-docs.<lang>.yml`. That workflow:
 
-1. Triggers on tag push (e.g. `@resq-systems/ui@v0.38.0`, `v1.3.4`, `@resq-systems/*@v*`) **or** manual `workflow_dispatch`. The npm packages publish under the `@resq-systems` scope (renamed from the retired `@resq-sw` scope in July 2026).
+1. Triggers after a release, **or** by hand with `workflow_dispatch`. For npm, it runs when the `Release` workflow finishes and continues only if that commit has a `@resq-systems/*` tag. The .NET, Rust, and C++ repos trigger on a tag push (for example `v0.6.0`, `resq-cli-v0.5.7`, or `resq-common@v0.1.0`). The `pypi` release workflow tags with `GITHUB_TOKEN`, which starts no other workflow, so run its `api-docs` workflow by hand after a release.
 2. Generates language-native markdown:
 
    | Repo | Lang | Tooling |
@@ -118,7 +118,7 @@ The five SDK source repos each carry a copy of the workflow at `automation/sourc
 
 3. Post-processes the output uniformly: rename `README.md` → `index.md`, prefix bare relative links with `./`, strip `.md` extensions from link targets, escape MDX-unsafe characters (`{ }`, `<`), inject a version banner from package metadata, build a hierarchical `_pages.json` index.
 4. Splices the new pages into the matching language sub-group inside `docs.json`'s "Generated Package References" group.
-5. Opens an auto-PR against this repo on a `auto/<lang>-api-<ref>` branch with `add-paths: sdks/<lang>/api/** + docs.json`.
+5. Opens an auto-PR against this repo on the `auto/<lang>-api` branch, which each new run updates with `add-paths: sdks/<lang>/api/** + docs.json`.
 6. A maintainer reviews + merges. Mintlify rebuilds.
 
 ### Updating a template
@@ -157,17 +157,6 @@ mermaid code fences, or import a custom component.
 ```
 
 Add a new page by creating the `.mdx` file, then adding its path (no extension) to the appropriate group in `docs.json`'s `navigation.tabs[*].groups[*].pages`.
-
-OpenAPI reference pages point to a spec:
-
-```mdx
----
-title: My Service API
-openapi: ../specs/my-service.json
----
-```
-
-Drop new specs in `specs/` and reference them the same way.
 
 ### MDX gotchas
 
@@ -212,8 +201,9 @@ merely untranslated *yet* should stay in the gap list so it keeps showing up.
 [`changelog.mdx`](changelog.mdx) is partly generated. Only the region between
 the `CHANGELOG:AUTOGEN` markers is overwritten; the intro above the first
 marker is hand-maintained and preserved. The version tables in that region come
-from `scripts/build_changelog.py`, which reads published GitHub releases across
-the five SDK repos. Do not hand-edit inside the markers.
+from `scripts/build_changelog.py`, which reads GitHub releases and package
+registries for the five SDK repos and `resq-software/dotnet` (the .NET building
+blocks). Do not hand-edit inside the markers.
 
 Editorial prose lives in [`automation/changelog-notes.md`](automation/changelog-notes.md),
 keyed by `## YYYY-MM`. Add a section only when a release deserves narrative; the

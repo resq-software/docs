@@ -22,11 +22,14 @@ name: api-docs
 
 on:
   push:
-    # pypi monorepo uses single-versioned bare semver tags (v1.3.4,
-    # v1.3.3, ...) covering both packages at once, so a single
-    # tag pattern is enough.
+    # pypi has two tag forms: bare semver (v1.3.4) and per-package
+    # <package>@vX.Y.Z (resq-dsa@v0.1.0). '*' does not match '/'.
+    # The Release workflow makes these tags with GITHUB_TOKEN, which
+    # starts no workflows: after a release, run this one by hand. The
+    # trigger covers tags that a person pushes.
     tags:
       - 'v*'
+      - '*@v*'
   workflow_dispatch:
     inputs:
       ref:
@@ -38,10 +41,9 @@ permissions:
   contents: read
 
 concurrency:
-  # Each run force-pushes the same auto/python-api-<ref> branch in
-  # the docs repo. Cancel any earlier run still in flight so we do
-  # not race on that push.
-  group: api-docs-${{ inputs.ref || github.ref }}
+  # Every run rewrites the whole reference on one docs branch, so only
+  # the newest run may finish.
+  group: api-docs
   cancel-in-progress: true
 
 jobs:
@@ -65,7 +67,6 @@ jobs:
         # Single source of truth for the ref this run documents.
         # workflow_dispatch can pass an alternate ref via inputs.ref;
         # fall back to github.ref_name (already stripped of refs/...).
-        # DOCS_REF_SLUG is branch-safe for use in PR/branch names.
         #
         # The ref is routed through env: instead of being inlined via
         # ${{ }}. Inlining at template-expansion time would interpolate
@@ -79,9 +80,7 @@ jobs:
           raw="$REF_RAW"
           raw="${raw#refs/tags/}"
           raw="${raw#refs/heads/}"
-          slug="${raw//\//-}"
           echo "DOCS_REF_NAME=$raw" >> "$GITHUB_ENV"
-          echo "DOCS_REF_SLUG=$slug" >> "$GITHUB_ENV"
 
       - name: Checkout source repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -219,8 +218,9 @@ jobs:
                       capture_output=True, text=True, check=False,
                   )
                   if result.returncode != 0:
-                      print(f"::warning ::pydoc-markdown failed for {mod}: {result.stderr.strip()}")
-                      continue
+                      # Skipping the module would delete its page: the
+                      # sync step replaces the whole target directory.
+                      sys.exit(f"::error ::pydoc-markdown failed for {mod}: {result.stderr.strip()}")
                   body = result.stdout.strip()
                   if not body:
                       # Module has no docstrings at all; emit a stub
@@ -267,9 +267,12 @@ jobs:
         # at the top so tag-triggered runs are clearly identified.
         run: |
           python3 - <<'PY' > "$OUTPUT_DIR/README.mdx"
+          import json
           import os
           import pathlib
           import re
+          import sys
+          import urllib.request
 
           ref_name = os.environ.get("DOCS_REF_NAME", "main")
           repo = os.environ.get("GITHUB_REPOSITORY", "")
@@ -284,7 +287,20 @@ jobs:
                   return "unknown"
               text = pyproject.read_text(encoding="utf-8")
               m = re.search(r'^\s*version\s*=\s*"([^"]+)"', text, re.M)
-              return m.group(1) if m else "unknown"
+              declared = m.group(1) if m else "unknown"
+              # The version in pyproject.toml can be ahead of what is
+              # published. Show the declared one only if PyPI has it,
+              # otherwise the latest release on PyPI.
+              try:
+                  url = f"https://pypi.org/pypi/{pkg_dir}/json"
+                  with urllib.request.urlopen(url, timeout=30) as resp:
+                      data = json.load(resp)
+              except (OSError, ValueError):
+                  print(f"::warning ::cannot read PyPI for {pkg_dir}", file=sys.stderr)
+                  return declared
+              if data["releases"].get(declared):
+                  return declared
+              return data["info"]["version"]
 
           print("# ResQ Python SDK")
           print()
@@ -627,7 +643,7 @@ jobs:
 
             Regenerated files under `sdks/python/api/`. Review the
             diff for unintended exports and merge to publish.
-          branch: auto/python-api-${{ env.DOCS_REF_SLUG }}
+          branch: auto/python-api
           base: main
           delete-branch: true
           add-paths: |
