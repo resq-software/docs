@@ -56,7 +56,6 @@ jobs:
         ResQ.Core
         ResQ.Protocols
         ResQ.Storage
-        ResQ.Simulation
 
     steps:
       - name: Resolve ref metadata
@@ -524,15 +523,32 @@ jobs:
           import pathlib
           import re
 
-          SKIPPED = (
-              "BlockchainEvent|BlockchainEventType|DtsopClient|HceClient|"
-              "NeoClient|NeoConfig|PdieClient|PreAlert|TransactionResult|"
-              "TransactionStatus"
+          # ResQ.Core types to document. This list is explicit on purpose:
+          # add a new type here to give it a page.
+          CORE_TYPES = {
+              "AlertSeverity",
+              "DeploymentRecommendation",
+              "Detection",
+              "DetectionType",
+              "DisasterType",
+              "DroneStatus",
+              "Location",
+              "OptimizationStrategy",
+              "ResQExtensions",
+              "TelemetryPacket",
+              "Velocity",
+          }
+          core_page = re.compile(r"ResQ\.Core\.([^.(]+)\.(?:.*\.)?md")
+          core_row = re.compile(
+              r"(?m)^\| \[[^\]]+\]\(\./ResQ\.Core\.([^.()]+)\.md[ )].*\n"
           )
-          skipped_page = re.compile(rf"ResQ\.Core\.(?:{SKIPPED})\.(?:.*\.)?md")
-          skipped_row = re.compile(
-              rf"(?m)^\| \[(?:{SKIPPED})\]\(.*\n"
-          )
+
+          def is_listed(name):
+              match = core_page.fullmatch(name)
+              return match is None or match.group(1) in CORE_TYPES
+
+          def keep_row(match):
+              return match.group(0) if match.group(1) in CORE_TYPES else ""
 
           RULES = [
               (r"\bAI confidence score", "Confidence score"),
@@ -551,20 +567,10 @@ jobs:
                   r"(?m)^### Remarks\nThese (?:detection|mission) types .*\n(?:.+(?:\n|\Z))*",
                   "",
               ),
-              (r"telemetry, detection, and blockchain recording",
-               "telemetry and detection"),
-              (r"Swarm of N drones coordinated search",
-               "N simulated drones running a coordinated search"),
               (r"autonomous return to home", "automatic return to home"),
               (r"IPFS CID of the evidence file", "IPFS CID of the attached file"),
-              # Links into packages that have no reference here.
-              (r"\[([^\]]*)\]\(\.\./ResQ\.(?:Blockchain|Clients)/[^)]*\)", r"\1"),
               (r" the ResQ system can respond to", ""),
-              # Describe backend services by role.
               (r"(optimization strategy) from [A-Z]+ \\\(.+?\\\)", r"\1"),
-              (r"sends telemetry to [A-Z]+ and", "sends telemetry and"),
-              (r"both [a-z]+\\-[a-z]+ and [a-z]+\\-[a-z]+ services", "both backend services"),
-              (r"(Client for|Base URL of) the [a-z]+\\-[a-z]+ service", r"\1 a backend service"),
               (
                   r"Optional swarm identifier if the drone is part of a swarm",
                   r"Optional fleet\\-group identifier for the drone",
@@ -584,7 +590,7 @@ jobs:
           pages = {
               path.name: path
               for path in pathlib.Path(".").rglob("*.md")
-              if not skipped_page.fullmatch(path.name)
+              if is_listed(path.name)
           }
 
           def relink(match, here):
@@ -603,11 +609,11 @@ jobs:
               return f"[{text}]({url} '{title}')"
 
           for path in sorted(pathlib.Path(".").rglob("*.md")):
-              if skipped_page.fullmatch(path.name):
+              if not is_listed(path.name):
                   path.unlink()
                   continue
               before = path.read_text(encoding="utf-8")
-              text = skipped_row.sub("", before)
+              text = core_row.sub(keep_row, before)
               for pattern, replacement in RULES:
                   text = re.sub(pattern, replacement, text)
               text = MISLINKED.sub(lambda m, here=path: relink(m, here), text)

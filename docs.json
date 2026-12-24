@@ -11566,35 +11566,6 @@
                         ]
                       },
                       {
-                        "group": "ResQ.Simulation",
-                        "pages": [
-                          "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation",
-                          {
-                            "group": "ScenarioRunner",
-                            "pages": [
-                              "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation.ScenarioRunner",
-                              "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation.ScenarioRunner.CheckServicesAsync(System.Threading.CancellationToken)",
-                              "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation.ScenarioRunner.RunIncidentFloodAsync(int)",
-                              "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation.ScenarioRunner.RunSingleDroneSurveyAsync()",
-                              "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation.ScenarioRunner.RunStressTestAsync(int,System.Threading.CancellationToken)",
-                              "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation.ScenarioRunner.RunSwarmSurveyAsync(int,System.Threading.CancellationToken)",
-                              "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation.ScenarioRunner.ValidateDroneCount(int,string)",
-                              "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation.ScenarioRunner.ValidateLocation(ResQ.Core.Location,string)",
-                              "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation.ScenarioRunner.ctor"
-                            ]
-                          },
-                          {
-                            "group": "VirtualDrone",
-                            "pages": [
-                              "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation.VirtualDrone",
-                              "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation.VirtualDrone.StartAsync(System.Threading.CancellationToken)",
-                              "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation.VirtualDrone.Stop()",
-                              "sdks/dotnet/api/ResQ.Simulation/ResQ.Simulation.VirtualDrone.VirtualDrone(string,ResQ.Core.Location,ResQ.Clients.CoordinationHceClient,ResQ.Clients.InfrastructureApiClient)"
-                            ]
-                          }
-                        ]
-                      },
-                      {
                         "group": "ResQ.Storage",
                         "pages": [
                           "sdks/dotnet/api/ResQ.Storage/ResQ.Storage",

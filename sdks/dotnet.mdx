@@ -5,7 +5,7 @@ description: "Install the ResQ .NET libraries and the ResQ.BuildingBlocks packag
 
 ResQ publishes two sets of .NET packages to NuGet:
 
-- **ResQ .NET SDK** from [`resq-software/dotnet-sdk`](https://github.com/resq-software/dotnet-sdk): domain models, helpers, a storage client, and a simulation harness.
+- **ResQ .NET SDK** from [`resq-software/dotnet-sdk`](https://github.com/resq-software/dotnet-sdk): domain models, helpers, and a storage client.
 - **ResQ.BuildingBlocks** from [`resq-software/dotnet`](https://github.com/resq-software/dotnet): general-purpose libraries for .NET services with a ports and adapters layout.
 
 ## Requirements
@@ -22,21 +22,16 @@ The examples on this page use `net9.0` projects, built with the .NET 10 SDK. To 
 | `ResQ.Core` | Domain models such as `Location`, shared enums, and extension methods |
 | `ResQ.Protocols` | Unix millisecond timestamp helpers and the `AlertSeverity`, `DetectionType`, and `MissionType` enums |
 | `ResQ.Storage` | An IPFS storage client that uses Pinata, with a mock mode |
-| `ResQ.Simulation` | A virtual drone and scenario runner |
 
 ```bash
 dotnet add package ResQ.Core
 dotnet add package ResQ.Protocols
 dotnet add package ResQ.Storage
-dotnet add package ResQ.Simulation
 ```
 
 <Note>
   The published `ResQ.Protocols` package does not contain Protobuf message types.
 </Note>
-
-`ResQ.Simulation` sends its traffic to backend services that are not publicly
-available. You cannot run it on its own, so this page has no example for it.
 
 ### Measure a distance
 
