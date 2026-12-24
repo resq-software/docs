@@ -1,7 +1,7 @@
 # Type Alias: PriorityItemInput
 
-&gt; **PriorityItemInput** = `S.Schema.Type`\<*typeof* [`PriorityItemSchema`](../variables/PriorityItemSchema)\>
+> **PriorityItemInput** = `S.Schema.Type`\<*typeof* [`PriorityItemSchema`](../variables/PriorityItemSchema)\>
 
-Defined in: [schemas.ts:85](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/schemas.ts#L85)
+Defined in: [schemas.ts:86](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/schemas.ts#L86)
 
 Inferred TS type for [PriorityItemSchema](../variables/PriorityItemSchema).

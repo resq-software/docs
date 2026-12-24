@@ -1,6 +1,6 @@
 # Class: FileHelpers
 
-Defined in: [packages/helpers/src/utils/file.ts:49](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/file.ts#L49)
+Defined in: [packages/helpers/src/utils/file.ts:50](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/file.ts#L50)
 
 Utility class providing helper methods for file and blob operations.
 
@@ -25,7 +25,7 @@ const newFile = FileHelpers.rewriteMimeType(originalFile, 'application/json')
 
 ### Constructor
 
-&gt; **new FileHelpers**(): `FileHelpers`
+> **new FileHelpers**(): `FileHelpers`
 
 #### Returns
 
@@ -35,9 +35,9 @@ const newFile = FileHelpers.rewriteMimeType(originalFile, 'application/json')
 
 ### blobToDataUrl()
 
-&gt; `static` **blobToDataUrl**(`file`): `Promise`\<`string`\>
+> `static` **blobToDataUrl**(`file`): `Promise`\<`string`\>
 
-Defined in: [packages/helpers/src/utils/file.ts:151](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/file.ts#L151)
+Defined in: [packages/helpers/src/utils/file.ts:152](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/file.ts#L152)
 
 Convert a Blob to a base64 encoded data URL.
 
@@ -84,9 +84,9 @@ const imageDataUrl = await FileHelpers.blobToDataUrl(myImageFile)
 
 ### blobToText()
 
-&gt; `static` **blobToText**(`file`): `Promise`\<`string`\>
+> `static` **blobToText**(`file`): `Promise`\<`string`\>
 
-Defined in: [packages/helpers/src/utils/file.ts:187](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/file.ts#L187)
+Defined in: [packages/helpers/src/utils/file.ts:188](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/file.ts#L188)
 
 Convert a Blob to a unicode text string.
 
@@ -135,9 +135,9 @@ console.log(content) // File content as string
 
 #### Call Signature
 
-&gt; `static` **rewriteMimeType**(`blob`, `newMimeType`): `Blob`
+> `static` **rewriteMimeType**(`blob`, `newMimeType`): `Blob`
 
-Defined in: [packages/helpers/src/utils/file.ts:223](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/file.ts#L223)
+Defined in: [packages/helpers/src/utils/file.ts:224](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/file.ts#L224)
 
 Creates a new Blob or File with a different MIME type.
 
@@ -181,9 +181,9 @@ console.log(jsonFile.type) // 'application/json' (updated)
 
 #### Call Signature
 
-&gt; `static` **rewriteMimeType**(`blob`, `newMimeType`): `File`
+> `static` **rewriteMimeType**(`blob`, `newMimeType`): `File`
 
-Defined in: [packages/helpers/src/utils/file.ts:224](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/file.ts#L224)
+Defined in: [packages/helpers/src/utils/file.ts:225](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/file.ts#L225)
 
 Creates a new Blob or File with a different MIME type.
 
@@ -229,9 +229,9 @@ console.log(jsonFile.type) // 'application/json' (updated)
 
 ### urlToArrayBuffer()
 
-&gt; `static` **urlToArrayBuffer**(`url`): `Promise`\<`ArrayBuffer`\>
+> `static` **urlToArrayBuffer**(`url`): `Promise`\<`ArrayBuffer`\>
 
-Defined in: [packages/helpers/src/utils/file.ts:70](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/file.ts#L70)
+Defined in: [packages/helpers/src/utils/file.ts:71](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/file.ts#L71)
 
 Converts a URL to an ArrayBuffer by fetching the resource.
 
@@ -271,9 +271,9 @@ console.log(buffer.byteLength) // Size of the file in bytes
 
 ### urlToBlob()
 
-&gt; `static` **urlToBlob**(`url`): `Promise`\<`Blob`\>
+> `static` **urlToBlob**(`url`): `Promise`\<`Blob`\>
 
-Defined in: [packages/helpers/src/utils/file.ts:95](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/file.ts#L95)
+Defined in: [packages/helpers/src/utils/file.ts:96](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/file.ts#L96)
 
 Converts a URL to a Blob by fetching the resource.
 
@@ -313,9 +313,9 @@ console.log(blob.size) // Size in bytes
 
 ### urlToDataUrl()
 
-&gt; `static` **urlToDataUrl**(`url`): `Promise`\<`string`\>
+> `static` **urlToDataUrl**(`url`): `Promise`\<`string`\>
 
-Defined in: [packages/helpers/src/utils/file.ts:121](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/file.ts#L121)
+Defined in: [packages/helpers/src/utils/file.ts:122](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/file.ts#L122)
 
 Converts a URL to a data URL by fetching the resource.
 

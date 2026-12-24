@@ -1,6 +1,6 @@
 # Variable: SelectionInverseIcon
 
-&gt; `const` **SelectionInverseIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SelectionInverseIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SelectionInverse.d.ts:10
 

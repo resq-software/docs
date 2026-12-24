@@ -1,6 +1,6 @@
 # Variable: WarningCircleIcon
 
-&gt; `const` **WarningCircleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WarningCircleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/WarningCircle.d.ts:10
 

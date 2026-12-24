@@ -1,6 +1,6 @@
 # Variable: ChartPieSliceIcon
 
-&gt; `const` **ChartPieSliceIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ChartPieSliceIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ChartPieSlice.d.ts:10
 

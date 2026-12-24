@@ -1,6 +1,6 @@
 # Variable: RectangleIcon
 
-&gt; `const` **RectangleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **RectangleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Rectangle.d.ts:10
 

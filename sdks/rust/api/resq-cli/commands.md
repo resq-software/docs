@@ -6,7 +6,7 @@
 
 **Modules**
 
-- [`audit`](#audit) - Blockchain event auditing.
+- [`audit`](#audit) - Security and quality audit.
 - [`commit`](#commit) - AI-powered commit message generation.
 - [`completions`](#completions) - Shell-completion emitter (`resq completions <shell>`).
 - [`copyright`](#copyright) - Copyright header management.
@@ -24,11 +24,7 @@
 
 ## Module: audit
 
-Blockchain event auditing.
-Blockchain audit command.
-
-Queries Neo N3 and Solana blockchains for ResQ event records,
-providing audit trails for incident response and delivery verification.
+Security and quality audit.
 
 
 
@@ -104,7 +100,7 @@ Canonical git-hook templates embedded via `include_str!`.
 
 Both `resq dev install-hooks` (scaffolding) and `resq hooks doctor`
 (drift detection) read from this single source. The templates are kept
-in sync with &lt;https://github.com/resq-software/crates/tree/master/crates/resq-cli/templates/git-hooks>
+in sync with &lt;https://github.com/resq-software/dev>
 and the repo-local `.git-hooks/` — CI workflows in both repos enforce
 byte equality.
 

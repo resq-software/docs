@@ -1,8 +1,8 @@
 # Function: isValidEmail()
 
-&gt; **isValidEmail**(`email`): `email is Brand<string, "Email">`
+> **isValidEmail**(`email`): `email is Email`
 
-Defined in: [sanitize.ts:839](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L839)
+Defined in: [sanitize.ts:986](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L986)
 
 Validates if a string is a valid email address using Effect Schema.
 
@@ -19,6 +19,6 @@ The string to validate.
 
 ## Returns
 
-`email is Brand<string, "Email">`
+`email is Email`
 
 true if valid email, false otherwise.

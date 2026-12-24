@@ -37,6 +37,8 @@ Arguments for the `format` command.
 
 **Trait Implementations:**
 
+- **Debug**
+  - `fn fmt(self: &Self, f: & mut $crate::fmt::Formatter) -> $crate::fmt::Result`
 - **Args**
   - `fn group_id() -> Option<clap::Id>`
   - `fn augment_args<'b>(__clap_app: clap::Command) -> clap::Command`
@@ -49,8 +51,6 @@ Arguments for the `format` command.
 - **CommandFactory**
   - `fn command<'b>() -> clap::Command`
   - `fn command_for_update<'b>() -> clap::Command`
-- **Debug**
-  - `fn fmt(self: &Self, f: & mut $crate::fmt::Formatter) -> $crate::fmt::Result`
 
 
 
@@ -75,7 +75,7 @@ Outcome of a per-language format step.
 **Trait Implementations:**
 
 - **PartialEq**
-  - `fn eq(self: &Self, other: &FormatOutcome) -> bool`
+  - `fn eq(self: &Self, other: &Self) -> bool`
 - **Debug**
   - `fn fmt(self: &Self, f: & mut $crate::fmt::Formatter) -> $crate::fmt::Result`
 

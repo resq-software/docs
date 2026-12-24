@@ -1,6 +1,6 @@
 # Variable: TargetIcon
 
-&gt; `const` **TargetIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TargetIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Target.d.ts:10
 

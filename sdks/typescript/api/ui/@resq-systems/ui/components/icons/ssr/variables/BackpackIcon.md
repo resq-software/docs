@@ -1,6 +1,6 @@
 # Variable: BackpackIcon
 
-&gt; `const` **BackpackIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BackpackIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Backpack.d.ts:10
 

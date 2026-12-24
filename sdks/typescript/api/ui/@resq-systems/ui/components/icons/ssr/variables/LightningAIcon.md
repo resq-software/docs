@@ -1,6 +1,6 @@
 # Variable: LightningAIcon
 
-&gt; `const` **LightningAIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LightningAIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/LightningA.d.ts:10
 

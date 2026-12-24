@@ -1,6 +1,6 @@
 # Variable: DropSlashIcon
 
-&gt; `const` **DropSlashIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **DropSlashIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/DropSlash.d.ts:10
 

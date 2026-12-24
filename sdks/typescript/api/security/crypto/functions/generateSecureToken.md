@@ -1,8 +1,8 @@
 # Function: generateSecureToken()
 
-&gt; **generateSecureToken**(`length?`): `Brand`
+> **generateSecureToken**(`length?`): [`SecureToken`](../type-aliases/SecureToken)
 
-Defined in: [crypto.ts:278](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/crypto.ts#L278)
+Defined in: [crypto.ts:279](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/crypto.ts#L279)
 
 Generate a cryptographically random hex token suitable for session
 IDs, password-reset tokens, CSRF tokens, and similar single-use
@@ -21,7 +21,7 @@ Number of random *bytes* to draw as a PositiveInt
 
 ## Returns
 
-`Brand`
+[`SecureToken`](../type-aliases/SecureToken)
 
 A [SecureToken](../type-aliases/SecureToken): lowercase hex string of length `length * 2`.
 

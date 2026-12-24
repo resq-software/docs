@@ -1,8 +1,8 @@
 # Function: maxBy()
 
-&gt; **maxBy**\<`T`\>(`arr`, `fn`): `T` \| `undefined`
+> **maxBy**\<`T`\>(`arr`, `fn`): `T` \| `undefined`
 
-Defined in: [packages/helpers/src/utils/array.ts:200](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/array.ts#L200)
+Defined in: [packages/helpers/src/utils/array.ts:223](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/array.ts#L223)
 
 **`Internal`**
 

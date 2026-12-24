@@ -1,6 +1,6 @@
 # Variable: MouseMiddleClickIcon
 
-&gt; `const` **MouseMiddleClickIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MouseMiddleClickIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/MouseMiddleClick.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: LeafIcon
 
-&gt; `const` **LeafIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LeafIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Leaf.d.ts:10
 

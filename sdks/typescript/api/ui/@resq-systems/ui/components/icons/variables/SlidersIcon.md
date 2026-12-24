@@ -1,6 +1,6 @@
 # Variable: SlidersIcon
 
-&gt; `const` **SlidersIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SlidersIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Sliders.d.ts:10
 

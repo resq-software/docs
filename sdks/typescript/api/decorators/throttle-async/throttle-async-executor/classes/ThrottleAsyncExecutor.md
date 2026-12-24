@@ -1,14 +1,15 @@
 # Class: ThrottleAsyncExecutor\<D\>
 
-Defined in: [throttle-async/throttle-async-executor.ts:56](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/throttle-async/throttle-async-executor.ts#L56)
+Defined in: [throttle-async/throttle-async-executor.ts:58](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/throttle-async/throttle-async-executor.ts#L58)
 
 Manages the queue and execution of throttled async calls, ensuring at most a
 fixed number run concurrently and queuing the rest until a slot frees up.
 
 Queued calls dispatch in FIFO order; each slot is released once its call settles
 (resolve or reject), which drives the next dispatch. `parallelCalls` must be
-`>= 1` — the constructor does not validate it, and a value below `1` leaves
-`tryCall` unable to ever dispatch, so every queued call hangs.
+a positive integer (or `Infinity` for no limit); the constructor throws a
+`RangeError` otherwise, since a value below `1` (or `NaN`) could never dispatch
+and every queued call would hang.
 
 ## Example
 
@@ -42,9 +43,9 @@ The resolved type of the async method.
 
 ### Constructor
 
-&gt; **new ThrottleAsyncExecutor**\<`D`\>(`fun`, `parallelCalls`): `ThrottleAsyncExecutor`\<`D`\>
+> **new ThrottleAsyncExecutor**\<`D`\>(`fun`, `parallelCalls`): `ThrottleAsyncExecutor`\<`D`\>
 
-Defined in: [throttle-async/throttle-async-executor.ts:69](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/throttle-async/throttle-async-executor.ts#L69)
+Defined in: [throttle-async/throttle-async-executor.ts:73](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/throttle-async/throttle-async-executor.ts#L73)
 
 Create a new executor.
 
@@ -60,26 +61,32 @@ The async method to throttle.
 
 `number`
 
-Maximum number of concurrent calls allowed.
+Maximum number of concurrent calls allowed: a positive
+integer, or `Infinity` for no limit.
 
 #### Returns
 
 `ThrottleAsyncExecutor`\<`D`\>
 
+#### Throws
+
+When `parallelCalls` is `NaN`, below `1`, or fractional.
+
 ## Methods
 
 ### exec()
 
-&gt; **exec**(`context`, `args`): `Promise`\<`D`\>
+> **exec**(`context`, `args`): `Promise`\<`D`\>
 
-Defined in: [throttle-async/throttle-async-executor.ts:93](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/throttle-async/throttle-async-executor.ts#L93)
+Defined in: [throttle-async/throttle-async-executor.ts:107](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/throttle-async/throttle-async-executor.ts#L107)
 
 Queue a method call, executing it immediately if a slot is free or deferring
 it until one opens.
 
 Appends to the internal queue and may synchronously start the call; queued
 calls preserve FIFO order. The returned promise mirrors the method outcome —
-a thrown/rejected method rejects it with the same reason.
+a thrown/rejected method (including a synchronous throw before any
+promise exists) rejects it with the same reason, and its slot is always released.
 
 #### Parameters
 

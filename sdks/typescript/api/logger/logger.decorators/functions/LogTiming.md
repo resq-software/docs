@@ -1,8 +1,8 @@
 # Function: LogTiming()
 
-&gt; **LogTiming**(`options?`): `MethodDecorator`
+> **LogTiming**(`options?`): `MethodDecorator`
 
-Defined in: [logger.decorators.ts:136](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.decorators.ts#L136)
+Defined in: [logger.decorators.ts:137](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.decorators.ts#L137)
 
 Decorator that logs method execution time, useful for performance monitoring.
 A log is emitted only when the measured duration meets or exceeds

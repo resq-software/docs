@@ -1,6 +1,6 @@
 # Variable: CloudRainIcon
 
-&gt; `const` **CloudRainIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CloudRainIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CloudRain.d.ts:10
 

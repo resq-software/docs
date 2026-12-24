@@ -1,6 +1,6 @@
 # Variable: PackageIcon
 
-&gt; `const` **PackageIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PackageIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Package.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ArrowLineUpRightIcon
 
-&gt; `const` **ArrowLineUpRightIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ArrowLineUpRightIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ArrowLineUpRight.d.ts:10
 

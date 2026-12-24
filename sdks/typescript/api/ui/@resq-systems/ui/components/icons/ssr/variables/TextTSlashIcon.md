@@ -1,6 +1,6 @@
 # Variable: TextTSlashIcon
 
-&gt; `const` **TextTSlashIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TextTSlashIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TextTSlash.d.ts:10
 

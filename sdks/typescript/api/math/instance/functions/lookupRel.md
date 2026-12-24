@@ -1,8 +1,8 @@
 # Function: lookupRel()
 
-&gt; **lookupRel**(`key`): `RelImpl` \| `undefined`
+> **lookupRel**(`key`): `RelImpl` \| `undefined`
 
-Defined in: [packages/math/src/instance.ts:366](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/instance.ts#L366)
+Defined in: [packages/math/src/instance.ts:367](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/instance.ts#L367)
 
 Look up a relational operator implementation.
 

@@ -1,6 +1,6 @@
 # Variable: CityIcon
 
-&gt; `const` **CityIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CityIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/City.d.ts:10
 

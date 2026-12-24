@@ -1,6 +1,6 @@
 # Interface: PostHogProviderConfig
 
-Defined in: [index.ts:64](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/index.ts#L64)
+Defined in: [index.ts:76](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/index.ts#L76)
 
 PostHog provider credentials and init overrides. The `key` is the only
 required field; `host`/`uiHost` target non-default (EU or self-hosted)
@@ -11,9 +11,9 @@ regions and `options` is merged over the package defaults set in
 
 ### host?
 
-&gt; `optional` **host?**: `string`
+> `optional` **host?**: `string`
 
-Defined in: [index.ts:68](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/index.ts#L68)
+Defined in: [index.ts:80](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/index.ts#L80)
 
 Ingestion `api_host`; absence defaults to `https://us.i.posthog.com`. Set for EU or self-hosted regions.
 
@@ -21,9 +21,9 @@ Ingestion `api_host`; absence defaults to `https://us.i.posthog.com`. Set for EU
 
 ### key
 
-&gt; **key**: `string`
+> **key**: `string`
 
-Defined in: [index.ts:66](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/index.ts#L66)
+Defined in: [index.ts:78](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/index.ts#L78)
 
 PostHog project API key (`phc_…`). The only required field.
 
@@ -31,9 +31,9 @@ PostHog project API key (`phc_…`). The only required field.
 
 ### options?
 
-&gt; `optional` **options?**: `Partial`\<`PostHogConfig`\>
+> `optional` **options?**: `Partial`\<`PostHogConfig`\>
 
-Defined in: [index.ts:72](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/index.ts#L72)
+Defined in: [index.ts:84](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/index.ts#L84)
 
 Raw `posthog-js` init options merged *over* the package defaults, so a key set here wins.
 
@@ -41,8 +41,8 @@ Raw `posthog-js` init options merged *over* the package defaults, so a key set h
 
 ### uiHost?
 
-&gt; `optional` **uiHost?**: `string`
+> `optional` **uiHost?**: `string`
 
-Defined in: [index.ts:70](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/index.ts#L70)
+Defined in: [index.ts:82](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/index.ts#L82)
 
 PostHog app host for toolbar/session links; absence leaves PostHog's own default.

@@ -1,6 +1,6 @@
 # Variable: BatteryWarningIcon
 
-&gt; `const` **BatteryWarningIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BatteryWarningIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/BatteryWarning.d.ts:10
 

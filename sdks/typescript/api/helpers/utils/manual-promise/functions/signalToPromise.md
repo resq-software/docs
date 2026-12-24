@@ -1,8 +1,8 @@
 # Function: signalToPromise()
 
-&gt; **signalToPromise**(`signal`): `object`
+> **signalToPromise**(`signal`): `object`
 
-Defined in: [packages/helpers/src/utils/manual-promise.ts:116](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/manual-promise.ts#L116)
+Defined in: [packages/helpers/src/utils/manual-promise.ts:117](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/manual-promise.ts#L117)
 
 Bridge an AbortSignal to a promise that resolves when the signal
 aborts. Returns the `promise` plus a `dispose` callback that detaches the
@@ -24,7 +24,7 @@ If the signal is already aborted, the promise is already resolved and
 
 ### dispose
 
-&gt; **dispose**: () =&gt; `void`
+> **dispose**: () =&gt; `void`
 
 #### Returns
 
@@ -32,7 +32,7 @@ If the signal is already aborted, the promise is already resolved and
 
 ### promise
 
-&gt; **promise**: `Promise`\<`void`\>
+> **promise**: `Promise`\<`void`\>
 
 ## Example
 

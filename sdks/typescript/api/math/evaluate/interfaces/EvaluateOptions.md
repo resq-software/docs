@@ -1,6 +1,6 @@
 # Interface: EvaluateOptions
 
-Defined in: [packages/math/src/evaluate.ts:56](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/evaluate.ts#L56)
+Defined in: [packages/math/src/evaluate.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/evaluate.ts#L57)
 
 Options to configure execution boundaries and limits.
 
@@ -8,9 +8,9 @@ Options to configure execution boundaries and limits.
 
 ### maxDepth?
 
-&gt; `readonly` `optional` **maxDepth?**: `number`
+> `readonly` `optional` **maxDepth?**: `number`
 
-Defined in: [packages/math/src/evaluate.ts:58](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/evaluate.ts#L58)
+Defined in: [packages/math/src/evaluate.ts:59](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/evaluate.ts#L59)
 
 Maximum recursion depth before a [RecursionLimitError](../../error/classes/RecursionLimitError) is thrown. Defaults to 200.
 
@@ -18,8 +18,8 @@ Maximum recursion depth before a [RecursionLimitError](../../error/classes/Recur
 
 ### maxSteps?
 
-&gt; `readonly` `optional` **maxSteps?**: `number`
+> `readonly` `optional` **maxSteps?**: `number`
 
-Defined in: [packages/math/src/evaluate.ts:60](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/evaluate.ts#L60)
+Defined in: [packages/math/src/evaluate.ts:61](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/evaluate.ts#L61)
 
 Maximum evaluation steps before an [ExecutionLimitError](../../error/classes/ExecutionLimitError) is thrown. Defaults to 10000.

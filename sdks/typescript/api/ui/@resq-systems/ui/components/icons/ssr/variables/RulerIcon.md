@@ -1,6 +1,6 @@
 # Variable: RulerIcon
 
-&gt; `const` **RulerIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **RulerIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Ruler.d.ts:10
 

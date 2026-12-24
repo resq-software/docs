@@ -1,6 +1,6 @@
 # Variable: MouseScrollIcon
 
-&gt; `const` **MouseScrollIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MouseScrollIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/MouseScroll.d.ts:10
 

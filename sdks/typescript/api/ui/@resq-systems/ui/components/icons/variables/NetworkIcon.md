@@ -1,6 +1,6 @@
 # Variable: NetworkIcon
 
-&gt; `const` **NetworkIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **NetworkIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Network.d.ts:10
 

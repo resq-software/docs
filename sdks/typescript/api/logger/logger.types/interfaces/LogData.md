@@ -1,6 +1,6 @@
 # Interface: LogData
 
-Defined in: [logger.types.ts:38](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L38)
+Defined in: [logger.types.ts:39](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L39)
 
 Structured data attached to a log message — an open bag of key-value pairs.
 
@@ -12,6 +12,6 @@ caller-supplied `error` key collides with the one [Logger.error](../../logger/cl
 
 ## Indexable
 
-&gt; \[`key`: `string`\]: `unknown`
+> \[`key`: `string`\]: `unknown`
 
 Arbitrary key-value pairs to include in the log.

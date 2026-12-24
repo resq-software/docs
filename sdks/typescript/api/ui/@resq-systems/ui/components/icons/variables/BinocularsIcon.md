@@ -1,6 +1,6 @@
 # Variable: BinocularsIcon
 
-&gt; `const` **BinocularsIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BinocularsIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Binoculars.d.ts:10
 

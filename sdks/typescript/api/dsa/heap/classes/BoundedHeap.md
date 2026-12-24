@@ -1,6 +1,6 @@
 # Class: BoundedHeap\<T\>
 
-Defined in: [heap.ts:52](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/heap.ts#L52)
+Defined in: [heap.ts:53](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/heap.ts#L53)
 
 Fixed-capacity max-heap that keeps the **N smallest** items by `distance`.
 
@@ -34,9 +34,9 @@ Element type; must expose a numeric `distance` field.
 
 ### Constructor
 
-&gt; **new BoundedHeap**\<`T`\>(`limit`): `BoundedHeap`\<`T`\>
+> **new BoundedHeap**\<`T`\>(`limit`): `BoundedHeap`\<`T`\>
 
-Defined in: [heap.ts:65](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/heap.ts#L65)
+Defined in: [heap.ts:66](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/heap.ts#L66)
 
 #### Parameters
 
@@ -58,9 +58,9 @@ Maximum number of items to retain. Once full, new
 
 ### limit
 
-&gt; `readonly` **limit**: `number`
+> `readonly` **limit**: `number`
 
-Defined in: [heap.ts:56](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/heap.ts#L56)
+Defined in: [heap.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/heap.ts#L57)
 
 Maximum number of elements the heap will retain.
 
@@ -70,9 +70,9 @@ Maximum number of elements the heap will retain.
 
 #### Get Signature
 
-&gt; **get** **size**(): `number`
+> **get** **size**(): `number`
 
-Defined in: [heap.ts:104](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/heap.ts#L104)
+Defined in: [heap.ts:105](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/heap.ts#L105)
 
 Current number of retained elements (≤ `limit`).
 
@@ -84,9 +84,9 @@ Current number of retained elements (≤ `limit`).
 
 ### insert()
 
-&gt; **insert**(`entry`): `void`
+> **insert**(`entry`): `void`
 
-Defined in: [heap.ts:76](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/heap.ts#L76)
+Defined in: [heap.ts:77](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/heap.ts#L77)
 
 Insert a candidate. If the heap is below capacity, the entry is added
 unconditionally. Otherwise the entry replaces the current worst-kept
@@ -108,9 +108,9 @@ Time complexity: `O(log limit)`.
 
 ### peek()
 
-&gt; **peek**(): `T` \| `undefined`
+> **peek**(): `T` \| `undefined`
 
-Defined in: [heap.ts:91](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/heap.ts#L91)
+Defined in: [heap.ts:92](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/heap.ts#L92)
 
 #### Returns
 
@@ -124,9 +124,9 @@ The element with the **largest** retained distance, or
 
 ### toSorted()
 
-&gt; **toSorted**(): `T`[]
+> **toSorted**(): `T`[]
 
-Defined in: [heap.ts:99](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/heap.ts#L99)
+Defined in: [heap.ts:100](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/heap.ts#L100)
 
 #### Returns
 

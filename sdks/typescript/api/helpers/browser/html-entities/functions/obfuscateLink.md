@@ -1,8 +1,8 @@
 # Function: obfuscateLink()
 
-&gt; **obfuscateLink**(`opts`): [`ObfuscatedLink`](../interfaces/ObfuscatedLink)
+> **obfuscateLink**(`opts`): [`ObfuscatedLink`](../interfaces/ObfuscatedLink)
 
-Defined in: [packages/helpers/src/browser/html-entities.ts:97](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/browser/html-entities.ts#L97)
+Defined in: [packages/helpers/src/browser/html-entities.ts:142](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/browser/html-entities.ts#L142)
 
 Obfuscates and encodes a contact hyperlink (such as mailto or tel).
 
@@ -52,8 +52,7 @@ If required fields are missing or invalid.
 
 ## See
 
- - https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#security_and_privacy
- - https://github.com/resq-software/npm
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#security_and_privacy
 
 ## Example
 

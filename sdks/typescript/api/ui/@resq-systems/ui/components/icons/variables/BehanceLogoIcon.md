@@ -1,6 +1,6 @@
 # Variable: BehanceLogoIcon
 
-&gt; `const` **BehanceLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BehanceLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/BehanceLogo.d.ts:10
 

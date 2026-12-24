@@ -1,6 +1,6 @@
 # Variable: ShoppingCartSimpleIcon
 
-&gt; `const` **ShoppingCartSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ShoppingCartSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ShoppingCartSimple.d.ts:10
 

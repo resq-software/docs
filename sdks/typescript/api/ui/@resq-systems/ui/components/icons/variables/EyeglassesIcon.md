@@ -1,6 +1,6 @@
 # Variable: EyeglassesIcon
 
-&gt; `const` **EyeglassesIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **EyeglassesIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Eyeglasses.d.ts:10
 

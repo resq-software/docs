@@ -1,6 +1,6 @@
 # Variable: ProjectorScreenIcon
 
-&gt; `const` **ProjectorScreenIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ProjectorScreenIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ProjectorScreen.d.ts:10
 

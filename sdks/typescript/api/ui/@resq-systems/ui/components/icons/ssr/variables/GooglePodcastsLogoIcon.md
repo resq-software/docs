@@ -1,6 +1,6 @@
 # Variable: GooglePodcastsLogoIcon
 
-&gt; `const` **GooglePodcastsLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GooglePodcastsLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/GooglePodcastsLogo.d.ts:10
 

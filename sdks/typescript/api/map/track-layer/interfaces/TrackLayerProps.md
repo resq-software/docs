@@ -1,14 +1,14 @@
 # Interface: TrackLayerProps
 
-Defined in: [track-layer.tsx:34](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/track-layer.tsx#L34)
+Defined in: [track-layer.tsx:35](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/track-layer.tsx#L35)
 
 ## Properties
 
 ### color?
 
-&gt; `optional` **color?**: `string`
+> `optional` **color?**: `string`
 
-Defined in: [track-layer.tsx:40](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/track-layer.tsx#L40)
+Defined in: [track-layer.tsx:41](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/track-layer.tsx#L41)
 
 Line colour (default amber).
 
@@ -16,9 +16,9 @@ Line colour (default amber).
 
 ### id
 
-&gt; **id**: `string`
+> **id**: `string`
 
-Defined in: [track-layer.tsx:36](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/track-layer.tsx#L36)
+Defined in: [track-layer.tsx:37](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/track-layer.tsx#L37)
 
 Unique id — the source/layer ids are derived from it.
 
@@ -26,9 +26,9 @@ Unique id — the source/layer ids are derived from it.
 
 ### points
 
-&gt; **points**: readonly [`LngLat`](../../track/interfaces/LngLat)[]
+> **points**: readonly [`LngLat`](../../track/interfaces/LngLat)[]
 
-Defined in: [track-layer.tsx:38](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/track-layer.tsx#L38)
+Defined in: [track-layer.tsx:39](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/track-layer.tsx#L39)
 
 Ordered positions, oldest to newest.
 
@@ -36,8 +36,8 @@ Ordered positions, oldest to newest.
 
 ### width?
 
-&gt; `optional` **width?**: `number`
+> `optional` **width?**: `number`
 
-Defined in: [track-layer.tsx:42](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/track-layer.tsx#L42)
+Defined in: [track-layer.tsx:43](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/track-layer.tsx#L43)
 
 Line width in px (default 2).

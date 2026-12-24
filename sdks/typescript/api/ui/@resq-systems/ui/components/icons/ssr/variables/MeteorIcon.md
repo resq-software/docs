@@ -1,6 +1,6 @@
 # Variable: MeteorIcon
 
-&gt; `const` **MeteorIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MeteorIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Meteor.d.ts:10
 

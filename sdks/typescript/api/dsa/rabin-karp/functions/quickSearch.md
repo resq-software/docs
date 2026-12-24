@@ -1,8 +1,8 @@
 # Function: quickSearch()
 
-&gt; **quickSearch**(`text`, `pattern`, `caseInsensitive?`): `number`[]
+> **quickSearch**(`text`, `pattern`, `caseInsensitive?`): `number`[]
 
-Defined in: [rabin-karp.ts:572](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L572)
+Defined in: [rabin-karp.ts:598](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L598)
 
 Convenience wrapper around [RabinKarp.search](../classes/RabinKarp#search) for simple one-off
 lookups that only need match positions.

@@ -1,6 +1,6 @@
 # Variable: EarSlashIcon
 
-&gt; `const` **EarSlashIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **EarSlashIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/EarSlash.d.ts:10
 

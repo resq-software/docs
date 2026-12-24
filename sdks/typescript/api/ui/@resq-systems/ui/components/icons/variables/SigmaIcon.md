@@ -1,6 +1,6 @@
 # Variable: SigmaIcon
 
-&gt; `const` **SigmaIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SigmaIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Sigma.d.ts:10
 

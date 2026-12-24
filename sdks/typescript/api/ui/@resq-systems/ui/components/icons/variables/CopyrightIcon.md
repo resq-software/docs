@@ -1,6 +1,6 @@
 # Variable: CopyrightIcon
 
-&gt; `const` **CopyrightIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CopyrightIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Copyright.d.ts:10
 

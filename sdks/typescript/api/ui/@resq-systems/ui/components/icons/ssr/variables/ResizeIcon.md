@@ -1,6 +1,6 @@
 # Variable: ResizeIcon
 
-&gt; `const` **ResizeIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ResizeIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Resize.d.ts:10
 

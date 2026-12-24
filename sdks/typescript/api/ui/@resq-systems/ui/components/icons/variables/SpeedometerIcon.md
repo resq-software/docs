@@ -1,6 +1,6 @@
 # Variable: SpeedometerIcon
 
-&gt; `const` **SpeedometerIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SpeedometerIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Speedometer.d.ts:10
 

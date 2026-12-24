@@ -1,6 +1,6 @@
 # Variable: ArrowsSplitIcon
 
-&gt; `const` **ArrowsSplitIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ArrowsSplitIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ArrowsSplit.d.ts:10
 

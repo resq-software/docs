@@ -1,8 +1,8 @@
 # Function: modulate()
 
-&gt; **modulate**(`value`, `rangeA`, `rangeB`, `clamp?`): `number`
+> **modulate**(`value`, `rangeA`, `rangeB`, `clamp?`): `number`
 
-Defined in: [packages/math/src/utils.ts:121](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/utils.ts#L121)
+Defined in: [packages/math/src/utils.ts:122](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/utils.ts#L122)
 
 Remap a value from an input range onto an output range.
 

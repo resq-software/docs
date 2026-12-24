@@ -1,8 +1,8 @@
 # Function: safeStringify()
 
-&gt; **safeStringify**(`obj`, `sensitiveKeys?`, `indent?`): `string`
+> **safeStringify**(`obj`, `sensitiveKeys?`, `indent?`): `string`
 
-Defined in: [sanitize.ts:796](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L796)
+Defined in: [sanitize.ts:943](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L943)
 
 Creates a safe string representation of an object for logging,
 automatically redacting sensitive fields.
@@ -39,10 +39,6 @@ JSON indentation (default: 2).
 
 A JSON string with sensitive values redacted, or the sentinel
   `"[Unable to stringify object]"` when serialization fails.
-
-## Compliance
-
-NIST 800-53 AU-3 (Content of Audit Records)
 
 ## Example
 

@@ -1,6 +1,6 @@
 # Variable: PhoneSlashIcon
 
-&gt; `const` **PhoneSlashIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PhoneSlashIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PhoneSlash.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ShrimpIcon
 
-&gt; `const` **ShrimpIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ShrimpIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Shrimp.d.ts:10
 

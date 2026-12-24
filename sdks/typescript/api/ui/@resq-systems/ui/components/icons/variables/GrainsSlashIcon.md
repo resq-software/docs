@@ -1,6 +1,6 @@
 # Variable: GrainsSlashIcon
 
-&gt; `const` **GrainsSlashIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GrainsSlashIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GrainsSlash.d.ts:10
 

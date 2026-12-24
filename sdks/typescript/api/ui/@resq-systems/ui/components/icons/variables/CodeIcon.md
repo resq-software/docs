@@ -1,6 +1,6 @@
 # Variable: CodeIcon
 
-&gt; `const` **CodeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CodeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Code.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: FramerLogoIcon
 
-&gt; `const` **FramerLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FramerLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FramerLogo.d.ts:10
 

@@ -1,8 +1,8 @@
 # Function: recover()
 
-&gt; **recover**\<`T`, `E1`, `E2`\>(`fn`): (`result`) =&gt; `Result`\<`T`, `E2`\>
+> **recover**\<`T`, `E1`, `E2`\>(`fn`): (`result`) =&gt; `Result`\<`T`, `E2`\>
 
-Defined in: [packages/helpers/src/helpers.ts:340](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/helpers.ts#L340)
+Defined in: [packages/helpers/src/helpers.ts:341](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/helpers.ts#L341)
 
 Curried error-recovery combinator. Applies `fn` to the error of a
 Failure, optionally lifting the pipeline back to a `Success`

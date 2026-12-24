@@ -1,6 +1,6 @@
 # Variable: XCircleIcon
 
-&gt; `const` **XCircleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **XCircleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/XCircle.d.ts:10
 

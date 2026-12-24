@@ -1,6 +1,6 @@
 # Variable: PercentIcon
 
-&gt; `const` **PercentIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PercentIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Percent.d.ts:10
 

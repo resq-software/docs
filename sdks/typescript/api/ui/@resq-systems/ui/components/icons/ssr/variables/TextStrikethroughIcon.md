@@ -1,6 +1,6 @@
 # Variable: TextStrikethroughIcon
 
-&gt; `const` **TextStrikethroughIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TextStrikethroughIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TextStrikethrough.d.ts:10
 

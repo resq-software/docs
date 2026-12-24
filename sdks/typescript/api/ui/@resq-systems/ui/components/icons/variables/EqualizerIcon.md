@@ -1,6 +1,6 @@
 # Variable: EqualizerIcon
 
-&gt; `const` **EqualizerIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **EqualizerIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Equalizer.d.ts:10
 

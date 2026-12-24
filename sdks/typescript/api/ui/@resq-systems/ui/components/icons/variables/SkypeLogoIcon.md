@@ -1,6 +1,6 @@
 # Variable: SkypeLogoIcon
 
-&gt; `const` **SkypeLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SkypeLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SkypeLogo.d.ts:10
 

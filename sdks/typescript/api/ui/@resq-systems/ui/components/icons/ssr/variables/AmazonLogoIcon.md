@@ -1,6 +1,6 @@
 # Variable: AmazonLogoIcon
 
-&gt; `const` **AmazonLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **AmazonLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/AmazonLogo.d.ts:10
 

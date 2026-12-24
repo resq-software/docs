@@ -1,6 +1,6 @@
 # Variable: ChargingStationIcon
 
-&gt; `const` **ChargingStationIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ChargingStationIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ChargingStation.d.ts:10
 

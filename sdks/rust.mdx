@@ -1,129 +1,211 @@
 ---
 title: "Rust SDK"
-description: "Install the unified resq CLI, its seven TUI tools, or call the API directly with reqwest."
+description: "Install the resq CLI and use the resq-dsa library, with runnable examples."
 ---
 
 The ResQ Rust workspace at
-[`resq-software/crates`](https://github.com/resq-software/crates) is a
-ten-crate workspace containing the unified `resq` CLI, seven TUI tools,
-a shared TUI library, and `resq-dsa` (`no_std`).
+[`resq-software/crates`](https://github.com/resq-software/crates) publishes a
+command-line tool, terminal (TUI) tools, and libraries on crates.io.
 
-| Crate | Role |
-|-------|------|
-| `resq` | Unified CLI entrypoint |
-| `resq-health` | TUI: service health |
-| `resq-deploy` | TUI: deployment workflow |
-| `resq-logs` | TUI: log inspection |
-| `resq-perf` | TUI: performance metrics |
-| `resq-flame` | TUI: flamegraph viewer |
-| `resq-bin` | TUI: binary inspector |
-| `resq-clean` | TUI: cleanup helper |
-| `resq-tui` | Shared TUI library |
-| `resq-dsa` | `no_std` data structures |
+| Crate | Installs | Role |
+|-------|----------|------|
+| `resq-cli` | `resq` binary | Developer command-line tool |
+| `resq-dsa` | Library | Data structures, usable without `std` in part |
+| `resq-bin` | `resq-bin` binary | Binary and machine-code inspector |
+| `resq-clean` | `resq-clean` binary | Removes files that `.gitignore` excludes |
+| `resq-flame` | `resq-flame` binary | CPU flame graph generator |
+| `resq-perf` | `resq-perf` binary | Dashboard for a JSON status URL |
+| `resq-tui` | Library | Shared terminal UI components |
+| `resq-ai` | Library | One interface to Anthropic, OpenAI, and Google Gemini APIs, used by `resq commit` |
 
-<Note>
-  See the
-  [README](https://github.com/resq-software/crates#readme) for the
-  authoritative crate list and CLI reference.
-</Note>
+The crates declare no minimum supported Rust version. Use a current stable
+toolchain.
 
 ## Install the CLI
 
-<CodeGroup>
-  ```bash cargo
-  cargo install resq
-  ```
+```bash
+cargo install resq-cli
+```
 
-  ```bash brew
-  brew install resq-software/tap/resq
-  ```
+Run `resq --help` to list subcommands, and `resq <command> --help` for the
+options of one command.
 
-  ```bash bootstrap
-  curl -sf https://get.resq.software | sh
-  ```
-</CodeGroup>
+## Scan for secrets
 
-After install, run `resq --help` to discover subcommands.
+Scan the current directory, or only your staged changes:
 
-## Use the no_std utilities
+```bash
+resq scan secrets
+resq scan secrets --staged
+```
+
+The command exits with status 1 when it finds a potential secret. Add
+`--history` to scan past commits too. The scan matches known patterns, so a
+clean result does not prove that a repository holds no secrets.
+
+## Audit dependencies
+
+```bash
+resq scan audit --root . --skip-npm --skip-react
+```
+
+This runs OSV Scanner, which you install separately. Without the two `--skip`
+flags, the command also runs its npm and React passes. See
+`resq scan audit --help`.
+
+## Check formatting and headers
+
+Both commands report problems without rewriting files:
+
+```bash
+resq format --check --language rust
+resq scan copyright --check main.rs
+```
+
+`resq format` needs the formatter for each language, for example `rustfmt`.
+Each command exits with status 1 when it finds a problem.
+
+## Manage git hooks
+
+Run these inside a git repository:
+
+```bash
+resq hooks install
+resq hooks status
+resq hooks doctor
+resq hooks update
+```
+
+`install` writes hooks to `.git-hooks/` and sets `core.hooksPath`. `status`
+prints one line, `doctor` reports drift, and `update` rewrites the installed
+hooks while keeping your `local-*` files.
+
+<Warning>
+  These hooks enforce ResQ repository conventions. The pre-commit hook runs
+  `resq pre-commit`, which **adds a "ResQ Systems, Inc." Apache-2.0 header to
+  source files that you commit**. Do not install them in a project that you
+  license differently.
+</Warning>
+
+## Use the TUI tools
+
+Install each tool from its own crate:
+
+```bash
+cargo install resq-bin
+resq-bin --file target/debug/dsa-demo --plain --no-disasm
+```
+
+Replace the path with any binary. The example path is the `dsa-demo` program
+from the next section, so run it in that project after `cargo run`. Drop
+`--plain` to open the interactive view.
+
+None of these tools asks for elevated privileges:
+
+- `resq-bin` reads the files you point it at.
+- `resq-clean` deletes files. Every entry starts selected, so run
+  `resq-clean --dry-run` first.
+- `resq-flame` records profiles only from a service that offers the HTTP
+  profile endpoint it expects. The other targets in its menu are not
+  implemented.
+- `resq-perf` polls the status URL that you pass, which must return the JSON
+  shape in its README.
+
+<Note>
+  `resq tui` runs these tools through `cargo run`, so it works only inside a
+  checkout of `resq-software/crates`. Elsewhere, run the binaries directly.
+</Note>
+
+## Use `resq-dsa`
+
+```bash
+cargo new dsa-demo
+cd dsa-demo
+```
+
+Add the dependency:
 
 ```toml
 # Cargo.toml
 [dependencies]
-# Replace 0.1 with the current published version from crates.io.
+resq-dsa = "0.1"
+```
+
+Replace `src/main.rs`, then run it with `cargo run`:
+
+```rust
+use resq_dsa::bloom::BloomFilter;
+use resq_dsa::graph::Graph;
+use resq_dsa::trie::Trie;
+
+fn main() {
+    let mut graph = Graph::<&str>::new();
+    graph.add_edge("depot", "bridge", 2);
+    graph.add_edge("depot", "school", 5);
+    graph.add_edge("bridge", "school", 1);
+    graph.add_edge("school", "shelter", 3);
+    println!("{:?}", graph.dijkstra(&"depot", &"shelter"));
+
+    let mut seen = BloomFilter::new(1_000, 0.01);
+    seen.add("report-17");
+    println!("{} {}", seen.has("report-17"), seen.has("report-99"));
+
+    let mut trie = Trie::new();
+    for word in ["alarm", "alert", "bravo"] {
+        trie.insert(word);
+    }
+    let mut matches = trie.starts_with("al");
+    matches.sort();
+    println!("{matches:?}");
+}
+```
+
+```text Output
+Some((["depot", "bridge", "school", "shelter"], 6))
+true false
+["alarm", "alert"]
+```
+
+A Bloom filter can report false positives, but never false negatives.
+
+### Without the standard library
+
+Disable default features to build with `core` and `alloc` only:
+
+```toml
+# Cargo.toml
+[dependencies]
 resq-dsa = { version = "0.1", default-features = false }
 ```
 
-`resq-dsa` is `no_std` by default and works in embedded contexts.
-
-## Call the API directly
-
-For ad-hoc Rust clients, use `reqwest` and `serde_json`:
-
-```toml
-# Cargo.toml
-[dependencies]
-anyhow = "1"
-reqwest = { version = "0.12", features = ["json"] }
-serde   = { version = "1", features = ["derive"] }
-serde_json = "1"
-tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
-```
+The `bloom`, `count_min`, and `heap` modules remain. The `graph` and `trie`
+modules need the `std` feature.
 
 ```rust
-use serde::Deserialize;
+#![no_std]
+extern crate alloc;
 
-#[derive(Deserialize)]
-struct LoginResponse {
-    token: String,
-    expires_at: i64,
-}
+use alloc::vec::Vec;
+use resq_dsa::heap::BoundedHeap;
 
-#[tokio::main]
-async fn main() -> anyhow::Result<()> {
-    let username = std::env::var("RESQ_USERNAME")?;
-    let password = std::env::var("RESQ_PASSWORD")?;
-
-    let client = reqwest::Client::new();
-
-    let LoginResponse { token, expires_at } = client
-        .post("https://api.resq.software/login")
-        .json(&serde_json::json!({
-            "username": username,
-            "password": password,
-        }))
-        .send()
-        .await?
-        .error_for_status()?
-        .json()
-        .await?;
-
-    let evidence: serde_json::Value = client
-        .get("https://api.resq.software/evidence")
-        .bearer_auth(&token)
-        .query(&[("limit", "50")])
-        .send()
-        .await?
-        .error_for_status()?
-        .json()
-        .await?;
-
-    println!("token expires at {expires_at}");
-    println!("{}", serde_json::to_string_pretty(&evidence)?);
-    Ok(())
+pub fn three_smallest(readings: &[u32]) -> Vec<u32> {
+    let mut heap = BoundedHeap::new(3, |x: &u32| f64::from(*x));
+    for &reading in readings {
+        heap.insert(reading);
+    }
+    heap.to_sorted().into_iter().copied().collect()
 }
 ```
 
-`expires_at` is Unix seconds. See [Authentication](/authentication) and
-[Errors](/errors) for handling guidance.
+For the input `[9, 4, 7, 1, 8]`, the function returns `[1, 4, 7]`.
 
 ## Next
 
 <CardGroup cols={2}>
-  <Card title="API reference" icon="code" href="/api-reference/introduction">
-    Full endpoint catalog.
-  </Card>
   <Card title="Other SDKs" icon="rocket" href="/sdks">
     TypeScript, Python, .NET, and more.
+  </Card>
+  <Card title="SDK changelog" icon="list" href="/changelog">
+    Released versions, newest first.
   </Card>
 </CardGroup>

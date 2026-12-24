@@ -1,6 +1,6 @@
 # Variable: SnowflakeIcon
 
-&gt; `const` **SnowflakeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SnowflakeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Snowflake.d.ts:10
 

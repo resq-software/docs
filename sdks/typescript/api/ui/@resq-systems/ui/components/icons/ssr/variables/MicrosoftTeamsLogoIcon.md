@@ -1,6 +1,6 @@
 # Variable: MicrosoftTeamsLogoIcon
 
-&gt; `const` **MicrosoftTeamsLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MicrosoftTeamsLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/MicrosoftTeamsLogo.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: CarrotIcon
 
-&gt; `const` **CarrotIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CarrotIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Carrot.d.ts:10
 

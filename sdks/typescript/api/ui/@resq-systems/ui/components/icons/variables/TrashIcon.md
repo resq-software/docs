@@ -1,6 +1,6 @@
 # Variable: TrashIcon
 
-&gt; `const` **TrashIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TrashIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Trash.d.ts:10
 

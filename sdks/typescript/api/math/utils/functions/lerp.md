@@ -1,8 +1,8 @@
 # Function: lerp()
 
-&gt; **lerp**(`a`, `b`, `t`): `number`
+> **lerp**(`a`, `b`, `t`): `number`
 
-Defined in: [packages/math/src/utils.ts:37](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/utils.ts#L37)
+Defined in: [packages/math/src/utils.ts:38](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/utils.ts#L38)
 
 Linearly interpolate between two values.
 

@@ -1,7 +1,7 @@
 {
   "name": "ResQ Docs",
   "short_name": "ResQ Docs",
-  "description": "Operations manual for ResQ Tactical OS — the decentralized kinetic operating system for autonomous disaster response.",
+  "description": "Documentation for ResQ's open-source SDKs and developer tools.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
@@ -84,10 +84,10 @@
   ],
   "shortcuts": [
     {
-      "name": "API reference",
-      "short_name": "APIs",
-      "url": "/api-reference/introduction",
-      "description": "Infrastructure and Coordination APIs — auto-generated from OpenAPI specs.",
+      "name": "SDKs",
+      "short_name": "SDKs",
+      "url": "/sdks",
+      "description": "Open-source ResQ SDKs for TypeScript, Python, Rust, .NET and C++.",
       "icons": [
         {
           "src": "/pwa/android/android-launchericon-96-96.png",

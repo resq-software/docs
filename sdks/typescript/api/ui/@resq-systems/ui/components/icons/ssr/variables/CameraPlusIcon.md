@@ -1,6 +1,6 @@
 # Variable: CameraPlusIcon
 
-&gt; `const` **CameraPlusIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CameraPlusIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CameraPlus.d.ts:10
 

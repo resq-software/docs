@@ -1,6 +1,6 @@
 # Class: Queue\<T\>
 
-Defined in: [\_utils.ts:85](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/_utils.ts#L85)
+Defined in: [\_utils.ts:205](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/_utils.ts#L205)
 
 A minimal linked-list FIFO queue with O(1) enqueue and dequeue.
 
@@ -14,7 +14,7 @@ A minimal linked-list FIFO queue with O(1) enqueue and dequeue.
 
 ### Constructor
 
-&gt; **new Queue**\<`T`\>(): `Queue`\<`T`\>
+> **new Queue**\<`T`\>(): `Queue`\<`T`\>
 
 #### Returns
 
@@ -24,9 +24,9 @@ A minimal linked-list FIFO queue with O(1) enqueue and dequeue.
 
 ### dequeue()
 
-&gt; **dequeue**(): `T` \| `null`
+> **dequeue**(): `T` \| `null`
 
-Defined in: [\_utils.ts:132](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/_utils.ts#L132)
+Defined in: [\_utils.ts:252](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/_utils.ts#L252)
 
 Remove and return the item at the head of the queue.
 
@@ -45,9 +45,9 @@ The dequeued item, or `null` when the queue is empty.
 
 ### enqueue()
 
-&gt; **enqueue**(`item`): `void`
+> **enqueue**(`item`): `void`
 
-Defined in: [\_utils.ts:108](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/_utils.ts#L108)
+Defined in: [\_utils.ts:228](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/_utils.ts#L228)
 
 Append an item to the tail of the queue.
 
@@ -70,9 +70,9 @@ The value to enqueue.
 
 ### getSize()
 
-&gt; **getSize**(): `number`
+> **getSize**(): `number`
 
-Defined in: [\_utils.ts:91](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/_utils.ts#L91)
+Defined in: [\_utils.ts:211](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/_utils.ts#L211)
 
 Return the number of queued items.
 
@@ -84,9 +84,9 @@ Return the number of queued items.
 
 ### isEmpty()
 
-&gt; **isEmpty**(): `boolean`
+> **isEmpty**(): `boolean`
 
-Defined in: [\_utils.ts:96](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/_utils.ts#L96)
+Defined in: [\_utils.ts:216](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/_utils.ts#L216)
 
 Return `true` when the queue holds no items.
 

@@ -1,6 +1,6 @@
 # Interface: Vertex\<T, M\>
 
-Defined in: [graph.ts:58](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L58)
+Defined in: [graph.ts:60](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L60)
 
 Vertex with adjacency list.
 
@@ -22,9 +22,9 @@ Shape of the optional structured metadata (see [Edge](./Edge)).
 
 ### edges
 
-&gt; **edges**: [`Edge`](./Edge)\<`T`, `M`\>[]
+> **edges**: [`Edge`](./Edge)\<`T`, `M`\>[]
 
-Defined in: [graph.ts:62](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L62)
+Defined in: [graph.ts:64](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L64)
 
 Outgoing edges
 
@@ -32,9 +32,9 @@ Outgoing edges
 
 ### metadata?
 
-&gt; `optional` **metadata?**: `M`
+> `optional` **metadata?**: `M`
 
-Defined in: [graph.ts:64](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L64)
+Defined in: [graph.ts:66](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L66)
 
 Optional vertex metadata, typed as `M`.
 
@@ -42,8 +42,8 @@ Optional vertex metadata, typed as `M`.
 
 ### value
 
-&gt; **value**: `T`
+> **value**: `T`
 
-Defined in: [graph.ts:60](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L60)
+Defined in: [graph.ts:62](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L62)
 
 Vertex value/id

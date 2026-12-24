@@ -1,6 +1,6 @@
 # Variable: InvoiceIcon
 
-&gt; `const` **InvoiceIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **InvoiceIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Invoice.d.ts:10
 

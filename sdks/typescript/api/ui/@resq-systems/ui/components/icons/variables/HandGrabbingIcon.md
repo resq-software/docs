@@ -1,6 +1,6 @@
 # Variable: HandGrabbingIcon
 
-&gt; `const` **HandGrabbingIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HandGrabbingIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/HandGrabbing.d.ts:10
 

@@ -1,6 +1,6 @@
 # Class: PriorityQueue\<T\>
 
-Defined in: [priority-queue.ts:125](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L125)
+Defined in: [priority-queue.ts:126](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L126)
 
 Priority queue implemented as a binary heap.
 
@@ -43,9 +43,9 @@ Type of elements in the queue
 
 ### Constructor
 
-&gt; **new PriorityQueue**\<`T`\>(...`args`): `PriorityQueue`\<`T`\>
+> **new PriorityQueue**\<`T`\>(...`args`): `PriorityQueue`\<`T`\>
 
-Defined in: [priority-queue.ts:136](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L136)
+Defined in: [priority-queue.ts:137](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L137)
 
 Creates a new priority queue.
 
@@ -69,9 +69,9 @@ If options validation fails.
 
 #### Get Signature
 
-&gt; **get** **isEmpty**(): `boolean`
+> **get** **isEmpty**(): `boolean`
 
-Defined in: [priority-queue.ts:174](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L174)
+Defined in: [priority-queue.ts:175](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L175)
 
 Whether the queue currently holds no elements.
 
@@ -85,9 +85,9 @@ Whether the queue currently holds no elements.
 
 #### Get Signature
 
-&gt; **get** **size**(): `number`
+> **get** **size**(): `number`
 
-Defined in: [priority-queue.ts:167](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L167)
+Defined in: [priority-queue.ts:168](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L168)
 
 Returns the number of elements in the queue.
 
@@ -99,9 +99,9 @@ Returns the number of elements in the queue.
 
 ### clear()
 
-&gt; **clear**(): `void`
+> **clear**(): `void`
 
-Defined in: [priority-queue.ts:324](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L324)
+Defined in: [priority-queue.ts:325](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L325)
 
 Removes all elements from the queue.
 
@@ -113,9 +113,9 @@ Removes all elements from the queue.
 
 ### contains()
 
-&gt; **contains**(`element`, `equalsFn?`): `boolean`
+> **contains**(`element`, `equalsFn?`): `boolean`
 
-Defined in: [priority-queue.ts:278](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L278)
+Defined in: [priority-queue.ts:279](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L279)
 
 Checks whether an element exists in the queue. Linear scan, `O(n)`.
 
@@ -143,9 +143,9 @@ Equality predicate. Defaults to strict `===`.
 
 ### dequeue()
 
-&gt; **dequeue**(): `T` \| `undefined`
+> **dequeue**(): `T` \| `undefined`
 
-Defined in: [priority-queue.ts:209](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L209)
+Defined in: [priority-queue.ts:210](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L210)
 
 Removes and returns the highest-priority element.
 
@@ -160,9 +160,9 @@ The highest-priority element, or `undefined` if the queue is
 
 ### drain()
 
-&gt; **drain**(): `T`[]
+> **drain**(): `T`[]
 
-Defined in: [priority-queue.ts:288](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L288)
+Defined in: [priority-queue.ts:289](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L289)
 
 Removes and returns all elements in priority order, emptying the queue.
 
@@ -176,9 +176,9 @@ The elements in priority order.
 
 ### enqueue()
 
-&gt; **enqueue**(`element`): `this`
+> **enqueue**(`element`): `this`
 
-Defined in: [priority-queue.ts:184](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L184)
+Defined in: [priority-queue.ts:185](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L185)
 
 Adds an element to the queue, restoring the heap invariant.
 
@@ -200,9 +200,9 @@ This queue, for chaining.
 
 ### enqueueAll()
 
-&gt; **enqueueAll**(`elements`): `this`
+> **enqueueAll**(`elements`): `this`
 
-Defined in: [priority-queue.ts:196](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L196)
+Defined in: [priority-queue.ts:197](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L197)
 
 Adds multiple elements to the queue.
 
@@ -224,9 +224,9 @@ This queue, for chaining.
 
 ### getStats()
 
-&gt; **getStats**(): [`PriorityQueueStats`](../interfaces/PriorityQueueStats)
+> **getStats**(): [`PriorityQueueStats`](../interfaces/PriorityQueueStats)
 
-Defined in: [priority-queue.ts:333](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L333)
+Defined in: [priority-queue.ts:334](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L334)
 
 Snapshot of queue statistics (size, capacity, emptiness).
 
@@ -240,9 +240,9 @@ The current [PriorityQueueStats](../interfaces/PriorityQueueStats).
 
 ### peek()
 
-&gt; **peek**(): `T` \| `undefined`
+> **peek**(): `T` \| `undefined`
 
-Defined in: [priority-queue.ts:231](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L231)
+Defined in: [priority-queue.ts:232](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L232)
 
 Returns the highest-priority element without removing it.
 
@@ -257,9 +257,9 @@ The highest-priority element, or `undefined` if the queue is
 
 ### remove()
 
-&gt; **remove**(`element`, `equalsFn?`): `boolean`
+> **remove**(`element`, `equalsFn?`): `boolean`
 
-Defined in: [priority-queue.ts:242](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L242)
+Defined in: [priority-queue.ts:243](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L243)
 
 Removes a specific element from the queue, wherever it sits in the heap.
 
@@ -287,9 +287,9 @@ Equality predicate. Defaults to strict `===`.
 
 ### toArray()
 
-&gt; **toArray**(): `T`[]
+> **toArray**(): `T`[]
 
-Defined in: [priority-queue.ts:307](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L307)
+Defined in: [priority-queue.ts:308](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L308)
 
 Returns a shallow copy of the elements without draining the queue.
 
@@ -306,9 +306,9 @@ A copy of the internal array.
 
 ### toSortedArray()
 
-&gt; **toSortedArray**(): `T`[]
+> **toSortedArray**(): `T`[]
 
-Defined in: [priority-queue.ts:316](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L316)
+Defined in: [priority-queue.ts:317](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L317)
 
 Returns the elements in priority order without modifying the queue.
 
@@ -322,9 +322,9 @@ The elements in priority order.
 
 ### updatePriority()
 
-&gt; **updatePriority**(`oldElement`, `newElement`, `equalsFn?`): `boolean`
+> **updatePriority**(`oldElement`, `newElement`, `equalsFn?`): `boolean`
 
-Defined in: [priority-queue.ts:263](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L263)
+Defined in: [priority-queue.ts:264](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L264)
 
 Updates an element's priority by removing it and re-inserting its
 replacement.
@@ -359,9 +359,9 @@ Equality predicate used to locate `oldElement`.
 
 ### from()
 
-&gt; `static` **from**\<`T`\>(`elements`, ...`args`): `PriorityQueue`\<`T`\>
+> `static` **from**\<`T`\>(`elements`, ...`args`): `PriorityQueue`\<`T`\>
 
-Defined in: [priority-queue.ts:349](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L349)
+Defined in: [priority-queue.ts:350](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L350)
 
 Creates a new priority queue pre-loaded with the given elements.
 

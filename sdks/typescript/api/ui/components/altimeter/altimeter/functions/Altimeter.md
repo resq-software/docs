@@ -1,8 +1,8 @@
 # Function: Altimeter()
 
-&gt; **Altimeter**(`__namedParameters`): `Element`
+> **Altimeter**(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/altimeter/altimeter.tsx:150](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/altimeter/altimeter.tsx#L150)
+Defined in: [packages/ui/src/components/altimeter/altimeter.tsx:161](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/altimeter/altimeter.tsx#L161)
 
 Two-hand sensitive altimeter.
 

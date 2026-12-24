@@ -1,6 +1,6 @@
 # Variable: MailboxIcon
 
-&gt; `const` **MailboxIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MailboxIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Mailbox.d.ts:10
 

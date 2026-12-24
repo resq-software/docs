@@ -1,8 +1,8 @@
 # Function: IncidentAlertEmail()
 
-&gt; **IncidentAlertEmail**(`__namedParameters`): `Element`
+> **IncidentAlertEmail**(`__namedParameters`): `Element`
 
-Defined in: [packages/email-templates/src/emails/incident-alert.tsx:37](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/incident-alert.tsx#L37)
+Defined in: [packages/email-templates/src/emails/incident-alert.tsx:38](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/incident-alert.tsx#L38)
 
 Incident / dispatch alert for ResQ Systems disaster-response operators.
 
@@ -12,7 +12,7 @@ Incident / dispatch alert for ResQ Systems disaster-response operators.
 
 #### dashboardUrl
 
-`string` = `"https://app.resq.software/incidents"`
+`string`
 
 #### detectedAt?
 

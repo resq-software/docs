@@ -1,6 +1,6 @@
 # Variable: GradientIcon
 
-&gt; `const` **GradientIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GradientIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Gradient.d.ts:10
 

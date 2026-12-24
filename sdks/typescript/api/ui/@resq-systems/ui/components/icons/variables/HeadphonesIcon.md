@@ -1,6 +1,6 @@
 # Variable: HeadphonesIcon
 
-&gt; `const` **HeadphonesIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HeadphonesIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Headphones.d.ts:10
 

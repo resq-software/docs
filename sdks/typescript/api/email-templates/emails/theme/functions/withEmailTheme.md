@@ -1,8 +1,8 @@
 # Function: withEmailTheme()
 
-&gt; **withEmailTheme**(`element`, `override?`): `ReactElement`
+> **withEmailTheme**(`element`, `override?`): `ReactElement`
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:196](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L196)
+Defined in: [packages/email-templates/src/emails/theme.tsx:278](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L278)
 
 Wrap an element so it renders against a theme override (used by `renderEmail`).
 Returns the element unchanged when there is no override, so the default theme

@@ -1,8 +1,8 @@
 # Type Alias: Overwrite\<T, U\>
 
-&gt; **Overwrite**\<`T`, `U`\> = `Omit`\<`T`, keyof `U`\> & `U`
+> **Overwrite**\<`T`, `U`\> = `Omit`\<`T`, keyof `U`\> & `U`
 
-Defined in: [packages/ui/src/components/picture/types.ts:34](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/picture/types.ts#L34)
+Defined in: [packages/ui/src/components/picture/types.ts:34](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/picture/types.ts#L34)
 
 `T` with any keys also present in `U` replaced by `U`'s versions.
 

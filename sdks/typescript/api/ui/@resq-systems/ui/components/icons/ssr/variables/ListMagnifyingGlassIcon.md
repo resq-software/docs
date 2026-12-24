@@ -1,6 +1,6 @@
 # Variable: ListMagnifyingGlassIcon
 
-&gt; `const` **ListMagnifyingGlassIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ListMagnifyingGlassIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ListMagnifyingGlass.d.ts:10
 

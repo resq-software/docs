@@ -1,6 +1,6 @@
 # Variable: CheckerboardIcon
 
-&gt; `const` **CheckerboardIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CheckerboardIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Checkerboard.d.ts:10
 

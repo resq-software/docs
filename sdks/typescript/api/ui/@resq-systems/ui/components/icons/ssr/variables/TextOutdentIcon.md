@@ -1,6 +1,6 @@
 # Variable: TextOutdentIcon
 
-&gt; `const` **TextOutdentIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TextOutdentIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TextOutdent.d.ts:10
 

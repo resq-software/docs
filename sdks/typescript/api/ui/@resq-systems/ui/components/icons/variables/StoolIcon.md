@@ -1,6 +1,6 @@
 # Variable: StoolIcon
 
-&gt; `const` **StoolIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **StoolIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Stool.d.ts:10
 

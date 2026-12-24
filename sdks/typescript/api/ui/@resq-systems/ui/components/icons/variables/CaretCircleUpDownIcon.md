@@ -1,6 +1,6 @@
 # Variable: CaretCircleUpDownIcon
 
-&gt; `const` **CaretCircleUpDownIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CaretCircleUpDownIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CaretCircleUpDown.d.ts:10
 

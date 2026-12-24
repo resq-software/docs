@@ -1,6 +1,6 @@
 # Variable: TreeIcon
 
-&gt; `const` **TreeIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TreeIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Tree.d.ts:10
 

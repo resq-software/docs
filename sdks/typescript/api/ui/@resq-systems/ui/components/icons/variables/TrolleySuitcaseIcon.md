@@ -1,6 +1,6 @@
 # Variable: TrolleySuitcaseIcon
 
-&gt; `const` **TrolleySuitcaseIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TrolleySuitcaseIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TrolleySuitcase.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: RoadHorizonIcon
 
-&gt; `const` **RoadHorizonIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **RoadHorizonIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/RoadHorizon.d.ts:10
 

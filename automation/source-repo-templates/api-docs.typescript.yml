@@ -14,14 +14,18 @@
 name: api-docs
 
 on:
-  push:
-    # Tag convention in resq-software/npm is "@<scope>/<pkg>@v*"
-    # (driven by changesets). The packages moved from the @resq-sw scope
-    # to @resq-systems in July 2026; match both so the docs sync keeps
-    # firing across the rename and for any package release in the monorepo.
-    tags:
-      - '@resq-systems/*@v*'
-      - '@resq-sw/*@v*'
+  # Why not a tag trigger: the real tags look like
+  # "@resq-systems/<pkg>@1.2.3" (no "v"), and release.yml creates them with
+  # GITHUB_TOKEN. GitHub starts no workflow runs for events made with
+  # GITHUB_TOKEN, so a tag or release trigger never fires. workflow_run does,
+  # and it fires once per Release run, however many packages that run
+  # published. Release runs on every push to master, so the `gate` job skips
+  # runs that left no package tag on their commit. Use workflow_dispatch to
+  # regenerate by hand (for example if master moved while Release was running).
+  workflow_run: # zizmor: ignore[dangerous-triggers] -- gated to tagged commits from a push to this repo's master
+    workflows: [Release]
+    types: [completed]
+    branches: [master]
   workflow_dispatch:
     inputs:
       ref:
@@ -32,19 +36,49 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  # Always cancel an in-flight run when a newer trigger arrives.
-  # Each run rewrites the same auto/typescript-api-<ref> branch in
-  # the docs repo, so two concurrent runs would race on the force
-  # push and could leave the docs PR pointing at stale typedoc
-  # output.
-  group: api-docs-${{ github.ref }}
-  cancel-in-progress: true
-
 jobs:
+  gate:
+    # Only a push-triggered Release run of this repository may continue.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.event == 'push' &&
+       github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      released: ${{ steps.tags.outputs.released }}
+    steps:
+      - name: Check for package tags on the released commit
+        id: tags
+        # Tags, not the run conclusion, decide: a Release run can publish and
+        # then fail in a later job.
+        env:
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          set -euo pipefail
+          released=true
+          if [ -n "$HEAD_SHA" ]; then
+            tags="$(git ls-remote --tags "$REPO_URL")"
+            if ! awk -v sha="$HEAD_SHA" '$1 == sha && $2 ~ /^refs\/tags\/@resq-systems\// { found = 1 } END { exit !found }' <<< "$tags"; then
+              released=false
+            fi
+          fi
+          echo "released=$released" >> "$GITHUB_OUTPUT"
+
   generate:
+    needs: gate
+    if: needs.gate.outputs.released == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
+
+    # Job-level on purpose: a Release run that published nothing skips this job
+    # and so cannot cancel a generation already in flight. Every generation
+    # rewrites the whole reference on one docs branch, so only the newest may
+    # finish.
+    concurrency:
+      group: api-docs
+      cancel-in-progress: true
 
     env:
       OUTPUT_DIR: generated-docs
@@ -75,8 +109,6 @@ jobs:
         # Single source of truth for the ref this run documents.
         # workflow_dispatch can pass an alternate ref via inputs.ref;
         # fall back to github.ref_name (already stripped of refs/...).
-        # DOCS_REF_SLUG is branch-safe for use in PR/branch names
-        # (`@resq-systems/ui@v0.35.6` → `resq-systems-ui-v0.35.6`).
         #
         # The ref is routed through env: instead of being inlined via
         # ${{ }}. Inlining at template-expansion time would interpolate
@@ -90,24 +122,23 @@ jobs:
           raw="$REF_RAW"
           raw="${raw#refs/tags/}"
           raw="${raw#refs/heads/}"
-          slug="${raw//\//-}"
-          slug="${slug//\@/}"
           {
             echo "DOCS_REF_NAME=$raw"
-            echo "DOCS_REF_SLUG=$slug"
           } >> "$GITHUB_ENV"
 
       - name: Checkout source repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ inputs.ref || github.ref }}
+          ref: ${{ inputs.ref || github.event.workflow_run.head_sha || github.sha }}
+          # Full history and tags, to read each package at its release tag.
+          fetch-depth: 0
           persist-credentials: false
 
       - name: Setup Bun
         uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
         with:
           bun-version: latest
-          # This job runs on release tags and opens a cross-repo PR using
+          # This job runs after releases and opens a cross-repo PR using
           # DOCS_REPO_PR_TOKEN, so it is a privileged context. Disable
           # setup-bun's default dependency cache: a cache populated by a
           # less-trusted run must not be restorable here (zizmor
@@ -118,10 +149,90 @@ jobs:
       - name: Install workspace deps
         run: bun install --frozen-lockfile
 
+      - name: Pin each package to its release tag
+        # The pages must describe what you can install. Master can be ahead of
+        # the last release without a version bump, so when the manifest version
+        # is the published one, read the package from its release tag. Otherwise
+        # keep the checked-out ref, and the banner says so.
+        run: |
+          set -euo pipefail
+          refs="$RUNNER_TEMP/package-refs.tsv"
+          : > "$refs"
+          for pkg in $PUBLIC_PACKAGES; do
+            name=$(node -p "require('./packages/$pkg/package.json').name")
+            version=$(node -p "require('./packages/$pkg/package.json').version")
+            published=$(npm view "$name" version)
+            ref="$(git rev-parse HEAD)"
+            if [ "$published" = "$version" ] \
+              && git rev-parse -q --verify "refs/tags/$name@$version^{commit}" >/dev/null; then
+              ref="$name@$version"
+              git restore --source="refs/tags/$ref" --worktree -- "packages/$pkg"
+            fi
+            printf '%s\t%s\n' "$pkg" "$ref" >> "$refs"
+          done
+          cat "$refs"
+
+      - name: Build workspace packages
+        # Packages import types from each other through their built
+        # declarations. Without a build those resolve to `any` in the reference
+        # (for example the type guards helpers re-exports from types). Runs
+        # before the brand removal, which other packages' builds depend on.
+        run: bun --filter './packages/*' build
+
+      - name: Document the constants package as design tokens only
+        # Drop the brand module and its re-export, so TypeDoc renders the
+        # design tokens only. Other packages derive string types from that
+        # module, so widen its built declaration to `string`: their pages then
+        # show the types. "Check the generated tree" below enforces this.
+        run: |
+          set -euo pipefail
+          src=packages/constants/src
+          node -e '
+            const text = require("node:fs").readFileSync("packages/constants/src/brand.ts", "utf8");
+            const code = text.replace(/\/\*[\s\S]*?\*\/|^\s*\/\/.*$/gm, "");
+            const values = [...code.matchAll(/"([^"]+)"/g)]
+              .map((m) => m[1])
+              .filter((v) => v !== "ResQ Systems" && !v.startsWith("https://github.com/"));
+            if (values.length < 5) throw new Error("brand.ts changed shape; update this step");
+            console.log(values.join("\n"));
+          ' > "$RUNNER_TEMP/brand-literals.txt"
+          test -f packages/constants/lib/brand.d.ts
+          sed -E -i '/^[[:space:]]*(\/\*|\*)/!s/"[^"]*"/string/g' packages/constants/lib/brand.d.ts
+          sed -i -E \
+            -e '/^export .*from "\.\/brand(\.js)?";?$/d' \
+            -e 's/re-exports the design tokens and brand/re-exports the design tokens,/' \
+            -e 's/identity constants, so consumers can import everything/so you can import everything/' \
+            "$src/index.ts"
+          rm -f "$src/brand.ts"
+
+      - name: Rewrite example values in source comments
+        # Rename the example tier values in one analytics usage example. The
+        # types are unchanged. Remove this step once the source is fixed.
+        run: |
+          set -euo pipefail
+          # The quotes are literal text in the source file, not shell quoting.
+          # shellcheck disable=SC2016
+          f=packages/analytics/src/index.ts
+          sed -E -i '/briefing_requested/s/"[a-z]+" \| "[a-z]+"/"standard" | "priority"/' "$f"
+          grep -q 'briefing_requested.*"standard" | "priority"' "$f"
+
+      - name: Install TypeDoc outside the workspace
+        # The workspace overrides `typescript` to 7.x, which has no compiler API
+        # that TypeDoc can load. Installing TypeDoc inside a package therefore
+        # crashes. Keep the generator and a supported TypeScript in their own
+        # directory.
+        run: |
+          set -euo pipefail
+          tool="$RUNNER_TEMP/typedoc-tool"
+          mkdir -p "$tool"
+          cd "$tool"
+          echo '{"private":true}' > package.json
+          bun add typedoc@0.28 typedoc-plugin-markdown@4 typescript@~6.0
+          echo "TYPEDOC=$tool/node_modules/.bin/typedoc" >> "$GITHUB_ENV"
+
       - name: Generate per-package TypeDoc output
-        # Loop over every public package, install typedoc + the
-        # markdown plugin scoped to that package, generate docs, and
-        # move the output into OUTPUT_DIR/<pkg>/.
+        # Loop over every public package, generate docs, and move the
+        # output into OUTPUT_DIR/<pkg>/.
         #
         # Any package that fails to generate aborts the whole run.
         # This is deliberate: the "Sync generated MDX" step clears
@@ -132,12 +243,10 @@ jobs:
         # that silently removes a package. Mirrors the dotnet and
         # python templates, which already abort on any missing unit.
         #
-        # NOTE on @latest pinning: pinning to a specific typedoc
-        # major and a separate plugin major drifts apart over time
-        # because the plugin's CategoryRouter import follows typedoc
-        # minor versions. Installing the plugin first forces bun to
-        # resolve typedoc to a peer-compatible version, then nudging
-        # typedoc up keeps it on the latest the plugin allows.
+        # Why the extra options: `excludeTags` drops the @compliance NIST tags,
+        # which would render as "Compliance" sections (the other entries are
+        # TypeDoc's defaults, which setting the option replaces). Type tests and
+        # generated doctests are not public API.
         run: |
           set -euo pipefail
           mkdir -p "$OUTPUT_DIR"
@@ -163,7 +272,19 @@ jobs:
               "**/*.stories.ts",
               "**/*.stories.tsx",
               "**/*.spec.ts",
-              "**/*.spec.tsx"
+              "**/*.spec.tsx",
+              "**/*.test-d.ts",
+              "**/__generated__/**"
+            ],
+            "excludeTags": [
+              "@override",
+              "@virtual",
+              "@privateRemarks",
+              "@satisfies",
+              "@overload",
+              "@inline",
+              "@inlineType",
+              "@compliance"
             ],
             "out": "generated-docs",
             "readme": "none",
@@ -187,10 +308,11 @@ jobs:
             cp "$tmp_cfg" "$pkg_dir/typedoc.docs-site.json"
             if (
               cd "$pkg_dir"
-              bun add --dev typedoc-plugin-markdown@latest >/dev/null
-              bun add --dev typedoc@latest >/dev/null
               rm -rf generated-docs
-              bunx typedoc --options typedoc.docs-site.json
+              # gitRevision: source links must point at the ref the package was
+              # read from, or their line numbers drift.
+              ref=$(awk -F '\t' -v p="$pkg" '$1 == p { print $2 }' "$RUNNER_TEMP/package-refs.tsv")
+              "$TYPEDOC" --options typedoc.docs-site.json --gitRevision "$ref"
             ); then
               mkdir -p "$OUTPUT_DIR/$pkg"
               cp -R "$pkg_dir/generated-docs/." "$OUTPUT_DIR/$pkg/"
@@ -242,10 +364,9 @@ jobs:
       - name: Inject per-package version banners
         # Each `<pkg>/index.md` (the package landing page) gets a
         # banner showing the version from packages/<pkg>/package.json
-        # and the source ref, matching the pattern used by the .NET
+        # and the ref the package was read from, matching the pattern used by the .NET
         # and Python templates. Inserted after the file's first H1.
         env:
-          PKG_REF: ${{ env.DOCS_REF_NAME }}
           GH_REPO: ${{ github.repository }}
         run: |
           python3 - <<'PY'
@@ -254,7 +375,11 @@ jobs:
           import pathlib
           import re
 
-          ref_name = os.environ.get("PKG_REF", "main")
+          refs_file = pathlib.Path(os.environ["RUNNER_TEMP"]) / "package-refs.tsv"
+          refs = dict(
+              line.split("\t", 1)
+              for line in refs_file.read_text(encoding="utf-8").splitlines()
+          )
           repo = os.environ.get("GH_REPO", "")
           out = pathlib.Path(os.environ["OUTPUT_DIR"])
 
@@ -273,12 +398,16 @@ jobs:
                       ).get("version", "unknown")
                   except json.JSONDecodeError:
                       pass
+              ref_name = refs[pkg_dir.name]
               banner = (
                   f"> **Version:** `v{version}` · **Ref:** `{ref_name}` · "
                   f"**Source:** [`{repo}`](https://github.com/{repo})\n\n"
               )
               text = landing.read_text(encoding="utf-8")
-              h1 = re.match(r"(# [^\n]+\n+)", text)
+              # search, not match: TypeDoc's breadcrumb precedes the H1 at this
+              # point. A banner put above the H1 is deleted by the breadcrumb
+              # strip below.
+              h1 = re.search(r"^(# [^\n]+\n+)", text, re.MULTILINE)
               if h1:
                   text = text[: h1.end()] + banner + text[h1.end():]
               else:
@@ -378,6 +507,10 @@ jobs:
         # Drop everything before the first "# " heading on each file
         # (typedoc emits exactly one top-level heading per page).
         # Files without a heading are left untouched.
+        # Also cut "Defined in" labels back to packages/ or node_modules/, so
+        # they do not show the runner's file layout. TypeDoc's basePath options
+        # cannot do this: they also rename every module page.
+        # Last, omit default values that are ResQ site URLs.
         working-directory: ${{ env.OUTPUT_DIR }}
         run: |
           find . -type f -name '*.md' -print0 | while IFS= read -r -d '' f; do
@@ -385,6 +518,10 @@ jobs:
               awk '/^# / { found=1 } found { print }' "$f" > "$f.tmp" \
                 && mv "$f.tmp" "$f"
             fi
+            sed -E -i 's#^(Defined in: \[?)[^][ ]*(packages/|node\\?_modules/)#\1\2#' "$f"
+            # The backtick is literal Markdown, not a shell substitution.
+            # shellcheck disable=SC2016
+            sed -E -i 's# = `"https://[a-z]+\.resq\.software[^"]*"`##' "$f"
           done
 
       - name: Escape MDX-hostile characters outside code regions (MDX safety)
@@ -424,6 +561,10 @@ jobs:
                     out = out "&#125;"
                   } else if (!in_inline_code && prev != "\\" && c == "<") {
                     out = out "&lt;"
+                  } else if (c == ">" && out ~ /^[ \t]*$/) {
+                    # A ">" that opens a line is a Markdown blockquote marker.
+                    # Escaping it prints a literal ">" instead of the quote.
+                    out = out c
                   } else if (!in_inline_code && prev != "\\" && c == ">") {
                     out = out "&gt;"
                   } else {
@@ -447,7 +588,6 @@ jobs:
         # ids; the splice registers `sdks/typescript/api/README` as
         # the language sub-group's first page.
         env:
-          PKG_REF: ${{ env.DOCS_REF_NAME }}
           GH_REPO: ${{ github.repository }}
         run: |
           python3 - <<'PY' > "$OUTPUT_DIR/README.mdx"
@@ -455,7 +595,6 @@ jobs:
           import os
           import pathlib
 
-          ref_name = os.environ.get("PKG_REF", "main")
           repo = os.environ.get("GH_REPO", "")
           out = pathlib.Path(os.environ["OUTPUT_DIR"])
 
@@ -482,8 +621,8 @@ jobs:
           print()
           print(
               f"Auto-generated reference for "
-              f"[`{repo}`](https://github.com/{repo}) "
-              f"at ref `{ref_name}`."
+              f"[`{repo}`](https://github.com/{repo}). "
+              f"Each package page names the ref it comes from."
           )
           print()
           print("## Packages")
@@ -492,7 +631,12 @@ jobs:
               if not pkg_dir.is_dir():
                   continue
               name, version = read_manifest(pkg_dir.name)
-              print(f"- `{name}` — `v{version}`")
+              label = f"`{name}`"
+              for landing in ("index/index", "index"):
+                  if (pkg_dir / f"{landing}.md").is_file():
+                      label = f"[{label}](./{pkg_dir.name}/{landing})"
+                      break
+              print(f"- {label}: `v{version}`")
           PY
 
       - name: Build pages index
@@ -508,6 +652,63 @@ jobs:
             | sort > _pages.txt
           jq -R -s 'split("\n") | map(select(length > 0))' _pages.txt > _pages.json
           rm _pages.txt
+
+      - name: Check the generated tree
+        # Fails on a page, nav entry, or link for the constants brand module, on
+        # one of its literals in any file, on a link to a ResQ site that is not
+        # listed below, and on a landing page without a version banner.
+        # `types/brand` (branded types) is unrelated and allowed.
+        working-directory: ${{ env.OUTPUT_DIR }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import pathlib
+          import posixpath
+          import re
+
+          SITES = {"docs", "research", "send", "status", "viz"}
+          literals = [
+              v.lower()
+              for v in (pathlib.Path(os.environ["RUNNER_TEMP"]) / "brand-literals.txt")
+              .read_text(encoding="utf-8")
+              .splitlines()
+              if v
+          ]
+
+          def is_brand(path: str) -> bool:
+              parts = path.split("/")
+              return parts[0] == "constants" and any(
+                  p.split(".")[0].lower() == "brand" for p in parts[1:]
+              )
+
+          bad = []
+          for f in pathlib.Path(".").rglob("*"):
+              rel = f.as_posix()
+              if is_brand(rel):
+                  bad.append(f"page: {rel}")
+              if not f.is_file():
+                  continue
+              text = f.read_text(encoding="utf-8")
+              bad.extend(f"literal: {rel}" for v in literals if v in text.lower())
+              hosts = set(re.findall(r"([a-z0-9-]+)\.resq\.software", text.lower()))
+              bad.extend(f"site: {rel} -> {h}" for h in sorted(hosts - SITES))
+              if rel == "_pages.json":
+                  targets = [("", t) for t in re.findall(r'"([^"]+)"', text)]
+              else:
+                  targets = [
+                      (posixpath.dirname(rel), t)
+                      for t in re.findall(r"\]\(([^)#\s]+)", text)
+                      if ":" not in t
+                  ]
+              for base, target in targets:
+                  if is_brand(posixpath.normpath(posixpath.join(base, target))):
+                      bad.append(f"link: {rel} -> {target}")
+          for landing in pathlib.Path(".").glob("*/index.md"):
+              if "**Version:**" not in landing.read_text(encoding="utf-8"):
+                  bad.append(f"no version banner: {landing}")
+          if bad:
+              raise SystemExit("output check failed:\n" + "\n".join(bad))
+          PY
 
       - name: Checkout docs repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -624,7 +825,7 @@ jobs:
           PYINNER
 
       - name: Open PR in docs repo
-        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
           path: docs-checkout
           token: ${{ secrets.DOCS_REPO_PR_TOKEN }}
@@ -645,7 +846,7 @@ jobs:
             Regenerated files under `sdks/typescript/api/`. One
             sub-directory per `@resq-systems/*` package. Review the diff
             for unintended exports and merge to publish.
-          branch: auto/typescript-api-${{ env.DOCS_REF_SLUG }}
+          branch: auto/typescript-api
           base: main
           delete-branch: true
           add-paths: |

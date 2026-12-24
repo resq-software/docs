@@ -1,6 +1,6 @@
 # Variable: MoonIcon
 
-&gt; `const` **MoonIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MoonIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Moon.d.ts:10
 

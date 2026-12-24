@@ -1,6 +1,6 @@
 # Variable: BellSimpleIcon
 
-&gt; `const` **BellSimpleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BellSimpleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/BellSimple.d.ts:10
 

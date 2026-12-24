@@ -1,6 +1,6 @@
 # Variable: TextItalicIcon
 
-&gt; `const` **TextItalicIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TextItalicIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TextItalic.d.ts:10
 

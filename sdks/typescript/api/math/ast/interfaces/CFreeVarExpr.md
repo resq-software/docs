@@ -1,6 +1,6 @@
 # Interface: CFreeVarExpr
 
-Defined in: [packages/math/src/ast.ts:174](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L174)
+Defined in: [packages/math/src/ast.ts:175](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L175)
 
 Free variable resolved from the evaluation environment by name.
 
@@ -8,14 +8,14 @@ Free variable resolved from the evaluation environment by name.
 
 ### kind
 
-&gt; `readonly` **kind**: `"free_var"`
+> `readonly` **kind**: `"free_var"`
 
-Defined in: [packages/math/src/ast.ts:175](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L175)
+Defined in: [packages/math/src/ast.ts:176](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L176)
 
 ***
 
 ### name
 
-&gt; `readonly` **name**: `string`
+> `readonly` **name**: `string`
 
-Defined in: [packages/math/src/ast.ts:176](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L176)
+Defined in: [packages/math/src/ast.ts:177](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L177)

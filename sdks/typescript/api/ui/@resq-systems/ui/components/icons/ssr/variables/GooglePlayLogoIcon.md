@@ -1,6 +1,6 @@
 # Variable: GooglePlayLogoIcon
 
-&gt; `const` **GooglePlayLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GooglePlayLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/GooglePlayLogo.d.ts:10
 

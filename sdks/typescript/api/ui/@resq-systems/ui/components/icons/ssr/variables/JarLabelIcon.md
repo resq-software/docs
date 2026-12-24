@@ -1,6 +1,6 @@
 # Variable: JarLabelIcon
 
-&gt; `const` **JarLabelIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **JarLabelIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/JarLabel.d.ts:10
 

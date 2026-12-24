@@ -1,6 +1,6 @@
 # Variable: RepeatOnceIcon
 
-&gt; `const` **RepeatOnceIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **RepeatOnceIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/RepeatOnce.d.ts:10
 

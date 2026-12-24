@@ -1,6 +1,6 @@
 # Variable: SpeakerSimpleSlashIcon
 
-&gt; `const` **SpeakerSimpleSlashIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SpeakerSimpleSlashIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SpeakerSimpleSlash.d.ts:10
 

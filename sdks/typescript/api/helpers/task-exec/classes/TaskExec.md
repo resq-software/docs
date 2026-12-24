@@ -1,6 +1,6 @@
 # Class: TaskExec
 
-Defined in: [packages/helpers/src/task-exec.ts:48](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/task-exec.ts#L48)
+Defined in: [packages/helpers/src/task-exec.ts:56](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/task-exec.ts#L56)
 
 Earliest-deadline-first task scheduler backed by a binary heap.
 
@@ -23,11 +23,20 @@ sched.exec(() => log("now"), 0);     // runs immediately
 sched.exec(() => report(), 60_000);  // run in ~60s
 ```
 
+## See
+
+[\`@resq-systems/types/order\`](https://www.npmjs.com/package/@resq-systems/types)
+  — the heap's `compareFn` is a loose `(a, b) => number` subtraction
+  comparator, which is what `@resq-systems/dsa`'s `CompareFn<T>` asks for and
+  is deliberately left as is. If it ever needs to become a typed `Order<T>`,
+  `fromCompare` is the sanctioned normalizer — it clamps any numeric result to
+  `-1 | 0 | 1` and maps `NaN` to `0`.
+
 ## Constructors
 
 ### Constructor
 
-&gt; **new TaskExec**(): `TaskExec`
+> **new TaskExec**(): `TaskExec`
 
 #### Returns
 
@@ -37,9 +46,9 @@ sched.exec(() => report(), 60_000);  // run in ~60s
 
 ### exec()
 
-&gt; **exec**(`func`, `ttl`): `void`
+> **exec**(`func`, `ttl`): `void`
 
-Defined in: [packages/helpers/src/task-exec.ts:71](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/task-exec.ts#L71)
+Defined in: [packages/helpers/src/task-exec.ts:81](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/task-exec.ts#L81)
 
 Schedule a callback to run no sooner than `ttl` milliseconds from
 now. Multiple tasks can be queued; each fires at its own deadline.
@@ -54,11 +63,13 @@ this is an effectful call tied to the event loop and the clock.
 () =&gt; `unknown`
 
 Callback to run; receives no arguments. Return value
-  is ignored. A synchronous throw bubbles out of the timer callback
-  (per `setTimeout` semantics) **before** the scheduler re-arms — so
-  the timer is left un-armed and any still-queued tasks stay pending
-  until the next `exec` call re-arms it. Keep task bodies
-  self-guarding if later tasks must still fire.
+  is ignored. A synchronous throw still bubbles out of the timer
+  callback (per `setTimeout` semantics, so it surfaces as an uncaught
+  exception), but the scheduler re-arms for the remaining queued tasks
+  first, so one faulty task never strands the others, provided the host
+  keeps running. With default Node exception handling the process exits
+  before the next timer fires; install an `uncaughtException` handler if
+  the remaining tasks must still run.
 
 ##### ttl
 

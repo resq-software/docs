@@ -1,15 +1,10 @@
-# Function: validateSafeName()
+# ~~Function: validateSafeName()~~
 
-&gt; **validateSafeName**(`input`): `boolean`
+> **validateSafeName**(`input`): `boolean`
 
-Defined in: [validators.ts:609](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L609)
+Defined in: [validators.ts:1120](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L1120)
 
-Refinement for human name fields. More permissive than
-[validateSafeText](./validateSafeText) — allows international letters,
-combining marks, hyphens, apostrophes, and spaces — but still
-rejects HTML/SQL/NoSQL injection patterns and homoglyph forgeries.
-
-Suitable for first/last/full-name inputs in registration forms.
+Validate a human name field.
 
 ## Parameters
 
@@ -17,9 +12,17 @@ Suitable for first/last/full-name inputs in registration forms.
 
 `string`
 
+Candidate name.
+
 ## Returns
 
 `boolean`
 
-`true` when the name passes both the threat detectors and
-  the name-shape regex.
+`true` when the value is a plausible name.
+
+## Deprecated
+
+Renamed to [validatePersonName](./validatePersonName). The old name implied a general
+  "safe name" check and was implemented as one, running injection and homoglyph
+  detectors against people's names. Behaviour now matches
+  [validatePersonName](./validatePersonName).

@@ -1,6 +1,6 @@
 # Variable: JoystickIcon
 
-&gt; `const` **JoystickIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **JoystickIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Joystick.d.ts:10
 

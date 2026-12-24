@@ -1,6 +1,6 @@
 # Variable: VideoConferenceIcon
 
-&gt; `const` **VideoConferenceIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **VideoConferenceIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/VideoConference.d.ts:10
 

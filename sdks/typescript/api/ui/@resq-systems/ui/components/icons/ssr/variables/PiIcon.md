@@ -1,6 +1,6 @@
 # Variable: PiIcon
 
-&gt; `const` **PiIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PiIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Pi.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: FactoryIcon
 
-&gt; `const` **FactoryIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FactoryIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Factory.d.ts:10
 

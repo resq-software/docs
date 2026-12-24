@@ -1,6 +1,6 @@
 # Variable: FileCSharpIcon
 
-&gt; `const` **FileCSharpIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FileCSharpIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FileCSharp.d.ts:10
 

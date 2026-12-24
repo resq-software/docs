@@ -1,6 +1,6 @@
 # Variable: ToolboxIcon
 
-&gt; `const` **ToolboxIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ToolboxIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Toolbox.d.ts:10
 

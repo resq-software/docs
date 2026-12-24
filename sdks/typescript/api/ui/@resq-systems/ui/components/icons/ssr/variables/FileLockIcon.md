@@ -1,6 +1,6 @@
 # Variable: FileLockIcon
 
-&gt; `const` **FileLockIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FileLockIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FileLock.d.ts:10
 

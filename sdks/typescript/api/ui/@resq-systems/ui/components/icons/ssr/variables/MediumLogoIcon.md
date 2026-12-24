@@ -1,6 +1,6 @@
 # Variable: MediumLogoIcon
 
-&gt; `const` **MediumLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MediumLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/MediumLogo.d.ts:10
 

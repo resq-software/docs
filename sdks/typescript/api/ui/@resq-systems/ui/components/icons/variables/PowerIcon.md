@@ -1,6 +1,6 @@
 # Variable: PowerIcon
 
-&gt; `const` **PowerIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PowerIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Power.d.ts:10
 

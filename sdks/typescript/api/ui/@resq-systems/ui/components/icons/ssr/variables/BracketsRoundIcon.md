@@ -1,6 +1,6 @@
 # Variable: BracketsRoundIcon
 
-&gt; `const` **BracketsRoundIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BracketsRoundIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/BracketsRound.d.ts:10
 

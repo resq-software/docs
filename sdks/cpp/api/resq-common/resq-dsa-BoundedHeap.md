@@ -15,15 +15,15 @@ limit_ >= 1
 
 dist_ must not throw or mutate state
 
-:::note
+<Note>
 Provides O(log n) insert and O(1) peek 
 
-:::
+</Note>
 
-:::note
+<Note>
 Memory: O(limit_) elements maximum 
 
-:::
+</Note>
 
 ### Public Methods
 
@@ -96,10 +96,10 @@ Peek at the worst (highest-distance) element in the heap.
 #### Returns
 Pointer to root element (max distance), or nullptr if empty
 
-:::note
+<Note>
 The returned pointer is invalid after [insert()](#insert) or destruction 
 
-:::
+</Note>
 
 ---
 
@@ -116,10 +116,10 @@ Extract all elements sorted by distance.
 #### Returns
 Vector of elements sorted from best to worst
 
-:::note
+<Note>
 Returns copy of elements; original heap is unchanged 
 
-:::
+</Note>
 
 ---
 

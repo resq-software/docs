@@ -1,8 +1,8 @@
 # Function: inferCookieDomain()
 
-&gt; **inferCookieDomain**(`domains`): `any`
+> **inferCookieDomain**(`domains`): [`CookieDomain`](../../resq/type-aliases/CookieDomain) \| `undefined`
 
-Defined in: [index.ts:521](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/index.ts#L521)
+Defined in: [index.ts:1059](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/index.ts#L1059)
 
 Derive the shared registrable-root cookie domain from a set of hosts. Returns
 the longest common dot-suffix in normalized leading-dot [CookieDomain](../../resq/type-aliases/CookieDomain)
@@ -22,7 +22,7 @@ The hosts to reduce to their shared registrable root.
 
 ## Returns
 
-`any`
+[`CookieDomain`](../../resq/type-aliases/CookieDomain) \| `undefined`
 
 The branded shared [CookieDomain](../../resq/type-aliases/CookieDomain), or the `undefined` sentinel
   when there is no shared multi-label root.

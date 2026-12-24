@@ -1,6 +1,6 @@
 # Variable: DroneIcon
 
-&gt; `const` **DroneIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DroneIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Drone.d.ts:10
 

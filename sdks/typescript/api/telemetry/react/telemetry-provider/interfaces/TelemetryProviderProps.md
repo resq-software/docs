@@ -1,6 +1,6 @@
 # Interface: TelemetryProviderProps
 
-Defined in: [react/telemetry-provider.tsx:44](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/react/telemetry-provider.tsx#L44)
+Defined in: [react/telemetry-provider.tsx:45](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/react/telemetry-provider.tsx#L45)
 
 ## Extends
 
@@ -10,9 +10,9 @@ Defined in: [react/telemetry-provider.tsx:44](https://github.com/resq-software/n
 
 ### backoff?
 
-&gt; `optional` **backoff?**: [`BackoffOptions`](../../../backoff/interfaces/BackoffOptions)
+> `optional` **backoff?**: [`BackoffOptions`](../../../backoff/interfaces/BackoffOptions)
 
-Defined in: [socket.ts:54](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/socket.ts#L54)
+Defined in: [socket.ts:56](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/socket.ts#L56)
 
 Reconnect backoff tuning.
 
@@ -24,17 +24,17 @@ Reconnect backoff tuning.
 
 ### children
 
-&gt; **children**: `ReactNode`
+> **children**: `ReactNode`
 
-Defined in: [react/telemetry-provider.tsx:45](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/react/telemetry-provider.tsx#L45)
+Defined in: [react/telemetry-provider.tsx:46](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/react/telemetry-provider.tsx#L46)
 
 ***
 
 ### connect?
 
-&gt; `optional` **connect?**: [`WebSocketFactory`](../../../types/type-aliases/WebSocketFactory)
+> `optional` **connect?**: [`WebSocketFactory`](../../../types/type-aliases/WebSocketFactory)
 
-Defined in: [socket.ts:52](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/socket.ts#L52)
+Defined in: [socket.ts:54](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/socket.ts#L54)
 
 WebSocket implementation factory. Defaults to the global `WebSocket`;
 inject one to run under Node (`ws`) or in tests.
@@ -45,11 +45,29 @@ inject one to run under Node (`ws`) or in tests.
 
 ***
 
+### onError?
+
+> `optional` **onError?**: [`SubscriberErrorHandler`](../../../notify/type-aliases/SubscriberErrorHandler)
+
+Defined in: [socket.ts:64](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/socket.ts#L64)
+
+Receives errors thrown by subscriber callbacks. A throwing subscriber is
+always isolated (every other subscriber still gets the event and the
+socket's own state is unaffected); this only decides where the error goes.
+Defaults to `console.error` (never rethrown, so one broken subscriber cannot
+crash the process); an `onError` that throws is reported there too.
+
+#### Inherited from
+
+[`TelemetrySocketOptions`](../../../socket/interfaces/TelemetrySocketOptions).[`onError`](../../../socket/interfaces/TelemetrySocketOptions#onerror)
+
+***
+
 ### url
 
-&gt; **url**: `string`
+> **url**: `string`
 
-Defined in: [socket.ts:47](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/socket.ts#L47)
+Defined in: [socket.ts:49](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/socket.ts#L49)
 
 WebSocket URL to connect to (e.g. `wss://host/fleet/ws`).
 

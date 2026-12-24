@@ -1,6 +1,6 @@
 # Variable: HorseIcon
 
-&gt; `const` **HorseIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HorseIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Horse.d.ts:10
 

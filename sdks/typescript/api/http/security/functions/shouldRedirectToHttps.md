@@ -1,8 +1,8 @@
 # Function: shouldRedirectToHttps()
 
-&gt; **shouldRedirectToHttps**(`protocol`, `url`, `headers`, `nodeEnv?`): `string` \| `null`
+> **shouldRedirectToHttps**(`protocol`, `url`, `headers`, `nodeEnv?`): `string` \| `null`
 
-Defined in: [packages/http/src/security.ts:68](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/http/src/security.ts#L68)
+Defined in: packages/http/src/security.ts:84
 
 Decide whether an inbound HTTP request must be redirected to HTTPS,
 accounting for reverse-proxy and load-balancer hops that terminate
@@ -10,7 +10,10 @@ TLS upstream.
 
 The check inspects (in order) `x-forwarded-proto`, `x-forwarded-ssl`,
 the raw `protocol`, and the URL prefix. A request is treated as
-already-secure if **any** of these signals indicate HTTPS.
+already-secure if **any** of these signals indicate HTTPS. A comma-separated
+`x-forwarded-proto` chain (`"https,http"`) counts as HTTPS only when **every**
+hop is `https`; a mixed chain is redirected, so configure the edge proxy to
+overwrite the header rather than append to it.
 
 In `development` and `test` environments the function always returns
 `null` to avoid breaking local workflows that run plain HTTP.
@@ -22,7 +25,10 @@ In `development` and `test` environments the function always returns
 `LiteralUnion`\<`"http"` \| `"https"`\>
 
 The protocol string from the request (e.g. `"http"`
-  or `"https"`). Typically `req.protocol` or `req.url.protocol`.
+  or `"https"`). Typically `req.protocol` or `req.url.protocol`. Matched
+  case-insensitively, and the colon form (`"https:"`) is accepted. The same
+  case-insensitivity applies to `x-forwarded-proto` / `x-forwarded-ssl`
+  values and the `https://` URL prefix.
 
 ### url
 
@@ -57,13 +63,10 @@ The redirect target (an `https://` URL) when a redirect is
 ## Throws
 
 If a redirect is required (production/non-test and
-  not already secure) and `url` is not a parseable absolute URL — it is
+  not already secure) and `url` is not a parseable absolute URL with a
+  scheme that can be upgraded to https (`mailto:`/`data:` cannot) — it is
   passed to the `URL` constructor to derive the target. Not thrown on
   the `null` paths, which never parse `url`.
-
-## Compliance
-
-NIST 800-53 SC-8 (Transmission Confidentiality).
 
 ## Example
 

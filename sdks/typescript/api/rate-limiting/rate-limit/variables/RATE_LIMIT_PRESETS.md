@@ -1,8 +1,8 @@
 # Variable: RATE\_LIMIT\_PRESETS
 
-&gt; `const` **RATE\_LIMIT\_PRESETS**: `object`
+> `const` **RATE\_LIMIT\_PRESETS**: `object`
 
-Defined in: [rate-limit.ts:315](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/rate-limit.ts#L315)
+Defined in: [rate-limit.ts:536](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/rate-limit.ts#L536)
 
 Pre-tuned `(windowMs, maxRequests)` pairs for common traffic shapes.
 
@@ -23,51 +23,51 @@ once you have real traffic data:
 
 ### api
 
-&gt; `readonly` **api**: `object`
+> `readonly` **api**: `object`
 
 #### api.maxRequests
 
-&gt; `readonly` **maxRequests**: `100` = `100`
+> `readonly` **maxRequests**: `100` = `100`
 
 #### api.windowMs
 
-&gt; `readonly` **windowMs**: `number`
+> `readonly` **windowMs**: `number`
 
 ### auth
 
-&gt; `readonly` **auth**: `object`
+> `readonly` **auth**: `object`
 
 #### auth.maxRequests
 
-&gt; `readonly` **maxRequests**: `5` = `5`
+> `readonly` **maxRequests**: `5` = `5`
 
 #### auth.windowMs
 
-&gt; `readonly` **windowMs**: `number`
+> `readonly` **windowMs**: `number`
 
 ### read
 
-&gt; `readonly` **read**: `object`
+> `readonly` **read**: `object`
 
 #### read.maxRequests
 
-&gt; `readonly` **maxRequests**: `200` = `200`
+> `readonly` **maxRequests**: `200` = `200`
 
 #### read.windowMs
 
-&gt; `readonly` **windowMs**: `number`
+> `readonly` **windowMs**: `number`
 
 ### upload
 
-&gt; `readonly` **upload**: `object`
+> `readonly` **upload**: `object`
 
 #### upload.maxRequests
 
-&gt; `readonly` **maxRequests**: `20` = `20`
+> `readonly` **maxRequests**: `20` = `20`
 
 #### upload.windowMs
 
-&gt; `readonly` **windowMs**: `number`
+> `readonly` **windowMs**: `number`
 
 ## Example
 

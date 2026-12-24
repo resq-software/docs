@@ -1,8 +1,8 @@
 # Function: sanitizeUrlEffect()
 
-&gt; **sanitizeUrlEffect**(`url`, `allowedProtocols?`): `Exit`\<`string`, `SchemaError`\>
+> **sanitizeUrlEffect**(`url`, `allowedProtocols?`): `Exit`\<`string`, `SchemaError`\>
 
-Defined in: [sanitize.ts:250](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L250)
+Defined in: [sanitize.ts:290](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L290)
 
 Validates and sanitizes a user-supplied URL using Effect Schema.
 Returns an Exit with the sanitized URL or an error.
@@ -22,8 +22,10 @@ The URL to be validated and sanitized.
 
 readonly (`"http:"` \| `"https:"` \| `"mailto:"` \| `"tel:"` \| `"ftp:"`)[] = `...`
 
-Allowed URL protocols; a root-relative path
-  (`/foo`, not `//foo`) is always accepted regardless of this list.
+Allowed URL protocols; a root-relative path (`/foo`) is
+  always accepted regardless of this list. An authority-opening reference — `//host`,
+  `///host`, or `/\host` — is always **rejected**, because it names a different host
+  once resolved and would otherwise bypass this list entirely.
 
 ## Returns
 
@@ -31,10 +33,6 @@ Allowed URL protocols; a root-relative path
 
 An Exit.Exit: success carries the accepted URL string,
   failure carries a S.SchemaError.
-
-## Compliance
-
-NIST 800-53 SI-10 (Information Input Validation)
 
 ## Example
 

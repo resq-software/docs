@@ -1,6 +1,6 @@
 # Variable: WifiNoneIcon
 
-&gt; `const` **WifiNoneIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **WifiNoneIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/WifiNone.d.ts:10
 

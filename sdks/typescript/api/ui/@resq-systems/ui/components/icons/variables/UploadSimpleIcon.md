@@ -1,6 +1,6 @@
 # Variable: UploadSimpleIcon
 
-&gt; `const` **UploadSimpleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **UploadSimpleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/UploadSimple.d.ts:10
 

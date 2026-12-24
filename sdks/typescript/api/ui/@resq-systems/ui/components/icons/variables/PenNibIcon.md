@@ -1,6 +1,6 @@
 # Variable: PenNibIcon
 
-&gt; `const` **PenNibIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PenNibIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PenNib.d.ts:10
 

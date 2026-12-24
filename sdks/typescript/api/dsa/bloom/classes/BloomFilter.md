@@ -1,6 +1,6 @@
 # Class: BloomFilter
 
-Defined in: [bloom.ts:54](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/bloom.ts#L54)
+Defined in: [bloom.ts:55](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/bloom.ts#L55)
 
 Space-efficient probabilistic set membership test.
 
@@ -31,9 +31,9 @@ seen.has("drone-99"); // → false (with high probability)
 
 ### Constructor
 
-&gt; **new BloomFilter**(`capacity`, `errorRate?`): `BloomFilter`
+> **new BloomFilter**(`capacity`, `errorRate?`): `BloomFilter`
 
-Defined in: [bloom.ts:70](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/bloom.ts#L70)
+Defined in: [bloom.ts:71](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/bloom.ts#L71)
 
 #### Parameters
 
@@ -60,15 +60,15 @@ Target false-positive rate as a branded
 
 #### Throws
 
-If `capacity <= 0` or `errorRate` is outside `(0, 1)`.
+If `capacity` is not a finite number `> 0`, or if `errorRate` is outside `(0, 1)`.
 
 ## Methods
 
 ### add()
 
-&gt; **add**(`item`): `void`
+> **add**(`item`): `void`
 
-Defined in: [bloom.ts:98](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/bloom.ts#L98)
+Defined in: [bloom.ts:99](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/bloom.ts#L99)
 
 Mark `item` as present. Subsequent `has(item)` calls always return
 `true`. Adding an item already present is a no-op.
@@ -87,9 +87,9 @@ Mark `item` as present. Subsequent `has(item)` calls always return
 
 ### has()
 
-&gt; **has**(`item`): `boolean`
+> **has**(`item`): `boolean`
 
-Defined in: [bloom.ts:112](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/bloom.ts#L112)
+Defined in: [bloom.ts:113](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/bloom.ts#L113)
 
 Probabilistic membership test.
 

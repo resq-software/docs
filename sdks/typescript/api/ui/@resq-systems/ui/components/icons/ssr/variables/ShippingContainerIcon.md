@@ -1,6 +1,6 @@
 # Variable: ShippingContainerIcon
 
-&gt; `const` **ShippingContainerIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ShippingContainerIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ShippingContainer.d.ts:10
 

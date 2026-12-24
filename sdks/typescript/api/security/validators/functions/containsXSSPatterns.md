@@ -1,17 +1,11 @@
 # Function: containsXSSPatterns()
 
-&gt; **containsXSSPatterns**(`input`): [`ThreatFinding`](../interfaces/ThreatFinding)[]
+> **containsXSSPatterns**(`input`): [`ThreatFinding`](../../threats/types/interfaces/ThreatFinding)[]
 
-Defined in: [validators.ts:229](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L229)
+Defined in: [validators.ts:150](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L150)
 
-Detect XSS-style payloads (script tags, event handlers, dangerous
-URI schemes, prototype pollution, …) in a UTF-8 input.
-
-Inputs longer than 100 000 characters are truncated before scanning
-to bound regex evaluation cost and prevent ReDoS on crafted
-payloads. Returns at most one finding — the regex catalog is
-exhaustive enough that the first hit is sufficient for a
-reject-or-sanitize decision.
+Detect XSS payloads — script tags, inline event handlers, dangerous URI schemes,
+markup sinks — in a value bound for an HTML context.
 
 ## Parameters
 
@@ -19,18 +13,23 @@ reject-or-sanitize decision.
 
 `string`
 
-String to scan.
+String to scan. Truncated at 100 000 characters.
 
 ## Returns
 
-[`ThreatFinding`](../interfaces/ThreatFinding)[]
+[`ThreatFinding`](../../threats/types/interfaces/ThreatFinding)[]
 
-Empty array when nothing matches, or a single
-  [ThreatFinding](../interfaces/ThreatFinding) of type `"xss"`.
+Empty array, or a single finding of type `"xss"`.
+
+## Remarks
+
+Prototype-pollution patterns (`__proto__`, `constructor[`) no longer surface here.
+They are a distinct weakness class with distinct controls and now report as
+`prototype_pollution` — see [containsPrototypePollution](./containsPrototypePollution).
 
 ## Example
 
 ```ts
 containsXSSPatterns(`<img src=x onerror="alert(1)">`);
-// → [{ type: "xss", description: "...", matchedPattern: "onerror=" }]
+// → [{ ruleId: "XSS-EVENT-HANDLER-001", type: "xss", severity: "high", … }]
 ```

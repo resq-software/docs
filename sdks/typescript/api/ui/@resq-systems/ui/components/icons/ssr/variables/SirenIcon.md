@@ -1,6 +1,6 @@
 # Variable: SirenIcon
 
-&gt; `const` **SirenIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SirenIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Siren.d.ts:10
 

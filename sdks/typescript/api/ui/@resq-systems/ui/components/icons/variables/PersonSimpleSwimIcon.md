@@ -1,6 +1,6 @@
 # Variable: PersonSimpleSwimIcon
 
-&gt; `const` **PersonSimpleSwimIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PersonSimpleSwimIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PersonSimpleSwim.d.ts:10
 

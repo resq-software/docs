@@ -1,6 +1,6 @@
 # Variable: StickerIcon
 
-&gt; `const` **StickerIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **StickerIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Sticker.d.ts:10
 

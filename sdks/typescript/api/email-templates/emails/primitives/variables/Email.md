@@ -1,8 +1,8 @@
 # Variable: Email
 
-&gt; `const` **Email**: `object`
+> `const` **Email**: `object`
 
-Defined in: [packages/email-templates/src/emails/primitives.tsx:263](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/primitives.tsx#L263)
+Defined in: [packages/email-templates/src/emails/primitives.tsx:350](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/primitives.tsx#L350)
 
 Compound email primitives. Templates compose only from these so styling stays
 consistent, theme-driven, and email-client safe. The raw react-email
@@ -13,60 +13,60 @@ finer control.
 
 ### Code
 
-&gt; `readonly` **Code**: *typeof* `Code`
+> `readonly` **Code**: *typeof* `Code`
 
 ### CTA
 
-&gt; `readonly` **CTA**: *typeof* `CTA`
+> `readonly` **CTA**: *typeof* `CTA`
 
 ### FallbackLink
 
-&gt; `readonly` **FallbackLink**: *typeof* `FallbackLink`
+> `readonly` **FallbackLink**: *typeof* `FallbackLink`
 
 ### Footer
 
-&gt; `readonly` **Footer**: *typeof* `Footer`
+> `readonly` **Footer**: *typeof* `Footer`
 
 ### Header
 
-&gt; `readonly` **Header**: *typeof* `Header`
+> `readonly` **Header**: *typeof* `Header`
 
 ### Hr
 
-&gt; `readonly` **Hr**: *typeof* `Hr`
+> `readonly` **Hr**: *typeof* `Hr`
 
 ### LegalFooter
 
-&gt; `readonly` **LegalFooter**: *typeof* `LegalFooter`
+> `readonly` **LegalFooter**: *typeof* `LegalFooter`
 
 ### Link
 
-&gt; `readonly` **Link**: *typeof* `Link`
+> `readonly` **Link**: *typeof* `Link`
 
 ### Paragraph
 
-&gt; `readonly` **Paragraph**: *typeof* `Paragraph`
+> `readonly` **Paragraph**: *typeof* `Paragraph`
 
 ### Section
 
-&gt; `readonly` **Section**: *typeof* `Section`
+> `readonly` **Section**: *typeof* `Section`
 
 ### Shell
 
-&gt; `readonly` **Shell**: *typeof* `Shell`
+> `readonly` **Shell**: *typeof* `Shell`
 
 ### Signature
 
-&gt; `readonly` **Signature**: *typeof* `Signature`
+> `readonly` **Signature**: *typeof* `Signature`
 
 ### SupportLine
 
-&gt; `readonly` **SupportLine**: *typeof* `SupportLine`
+> `readonly` **SupportLine**: *typeof* `SupportLine`
 
 ### Text
 
-&gt; `readonly` **Text**: *typeof* `Text`
+> `readonly` **Text**: *typeof* `Text`
 
 ### Title
 
-&gt; `readonly` **Title**: *typeof* `Title`
+> `readonly` **Title**: *typeof* `Title`

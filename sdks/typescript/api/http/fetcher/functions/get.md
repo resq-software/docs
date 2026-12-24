@@ -18,9 +18,43 @@ const users = yield* get("/api/users", { schema: UserListSchema });
 
 ## Call Signature
 
-&gt; **get**\<`T`\>(`url`, `options?`, `params?`): `Effect`\<`T`, [`FetcherError`](../classes/FetcherError) \| [`FetcherValidationError`](../classes/FetcherValidationError), `HttpClient`\>
+> **get**\<`R`, `_Mode`\>(`url`, `options`, `params?`): `Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:839](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/http/src/fetcher.ts#L839)
+Defined in: packages/http/src/fetcher.ts:264
+
+### Type Parameters
+
+#### R
+
+`R` *extends* keyof [`ResponseDataByType`](../../types/interfaces/ResponseDataByType)
+
+#### _Mode
+
+`_Mode` *extends* `"from-options"`
+
+### Parameters
+
+#### url
+
+`string`
+
+#### options
+
+[`FetcherOptions`](../../types/interfaces/FetcherOptions)\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>\> & `object`
+
+#### params?
+
+\{\[`key`: `string`\]: `string` \| `number` \| `boolean` \| readonly (`string` \| `number` \| `boolean`)[] \| `null` \| `undefined`; \}
+
+### Returns
+
+`Effect`\<[`ResponseData`](../../types/type-aliases/ResponseData)\<`R`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+## Call Signature
+
+> **get**\<`T`\>(`url`, `options?`, `params?`): `Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
+
+Defined in: packages/http/src/fetcher.ts:273
 
 ### Type Parameters
 
@@ -36,25 +70,27 @@ Defined in: [packages/http/src/fetcher.ts:839](https://github.com/resq-software/
 
 #### options?
 
-[`FetcherOptions`](../interfaces/FetcherOptions)\<`T`\>
+[`FetcherOptions`](../../types/interfaces/FetcherOptions)\<`T`\>
 
 #### params?
 
+\{\[`key`: `string`\]: `string` \| `number` \| `boolean` \| readonly (`string` \| `number` \| `boolean`)[] \| `null` \| `undefined`; \}
+
 ### Returns
 
-`Effect`\<`T`, [`FetcherError`](../classes/FetcherError) \| [`FetcherValidationError`](../classes/FetcherValidationError), `HttpClient`\>
+`Effect`\<`T`, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
 ## Call Signature
 
-&gt; **get**\<`S`\>(`url`, `options`, `params?`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../classes/FetcherError) \| [`FetcherValidationError`](../classes/FetcherValidationError), `HttpClient`\>
+> **get**\<`S`\>(`url`, `options`, `params?`): `Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>
 
-Defined in: [packages/http/src/fetcher.ts:845](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/http/src/fetcher.ts#L845)
+Defined in: packages/http/src/fetcher.ts:279
 
 ### Type Parameters
 
 #### S
 
-`S` *extends* `SyncSchema`\<`Type`\<`S`\>\>
+`S` *extends* [`SyncSchema`](../../types/type-aliases/SyncSchema)\<`Type`\<`S`\>\>
 
 ### Parameters
 
@@ -64,10 +100,12 @@ Defined in: [packages/http/src/fetcher.ts:845](https://github.com/resq-software/
 
 #### options
 
-[`FetcherOptions`](../interfaces/FetcherOptions)\<`Type`\<`S`\>\> & `object`
+[`FetcherOptions`](../../types/interfaces/FetcherOptions)\<`Type`\<`S`\>\> & `object`
 
 #### params?
 
+\{\[`key`: `string`\]: `string` \| `number` \| `boolean` \| readonly (`string` \| `number` \| `boolean`)[] \| `null` \| `undefined`; \}
+
 ### Returns
 
-`Effect`\<`Type`\<`S`\>, [`FetcherError`](../classes/FetcherError) \| [`FetcherValidationError`](../classes/FetcherValidationError), `HttpClient`\>
+`Effect`\<`Type`\<`S`\>, [`FetcherError`](../../errors/classes/FetcherError) \| [`FetcherValidationError`](../../errors/classes/FetcherValidationError), `HttpClient`\>

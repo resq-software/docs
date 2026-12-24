@@ -8,15 +8,15 @@
 
 Space-optimized prefix tree supporting insert, exact search, and prefix-based autocomplete operations.
 
-:::note
+<Note>
 Memory: O(total characters stored) - shared prefixes 
 
-:::
+</Note>
 
-:::note
+<Note>
 Operations: O(length of string) for insert/search
 
-:::
+</Note>
 
 ## Example:
 
@@ -56,10 +56,10 @@ Insert a word into the trie.
 
 Word can be found via [search()](#search)
 
-:::note
+<Note>
 Duplicate inserts are idempotent 
 
-:::
+</Note>
 
 ---
 

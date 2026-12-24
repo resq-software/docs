@@ -1,6 +1,6 @@
 # Interface: CLambdaExpr
 
-Defined in: [packages/math/src/ast.ts:239](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L239)
+Defined in: [packages/math/src/ast.ts:240](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L240)
 
 Compiled lambda; the parameter name is erased in favor of a stack slot.
 
@@ -8,9 +8,9 @@ Compiled lambda; the parameter name is erased in favor of a stack slot.
 
 ### body
 
-&gt; `readonly` **body**: [`CompiledExpr`](../type-aliases/CompiledExpr)
+> `readonly` **body**: [`CompiledExpr`](../type-aliases/CompiledExpr)
 
-Defined in: [packages/math/src/ast.ts:242](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L242)
+Defined in: [packages/math/src/ast.ts:243](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L243)
 
 Compiled body evaluated with the argument pushed onto the stack.
 
@@ -18,6 +18,6 @@ Compiled body evaluated with the argument pushed onto the stack.
 
 ### kind
 
-&gt; `readonly` **kind**: `"lambda"`
+> `readonly` **kind**: `"lambda"`
 
-Defined in: [packages/math/src/ast.ts:240](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L240)
+Defined in: [packages/math/src/ast.ts:241](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L241)

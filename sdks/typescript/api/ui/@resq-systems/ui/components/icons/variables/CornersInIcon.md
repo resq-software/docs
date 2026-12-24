@@ -1,6 +1,6 @@
 # Variable: CornersInIcon
 
-&gt; `const` **CornersInIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CornersInIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CornersIn.d.ts:10
 

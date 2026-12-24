@@ -1,6 +1,6 @@
 # Variable: CodaLogoIcon
 
-&gt; `const` **CodaLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CodaLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CodaLogo.d.ts:10
 

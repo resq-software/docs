@@ -1,6 +1,6 @@
 # Variable: PipeWrenchIcon
 
-&gt; `const` **PipeWrenchIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PipeWrenchIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PipeWrench.d.ts:10
 

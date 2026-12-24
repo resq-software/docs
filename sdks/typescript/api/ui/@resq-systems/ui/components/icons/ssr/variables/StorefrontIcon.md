@@ -1,6 +1,6 @@
 # Variable: StorefrontIcon
 
-&gt; `const` **StorefrontIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **StorefrontIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Storefront.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: PlugChargingIcon
 
-&gt; `const` **PlugChargingIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PlugChargingIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PlugCharging.d.ts:10
 

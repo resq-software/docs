@@ -1,8 +1,8 @@
 # Function: sanitizeRequestId()
 
-&gt; **sanitizeRequestId**(`raw`): `Brand`
+> **sanitizeRequestId**(`raw`): [`RequestId`](../type-aliases/RequestId)
 
-Defined in: [packages/http/src/security.ts:151](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/http/src/security.ts#L151)
+Defined in: packages/http/src/security.ts:175
 
 Sanitize a raw, untrusted correlation ID into a [RequestId](../type-aliases/RequestId) — the ONLY
 safe minting path for a caller-supplied value.
@@ -22,6 +22,6 @@ The untrusted inbound value (e.g. `x-request-id`).
 
 ## Returns
 
-`Brand`
+[`RequestId`](../type-aliases/RequestId)
 
 A branded, log-safe request ID.

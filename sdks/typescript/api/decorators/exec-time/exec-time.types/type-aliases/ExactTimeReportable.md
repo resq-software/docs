@@ -1,8 +1,8 @@
 # Type Alias: ExactTimeReportable\<T\>
 
-&gt; **ExactTimeReportable**\<`T`\> = (`target`, `propertyName`, `descriptor`) =&gt; `any`
+> **ExactTimeReportable**\<`T`\> = (`target`, `propertyName`, `descriptor`) =&gt; `any`
 
-Defined in: [exec-time/exec-time.types.ts:91](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/exec-time/exec-time.types.ts#L91)
+Defined in: [exec-time/exec-time.types.ts:92](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/exec-time/exec-time.types.ts#L92)
 
 Type for methods that can have their execution time reported.
 

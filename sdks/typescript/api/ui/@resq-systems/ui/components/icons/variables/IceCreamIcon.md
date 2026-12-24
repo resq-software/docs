@@ -1,6 +1,6 @@
 # Variable: IceCreamIcon
 
-&gt; `const` **IceCreamIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **IceCreamIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/IceCream.d.ts:10
 

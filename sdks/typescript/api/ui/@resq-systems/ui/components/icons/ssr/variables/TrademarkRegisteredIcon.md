@@ -1,6 +1,6 @@
 # Variable: TrademarkRegisteredIcon
 
-&gt; `const` **TrademarkRegisteredIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TrademarkRegisteredIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TrademarkRegistered.d.ts:10
 

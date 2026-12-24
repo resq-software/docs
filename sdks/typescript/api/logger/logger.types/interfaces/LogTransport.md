@@ -1,6 +1,6 @@
 # Interface: LogTransport
 
-Defined in: [logger.types.ts:140](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L140)
+Defined in: [logger.types.ts:141](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L141)
 
 Contract for a custom log transport that receives structured [LogEntry](./LogEntry)
 values (see [Logger.addTransport](../../logger/classes/Logger#addtransport)).
@@ -15,9 +15,9 @@ transport that needs delivery guarantees must handle its own errors.
 
 ### name
 
-&gt; **name**: `string`
+> **name**: `string`
 
-Defined in: [logger.types.ts:142](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L142)
+Defined in: [logger.types.ts:143](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L143)
 
 Transport name, used for identification and removal by name.
 
@@ -25,9 +25,9 @@ Transport name, used for identification and removal by name.
 
 ### write()
 
-&gt; **write**(`entry`): `void` \| `Promise`\<`void`\>
+> **write**(`entry`): `void` \| `Promise`\<`void`\>
 
-Defined in: [logger.types.ts:148](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L148)
+Defined in: [logger.types.ts:149](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L149)
 
 Write a single entry. May run synchronously or return a promise; the
 returned promise is not awaited by the logger, only guarded against

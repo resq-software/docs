@@ -1,6 +1,6 @@
 # Variable: TelevisionIcon
 
-&gt; `const` **TelevisionIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TelevisionIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Television.d.ts:10
 

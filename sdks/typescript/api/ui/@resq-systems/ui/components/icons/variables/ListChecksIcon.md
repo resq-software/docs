@@ -1,6 +1,6 @@
 # Variable: ListChecksIcon
 
-&gt; `const` **ListChecksIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ListChecksIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ListChecks.d.ts:10
 

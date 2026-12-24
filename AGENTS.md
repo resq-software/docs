@@ -2,7 +2,7 @@
 
 ## About this project
 
-- Public docs for **ResQ Tactical OS** — the decentralized kinetic operating system for autonomous disaster response.
+- Public docs for **ResQ**'s open-source SDKs and developer tools. ResQ Systems builds coordination software to help public-safety agencies manage several drones in one disaster response.
 - Built on [Mintlify](https://mintlify.com). Pages are MDX with YAML frontmatter; configuration lives in `docs.json`.
 - Deployed at [docs.resq.software](https://docs.resq.software).
 - Run `mint dev` to preview locally. Run `mint broken-links` before opening a PR.
@@ -11,19 +11,17 @@
 
 The site is intentionally narrow:
 
-- `index.mdx` — branded landing: hero, platform APIs, SDK registry cards, ecosystem links.
-- `api-reference/introduction.mdx` — overview of the two API services.
-- `api-reference/` (OpenAPI groups) — auto-generated per-operation pages from `specs/infrastructure.json` and `specs/coordination.json`.
+- `index.mdx` — branded landing: hero, SDK registry cards, ecosystem links.
+- `sdks/<lang>.mdx` — one hand-written page per SDK; `sdks/<lang>/api/` holds the auto-generated package references.
+- `changelog.mdx` — SDK release tables, regenerated from published release data.
 
 Maintainer / contributor onboarding lives in `README.md` and `CONTRIBUTING.md` — **not** as public docs pages. Do not add Mintlify reference pages, AI-tooling guides, or "how to author docs" content here.
 
 ## Terminology
 
-- Use **"ResQ Tactical OS"** in marketing-leaning copy, **"ResQ"** in API/technical copy.
-- The product description is the brand-locked tagline: *"the decentralized kinetic operating system for autonomous disaster response. Mesh-networked coordination when infrastructure fails."*
-- **Infrastructure API** (Rust + Axum) — incidents, evidence, blockchain anchoring, AI analysis, Solana operations.
-- **Coordination API** (TypeScript + Elysia) — fleet telemetry, mission dispatch, IPFS storage, fault injection, HITL approval.
-- HITL = Human-in-the-Loop (EU AI Act Art. 14).
+- Use **"ResQ"** in all copy. Do not use "Tactical OS", "operating system", "kinetic", "battle-tested", "autonomous drone swarms", or blockchain, Solana or mesh-network wording.
+- Document only the published packages and what a reader can do with them.
+- The product description is the canonical one-liner: *"ResQ Systems builds coordination software to help public-safety agencies manage several drones in one disaster response."* Stage line: *"Pre-revenue, with a simulation-based demo."*
 
 ## Style preferences
 
@@ -63,7 +61,7 @@ Maintainer / contributor onboarding lives in `README.md` and `CONTRIBUTING.md` �
 ### Brand utility classes (in `custom.css`)
 - `.resq-hero` — operational hero frame; uses `og-backdrop.png` with a flat scrim and a radar grid overlay. Used on `index.mdx` only.
 - `.resq-eyebrow` — DM Mono uppercase label with a Signal Blue indicator.
-- `.resq-pill` + `--ok` / `--info` / `--warn` / `--primary` — status chips matching the brand banner vocabulary.
+- `.resq-pill` + `--ok` / `--info` / `--warn` / `--primary` — status chips. Never use them to show simulated or placeholder status (fleet counts, network state, zones) as if it were live.
 
 ## Canonical asset paths
 
@@ -83,7 +81,7 @@ Use these exact paths when adding visuals — do not introduce parallel inventor
 ## Content boundaries
 
 - Do not document internal admin features unless explicitly scoped.
-- Do not rewrite locked brand copy from the brand guide PDF.
+- Keep product claims within the one-liner and stage line above; do not restore older brand-guide taglines.
 - Do not add Mintlify reference content (markdown syntax, components how-tos, navigation config) — those belong in Mintlify's own docs.
 - Do not add maintainer-oriented content (CLI setup, deploy flow, AI tooling) as public pages — that lives in `README.md` and `CONTRIBUTING.md`.
 

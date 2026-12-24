@@ -1,6 +1,6 @@
 # Variable: HandWavingIcon
 
-&gt; `const` **HandWavingIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HandWavingIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/HandWaving.d.ts:10
 

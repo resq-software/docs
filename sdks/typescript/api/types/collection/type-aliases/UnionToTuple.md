@@ -1,8 +1,8 @@
 # Type Alias: UnionToTuple\<U\>
 
-&gt; **UnionToTuple**\<`U`\> = [`LastInUnion`](./LastInUnion)\<`U`\> *extends* infer L ? \[`U`\] *extends* \[`never`\] ? \[\] : \[`...UnionToTuple<Exclude<U, L>>`, `L`\] : `never`
+> **UnionToTuple**\<`U`\> = [`LastInUnion`](./LastInUnion)\<`U`\> *extends* infer L ? \[`U`\] *extends* \[`never`\] ? \[\] : \[`...UnionToTuple<Exclude<U, L>>`, `L`\] : `never`
 
-Defined in: [collection.ts:123](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/collection.ts#L123)
+Defined in: [packages/types/src/collection.ts:124](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/collection.ts#L124)
 
 Convert a union into a tuple of its members. Order follows the compiler's
 internal union ordering, so treat the *set* of elements as meaningful and the

@@ -1,6 +1,6 @@
 # Variable: SlackLogoIcon
 
-&gt; `const` **SlackLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SlackLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SlackLogo.d.ts:10
 

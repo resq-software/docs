@@ -1,0 +1,8 @@
+# threats/rules/markup
+
+## Variables
+
+- [PROMPT\_INJECTION\_RULES](./variables/PROMPT_INJECTION_RULES)
+- [TEMPLATE\_INJECTION\_RULES](./variables/TEMPLATE_INJECTION_RULES)
+- [UNIVERSAL\_RULES](./variables/UNIVERSAL_RULES)
+- [XML\_INJECTION\_RULES](./variables/XML_INJECTION_RULES)

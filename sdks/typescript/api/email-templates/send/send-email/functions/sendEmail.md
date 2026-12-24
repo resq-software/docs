@@ -1,8 +1,8 @@
 # Function: sendEmail()
 
-&gt; **sendEmail**(`sender`, `payload`, `options`): `Promise`\<[`SendResult`](../../sender/type-aliases/SendResult)\>
+> **sendEmail**(`sender`, `payload`, `options`): `Promise`\<[`SendResult`](../../sender/type-aliases/SendResult)\>
 
-Defined in: [packages/email-templates/src/send/send-email.ts:64](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/send-email.ts#L64)
+Defined in: [packages/email-templates/src/send/send-email.ts:65](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/send-email.ts#L65)
 
 Render a validated payload and hand it to a sender in one call. Convenience
 wiring for the common pipeline case: `sendEmail(sender, payload, { from })`.

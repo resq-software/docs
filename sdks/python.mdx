@@ -1,6 +1,6 @@
 ---
 title: "Python SDK"
-description: "Install resq-mcp or resq-dsa from PyPI and call the ResQ APIs."
+description: "Install resq-dsa and resq-mcp from PyPI, with runnable examples."
 ---
 
 The ResQ Python workspace lives at
@@ -9,14 +9,15 @@ two packages on PyPI.
 
 | Package | Purpose |
 |---------|---------|
-| `resq-mcp` | FastMCP server exposing ResQ tools to Claude Desktop and Cursor |
-| `resq-dsa` | Zero-dependency data structures |
+| `resq-dsa` | Data structures and algorithms with no third-party dependencies |
+| `resq-mcp` | MCP server whose tools return simulated data |
+
+Both packages require Python 3.11 or later.
 
 <Note>
-  These two packages have very different audiences. `resq-mcp` is for
-  operators wiring AI assistants into ResQ; `resq-dsa` is a general-purpose
-  utility library. See the
-  [README](https://github.com/resq-software/pypi#readme) for current APIs.
+  This page describes what PyPI installs. The GitHub README describes the
+  source code, which can be ahead of the latest PyPI release. Run
+  `pip show resq-dsa resq-mcp` to see what you have.
 </Note>
 
 ## Install
@@ -29,85 +30,129 @@ two packages on PyPI.
   ```bash uv
   uv add resq-mcp resq-dsa
   ```
-
-  ```bash poetry
-  poetry add resq-mcp resq-dsa
-  ```
 </CodeGroup>
 
-## Calling the API directly
+## Use `resq-dsa`
 
-Either package can be paired with any HTTP client. Using `httpx`:
+The package exports `Graph`, `BoundedHeap`, `Trie`, `BloomFilter`,
+`CountMinSketch`, and `rabin_karp`.
 
-```python
-import os
-import httpx
+### Find a shortest path
 
-LOGIN_URL = "https://api.resq.software/login"
-EVIDENCE_URL = "https://api.resq.software/evidence"
-
-def login() -> tuple[str, int]:
-    res = httpx.post(
-        LOGIN_URL,
-        json={
-            "username": os.environ["RESQ_USERNAME"],
-            "password": os.environ["RESQ_PASSWORD"],
-        },
-    )
-    res.raise_for_status()
-    body = res.json()
-    return body["token"], body["expires_at"]
-
-def list_evidence(token: str) -> dict:
-    res = httpx.get(
-        EVIDENCE_URL,
-        headers={"Authorization": f"Bearer {token}"},
-        params={"limit": 50},
-    )
-    res.raise_for_status()
-    return res.json()
-
-if __name__ == "__main__":
-    token, expires_at = login()
-    print(list_evidence(token))
-```
-
-`expires_at` is a Unix timestamp in seconds — refresh when fewer than 60
-seconds remain. See [Authentication](/authentication).
-
-## Using `resq-mcp`
-
-`resq-mcp` is a [FastMCP](https://github.com/jlowin/fastmcp) server. Once
-installed, register it with Claude Desktop, Cursor, or any
-MCP-compatible client to expose ResQ tools to your AI assistant. See the
-[`resq-software/pypi`](https://github.com/resq-software/pypi) README for
-the up-to-date tool list and configuration.
-
-## Errors
-
-`httpx` raises on non-2xx responses when you call `raise_for_status()`.
-The response body follows the envelope documented at [Errors](/errors).
-Catch `httpx.HTTPStatusError` and branch on `err.response.status_code`.
+`Graph` is directed and weighted. `dijkstra` returns `None` when no path
+exists.
 
 ```python
-import httpx
+from resq_dsa import Graph
 
-try:
-    list_evidence(token)
-except httpx.HTTPStatusError as err:
-    if err.response.status_code == 401:
-        # Token expired — re-authenticate and retry once.
-        ...
-    raise
+g = Graph()
+g.add_edge("depot", "bridge", 2.0)
+g.add_edge("depot", "school", 5.0)
+g.add_edge("bridge", "school", 1.0)
+g.add_edge("school", "shelter", 3.0)
+
+print(g.bfs("depot"))
+print(g.dijkstra("depot", "shelter"))
+print(g.dijkstra("shelter", "depot"))
 ```
+
+```text Output
+['depot', 'bridge', 'school', 'shelter']
+{'path': ['depot', 'bridge', 'school', 'shelter'], 'cost': 6.0}
+None
+```
+
+### Keep the nearest items
+
+`BoundedHeap` keeps the `limit` entries with the smallest distance.
+
+```python
+from resq_dsa import BoundedHeap
+
+nearest = BoundedHeap(limit=3, dist=lambda item: item[1])
+for site in [("A", 5.2), ("B", 1.8), ("C", 3.4), ("D", 0.9)]:
+    nearest.insert(site)
+
+print(nearest.to_sorted())
+```
+
+```text Output
+[('D', 0.9), ('B', 1.8), ('C', 3.4)]
+```
+
+### Search by prefix
+
+```python
+from resq_dsa import Trie
+
+trie = Trie()
+for word in ["alarm", "alert", "alpha", "bravo"]:
+    trie.insert(word)
+
+print(trie.search("alert"))
+print(trie.search("ale"))
+print(trie.starts_with("al"))
+```
+
+```text Output
+True
+False
+['alarm', 'alert', 'alpha']
+```
+
+## Use `resq-mcp`
+
+`resq-mcp` is a [FastMCP](https://github.com/jlowin/fastmcp) server for
+MCP clients. It talks over standard input and output by default.
+
+<Warning>
+  Every result is simulated. The server holds its state in memory, has no
+  fleet connection, and controls no aircraft. Do not use its output for real
+  decisions.
+</Warning>
+
+### Configure your client
+
+Add this entry to your client's MCP configuration. It uses
+[`uvx`](https://docs.astral.sh/uv/guides/tools/) to fetch and run the
+package.
+
+```json
+{
+  "mcpServers": {
+    "resq": {
+      "command": "uvx",
+      "args": ["resq-mcp"]
+    }
+  }
+}
+```
+
+If you installed with `pip`, set `command` to the full path of the
+`resq-mcp` executable and remove `args`.
+
+### What the server exposes
+
+| Kind | Name | What it does |
+|------|------|--------------|
+| Tool | `run_simulation` | Queues a mock disaster simulation |
+| Tool | `validate_incident` | Records a mock confirmation or rejection of an incident |
+| Tool | `get_deployment_strategy` | Returns a generated sample response plan |
+| Tool | `update_mission_params` | Records a mock mission assignment |
+| Resource | `resq://drones/active` | Sample fleet status text |
+| Resource template | `resq://simulations/{sim_id}` | Status of a queued simulation |
+| Prompt | `incident_response_plan` | Template for drafting a response plan |
+
+For parameters and configuration, see the
+[`resq-mcp` README](https://github.com/resq-software/pypi/tree/main/packages/resq-mcp).
 
 ## Next
 
 <CardGroup cols={2}>
-  <Card title="API reference" icon="code" href="/api-reference/introduction">
-    Full endpoint catalog.
-  </Card>
   <Card title="Other SDKs" icon="rocket" href="/sdks">
     TypeScript, Rust, .NET, and more.
+  </Card>
+  <Card title="SDK changelog" icon="list" href="/changelog">
+    Released versions, newest first.
   </Card>
 </CardGroup>

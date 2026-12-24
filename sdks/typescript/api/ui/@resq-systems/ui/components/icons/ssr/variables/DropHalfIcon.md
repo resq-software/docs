@@ -1,6 +1,6 @@
 # Variable: DropHalfIcon
 
-&gt; `const` **DropHalfIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DropHalfIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/DropHalf.d.ts:10
 

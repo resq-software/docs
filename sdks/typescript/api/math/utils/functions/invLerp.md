@@ -1,8 +1,8 @@
 # Function: invLerp()
 
-&gt; **invLerp**(`a`, `b`, `t`): `number`
+> **invLerp**(`a`, `b`, `t`): `number`
 
-Defined in: [packages/math/src/utils.ts:56](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/utils.ts#L56)
+Defined in: [packages/math/src/utils.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/utils.ts#L57)
 
 Inverse of [lerp](./lerp): map a value in `[a, b]` back to its `[0, 1]` factor.
 

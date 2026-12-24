@@ -1,6 +1,6 @@
 # Variable: BooksIcon
 
-&gt; `const` **BooksIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BooksIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Books.d.ts:10
 

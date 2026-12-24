@@ -8,10 +8,12 @@
 ## Interfaces
 
 - [IRateLimitStore](./interfaces/IRateLimitStore)
+- [RedisRateLimitStoreOptions](./interfaces/RedisRateLimitStoreOptions)
 
 ## Type Aliases
 
 - [RateLimitConfig](./type-aliases/RateLimitConfig)
+- [RedisTimeoutPolicy](./type-aliases/RedisTimeoutPolicy)
 
 ## Variables
 

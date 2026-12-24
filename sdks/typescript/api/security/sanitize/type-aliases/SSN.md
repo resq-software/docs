@@ -1,8 +1,8 @@
 # Type Alias: SSN
 
-&gt; **SSN** = `Brand`\<`string`, `"SSN"`\>
+> **SSN** = `Brand`\<`string`, `"SSN"`\>
 
-Defined in: [sanitize.ts:167](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L167)
+Defined in: [sanitize.ts:205](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L205)
 
 A US Social Security Number matching [SSNSchema](../variables/SSNSchema). Mint one by
 narrowing through the [isValidSSN](../functions/isValidSSN) type guard. The brand asserts

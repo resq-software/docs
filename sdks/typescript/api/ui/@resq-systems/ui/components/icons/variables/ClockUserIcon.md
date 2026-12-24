@@ -1,6 +1,6 @@
 # Variable: ClockUserIcon
 
-&gt; `const` **ClockUserIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ClockUserIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ClockUser.d.ts:10
 

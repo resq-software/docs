@@ -1,6 +1,6 @@
 # Class: ManualPromise\<T\>
 
-Defined in: [packages/helpers/src/utils/manual-promise.ts:53](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/manual-promise.ts#L53)
+Defined in: [packages/helpers/src/utils/manual-promise.ts:54](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/manual-promise.ts#L54)
 
 A Promise whose settlement is controlled from the outside via
 [resolve](#resolve-1) / [reject](#reject-1)
@@ -37,9 +37,9 @@ The resolved value type (defaults to `void`).
 
 ### Constructor
 
-&gt; **new ManualPromise**\<`T`\>(): `ManualPromise`\<`T`\>
+> **new ManualPromise**\<`T`\>(): `ManualPromise`\<`T`\>
 
-Defined in: [packages/helpers/src/utils/manual-promise.ts:58](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/manual-promise.ts#L58)
+Defined in: [packages/helpers/src/utils/manual-promise.ts:59](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/manual-promise.ts#L59)
 
 #### Returns
 
@@ -55,9 +55,9 @@ Defined in: [packages/helpers/src/utils/manual-promise.ts:58](https://github.com
 
 #### Get Signature
 
-&gt; **get** **\[toStringTag\]**(): `string`
+> **get** **\[toStringTag\]**(): `string`
 
-Defined in: [packages/helpers/src/utils/manual-promise.ts:92](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/manual-promise.ts#L92)
+Defined in: [packages/helpers/src/utils/manual-promise.ts:93](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/manual-promise.ts#L93)
 
 ##### Returns
 
@@ -73,9 +73,9 @@ Defined in: [packages/helpers/src/utils/manual-promise.ts:92](https://github.com
 
 #### Get Signature
 
-&gt; **get** `static` **\[species\]**(): `PromiseConstructor`
+> **get** `static` **\[species\]**(): `PromiseConstructor`
 
-Defined in: [packages/helpers/src/utils/manual-promise.ts:88](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/manual-promise.ts#L88)
+Defined in: [packages/helpers/src/utils/manual-promise.ts:89](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/manual-promise.ts#L89)
 
 ##### Returns
 
@@ -91,7 +91,7 @@ Defined in: [packages/helpers/src/utils/manual-promise.ts:88](https://github.com
 
 #### Call Signature
 
-&gt; **catch**\<`TResult`\>(`onrejected?`): `Promise`\<`T` \| `TResult`\>
+> **catch**\<`TResult`\>(`onrejected?`): `Promise`\<`T` \| `TResult`\>
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1562
 
@@ -123,7 +123,7 @@ A Promise for the completion of the callback.
 
 #### Call Signature
 
-&gt; **catch**\<`TResult`\>(`onrejected?`): `Promise`\<`T` \| `TResult`\>
+> **catch**\<`TResult`\>(`onrejected?`): `Promise`\<`T` \| `TResult`\>
 
 Defined in: node\_modules/@total-typescript/ts-reset/dist/promise-catch.d.ts:24
 
@@ -157,7 +157,7 @@ A Promise for the completion of the callback.
 
 ### finally()
 
-&gt; **finally**(`onfinally?`): `Promise`\<`T`\>
+> **finally**(`onfinally?`): `Promise`\<`T`\>
 
 Defined in: node\_modules/typescript/lib/lib.es2018.promise.d.ts:27
 
@@ -186,9 +186,9 @@ A Promise for the completion of the callback.
 
 ### isDone()
 
-&gt; **isDone**(): `boolean`
+> **isDone**(): `boolean`
 
-Defined in: [packages/helpers/src/utils/manual-promise.ts:70](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/manual-promise.ts#L70)
+Defined in: [packages/helpers/src/utils/manual-promise.ts:71](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/manual-promise.ts#L71)
 
 #### Returns
 
@@ -200,9 +200,9 @@ Defined in: [packages/helpers/src/utils/manual-promise.ts:70](https://github.com
 
 ### reject()
 
-&gt; **reject**(`reason?`): `void`
+> **reject**(`reason?`): `void`
 
-Defined in: [packages/helpers/src/utils/manual-promise.ts:81](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/manual-promise.ts#L81)
+Defined in: [packages/helpers/src/utils/manual-promise.ts:82](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/manual-promise.ts#L82)
 
 Reject the promise with `reason` (any value, matching native `Promise`).
 
@@ -220,9 +220,9 @@ Reject the promise with `reason` (any value, matching native `Promise`).
 
 ### resolve()
 
-&gt; **resolve**(`value`): `void`
+> **resolve**(`value`): `void`
 
-Defined in: [packages/helpers/src/utils/manual-promise.ts:75](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/manual-promise.ts#L75)
+Defined in: [packages/helpers/src/utils/manual-promise.ts:76](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/manual-promise.ts#L76)
 
 Resolve the promise with `value`.
 
@@ -242,7 +242,7 @@ Resolve the promise with `value`.
 
 #### Call Signature
 
-&gt; **then**\<`TResult1`, `TResult2`\>(`onfulfilled?`, `onrejected?`): `Promise`\<`TResult1` \| `TResult2`\>
+> **then**\<`TResult1`, `TResult2`\>(`onfulfilled?`, `onrejected?`): `Promise`\<`TResult1` \| `TResult2`\>
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1555
 
@@ -284,7 +284,7 @@ A Promise for the completion of which ever callback is executed.
 
 #### Call Signature
 
-&gt; **then**\<`TResult1`, `TResult2`\>(`onfulfilled?`, `onrejected?`): `Promise`\<`TResult1` \| `TResult2`\>
+> **then**\<`TResult1`, `TResult2`\>(`onfulfilled?`, `onrejected?`): `Promise`\<`TResult1` \| `TResult2`\>
 
 Defined in: node\_modules/@total-typescript/ts-reset/dist/promise-catch.d.ts:8
 
@@ -330,7 +330,7 @@ A Promise for the completion of which ever callback is executed.
 
 #### Call Signature
 
-&gt; `static` **all**\<`T`\>(`values`): `Promise`\<`Awaited`\<`T`\>[]\>
+> `static` **all**\<`T`\>(`values`): `Promise`\<`Awaited`\<`T`\>[]\>
 
 Defined in: node\_modules/typescript/lib/lib.es2015.iterable.d.ts:253
 
@@ -363,7 +363,7 @@ A new Promise.
 
 #### Call Signature
 
-&gt; `static` **all**\<`T`\>(`values`): `Promise`\<\{ -readonly \[P in string \| number \| symbol\]: Awaited\<T\[P\]\> \}\>
+> `static` **all**\<`T`\>(`values`): `Promise`\<\{ -readonly \[P in string \| number \| symbol\]: Awaited\<T\[P\]\> \}\>
 
 Defined in: node\_modules/typescript/lib/lib.es2015.promise.d.ts:37
 
@@ -400,7 +400,7 @@ A new Promise.
 
 #### Call Signature
 
-&gt; `static` **allSettled**\<`T`\>(`values`): `Promise`\<\{ -readonly \[P in string \| number \| symbol\]: PromiseSettledResult\<Awaited\<T\[P\]\>\> \}\>
+> `static` **allSettled**\<`T`\>(`values`): `Promise`\<\{ -readonly \[P in string \| number \| symbol\]: PromiseSettledResult\<Awaited\<T\[P\]\>\> \}\>
 
 Defined in: node\_modules/typescript/lib/lib.es2020.promise.d.ts:36
 
@@ -433,7 +433,7 @@ A new Promise.
 
 #### Call Signature
 
-&gt; `static` **allSettled**\<`T`\>(`values`): `Promise`\<`PromiseSettledResult`\<`Awaited`\<`T`\>\>[]\>
+> `static` **allSettled**\<`T`\>(`values`): `Promise`\<`PromiseSettledResult`\<`Awaited`\<`T`\>\>[]\>
 
 Defined in: node\_modules/typescript/lib/lib.es2020.promise.d.ts:44
 
@@ -470,7 +470,7 @@ A new Promise.
 
 #### Call Signature
 
-&gt; `static` **any**\<`T`\>(`values`): `Promise`\<`Awaited`\<`T`\[`number`\]\>\>
+> `static` **any**\<`T`\>(`values`): `Promise`\<`Awaited`\<`T`\[`number`\]\>\>
 
 Defined in: node\_modules/typescript/lib/lib.es2021.promise.d.ts:38
 
@@ -502,7 +502,7 @@ A new Promise.
 
 #### Call Signature
 
-&gt; `static` **any**\<`T`\>(`values`): `Promise`\<`Awaited`\<`T`\>\>
+> `static` **any**\<`T`\>(`values`): `Promise`\<`Awaited`\<`T`\>\>
 
 Defined in: node\_modules/typescript/lib/lib.es2021.promise.d.ts:45
 
@@ -538,7 +538,7 @@ A new Promise.
 
 #### Call Signature
 
-&gt; `static` **race**\<`T`\>(`values`): `Promise`\<`Awaited`\<`T`\>\>
+> `static` **race**\<`T`\>(`values`): `Promise`\<`Awaited`\<`T`\>\>
 
 Defined in: node\_modules/typescript/lib/lib.es2015.iterable.d.ts:261
 
@@ -571,7 +571,7 @@ A new Promise.
 
 #### Call Signature
 
-&gt; `static` **race**\<`T`\>(`values`): `Promise`\<`Awaited`\<`T`\[`number`\]\>\>
+> `static` **race**\<`T`\>(`values`): `Promise`\<`Awaited`\<`T`\[`number`\]\>\>
 
 Defined in: node\_modules/typescript/lib/lib.es2015.promise.d.ts:48
 
@@ -606,7 +606,7 @@ A new Promise.
 
 ### reject()
 
-&gt; `static` **reject**\<`T`\>(`reason?`): `Promise`\<`T`\>
+> `static` **reject**\<`T`\>(`reason?`): `Promise`\<`T`\>
 
 Defined in: node\_modules/typescript/lib/lib.es2015.promise.d.ts:58
 
@@ -642,7 +642,7 @@ A new rejected Promise.
 
 #### Call Signature
 
-&gt; `static` **resolve**(): `Promise`\<`void`\>
+> `static` **resolve**(): `Promise`\<`void`\>
 
 Defined in: node\_modules/typescript/lib/lib.es2015.promise.d.ts:64
 
@@ -660,7 +660,7 @@ A resolved promise.
 
 #### Call Signature
 
-&gt; `static` **resolve**\<`T`\>(`value`): `Promise`\<`Awaited`\<`T`\>\>
+> `static` **resolve**\<`T`\>(`value`): `Promise`\<`Awaited`\<`T`\>\>
 
 Defined in: node\_modules/typescript/lib/lib.es2015.promise.d.ts:70
 
@@ -692,7 +692,7 @@ A promise whose internal state matches the provided promise.
 
 #### Call Signature
 
-&gt; `static` **resolve**\<`T`\>(`value`): `Promise`\<`Awaited`\<`T`\>\>
+> `static` **resolve**\<`T`\>(`value`): `Promise`\<`Awaited`\<`T`\>\>
 
 Defined in: node\_modules/typescript/lib/lib.es2015.promise.d.ts:76
 

@@ -1,8 +1,8 @@
 # Type Alias: AsyncDecorator\<T\>
 
-&gt; **AsyncDecorator**\<`T`\> = \<`F`\>(`target`, `propertyName`, `descriptor`) =&gt; `TypedPropertyDescriptor`\<`F`\>
+> **AsyncDecorator**\<`T`\> = \<`F`\>(`target`, `propertyName`, `descriptor`) =&gt; `TypedPropertyDescriptor`\<`F`\>
 
-Defined in: [types.ts:120](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/types.ts#L120)
+Defined in: [types.ts:121](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/types.ts#L121)
 
 A decorator type specifically for async methods.
 

@@ -6,7 +6,7 @@ sidebarTitle: 'SwarmId'
 
 ## TelemetryPacket\.SwarmId Property
 
-Optional swarm identifier if the drone is part of a swarm\.
+Optional fleet\-group identifier for the drone\.
 
 ```csharp
 public string? SwarmId { get; init; }

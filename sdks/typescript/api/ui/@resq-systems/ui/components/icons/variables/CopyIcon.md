@@ -1,6 +1,6 @@
 # Variable: CopyIcon
 
-&gt; `const` **CopyIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CopyIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Copy.d.ts:10
 

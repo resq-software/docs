@@ -1,6 +1,6 @@
 # Variable: MicrosoftOutlookLogoIcon
 
-&gt; `const` **MicrosoftOutlookLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MicrosoftOutlookLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/MicrosoftOutlookLogo.d.ts:10
 

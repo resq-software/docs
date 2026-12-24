@@ -1,6 +1,6 @@
 # Variable: HexagonIcon
 
-&gt; `const` **HexagonIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HexagonIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Hexagon.d.ts:10
 

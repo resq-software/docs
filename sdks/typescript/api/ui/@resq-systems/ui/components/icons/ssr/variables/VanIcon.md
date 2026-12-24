@@ -1,6 +1,6 @@
 # Variable: VanIcon
 
-&gt; `const` **VanIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **VanIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Van.d.ts:10
 

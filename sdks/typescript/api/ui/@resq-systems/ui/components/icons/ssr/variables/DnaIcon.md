@@ -1,6 +1,6 @@
 # Variable: DnaIcon
 
-&gt; `const` **DnaIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DnaIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Dna.d.ts:10
 

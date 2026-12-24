@@ -1,6 +1,6 @@
 # Variable: MemoryIcon
 
-&gt; `const` **MemoryIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MemoryIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Memory.d.ts:10
 

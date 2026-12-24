@@ -1,6 +1,6 @@
 # Variable: WindIcon
 
-&gt; `const` **WindIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **WindIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Wind.d.ts:10
 

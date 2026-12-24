@@ -1,6 +1,6 @@
 # Variable: FlowArrowIcon
 
-&gt; `const` **FlowArrowIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FlowArrowIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FlowArrow.d.ts:10
 

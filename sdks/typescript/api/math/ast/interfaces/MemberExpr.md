@@ -1,6 +1,6 @@
 # Interface: MemberExpr
 
-Defined in: [packages/math/src/ast.ts:135](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L135)
+Defined in: [packages/math/src/ast.ts:136](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L136)
 
 Record property access (`obj.property`).
 
@@ -8,22 +8,22 @@ Record property access (`obj.property`).
 
 ### kind
 
-&gt; `readonly` **kind**: `"member"`
+> `readonly` **kind**: `"member"`
 
-Defined in: [packages/math/src/ast.ts:136](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L136)
+Defined in: [packages/math/src/ast.ts:137](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L137)
 
 ***
 
 ### obj
 
-&gt; `readonly` **obj**: [`Expr`](../type-aliases/Expr)
+> `readonly` **obj**: [`Expr`](../type-aliases/Expr)
 
-Defined in: [packages/math/src/ast.ts:137](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L137)
+Defined in: [packages/math/src/ast.ts:138](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L138)
 
 ***
 
 ### property
 
-&gt; `readonly` **property**: `string`
+> `readonly` **property**: `string`
 
-Defined in: [packages/math/src/ast.ts:138](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L138)
+Defined in: [packages/math/src/ast.ts:139](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L139)

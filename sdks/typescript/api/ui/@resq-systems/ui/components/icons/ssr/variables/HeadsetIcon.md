@@ -1,6 +1,6 @@
 # Variable: HeadsetIcon
 
-&gt; `const` **HeadsetIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HeadsetIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Headset.d.ts:10
 

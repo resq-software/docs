@@ -1,6 +1,6 @@
 # Variable: AsclepiusIcon
 
-&gt; `const` **AsclepiusIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **AsclepiusIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Asclepius.d.ts:10
 

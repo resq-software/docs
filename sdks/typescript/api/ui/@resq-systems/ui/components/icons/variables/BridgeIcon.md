@@ -1,6 +1,6 @@
 # Variable: BridgeIcon
 
-&gt; `const` **BridgeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BridgeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Bridge.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: LineVerticalIcon
 
-&gt; `const` **LineVerticalIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LineVerticalIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/LineVertical.d.ts:10
 

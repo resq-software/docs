@@ -1,6 +1,6 @@
 # Variable: ArrowsInLineVerticalIcon
 
-&gt; `const` **ArrowsInLineVerticalIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ArrowsInLineVerticalIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ArrowsInLineVertical.d.ts:10
 

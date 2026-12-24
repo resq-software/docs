@@ -1,6 +1,6 @@
 # Variable: CursorTextIcon
 
-&gt; `const` **CursorTextIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CursorTextIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CursorText.d.ts:10
 

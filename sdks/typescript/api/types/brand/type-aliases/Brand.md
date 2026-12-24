@@ -1,8 +1,8 @@
 # Type Alias: Brand\<T, B\>
 
-&gt; **Brand**\<`T`, `B`\> = `T` & [`Tag`](../interfaces/Tag)\<`B`\>
+> **Brand**\<`T`, `B`\> = `T` & [`Tag`](../interfaces/Tag)\<`B`\>
 
-Defined in: [brand.ts:83](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/brand.ts#L83)
+Defined in: [packages/types/src/brand.ts:86](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/brand.ts#L86)
 
 A nominal type: the base type `T` intersected with a compile-time-only brand
 `B`. Assignable *to* `T` (a branded value is still a `T`), but a plain `T` is

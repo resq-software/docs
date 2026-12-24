@@ -1,6 +1,6 @@
 # Variable: HandArrowUpIcon
 
-&gt; `const` **HandArrowUpIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HandArrowUpIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HandArrowUp.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: BeerSteinIcon
 
-&gt; `const` **BeerSteinIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BeerSteinIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/BeerStein.d.ts:10
 

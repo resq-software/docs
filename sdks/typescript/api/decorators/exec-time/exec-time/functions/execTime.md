@@ -1,8 +1,8 @@
 # Function: execTime()
 
-&gt; **execTime**\<`T`\>(`arg?`): [`ExactTimeReportable`](../../exec-time.types/type-aliases/ExactTimeReportable)\<`T`\>
+> **execTime**\<`T`\>(`arg?`): [`ExactTimeReportable`](../../exec-time.types/type-aliases/ExactTimeReportable)\<`T`\>
 
-Defined in: [exec-time/exec-time.ts:86](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/exec-time/exec-time.ts#L86)
+Defined in: [exec-time/exec-time.ts:87](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/exec-time/exec-time.ts#L87)
 
 Decorator that measures and reports the execution time of methods.
 Supports both legacy (TypeScript) and standard (Stage 3) decorator formats.

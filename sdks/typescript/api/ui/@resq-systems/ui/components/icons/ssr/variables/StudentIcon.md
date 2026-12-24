@@ -1,6 +1,6 @@
 # Variable: StudentIcon
 
-&gt; `const` **StudentIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **StudentIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Student.d.ts:10
 

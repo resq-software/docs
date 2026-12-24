@@ -1,6 +1,6 @@
 # Variable: MedalIcon
 
-&gt; `const` **MedalIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MedalIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Medal.d.ts:10
 

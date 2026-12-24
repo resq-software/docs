@@ -1,8 +1,8 @@
 # Type Alias: IndexKey
 
-&gt; **IndexKey** = `string` & `object`
+> **IndexKey** = `string` & `object`
 
-Defined in: [reordering.ts:51](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/reordering.ts#L51)
+Defined in: [reordering.ts:52](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/reordering.ts#L52)
 
 An order key: an integer part followed by an optional fraction part, whose
 lexicographic (byte-wise) order *is* the intended list order — so two items
@@ -21,4 +21,4 @@ generators cast their output rather than re-validate it.
 
 ### \_\_brand
 
-&gt; **\_\_brand**: `"indexKey"`
+> **\_\_brand**: `"indexKey"`

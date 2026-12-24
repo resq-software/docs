@@ -1,6 +1,6 @@
 # Variable: RugIcon
 
-&gt; `const` **RugIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **RugIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Rug.d.ts:10
 

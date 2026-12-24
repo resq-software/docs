@@ -14,6 +14,24 @@ Re-exports [BackoffOptions](../backoff/interfaces/BackoffOptions)
 
 ***
 
+### CoalescedSnapshot
+
+Re-exports [CoalescedSnapshot](../coalesce/interfaces/CoalescedSnapshot)
+
+***
+
+### Coalescer
+
+Re-exports [Coalescer](../coalesce/interfaces/Coalescer)
+
+***
+
+### CoalescerOptions
+
+Re-exports [CoalescerOptions](../coalesce/interfaces/CoalescerOptions)
+
+***
+
 ### ConnectionState
 
 Re-exports [ConnectionState](../types/type-aliases/ConnectionState)
@@ -26,9 +44,63 @@ Re-exports [createBackoff](../backoff/functions/createBackoff)
 
 ***
 
+### createCoalescer
+
+Re-exports [createCoalescer](../coalesce/functions/createCoalescer)
+
+***
+
 ### createReconnectTimer
 
 Re-exports [createReconnectTimer](../backoff/functions/createReconnectTimer)
+
+***
+
+### defaultScheduler
+
+Re-exports [defaultScheduler](../coalesce/functions/defaultScheduler)
+
+***
+
+### FlushScheduler
+
+Re-exports [FlushScheduler](../coalesce/type-aliases/FlushScheduler)
+
+***
+
+### MqttClientFactory
+
+Re-exports [MqttClientFactory](../mqtt/type-aliases/MqttClientFactory)
+
+***
+
+### MqttClientLike
+
+Re-exports [MqttClientLike](../mqtt/interfaces/MqttClientLike)
+
+***
+
+### MqttPayload
+
+Re-exports [MqttPayload](../mqtt/type-aliases/MqttPayload)
+
+***
+
+### MqttSubscription
+
+Re-exports [MqttSubscription](../mqtt/interfaces/MqttSubscription)
+
+***
+
+### MqttTelemetrySource
+
+Re-exports [MqttTelemetrySource](../mqtt/classes/MqttTelemetrySource)
+
+***
+
+### MqttTelemetrySourceOptions
+
+Re-exports [MqttTelemetrySourceOptions](../mqtt/interfaces/MqttTelemetrySourceOptions)
 
 ***
 
@@ -53,6 +125,12 @@ Re-exports [TelemetrySocketOptions](../socket/interfaces/TelemetrySocketOptions)
 ### TelemetrySubscription
 
 Re-exports [TelemetrySubscription](../types/interfaces/TelemetrySubscription)
+
+***
+
+### topicMatches
+
+Re-exports [topicMatches](../topic-filter/functions/topicMatches)
 
 ***
 

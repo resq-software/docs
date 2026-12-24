@@ -1,6 +1,6 @@
 # Variable: RewindIcon
 
-&gt; `const` **RewindIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **RewindIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Rewind.d.ts:10
 

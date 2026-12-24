@@ -1,6 +1,6 @@
 # Variable: GrainsIcon
 
-&gt; `const` **GrainsIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GrainsIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Grains.d.ts:10
 

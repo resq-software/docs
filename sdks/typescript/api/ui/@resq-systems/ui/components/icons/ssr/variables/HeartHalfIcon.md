@@ -1,6 +1,6 @@
 # Variable: HeartHalfIcon
 
-&gt; `const` **HeartHalfIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HeartHalfIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HeartHalf.d.ts:10
 

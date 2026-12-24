@@ -1,6 +1,6 @@
 # Variable: NotSupersetOfIcon
 
-&gt; `const` **NotSupersetOfIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **NotSupersetOfIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/NotSupersetOf.d.ts:10
 

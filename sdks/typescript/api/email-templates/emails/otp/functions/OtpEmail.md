@@ -1,8 +1,8 @@
 # Function: OtpEmail()
 
-&gt; **OtpEmail**(`__namedParameters`): `Element`
+> **OtpEmail**(`__namedParameters`): `Element`
 
-Defined in: [packages/email-templates/src/emails/otp.tsx:33](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/otp.tsx#L33)
+Defined in: [packages/email-templates/src/emails/otp.tsx:34](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/otp.tsx#L34)
 
 One-time verification code email. Default prop values make it previewable via
 `email dev`.

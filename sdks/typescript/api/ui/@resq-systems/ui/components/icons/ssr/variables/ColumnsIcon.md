@@ -1,6 +1,6 @@
 # Variable: ColumnsIcon
 
-&gt; `const` **ColumnsIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ColumnsIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Columns.d.ts:10
 

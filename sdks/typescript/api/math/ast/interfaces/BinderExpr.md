@@ -1,6 +1,6 @@
 # Interface: BinderExpr
 
-Defined in: [packages/math/src/ast.ts:97](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L97)
+Defined in: [packages/math/src/ast.ts:98](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L98)
 
 Binder (sum, product, or quantifier) that binds `bound` over `domain`.
 
@@ -8,9 +8,9 @@ Binder (sum, product, or quantifier) that binds `bound` over `domain`.
 
 ### body
 
-&gt; `readonly` **body**: [`Expr`](../type-aliases/Expr)
+> `readonly` **body**: [`Expr`](../type-aliases/Expr)
 
-Defined in: [packages/math/src/ast.ts:109](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L109)
+Defined in: [packages/math/src/ast.ts:110](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L110)
 
 Evaluated once per domain element with `bound` in scope.
 
@@ -18,9 +18,9 @@ Evaluated once per domain element with `bound` in scope.
 
 ### bound
 
-&gt; `readonly` **bound**: `string`
+> `readonly` **bound**: `string`
 
-Defined in: [packages/math/src/ast.ts:105](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L105)
+Defined in: [packages/math/src/ast.ts:106](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L106)
 
 Name introduced into scope for `body` only — it is *not* visible in
 `domain`. The evaluator iterates the domain set, binding each element to
@@ -30,9 +30,9 @@ this name in turn.
 
 ### domain
 
-&gt; `readonly` **domain**: [`Expr`](../type-aliases/Expr)
+> `readonly` **domain**: [`Expr`](../type-aliases/Expr)
 
-Defined in: [packages/math/src/ast.ts:107](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L107)
+Defined in: [packages/math/src/ast.ts:108](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L108)
 
 The set to iterate. Must evaluate to a `set`-sorted value, or evaluation throws.
 
@@ -40,14 +40,14 @@ The set to iterate. Must evaluate to a `set`-sorted value, or evaluation throws.
 
 ### kind
 
-&gt; `readonly` **kind**: `"binder"`
+> `readonly` **kind**: `"binder"`
 
-Defined in: [packages/math/src/ast.ts:98](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L98)
+Defined in: [packages/math/src/ast.ts:99](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L99)
 
 ***
 
 ### op
 
-&gt; `readonly` **op**: [`BinderOp`](../type-aliases/BinderOp)
+> `readonly` **op**: [`BinderOp`](../type-aliases/BinderOp)
 
-Defined in: [packages/math/src/ast.ts:99](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L99)
+Defined in: [packages/math/src/ast.ts:100](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L100)

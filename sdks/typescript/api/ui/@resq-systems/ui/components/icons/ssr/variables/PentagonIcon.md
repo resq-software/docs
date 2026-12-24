@@ -1,6 +1,6 @@
 # Variable: PentagonIcon
 
-&gt; `const` **PentagonIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PentagonIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Pentagon.d.ts:10
 

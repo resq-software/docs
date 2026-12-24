@@ -1,6 +1,6 @@
 # Variable: BezierCurveIcon
 
-&gt; `const` **BezierCurveIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BezierCurveIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/BezierCurve.d.ts:10
 

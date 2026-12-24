@@ -1,6 +1,6 @@
 # Variable: PoliceCarIcon
 
-&gt; `const` **PoliceCarIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PoliceCarIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PoliceCar.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: DevToLogoIcon
 
-&gt; `const` **DevToLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **DevToLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/DevToLogo.d.ts:10
 

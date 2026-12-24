@@ -1,6 +1,6 @@
 # Class: ExecutionQueue
 
-Defined in: [packages/helpers/src/utils/execution-queue.ts:56](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/execution-queue.ts#L56)
+Defined in: [packages/helpers/src/utils/execution-queue.ts:58](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/execution-queue.ts#L58)
 
 **`Internal`**
 
@@ -36,9 +36,9 @@ queue.close()
 
 ### Constructor
 
-&gt; **new ExecutionQueue**(`timeout?`): `ExecutionQueue`
+> **new ExecutionQueue**(`timeout?`): `ExecutionQueue`
 
-Defined in: [packages/helpers/src/utils/execution-queue.ts:77](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/execution-queue.ts#L77)
+Defined in: [packages/helpers/src/utils/execution-queue.ts:79](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/execution-queue.ts#L79)
 
 Creates a new ExecutionQueue.
 
@@ -72,9 +72,9 @@ const slowQueue = new ExecutionQueue(500)
 
 ### close()
 
-&gt; **close**(): `void`
+> **close**(): `void`
 
-Defined in: [packages/helpers/src/utils/execution-queue.ts:190](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/execution-queue.ts#L190)
+Defined in: [packages/helpers/src/utils/execution-queue.ts:191](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/execution-queue.ts#L191)
 
 Clears all pending tasks from the queue.
 
@@ -110,9 +110,9 @@ queue.close()
 
 ### isEmpty()
 
-&gt; **isEmpty**(): `boolean`
+> **isEmpty**(): `boolean`
 
-Defined in: [packages/helpers/src/utils/execution-queue.ts:96](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/execution-queue.ts#L96)
+Defined in: [packages/helpers/src/utils/execution-queue.ts:98](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/execution-queue.ts#L98)
 
 Checks if the queue is empty and not currently running a task.
 
@@ -140,9 +140,9 @@ console.log(queue.isEmpty()) // false - task is running/pending
 
 ### push()
 
-&gt; **push**\<`T`\>(`task`): `Promise`\<`Awaited`\<`T`\>\>
+> **push**\<`T`\>(`task`): `Promise`\<`Awaited`\<`T`\>\>
 
-Defined in: [packages/helpers/src/utils/execution-queue.ts:147](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/execution-queue.ts#L147)
+Defined in: [packages/helpers/src/utils/execution-queue.ts:148](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/execution-queue.ts#L148)
 
 Adds a task to the queue and returns a promise that resolves with the task's result.
 

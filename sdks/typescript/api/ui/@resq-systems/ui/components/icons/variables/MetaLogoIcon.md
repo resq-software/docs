@@ -1,6 +1,6 @@
 # Variable: MetaLogoIcon
 
-&gt; `const` **MetaLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MetaLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/MetaLogo.d.ts:10
 

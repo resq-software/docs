@@ -1,6 +1,6 @@
 # Variable: TrayArrowUpIcon
 
-&gt; `const` **TrayArrowUpIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TrayArrowUpIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TrayArrowUp.d.ts:10
 

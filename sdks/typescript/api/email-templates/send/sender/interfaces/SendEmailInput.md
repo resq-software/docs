@@ -1,6 +1,6 @@
 # Interface: SendEmailInput
 
-Defined in: [packages/email-templates/src/send/sender.ts:31](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/sender.ts#L31)
+Defined in: [packages/email-templates/src/send/sender.ts:32](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/sender.ts#L32)
 
 Provider-agnostic input for sending a single email.
 
@@ -12,25 +12,25 @@ supplies both. `to`, `cc`, and `bcc` accept one address or a list.
 
 ### bcc?
 
-&gt; `optional` **bcc?**: `string` \| `string`[]
+> `optional` **bcc?**: `string` \| `string`[]
 
-Defined in: [packages/email-templates/src/send/sender.ts:43](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/sender.ts#L43)
+Defined in: [packages/email-templates/src/send/sender.ts:44](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/sender.ts#L44)
 
 ***
 
 ### cc?
 
-&gt; `optional` **cc?**: `string` \| `string`[]
+> `optional` **cc?**: `string` \| `string`[]
 
-Defined in: [packages/email-templates/src/send/sender.ts:42](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/sender.ts#L42)
+Defined in: [packages/email-templates/src/send/sender.ts:43](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/sender.ts#L43)
 
 ***
 
 ### from
 
-&gt; **from**: `string`
+> **from**: `string`
 
-Defined in: [packages/email-templates/src/send/sender.ts:33](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/sender.ts#L33)
+Defined in: [packages/email-templates/src/send/sender.ts:34](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/sender.ts#L34)
 
 Verified sender address, e.g. "ResQ Systems &lt;ops@send.resq.software&gt;".
 
@@ -38,9 +38,9 @@ Verified sender address, e.g. "ResQ Systems &lt;ops@send.resq.software&gt;".
 
 ### headers?
 
-&gt; `optional` **headers?**: `Record`\<`string`, `string`\>
+> `optional` **headers?**: `Record`\<`string`, `string`\>
 
-Defined in: [packages/email-templates/src/send/sender.ts:47](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/sender.ts#L47)
+Defined in: [packages/email-templates/src/send/sender.ts:48](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/sender.ts#L48)
 
 Extra headers, e.g. RFC 8058 `List-Unsubscribe` for marketing mail.
 
@@ -48,9 +48,9 @@ Extra headers, e.g. RFC 8058 `List-Unsubscribe` for marketing mail.
 
 ### html?
 
-&gt; `optional` **html?**: `string`
+> `optional` **html?**: `string`
 
-Defined in: [packages/email-templates/src/send/sender.ts:38](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/sender.ts#L38)
+Defined in: [packages/email-templates/src/send/sender.ts:39](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/sender.ts#L39)
 
 HTML body; omit only if `text` is provided.
 
@@ -58,9 +58,9 @@ HTML body; omit only if `text` is provided.
 
 ### idempotencyKey?
 
-&gt; `optional` **idempotencyKey?**: `string`
+> `optional` **idempotencyKey?**: `string`
 
-Defined in: [packages/email-templates/src/send/sender.ts:45](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/sender.ts#L45)
+Defined in: [packages/email-templates/src/send/sender.ts:46](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/sender.ts#L46)
 
 Stable key so Resend de-dupes identical sends for 24h.
 
@@ -68,25 +68,25 @@ Stable key so Resend de-dupes identical sends for 24h.
 
 ### replyTo?
 
-&gt; `optional` **replyTo?**: `string` \| `string`[]
+> `optional` **replyTo?**: `string` \| `string`[]
 
-Defined in: [packages/email-templates/src/send/sender.ts:41](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/sender.ts#L41)
+Defined in: [packages/email-templates/src/send/sender.ts:42](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/sender.ts#L42)
 
 ***
 
 ### subject
 
-&gt; **subject**: `string`
+> **subject**: `string`
 
-Defined in: [packages/email-templates/src/send/sender.ts:36](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/sender.ts#L36)
+Defined in: [packages/email-templates/src/send/sender.ts:37](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/sender.ts#L37)
 
 ***
 
 ### text?
 
-&gt; `optional` **text?**: `string`
+> `optional` **text?**: `string`
 
-Defined in: [packages/email-templates/src/send/sender.ts:40](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/sender.ts#L40)
+Defined in: [packages/email-templates/src/send/sender.ts:41](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/sender.ts#L41)
 
 Plain-text body; omit only if `html` is provided.
 
@@ -94,8 +94,8 @@ Plain-text body; omit only if `html` is provided.
 
 ### to
 
-&gt; **to**: `string` \| `string`[]
+> **to**: `string` \| `string`[]
 
-Defined in: [packages/email-templates/src/send/sender.ts:35](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/sender.ts#L35)
+Defined in: [packages/email-templates/src/send/sender.ts:36](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/sender.ts#L36)
 
 Primary recipient(s); at least one address.

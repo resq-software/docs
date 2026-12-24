@@ -1,6 +1,6 @@
 # Variable: WebcamIcon
 
-&gt; `const` **WebcamIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **WebcamIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Webcam.d.ts:10
 

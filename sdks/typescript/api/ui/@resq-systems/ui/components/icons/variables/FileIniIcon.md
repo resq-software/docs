@@ -1,6 +1,6 @@
 # Variable: FileIniIcon
 
-&gt; `const` **FileIniIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FileIniIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FileIni.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ChecksIcon
 
-&gt; `const` **ChecksIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ChecksIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Checks.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: FileAudioIcon
 
-&gt; `const` **FileAudioIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FileAudioIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FileAudio.d.ts:10
 

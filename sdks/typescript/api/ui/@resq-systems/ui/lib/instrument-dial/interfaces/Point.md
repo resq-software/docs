@@ -1,6 +1,6 @@
 # Interface: Point
 
-Defined in: [packages/ui/src/lib/instrument-dial.ts:18](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/instrument-dial.ts#L18)
+Defined in: [packages/ui/src/lib/instrument-dial.ts:18](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/instrument-dial.ts#L18)
 
 A point in instrument user space.
 
@@ -8,14 +8,14 @@ A point in instrument user space.
 
 ### x
 
-&gt; `readonly` **x**: `number`
+> `readonly` **x**: `number`
 
-Defined in: [packages/ui/src/lib/instrument-dial.ts:19](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/instrument-dial.ts#L19)
+Defined in: [packages/ui/src/lib/instrument-dial.ts:19](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/instrument-dial.ts#L19)
 
 ***
 
 ### y
 
-&gt; `readonly` **y**: `number`
+> `readonly` **y**: `number`
 
-Defined in: [packages/ui/src/lib/instrument-dial.ts:20](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/instrument-dial.ts#L20)
+Defined in: [packages/ui/src/lib/instrument-dial.ts:20](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/instrument-dial.ts#L20)

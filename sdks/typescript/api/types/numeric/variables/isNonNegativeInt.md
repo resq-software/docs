@@ -1,8 +1,8 @@
 # Variable: isNonNegativeInt
 
-&gt; `const` **isNonNegativeInt**: (`n`) =&gt; `n is NonNegativeInt` = `nonNegativeInt.is`
+> `const` **isNonNegativeInt**: (`n`) =&gt; `n is NonNegativeInt` = `nonNegativeInt.is`
 
-Defined in: [numeric.ts:111](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/numeric.ts#L111)
+Defined in: [packages/types/src/numeric.ts:112](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/numeric.ts#L112)
 
 Type guard for [NonNegativeInt](../type-aliases/NonNegativeInt). Pure; never throws.
 

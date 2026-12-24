@@ -1,6 +1,6 @@
 # Variable: TrainRegionalIcon
 
-&gt; `const` **TrainRegionalIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TrainRegionalIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TrainRegional.d.ts:10
 

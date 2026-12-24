@@ -1,6 +1,6 @@
 # Variable: TicketIcon
 
-&gt; `const` **TicketIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TicketIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Ticket.d.ts:10
 

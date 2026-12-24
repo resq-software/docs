@@ -1,8 +1,8 @@
 # Function: createBackoff()
 
-&gt; **createBackoff**(`options?`): [`Backoff`](../interfaces/Backoff)
+> **createBackoff**(`options?`): [`Backoff`](../interfaces/Backoff)
 
-Defined in: [backoff.ts:56](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/backoff.ts#L56)
+Defined in: [backoff.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/backoff.ts#L57)
 
 Create an exponential backoff schedule (pure math, no timers).
 

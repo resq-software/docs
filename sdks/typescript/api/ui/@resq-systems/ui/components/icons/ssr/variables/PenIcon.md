@@ -1,6 +1,6 @@
 # Variable: PenIcon
 
-&gt; `const` **PenIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PenIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Pen.d.ts:10
 

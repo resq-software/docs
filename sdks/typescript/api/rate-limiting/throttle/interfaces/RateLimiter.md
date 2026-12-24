@@ -1,6 +1,6 @@
 # Interface: RateLimiter
 
-Defined in: [throttle.ts:536](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L536)
+Defined in: [throttle.ts:626](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L626)
 
 A **keyless** rate limiter: one bucket per instance, guarding a single stream
 of work. The Strategy interface shared by [TokenBucketLimiter](../classes/TokenBucketLimiter) (bursty)
@@ -26,9 +26,9 @@ guarded(new LeakyBucketLimiter(toPositiveInt(5), toPositiveNumber(2)), work);
 
 ### acquire()
 
-&gt; **acquire**(): `Promise`\<`void`\>
+> **acquire**(): `Promise`\<`void`\>
 
-Defined in: [throttle.ts:544](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L544)
+Defined in: [throttle.ts:634](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L634)
 
 Take one slot, awaiting future capacity if none is available.
 
@@ -44,23 +44,35 @@ callers must handle rejection — not only eventual resolution.
 
 ### getStats()
 
-&gt; **getStats**(): [`RateLimiterStats`](../type-aliases/RateLimiterStats)
+> **getStats**(): `object`
 
-Defined in: [throttle.ts:556](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L556)
+Defined in: [throttle.ts:646](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L646)
 
 A snapshot of the limiter's current capacity state.
 
 #### Returns
 
-[`RateLimiterStats`](../type-aliases/RateLimiterStats)
+`object`
+
+##### availableTokens
+
+> `readonly` **availableTokens**: `number` = `S.Number`
+
+##### capacity
+
+> `readonly` **capacity**: `number` = `S.Number`
+
+##### queueSize
+
+> `readonly` **queueSize**: `number` = `S.Number`
 
 ***
 
 ### reset()
 
-&gt; **reset**(): `void`
+> **reset**(): `void`
 
-Defined in: [throttle.ts:558](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L558)
+Defined in: [throttle.ts:648](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L648)
 
 Restore full capacity, abandoning any queued waiters.
 
@@ -72,9 +84,9 @@ Restore full capacity, abandoning any queued waiters.
 
 ### tryAcquire()
 
-&gt; **tryAcquire**(): `boolean`
+> **tryAcquire**(): `boolean`
 
-Defined in: [throttle.ts:554](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L554)
+Defined in: [throttle.ts:644](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L644)
 
 Non-blocking probe for a free slot.
 

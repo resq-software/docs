@@ -12,25 +12,25 @@ eps in (0, 1) - error parameter
 
 delta in (0, 1) - confidence parameter
 
-:::note
+<Note>
 Memory: O(1/eps * log(1/delta)) counters 
 
-:::
+</Note>
 
-:::note
+<Note>
 Update: O(log(1/delta)) operations 
 
-:::
+</Note>
 
-:::note
+<Note>
 Query: O(log(1/delta)) operations
 
-:::
+</Note>
 
-:::warning
+<Warning>
 Returned estimate is always >= true count (upper bound) 
 
-:::
+</Warning>
 
 ### Public Methods
 
@@ -92,10 +92,10 @@ Increment count for a key.
 
 Count for key is incremented by count 
 
-:::note
+<Note>
 Updates all d hash function buckets 
 
-:::
+</Note>
 
 ---
 
@@ -120,15 +120,15 @@ Estimated count (guaranteed >= true count)
 
 * `<=` eps * N (theoretical upper bound)
 
-:::note
+<Note>
 Returns minimum across all hash function buckets 
 
-:::
+</Note>
 
-:::note
+<Note>
 Always returns estimate >= true count 
 
-:::
+</Note>
 
 ---
 

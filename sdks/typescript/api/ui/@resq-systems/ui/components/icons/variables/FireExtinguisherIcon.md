@@ -1,6 +1,6 @@
 # Variable: FireExtinguisherIcon
 
-&gt; `const` **FireExtinguisherIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FireExtinguisherIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FireExtinguisher.d.ts:10
 

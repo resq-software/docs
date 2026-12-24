@@ -1,6 +1,6 @@
 # Variable: BombIcon
 
-&gt; `const` **BombIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BombIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Bomb.d.ts:10
 

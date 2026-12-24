@@ -1,6 +1,6 @@
 # Variable: EscalatorUpIcon
 
-&gt; `const` **EscalatorUpIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **EscalatorUpIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/EscalatorUp.d.ts:10
 

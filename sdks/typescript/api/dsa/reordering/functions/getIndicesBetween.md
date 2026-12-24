@@ -1,8 +1,8 @@
 # Function: getIndicesBetween()
 
-&gt; **getIndicesBetween**(`below`, `above`, `n`): [`IndexKey`](../type-aliases/IndexKey)[]
+> **getIndicesBetween**(`below`, `above`, `n`): [`IndexKey`](../type-aliases/IndexKey)[]
 
-Defined in: [reordering.ts:90](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/reordering.ts#L90)
+Defined in: [reordering.ts:91](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/reordering.ts#L91)
 
 Generate `n` keys that sort strictly between two bounds, evenly spaced.
 

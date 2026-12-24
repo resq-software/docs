@@ -1,6 +1,6 @@
 # Variable: MarkerCircleIcon
 
-&gt; `const` **MarkerCircleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MarkerCircleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/MarkerCircle.d.ts:10
 

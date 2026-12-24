@@ -1,6 +1,6 @@
 # Variable: NumberCircleFourIcon
 
-&gt; `const` **NumberCircleFourIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **NumberCircleFourIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/NumberCircleFour.d.ts:10
 

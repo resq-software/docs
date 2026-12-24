@@ -1,6 +1,6 @@
 # Variable: OptionIcon
 
-&gt; `const` **OptionIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **OptionIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Option.d.ts:10
 

@@ -1,6 +1,6 @@
 # Class: RedisRateLimitStore
 
-Defined in: [rate-limit.ts:131](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/rate-limit.ts#L131)
+Defined in: [rate-limit.ts:136](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/rate-limit.ts#L136)
 
 [IRateLimitStore](../interfaces/IRateLimitStore) backed by Upstash Redis using the
 `@upstash/ratelimit` sliding-window algorithm.
@@ -31,9 +31,9 @@ if (!decision.allowed) return new Response("Too many requests", { status: 429 })
 
 ### Constructor
 
-&gt; **new RedisRateLimitStore**(`redisClient`): `RedisRateLimitStore`
+> **new RedisRateLimitStore**(`redisClient`, `options?`): `RedisRateLimitStore`
 
-Defined in: [rate-limit.ts:139](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/rate-limit.ts#L139)
+Defined in: [rate-limit.ts:149](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/rate-limit.ts#L149)
 
 #### Parameters
 
@@ -44,6 +44,13 @@ Defined in: [rate-limit.ts:139](https://github.com/resq-software/npm/blob/a23b0e
 Connected Upstash Redis client. Reuse the same
   client across stores; do not allocate per request.
 
+##### options?
+
+[`RedisRateLimitStoreOptions`](../interfaces/RedisRateLimitStoreOptions) = `{}`
+
+Optional [RedisRateLimitStoreOptions](../interfaces/RedisRateLimitStoreOptions) controlling
+  what `check()` does when Redis does not answer in time.
+
 #### Returns
 
 `RedisRateLimitStore`
@@ -52,9 +59,9 @@ Connected Upstash Redis client. Reuse the same
 
 ### check()
 
-&gt; **check**(`key`, `windowMs`, `maxRequests`): `Promise`\<`ReadonlySide`\<\{ `allowed`: `Literal`\<`true`\>; `limit`: `Number`; `remaining`: `Number`; `resetAt`: `Number`; \}, `"Type"`\> \| `ReadonlySide`\<\{ `allowed`: `Literal`\<`false`\>; `limit`: `Number`; `remaining`: `Literal`\<`0`\>; `resetAt`: `Number`; \}, `"Type"`\>\>
+> **check**(`key`, `windowMs`, `maxRequests`): `Promise`\<\{ `allowed`: `true`; `limit`: `number`; `remaining`: `number`; `resetAt`: `number`; \} \| \{ `allowed`: `false`; `limit`: `number`; `remaining`: `0`; `resetAt`: `number`; \}\>
 
-Defined in: [rate-limit.ts:170](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/rate-limit.ts#L170)
+Defined in: [rate-limit.ts:235](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/rate-limit.ts#L235)
 
 #### Parameters
 
@@ -72,7 +79,7 @@ Defined in: [rate-limit.ts:170](https://github.com/resq-software/npm/blob/a23b0e
 
 #### Returns
 
-`Promise`\<`ReadonlySide`\<\{ `allowed`: `Literal`\<`true`\>; `limit`: `Number`; `remaining`: `Number`; `resetAt`: `Number`; \}, `"Type"`\> \| `ReadonlySide`\<\{ `allowed`: `Literal`\<`false`\>; `limit`: `Number`; `remaining`: `Literal`\<`0`\>; `resetAt`: `Number`; \}, `"Type"`\>\>
+`Promise`\<\{ `allowed`: `true`; `limit`: `number`; `remaining`: `number`; `resetAt`: `number`; \} \| \{ `allowed`: `false`; `limit`: `number`; `remaining`: `0`; `resetAt`: `number`; \}\>
 
 #### Inherit Doc
 
@@ -80,15 +87,20 @@ Defined in: [rate-limit.ts:170](https://github.com/resq-software/npm/blob/a23b0e
 
 a network round-trip to Redis and records the request there;
 the counter update is atomic across all processes sharing the client.
-Failure is surfaced as a **rejected** `Promise`, not a decision — a
-`false` result means "rate limited", never "Redis was unreachable".
+
+**Failure policy.** A Redis *error* (connection refused, auth failure)
+is surfaced as a **rejected** `Promise`, never as a decision. A Redis call
+that merely does not answer within [RedisRateLimitStoreOptions.timeoutMs](../interfaces/RedisRateLimitStoreOptions#timeoutms)
+(default 5000 ms) is governed by [RedisRateLimitStoreOptions.onTimeout](../interfaces/RedisRateLimitStoreOptions#ontimeout):
+the default `"allow"` resolves an **admitting** decision with
+`{ allowed: true, remaining: 0, limit: 0, resetAt: 0 }` (the same behaviour
+`@upstash/ratelimit` has built in), so a surrounding `catch` never sees it;
+`"reject"` rejects instead. Detect an admitted timeout by `limit === 0`.
 
 #### Throws
 
-If the underlying Redis call fails (connection refused,
-  auth failure, timeout). Propagated from `@upstash/ratelimit`; decide
-  per route whether to fail open (admit) or closed (reject) in a
-  surrounding `catch`.
+If the Redis call fails, or times out with
+  `onTimeout: "reject"`.
 
 #### Implementation of
 
@@ -98,13 +110,13 @@ If the underlying Redis call fails (connection refused,
 
 ### reset()
 
-&gt; **reset**(`_key`): `Promise`\<`void`\>
+> **reset**(`key`): `Promise`\<`void`\>
 
-Defined in: [rate-limit.ts:195](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/rate-limit.ts#L195)
+Defined in: [rate-limit.ts:278](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/rate-limit.ts#L278)
 
 #### Parameters
 
-##### \_key
+##### key
 
 `string`
 
@@ -114,13 +126,33 @@ Defined in: [rate-limit.ts:195](https://github.com/resq-software/npm/blob/a23b0e
 
 #### Inherit Doc
 
-**\*\*Currently**
+**Deletes**
 
-a no-op.** `@upstash/ratelimit` distributes counters
-across multiple sliding-window keys per limiter, and there is no
-single delete that resets all of them. Provided for interface
-conformance; future versions may scan the prefix and clear all
-matching keys.
+exactly the window buckets of `key` (`<prefix>:<key>:<bucket>`,
+`<bucket>` an integer) for **every** `(windowMs, maxRequests)`
+configuration, using `SCAN` + `DEL` on the store's Redis client. Only
+integer bucket suffixes are deleted, so resetting `"user:1"` leaves the
+counters of `"user:1:child"` (or `"user:1:5"`) untouched. Glob
+metacharacters in `key` (`*`, `?`, `[`, `]`, `\`) are escaped, so
+`"login:*"` resets only itself. It does not depend on any limiter having
+been created, so a fresh process can reset keys that other nodes counted.
+
+Local state: the blocked cache of each limiter is retired and replaced by
+a copy without `key`, **before** the Redis delete starts. A `check()` that
+began before `reset()` therefore completes into the retired cache and
+cannot re-block `key` afterwards (its Redis increment, if it lands after
+the delete, is a genuine post-reset request and is counted). Blocked
+entries for other keys are preserved.
+
+Resolves once the `SCAN`/`DEL` round-trips have completed. Unlike
+[MemoryRateLimitStore.reset](./MemoryRateLimitStore#reset) this does network I/O and **rejects**
+if Redis is unreachable (the local caches are still cleared). The scan is
+not atomic with concurrent writers: a request counted by another node
+while the scan is running may land in a bucket created after the scan.
+
+#### Throws
+
+If the underlying Redis call fails.
 
 #### Implementation of
 

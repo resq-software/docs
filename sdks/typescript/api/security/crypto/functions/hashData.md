@@ -1,8 +1,8 @@
 # Function: hashData()
 
-&gt; **hashData**(`data`): `Brand`
+> **hashData**(`data`): [`Sha256Hex`](../type-aliases/Sha256Hex)
 
-Defined in: [crypto.ts:256](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/crypto.ts#L256)
+Defined in: [crypto.ts:257](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/crypto.ts#L257)
 
 Compute a SHA-256 digest of a UTF-8 string and return it as lowercase
 hex.
@@ -22,7 +22,7 @@ UTF-8 input.
 
 ## Returns
 
-`Brand`
+[`Sha256Hex`](../type-aliases/Sha256Hex)
 
 64-character lowercase hex digest.
 

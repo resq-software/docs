@@ -1,6 +1,6 @@
 # Variable: NotEqualsIcon
 
-&gt; `const` **NotEqualsIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **NotEqualsIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/NotEquals.d.ts:10
 

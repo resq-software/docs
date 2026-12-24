@@ -1,8 +1,8 @@
 # Function: validateUserInputEffect()
 
-&gt; **validateUserInputEffect**(`input`, `options?`): `Exit`\<`string`, `SchemaError`\>
+> **validateUserInputEffect**(`input`, `options?`): `Exit`\<`string`, `SchemaError`\>
 
-Defined in: [sanitize.ts:393](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L393)
+Defined in: [sanitize.ts:507](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L507)
 
 Validates user input using Effect Schema and returns an Exit.
 
@@ -47,7 +47,3 @@ Validation options. Defaults: `maxLength` 500, `allowHtml`
 
 An Exit.Exit: success carries the sanitized string truncated
   to `maxLength`; failure carries a S.SchemaError.
-
-## Compliance
-
-NIST 800-53 SI-10 (Information Input Validation)

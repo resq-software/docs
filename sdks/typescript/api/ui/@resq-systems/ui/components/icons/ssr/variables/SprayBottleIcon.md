@@ -1,6 +1,6 @@
 # Variable: SprayBottleIcon
 
-&gt; `const` **SprayBottleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SprayBottleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SprayBottle.d.ts:10
 

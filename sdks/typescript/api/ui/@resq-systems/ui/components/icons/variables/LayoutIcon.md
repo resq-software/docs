@@ -1,6 +1,6 @@
 # Variable: LayoutIcon
 
-&gt; `const` **LayoutIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **LayoutIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Layout.d.ts:10
 

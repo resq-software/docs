@@ -1,6 +1,6 @@
 # Variable: NewspaperClippingIcon
 
-&gt; `const` **NewspaperClippingIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **NewspaperClippingIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/NewspaperClipping.d.ts:10
 

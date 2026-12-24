@@ -1,8 +1,8 @@
 # Function: retry()
 
-&gt; **retry**\<`T`\>(`fn`, `options?`): `Promise`\<`T`\>
+> **retry**\<`T`\>(`fn`, `options?`): `Promise`\<`T`\>
 
-Defined in: [packages/helpers/src/utils/retry.ts:88](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/retry.ts#L88)
+Defined in: [packages/helpers/src/utils/retry.ts:91](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/retry.ts#L91)
 
 **`Internal`**
 
@@ -34,7 +34,7 @@ The async function to retry on failure
 ### options?
 
 Configuration options for retry behavior:
-  - `attempts`: Maximum number of retry attempts (default: 3)
+  - `attempts`: Maximum number of attempts, must be &gt;= 1 (default: 3)
   - `waitDuration`: Milliseconds to wait between retry attempts (default: 1000)
   - `abortSignal`: Optional AbortSignal to cancel the retry operation
   - `matchError`: Optional function to determine if an error should trigger a retry
@@ -53,6 +53,8 @@ Configuration options for retry behavior:
 
 #### matchError?
 
+(`error`) =&gt; `boolean`
+
 ## Returns
 
 `Promise`\<`T`\>
@@ -64,6 +66,11 @@ Promise that resolves with the function's return value on the first
 
 `"aborted"` if `abortSignal` is already aborted when an attempt
   is about to start.
+
+## Throws
+
+If `attempts` is less than 1 or `NaN`; `fn` is never
+  invoked, so the rejection never carries a non-error placeholder.
 
 ## Throws
 

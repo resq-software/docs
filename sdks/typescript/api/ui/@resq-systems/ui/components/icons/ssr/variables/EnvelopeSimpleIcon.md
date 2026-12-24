@@ -1,6 +1,6 @@
 # Variable: EnvelopeSimpleIcon
 
-&gt; `const` **EnvelopeSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **EnvelopeSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/EnvelopeSimple.d.ts:10
 

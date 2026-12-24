@@ -1,8 +1,8 @@
 # Type Alias: Enumerate\<N, Acc\>
 
-&gt; **Enumerate**\<`N`, `Acc`\> = `Acc`\[`"length"`\] *extends* `N` ? `Acc`\[`number`\] : `Enumerate`\<`N`, \[`...Acc`, `Acc`\[`"length"`\]\]\>
+> **Enumerate**\<`N`, `Acc`\> = `Acc`\[`"length"`\] *extends* `N` ? `Acc`\[`number`\] : `Enumerate`\<`N`, \[`...Acc`, `Acc`\[`"length"`\]\]\>
 
-Defined in: [collection.ts:179](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/collection.ts#L179)
+Defined in: [packages/types/src/collection.ts:180](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/collection.ts#L180)
 
 The union of non-negative integer literals strictly below `N` —
 `Enumerate<3>` is `0 | 1 | 2`. The engine behind [NumberRange](./NumberRange). Bounded

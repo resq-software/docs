@@ -1,6 +1,6 @@
 # Interface: PriorityRequestItem
 
-Defined in: [priority-queue.ts:460](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L460)
+Defined in: [priority-queue.ts:461](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L461)
 
 A schedulable request with a deadline and priority level, used by the
 queue factory helpers below.
@@ -9,9 +9,9 @@ queue factory helpers below.
 
 ### deadline
 
-&gt; **deadline**: `Date`
+> **deadline**: `Date`
 
-Defined in: [priority-queue.ts:464](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L464)
+Defined in: [priority-queue.ts:465](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L465)
 
 Response deadline
 
@@ -19,9 +19,9 @@ Response deadline
 
 ### id
 
-&gt; **id**: `string`
+> **id**: `string`
 
-Defined in: [priority-queue.ts:462](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L462)
+Defined in: [priority-queue.ts:463](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L463)
 
 Request ID
 
@@ -29,9 +29,9 @@ Request ID
 
 ### metadata?
 
-&gt; `optional` **metadata?**: `Record`\<`string`, `unknown`\>
+> `optional` **metadata?**: `Record`\<`string`, `unknown`\>
 
-Defined in: [priority-queue.ts:470](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L470)
+Defined in: [priority-queue.ts:471](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L471)
 
 Additional metadata
 
@@ -39,9 +39,9 @@ Additional metadata
 
 ### priority
 
-&gt; **priority**: `number`
+> **priority**: `number`
 
-Defined in: [priority-queue.ts:466](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L466)
+Defined in: [priority-queue.ts:467](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L467)
 
 Priority level (1 = highest)
 
@@ -49,8 +49,8 @@ Priority level (1 = highest)
 
 ### status
 
-&gt; **status**: `string`
+> **status**: `string`
 
-Defined in: [priority-queue.ts:468](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L468)
+Defined in: [priority-queue.ts:469](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L469)
 
 Request status

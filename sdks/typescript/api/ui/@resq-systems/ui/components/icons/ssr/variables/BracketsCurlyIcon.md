@@ -1,6 +1,6 @@
 # Variable: BracketsCurlyIcon
 
-&gt; `const` **BracketsCurlyIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BracketsCurlyIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/BracketsCurly.d.ts:10
 

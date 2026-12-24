@@ -1,6 +1,6 @@
 # Variable: CheckSquareOffsetIcon
 
-&gt; `const` **CheckSquareOffsetIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CheckSquareOffsetIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CheckSquareOffset.d.ts:10
 

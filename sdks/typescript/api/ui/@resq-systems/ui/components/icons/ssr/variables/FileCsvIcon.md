@@ -1,6 +1,6 @@
 # Variable: FileCsvIcon
 
-&gt; `const` **FileCsvIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FileCsvIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FileCsv.d.ts:10
 

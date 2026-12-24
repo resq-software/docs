@@ -1,8 +1,8 @@
 # Variable: themeColor
 
-&gt; `const` **themeColor**: `object`
+> `const` **themeColor**: `object`
 
-Defined in: [tokens.ts:123](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/constants/src/tokens.ts#L123)
+Defined in: [tokens.ts:123](https://github.com/resq-software/npm/blob/@resq-systems/constants@0.7.0/packages/constants/src/tokens.ts#L123)
 
 Browser + PWA `theme-color` / viewport meta colors, keyed by
 `prefers-color-scheme`. `dark` is aliased to [colors](./colors)`.hex.background`
@@ -15,8 +15,8 @@ across browsers doesn't accept `oklch()`.
 
 ### dark
 
-&gt; `readonly` **dark**: `"#0A0E1A"` = `colors.hex.background`
+> `readonly` **dark**: `"#0A0E1A"` = `colors.hex.background`
 
 ### light
 
-&gt; `readonly` **light**: `"#E8EAF0"` = `"#E8EAF0"`
+> `readonly` **light**: `"#E8EAF0"` = `"#E8EAF0"`

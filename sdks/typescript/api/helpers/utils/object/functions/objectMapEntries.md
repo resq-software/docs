@@ -1,8 +1,8 @@
 # Function: objectMapEntries()
 
-&gt; **objectMapEntries**\<`Obj`\>(`object`): \[keyof `Obj`, `Obj`\[keyof `Obj`\]\][]
+> **objectMapEntries**\<`Obj`\>(`object`): \[keyof `Obj`, `Obj`\[keyof `Obj`\]\][]
 
-Defined in: [packages/helpers/src/utils/object.ts:139](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/object.ts#L139)
+Defined in: [packages/helpers/src/utils/object.ts:134](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/object.ts#L134)
 
 **`Internal`**
 

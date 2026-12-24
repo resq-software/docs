@@ -1,6 +1,6 @@
 # Variable: CylinderIcon
 
-&gt; `const` **CylinderIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CylinderIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Cylinder.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: TableIcon
 
-&gt; `const` **TableIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TableIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Table.d.ts:10
 

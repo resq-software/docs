@@ -1,6 +1,6 @@
 # Variable: UserSwitchIcon
 
-&gt; `const` **UserSwitchIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **UserSwitchIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/UserSwitch.d.ts:10
 

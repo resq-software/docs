@@ -1,6 +1,6 @@
 # Variable: SeatIcon
 
-&gt; `const` **SeatIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SeatIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Seat.d.ts:10
 

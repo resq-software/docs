@@ -1,6 +1,6 @@
 # Variable: BaseballIcon
 
-&gt; `const` **BaseballIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BaseballIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Baseball.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: RacquetIcon
 
-&gt; `const` **RacquetIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **RacquetIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Racquet.d.ts:10
 

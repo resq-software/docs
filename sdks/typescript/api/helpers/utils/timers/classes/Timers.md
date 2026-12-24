@@ -1,6 +1,6 @@
 # Class: Timers
 
-Defined in: [packages/helpers/src/utils/timers.ts:52](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/timers.ts#L52)
+Defined in: [packages/helpers/src/utils/timers.ts:53](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/timers.ts#L53)
 
 A utility class for managing timeouts, intervals, and animation frames with context-based organization and automatic cleanup.
 Helps prevent memory leaks by organizing timers into named contexts that can be cleared together.
@@ -32,9 +32,9 @@ uiTimers.setTimeout(() => console.log('Contextual timeout'), 1000)
 
 ### Constructor
 
-&gt; **new Timers**(): `Timers`
+> **new Timers**(): `Timers`
 
-Defined in: [packages/helpers/src/utils/timers.ts:66](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/timers.ts#L66)
+Defined in: [packages/helpers/src/utils/timers.ts:67](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/timers.ts#L67)
 
 Creates a new Timers instance with bound methods for safe callback usage.
 
@@ -54,9 +54,9 @@ element.addEventListener('click', timers.dispose)
 
 ### dispose()
 
-&gt; **dispose**(`contextId`): `void`
+> **dispose**(`contextId`): `void`
 
-Defined in: [packages/helpers/src/utils/timers.ts:162](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/timers.ts#L162)
+Defined in: [packages/helpers/src/utils/timers.ts:189](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/timers.ts#L189)
 
 Disposes of all timers associated with the specified context.
 Clears all timeouts, intervals, and animation frames for the given context ID.
@@ -88,18 +88,16 @@ timers.dispose('ui')
 
 ### disposeAll()
 
-&gt; **disposeAll**(): `void`
+> **disposeAll**(): `void`
 
-Defined in: [packages/helpers/src/utils/timers.ts:192](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/timers.ts#L192)
+Defined in: [packages/helpers/src/utils/timers.ts:217](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/timers.ts#L217)
 
 Disposes of all timers across all contexts.
 Clears every timeout, interval, and animation frame managed by this instance.
 
-Caveat: iteration is driven by the timeout registry's keys, so only contexts
-that registered at least one timeout via [setTimeout](#settimeout) are visited. A
-context that registered *only* intervals or animation frames (never a
-timeout) is not cleared by this method — dispose it explicitly with
-[dispose](#dispose).
+Visits every context present in any of the timeout, interval, or animation
+frame registries, including contexts that registered only intervals or
+animation frames.
 
 #### Returns
 
@@ -120,9 +118,9 @@ timers.disposeAll()
 
 ### forContext()
 
-&gt; **forContext**(`contextId`): `object`
+> **forContext**(`contextId`): `object`
 
-Defined in: [packages/helpers/src/utils/timers.ts:218](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/timers.ts#L218)
+Defined in: [packages/helpers/src/utils/timers.ts:248](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/timers.ts#L248)
 
 Returns an object with timer methods bound to a specific context.
 Convenient for getting context-specific timer functions without repeatedly passing the contextId.
@@ -143,7 +141,7 @@ An object with setTimeout, setInterval, requestAnimationFrame, and dispose metho
 
 ##### dispose
 
-&gt; **dispose**: () =&gt; `void`
+> **dispose**: () =&gt; `void`
 
 ###### Returns
 
@@ -151,7 +149,7 @@ An object with setTimeout, setInterval, requestAnimationFrame, and dispose metho
 
 ##### requestAnimationFrame
 
-&gt; **requestAnimationFrame**: (`callback`) =&gt; `number`
+> **requestAnimationFrame**: (`callback`) =&gt; `number`
 
 ###### Parameters
 
@@ -165,7 +163,7 @@ An object with setTimeout, setInterval, requestAnimationFrame, and dispose metho
 
 ##### setInterval
 
-&gt; **setInterval**: (`handler`, `timeout?`, ...`args`) =&gt; `number`
+> **setInterval**: (`handler`, `timeout?`, ...`args`) =&gt; `number`
 
 ###### Parameters
 
@@ -187,7 +185,7 @@ An object with setTimeout, setInterval, requestAnimationFrame, and dispose metho
 
 ##### setTimeout
 
-&gt; **setTimeout**: (`handler`, `timeout?`, ...`args`) =&gt; `number`
+> **setTimeout**: (`handler`, `timeout?`, ...`args`) =&gt; `number`
 
 ###### Parameters
 
@@ -226,9 +224,9 @@ uiTimers.dispose()
 
 ### requestAnimationFrame()
 
-&gt; **requestAnimationFrame**(`contextId`, `callback`): `number`
+> **requestAnimationFrame**(`contextId`, `callback`): `number`
 
-Defined in: [packages/helpers/src/utils/timers.ts:140](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/timers.ts#L140)
+Defined in: [packages/helpers/src/utils/timers.ts:149](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/timers.ts#L149)
 
 Requests an animation frame that will be tracked under the specified context.
 
@@ -264,9 +262,9 @@ const id = timers.requestAnimationFrame('render', () => draw())
 
 ### setInterval()
 
-&gt; **setInterval**(`contextId`, `handler`, `timeout?`, ...`args`): `number`
+> **setInterval**(`contextId`, `handler`, `timeout?`, ...`args`): `number`
 
-Defined in: [packages/helpers/src/utils/timers.ts:115](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/timers.ts#L115)
+Defined in: [packages/helpers/src/utils/timers.ts:125](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/timers.ts#L125)
 
 Creates an interval that will be tracked under the specified context.
 
@@ -314,9 +312,9 @@ const id = timers.setInterval('refresh', () => updateData(), 1000)
 
 ### setTimeout()
 
-&gt; **setTimeout**(`contextId`, `handler`, `timeout?`, ...`args`): `number`
+> **setTimeout**(`contextId`, `handler`, `timeout?`, ...`args`): `number`
 
-Defined in: [packages/helpers/src/utils/timers.ts:88](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/timers.ts#L88)
+Defined in: [packages/helpers/src/utils/timers.ts:89](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/timers.ts#L89)
 
 Creates a timeout that will be tracked under the specified context.
 

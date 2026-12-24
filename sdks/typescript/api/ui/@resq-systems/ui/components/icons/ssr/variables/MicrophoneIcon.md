@@ -1,6 +1,6 @@
 # Variable: MicrophoneIcon
 
-&gt; `const` **MicrophoneIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MicrophoneIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Microphone.d.ts:10
 

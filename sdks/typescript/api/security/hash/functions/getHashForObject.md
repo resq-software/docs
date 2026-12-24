@@ -1,8 +1,8 @@
 # Function: getHashForObject()
 
-&gt; **getHashForObject**(`obj`): `string`
+> **getHashForObject**(`obj`): `string`
 
-Defined in: [hash.ts:63](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/hash.ts#L63)
+Defined in: [hash.ts:64](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/hash.ts#L64)
 
 Hash an arbitrary value by serializing it to JSON and hashing the result.
 

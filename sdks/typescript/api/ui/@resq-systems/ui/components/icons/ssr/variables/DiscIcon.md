@@ -1,6 +1,6 @@
 # Variable: DiscIcon
 
-&gt; `const` **DiscIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DiscIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Disc.d.ts:10
 

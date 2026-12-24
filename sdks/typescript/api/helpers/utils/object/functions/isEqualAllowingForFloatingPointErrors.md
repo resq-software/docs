@@ -1,8 +1,8 @@
 # Function: isEqualAllowingForFloatingPointErrors()
 
-&gt; **isEqualAllowingForFloatingPointErrors**(`obj1`, `obj2`, `threshold?`): `boolean`
+> **isEqualAllowingForFloatingPointErrors**(`obj1`, `obj2`, `threshold?`): `boolean`
 
-Defined in: [packages/helpers/src/utils/object.ts:405](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/object.ts#L405)
+Defined in: [packages/helpers/src/utils/object.ts:448](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/object.ts#L448)
 
 **`Internal`**
 
@@ -54,3 +54,13 @@ const c = { coords: [1.0000001, 2.0000001] }
 const d = { coords: [1.0000002, 2.0000002] }
 isEqualAllowingForFloatingPointErrors(c, d) // true
 ```
+
+## See
+
+[\`@resq-systems/types/equivalence\`](https://www.npmjs.com/package/@resq-systems/types)
+  — with `threshold` applied this is an `Equivalence<object>`, but it stays in
+  this package permanently: it is built on `lodash.isequalwith`, a **runtime**
+  dependency, and `@resq-systems/types` is zero-runtime-dep. Note also that
+  approximate numeric equality is not transitive, so this relation does not
+  satisfy the `Equivalence` laws for values near the threshold and must not be
+  fed to `combine` / `arrayOf` / `structOf` as if it did.

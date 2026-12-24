@@ -1,8 +1,8 @@
 # Function: defineEmailTemplate()
 
-&gt; **defineEmailTemplate**\<`Name`, `DataSchema`\>(`def`): [`EmailTemplateDef`](../interfaces/EmailTemplateDef)\<`Name`, `DataSchema`\>
+> **defineEmailTemplate**\<`Name`, `DataSchema`\>(`def`): [`EmailTemplateDef`](../interfaces/EmailTemplateDef)\<`Name`, `DataSchema`\>
 
-Defined in: [packages/email-templates/src/mailer.tsx:87](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L87)
+Defined in: [packages/email-templates/src/mailer.tsx:88](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L88)
 
 Identity helper that infers and preserves a template def's literal types.
 

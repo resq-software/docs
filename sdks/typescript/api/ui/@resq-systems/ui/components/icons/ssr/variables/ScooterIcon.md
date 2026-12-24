@@ -1,6 +1,6 @@
 # Variable: ScooterIcon
 
-&gt; `const` **ScooterIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ScooterIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Scooter.d.ts:10
 

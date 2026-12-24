@@ -1,6 +1,6 @@
 # Variable: MartiniIcon
 
-&gt; `const` **MartiniIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MartiniIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Martini.d.ts:10
 

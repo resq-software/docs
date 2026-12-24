@@ -1,8 +1,8 @@
 # Function: evaluate()
 
-&gt; **evaluate**(`expr`, `env?`, `stack?`, `options?`): [`Value`](../../value/type-aliases/Value)
+> **evaluate**(`expr`, `env?`, `stack?`, `options?`): [`Value`](../../value/type-aliases/Value)
 
-Defined in: [packages/math/src/evaluate.ts:97](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/evaluate.ts#L97)
+Defined in: [packages/math/src/evaluate.ts:98](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/evaluate.ts#L98)
 
 Evaluate a compiled expression to a concrete [Value](../../value/type-aliases/Value).
 

@@ -1,6 +1,6 @@
 # Variable: LinkSimpleHorizontalBreakIcon
 
-&gt; `const` **LinkSimpleHorizontalBreakIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LinkSimpleHorizontalBreakIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/LinkSimpleHorizontalBreak.d.ts:10
 

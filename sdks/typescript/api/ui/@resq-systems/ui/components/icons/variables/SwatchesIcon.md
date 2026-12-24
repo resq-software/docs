@@ -1,6 +1,6 @@
 # Variable: SwatchesIcon
 
-&gt; `const` **SwatchesIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SwatchesIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Swatches.d.ts:10
 

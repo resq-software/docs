@@ -1,6 +1,6 @@
 # Variable: PlusMinusIcon
 
-&gt; `const` **PlusMinusIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PlusMinusIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PlusMinus.d.ts:10
 

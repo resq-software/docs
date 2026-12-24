@@ -1,8 +1,8 @@
 # Variable: logger
 
-&gt; `const` **logger**: `object`
+> `const` **logger**: `object`
 
-Defined in: [\_utils.ts:56](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/_utils.ts#L56)
+Defined in: [\_utils.ts:176](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/_utils.ts#L176)
 
 Minimal console-backed logger so decorators can report without a dependency.
 
@@ -10,7 +10,7 @@ Minimal console-backed logger so decorators can report without a dependency.
 
 ### info()
 
-&gt; **info**(`message`, `data?`): `void`
+> **info**(`message`, `data?`): `void`
 
 Log an informational message, appending JSON-encoded `data` when present.
 

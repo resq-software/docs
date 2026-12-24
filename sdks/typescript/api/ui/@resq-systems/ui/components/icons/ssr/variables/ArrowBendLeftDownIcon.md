@@ -1,6 +1,6 @@
 # Variable: ArrowBendLeftDownIcon
 
-&gt; `const` **ArrowBendLeftDownIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ArrowBendLeftDownIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ArrowBendLeftDown.d.ts:10
 

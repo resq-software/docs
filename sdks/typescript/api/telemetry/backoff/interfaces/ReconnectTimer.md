@@ -1,14 +1,14 @@
 # Interface: ReconnectTimer
 
-Defined in: [backoff.ts:74](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/backoff.ts#L74)
+Defined in: [backoff.ts:75](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/backoff.ts#L75)
 
 ## Methods
 
 ### cancel()
 
-&gt; **cancel**(): `void`
+> **cancel**(): `void`
 
-Defined in: [backoff.ts:81](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/backoff.ts#L81)
+Defined in: [backoff.ts:82](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/backoff.ts#L82)
 
 Cancel a pending run; no-op when idle.
 
@@ -20,9 +20,9 @@ Cancel a pending run; no-op when idle.
 
 ### pending()
 
-&gt; **pending**(): `boolean`
+> **pending**(): `boolean`
 
-Defined in: [backoff.ts:85](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/backoff.ts#L85)
+Defined in: [backoff.ts:86](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/backoff.ts#L86)
 
 Whether a run is currently armed.
 
@@ -34,9 +34,9 @@ Whether a run is currently armed.
 
 ### reset()
 
-&gt; **reset**(): `void`
+> **reset**(): `void`
 
-Defined in: [backoff.ts:83](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/backoff.ts#L83)
+Defined in: [backoff.ts:84](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/backoff.ts#L84)
 
 Reset the underlying backoff schedule — call on a successful open.
 
@@ -48,9 +48,9 @@ Reset the underlying backoff schedule — call on a successful open.
 
 ### schedule()
 
-&gt; **schedule**(): `number`
+> **schedule**(): `number`
 
-Defined in: [backoff.ts:79](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/backoff.ts#L79)
+Defined in: [backoff.ts:80](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/backoff.ts#L80)
 
 Arm `task` after the next backoff delay (replacing any pending run).
 Returns the delay used, mostly for logging / tests.

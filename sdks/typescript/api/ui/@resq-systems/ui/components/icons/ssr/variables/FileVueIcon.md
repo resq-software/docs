@@ -1,6 +1,6 @@
 # Variable: FileVueIcon
 
-&gt; `const` **FileVueIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FileVueIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FileVue.d.ts:10
 

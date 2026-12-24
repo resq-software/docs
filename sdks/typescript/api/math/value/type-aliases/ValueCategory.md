@@ -1,8 +1,8 @@
 # Type Alias: ValueCategory
 
-&gt; **ValueCategory** = `"lvalue"` \| `"prvalue"`
+> **ValueCategory** = `"lvalue"` \| `"prvalue"`
 
-Defined in: [packages/math/src/value.ts:38](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/value.ts#L38)
+Defined in: [packages/math/src/value.ts:39](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/value.ts#L39)
 
 Value-category tag borrowed from C++ terminology: `prvalue` for freshly
 computed results and `lvalue` for addressable operands. Purely advisory

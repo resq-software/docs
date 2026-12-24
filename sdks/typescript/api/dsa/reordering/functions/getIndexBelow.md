@@ -1,8 +1,8 @@
 # Function: getIndexBelow()
 
-&gt; **getIndexBelow**(`above?`): [`IndexKey`](../type-aliases/IndexKey)
+> **getIndexBelow**(`above?`): [`IndexKey`](../type-aliases/IndexKey)
 
-Defined in: [reordering.ts:171](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/reordering.ts#L171)
+Defined in: [reordering.ts:172](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/reordering.ts#L172)
 
 Mint a single key that sorts before `above` (i.e. a new first item).
 
@@ -13,7 +13,7 @@ Jittered (non-deterministic string) outside `NODE_ENV=test`; see
 
 ### above?
 
-[`IndexKey`](../type-aliases/IndexKey) \| `null` \| `undefined`
+[`IndexKey`](../type-aliases/IndexKey) \| `null` \| `undefined` = `null`
 
 The current first key, or `null` for an empty list.
 

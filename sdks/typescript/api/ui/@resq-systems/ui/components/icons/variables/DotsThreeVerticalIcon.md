@@ -1,6 +1,6 @@
 # Variable: DotsThreeVerticalIcon
 
-&gt; `const` **DotsThreeVerticalIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **DotsThreeVerticalIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/DotsThreeVertical.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: InfoIcon
 
-&gt; `const` **InfoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **InfoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Info.d.ts:10
 

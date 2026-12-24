@@ -1,8 +1,8 @@
 # Function: bool()
 
-&gt; **bool**(`b`): [`Value`](../type-aliases/Value)
+> **bool**(`b`): [`Value`](../type-aliases/Value)
 
-Defined in: [packages/math/src/value.ts:90](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/value.ts#L90)
+Defined in: [packages/math/src/value.ts:91](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/value.ts#L91)
 
 Wrap a JS boolean as a `bool`-sorted value.
 

@@ -1,6 +1,6 @@
 # Variable: TramIcon
 
-&gt; `const` **TramIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TramIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Tram.d.ts:10
 

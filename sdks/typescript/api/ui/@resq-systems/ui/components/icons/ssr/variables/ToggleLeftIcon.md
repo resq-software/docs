@@ -1,6 +1,6 @@
 # Variable: ToggleLeftIcon
 
-&gt; `const` **ToggleLeftIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ToggleLeftIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ToggleLeft.d.ts:10
 

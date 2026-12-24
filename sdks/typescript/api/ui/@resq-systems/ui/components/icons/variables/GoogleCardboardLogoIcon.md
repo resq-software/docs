@@ -1,6 +1,6 @@
 # Variable: GoogleCardboardLogoIcon
 
-&gt; `const` **GoogleCardboardLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GoogleCardboardLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GoogleCardboardLogo.d.ts:10
 

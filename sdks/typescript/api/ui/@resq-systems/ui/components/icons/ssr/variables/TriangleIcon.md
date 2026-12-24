@@ -1,6 +1,6 @@
 # Variable: TriangleIcon
 
-&gt; `const` **TriangleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TriangleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Triangle.d.ts:10
 

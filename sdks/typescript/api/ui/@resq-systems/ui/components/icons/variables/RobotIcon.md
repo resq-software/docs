@@ -1,6 +1,6 @@
 # Variable: RobotIcon
 
-&gt; `const` **RobotIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **RobotIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Robot.d.ts:10
 

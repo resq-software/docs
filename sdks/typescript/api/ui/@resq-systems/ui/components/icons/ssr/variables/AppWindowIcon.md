@@ -1,6 +1,6 @@
 # Variable: AppWindowIcon
 
-&gt; `const` **AppWindowIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **AppWindowIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/AppWindow.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ArmchairIcon
 
-&gt; `const` **ArmchairIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ArmchairIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Armchair.d.ts:10
 

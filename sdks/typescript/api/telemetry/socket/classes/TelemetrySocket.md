@@ -1,6 +1,6 @@
 # Class: TelemetrySocket
 
-Defined in: [socket.ts:79](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/socket.ts#L79)
+Defined in: [socket.ts:89](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/socket.ts#L89)
 
 A reconnecting WebSocket shared by many consumers.
 
@@ -18,9 +18,9 @@ socket.send("subscribe:ops");
 
 ### Constructor
 
-&gt; **new TelemetrySocket**(`options`): `TelemetrySocket`
+> **new TelemetrySocket**(`options`): `TelemetrySocket`
 
-Defined in: [socket.ts:88](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/socket.ts#L88)
+Defined in: [socket.ts:101](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/socket.ts#L101)
 
 #### Parameters
 
@@ -38,9 +38,9 @@ Defined in: [socket.ts:88](https://github.com/resq-software/npm/blob/a23b0e86db5
 
 #### Get Signature
 
-&gt; **get** **connected**(): `boolean`
+> **get** **connected**(): `boolean`
 
-Defined in: [socket.ts:100](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/socket.ts#L100)
+Defined in: [socket.ts:114](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/socket.ts#L114)
 
 Whether the socket is currently open.
 
@@ -54,9 +54,9 @@ Whether the socket is currently open.
 
 #### Get Signature
 
-&gt; **get** **state**(): [`ConnectionState`](../../types/type-aliases/ConnectionState)
+> **get** **state**(): [`ConnectionState`](../../types/type-aliases/ConnectionState)
 
-Defined in: [socket.ts:95](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/socket.ts#L95)
+Defined in: [socket.ts:109](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/socket.ts#L109)
 
 Current connection state.
 
@@ -68,9 +68,9 @@ Current connection state.
 
 ### close()
 
-&gt; **close**(): `void`
+> **close**(): `void`
 
-Defined in: [socket.ts:114](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/socket.ts#L114)
+Defined in: [socket.ts:133](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/socket.ts#L133)
 
 Close intentionally and stop reconnecting.
 
@@ -82,11 +82,14 @@ Close intentionally and stop reconnecting.
 
 ### connect()
 
-&gt; **connect**(): `this`
+> **connect**(): `this`
 
-Defined in: [socket.ts:105](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/socket.ts#L105)
+Defined in: [socket.ts:124](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/socket.ts#L124)
 
 Open the connection (idempotent while already connecting/open).
+
+If the socket factory throws, the error propagates and the state is
+restored to what it was before the attempt, so `connect()` can be retried.
 
 #### Returns
 
@@ -96,9 +99,9 @@ Open the connection (idempotent while already connecting/open).
 
 ### send()
 
-&gt; **send**(`message`): `boolean`
+> **send**(`message`): `boolean`
 
-Defined in: [socket.ts:126](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/socket.ts#L126)
+Defined in: [socket.ts:145](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/socket.ts#L145)
 
 Send a frame; returns `false` (no-op) when not open.
 
@@ -116,11 +119,16 @@ Send a frame; returns `false` (no-op) when not open.
 
 ### subscribe()
 
-&gt; **subscribe**(`subscription`): () =&gt; `void`
+> **subscribe**(`subscription`): () =&gt; `void`
 
-Defined in: [socket.ts:136](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/socket.ts#L136)
+Defined in: [socket.ts:162](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/socket.ts#L162)
 
 Attach a consumer. Returns an unsubscribe function.
+
+The same object may be subscribed more than once (e.g. a shared
+module-level subscription used by two components). Each call is one hold:
+the object stays attached until every disposer has run, and calling one
+disposer repeatedly releases only its own hold.
 
 #### Parameters
 

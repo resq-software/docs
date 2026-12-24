@@ -1,6 +1,6 @@
 # Variable: CaretDoubleUpIcon
 
-&gt; `const` **CaretDoubleUpIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CaretDoubleUpIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CaretDoubleUp.d.ts:10
 

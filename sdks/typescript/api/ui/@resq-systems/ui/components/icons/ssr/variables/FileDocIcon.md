@@ -1,6 +1,6 @@
 # Variable: FileDocIcon
 
-&gt; `const` **FileDocIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FileDocIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FileDoc.d.ts:10
 

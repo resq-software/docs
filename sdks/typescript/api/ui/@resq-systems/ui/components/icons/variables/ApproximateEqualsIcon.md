@@ -1,6 +1,6 @@
 # Variable: ApproximateEqualsIcon
 
-&gt; `const` **ApproximateEqualsIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ApproximateEqualsIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ApproximateEquals.d.ts:10
 

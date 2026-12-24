@@ -1,8 +1,8 @@
 # Function: rateLimit()
 
-&gt; **rateLimit**\<`T`\>(`config`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
+> **rateLimit**\<`T`\>(`config`): [`Decorator`](../../../types/type-aliases/Decorator)\<`T`\>
 
-Defined in: [rate-limit/rate-limit.ts:82](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/rate-limit/rate-limit.ts#L82)
+Defined in: [rate-limit/rate-limit.ts:83](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/rate-limit/rate-limit.ts#L83)
 
 Rate limit a method to at most `allowedCalls` invocations per `timeSpanMs`
 window; calls beyond the allowance are dropped and routed to `exceedHandler`.

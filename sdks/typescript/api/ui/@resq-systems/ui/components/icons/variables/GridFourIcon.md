@@ -1,6 +1,6 @@
 # Variable: GridFourIcon
 
-&gt; `const` **GridFourIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GridFourIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GridFour.d.ts:10
 

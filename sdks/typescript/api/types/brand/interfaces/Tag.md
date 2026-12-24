@@ -1,6 +1,6 @@
 # Interface: Tag\<B\>
 
-Defined in: [brand.ts:60](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/brand.ts#L60)
+Defined in: [packages/types/src/brand.ts:63](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/brand.ts#L63)
 
 The phantom tag carrier. Brands compose: intersecting `Tag<"A">` with
 `Tag<"B">` yields a carrier for both tags rather than collapsing to `never`,
@@ -19,6 +19,6 @@ The brand name(s) held by this carrier.
 
 ### \[BRAND\]
 
-&gt; `readonly` **\[BRAND\]**: `{ readonly [K in PropertyKey]: true }`
+> `readonly` **\[BRAND\]**: `{ readonly [K in PropertyKey]: true }`
 
-Defined in: [brand.ts:61](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/brand.ts#L61)
+Defined in: [packages/types/src/brand.ts:64](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/brand.ts#L64)

@@ -1,6 +1,6 @@
 # Variable: TextAaIcon
 
-&gt; `const` **TextAaIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TextAaIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TextAa.d.ts:10
 

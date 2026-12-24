@@ -3,3 +3,4 @@
 ## Functions
 
 - [memoizeAsyncFn](./functions/memoizeAsyncFn)
+- [memoizeAsyncWithPolicy](./functions/memoizeAsyncWithPolicy)

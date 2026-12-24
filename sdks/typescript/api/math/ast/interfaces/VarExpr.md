@@ -1,6 +1,6 @@
 # Interface: VarExpr
 
-Defined in: [packages/math/src/ast.ts:60](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L60)
+Defined in: [packages/math/src/ast.ts:61](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L61)
 
 Named variable reference, resolved against a scope or environment.
 
@@ -8,14 +8,14 @@ Named variable reference, resolved against a scope or environment.
 
 ### kind
 
-&gt; `readonly` **kind**: `"var"`
+> `readonly` **kind**: `"var"`
 
-Defined in: [packages/math/src/ast.ts:61](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L61)
+Defined in: [packages/math/src/ast.ts:62](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L62)
 
 ***
 
 ### name
 
-&gt; `readonly` **name**: `string`
+> `readonly` **name**: `string`
 
-Defined in: [packages/math/src/ast.ts:62](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L62)
+Defined in: [packages/math/src/ast.ts:63](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L63)

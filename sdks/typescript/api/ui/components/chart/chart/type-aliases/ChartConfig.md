@@ -1,8 +1,8 @@
 # Type Alias: ChartConfig
 
-&gt; **ChartConfig** = \{ \[k in string\]: \{ icon?: React.ComponentType; label?: React.ReactNode \} & (\{ color?: never; theme: Record\<keyof typeof THEMES, string\> \} \| \{ color?: string; theme?: never \}) \}
+> **ChartConfig** = \{ \[k in string\]: \{ icon?: React.ComponentType; label?: React.ReactNode \} & (\{ color?: never; theme: Record\<keyof typeof THEMES, string\> \} \| \{ color?: string; theme?: never \}) \}
 
-Defined in: [packages/ui/src/components/chart/chart.tsx:67](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/chart/chart.tsx#L67)
+Defined in: [packages/ui/src/components/chart/chart.tsx:68](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/chart/chart.tsx#L68)
 
 Per-series chart configuration, keyed by the data key a Recharts series is
 bound to (its `dataKey` or `name`). Each entry carries presentation metadata

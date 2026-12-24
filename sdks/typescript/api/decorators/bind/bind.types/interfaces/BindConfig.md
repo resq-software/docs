@@ -1,6 +1,6 @@
 # Interface: BindConfig
 
-Defined in: [bind/bind.types.ts:39](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/bind/bind.types.ts#L39)
+Defined in: [bind/bind.types.ts:40](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/bind/bind.types.ts#L40)
 
 Configuration options describing a bind strategy.
 
@@ -21,9 +21,9 @@ const eagerConfig: BindConfig = { lazy: false };
 
 ### lazy?
 
-&gt; `optional` **lazy?**: `boolean`
+> `optional` **lazy?**: `boolean`
 
-Defined in: [bind/bind.types.ts:44](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/bind/bind.types.ts#L44)
+Defined in: [bind/bind.types.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/bind/bind.types.ts#L45)
 
 If true, the method is bound lazily on first access.
 If false (default), the method is bound at decoration time.

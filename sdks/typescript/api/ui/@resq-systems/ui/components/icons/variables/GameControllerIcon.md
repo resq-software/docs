@@ -1,6 +1,6 @@
 # Variable: GameControllerIcon
 
-&gt; `const` **GameControllerIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GameControllerIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GameController.d.ts:10
 

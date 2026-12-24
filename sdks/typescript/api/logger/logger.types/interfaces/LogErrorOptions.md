@@ -1,6 +1,6 @@
 # Interface: LogErrorOptions
 
-Defined in: [logger.types.ts:180](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L180)
+Defined in: [logger.types.ts:181](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L181)
 
 Options for the `@LogError` decorator.
 
@@ -8,9 +8,9 @@ Options for the `@LogError` decorator.
 
 ### includeStack?
 
-&gt; `optional` **includeStack?**: `boolean`
+> `optional` **includeStack?**: `boolean`
 
-Defined in: [logger.types.ts:186](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L186)
+Defined in: [logger.types.ts:187](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L187)
 
 Whether to log the stack trace (default: `true`).
 
@@ -18,9 +18,9 @@ Whether to log the stack trace (default: `true`).
 
 ### message?
 
-&gt; `optional` **message?**: `string`
+> `optional` **message?**: `string`
 
-Defined in: [logger.types.ts:184](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L184)
+Defined in: [logger.types.ts:185](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L185)
 
 Custom error message prefix.
 
@@ -28,8 +28,8 @@ Custom error message prefix.
 
 ### rethrow?
 
-&gt; `optional` **rethrow?**: `boolean`
+> `optional` **rethrow?**: `boolean`
 
-Defined in: [logger.types.ts:182](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L182)
+Defined in: [logger.types.ts:183](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L183)
 
 Whether to rethrow the error after logging (default: `true`).

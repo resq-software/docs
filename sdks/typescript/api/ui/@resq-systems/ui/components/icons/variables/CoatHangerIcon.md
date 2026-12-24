@@ -1,6 +1,6 @@
 # Variable: CoatHangerIcon
 
-&gt; `const` **CoatHangerIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CoatHangerIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CoatHanger.d.ts:10
 

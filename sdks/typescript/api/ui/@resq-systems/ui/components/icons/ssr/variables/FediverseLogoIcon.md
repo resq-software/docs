@@ -1,6 +1,6 @@
 # Variable: FediverseLogoIcon
 
-&gt; `const` **FediverseLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FediverseLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FediverseLogo.d.ts:10
 

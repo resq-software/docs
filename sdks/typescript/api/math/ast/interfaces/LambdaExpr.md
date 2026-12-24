@@ -1,6 +1,6 @@
 # Interface: LambdaExpr
 
-Defined in: [packages/math/src/ast.ts:121](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L121)
+Defined in: [packages/math/src/ast.ts:122](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L122)
 
 Lambda abstraction binding a single named parameter.
 
@@ -8,22 +8,22 @@ Lambda abstraction binding a single named parameter.
 
 ### body
 
-&gt; `readonly` **body**: [`Expr`](../type-aliases/Expr)
+> `readonly` **body**: [`Expr`](../type-aliases/Expr)
 
-Defined in: [packages/math/src/ast.ts:124](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L124)
+Defined in: [packages/math/src/ast.ts:125](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L125)
 
 ***
 
 ### kind
 
-&gt; `readonly` **kind**: `"lambda"`
+> `readonly` **kind**: `"lambda"`
 
-Defined in: [packages/math/src/ast.ts:122](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L122)
+Defined in: [packages/math/src/ast.ts:123](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L123)
 
 ***
 
 ### param
 
-&gt; `readonly` **param**: `string`
+> `readonly` **param**: `string`
 
-Defined in: [packages/math/src/ast.ts:123](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/ast.ts#L123)
+Defined in: [packages/math/src/ast.ts:124](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/ast.ts#L124)

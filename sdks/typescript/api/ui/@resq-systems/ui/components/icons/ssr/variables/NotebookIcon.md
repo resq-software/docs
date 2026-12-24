@@ -1,6 +1,6 @@
 # Variable: NotebookIcon
 
-&gt; `const` **NotebookIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **NotebookIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Notebook.d.ts:10
 

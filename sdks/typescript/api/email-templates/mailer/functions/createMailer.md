@@ -1,8 +1,8 @@
 # Function: createMailer()
 
-&gt; **createMailer**\<`Defs`\>(`defs`): [`Mailer`](../interfaces/Mailer)\<`PayloadFor`\<`Defs`\[`number`\]\>\>
+> **createMailer**\<`Defs`\>(`defs`): [`Mailer`](../interfaces/Mailer)\<`PayloadFor`\<`Defs`\[`number`\]\>\>
 
-Defined in: [packages/email-templates/src/mailer.tsx:260](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L260)
+Defined in: [packages/email-templates/src/mailer.tsx:291](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L291)
 
 Compose template definitions into a typed mailer: a discriminated
 `{ name, to, data }` contract, a boundary decoder, a registry, and a headless

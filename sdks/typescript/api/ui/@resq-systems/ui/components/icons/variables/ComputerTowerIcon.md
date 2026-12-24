@@ -1,6 +1,6 @@
 # Variable: ComputerTowerIcon
 
-&gt; `const` **ComputerTowerIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ComputerTowerIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ComputerTower.d.ts:10
 

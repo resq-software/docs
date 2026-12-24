@@ -1,6 +1,6 @@
 # Variable: BrowsersIcon
 
-&gt; `const` **BrowsersIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BrowsersIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Browsers.d.ts:10
 

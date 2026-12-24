@@ -1,6 +1,6 @@
 # Variable: TranslateIcon
 
-&gt; `const` **TranslateIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TranslateIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Translate.d.ts:10
 

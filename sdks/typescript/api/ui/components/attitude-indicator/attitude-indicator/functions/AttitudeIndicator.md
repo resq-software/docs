@@ -1,8 +1,8 @@
 # Function: AttitudeIndicator()
 
-&gt; **AttitudeIndicator**(`__namedParameters`): `Element`
+> **AttitudeIndicator**(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/attitude-indicator/attitude-indicator.tsx:263](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/attitude-indicator/attitude-indicator.tsx#L263)
+Defined in: [packages/ui/src/components/attitude-indicator/attitude-indicator.tsx:277](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/attitude-indicator/attitude-indicator.tsx#L277)
 
 Artificial-horizon attitude indicator.
 

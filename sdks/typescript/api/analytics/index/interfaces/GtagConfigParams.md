@@ -1,6 +1,6 @@
 # Interface: GtagConfigParams
 
-Defined in: [index.ts:162](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/index.ts#L162)
+Defined in: [index.ts:184](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/index.ts#L184)
 
 Parameters for `gtag("config", id, …)`. A superset of [GtagEventParams](../type-aliases/GtagEventParams)
 that also allows the two structured fields this package sets: the
@@ -9,24 +9,24 @@ widened to those value shapes (never `any`) so ad-hoc config keys still type.
 
 ## Indexable
 
-&gt; \[`key`: `string`\]: `GtagParamValue` \| \{ `domains?`: readonly `string`[]; \}
+> \[`key`: `string`\]: `GtagParamValue` \| \{ `domains?`: readonly `string`[]; \}
 
 ## Properties
 
 ### linker?
 
-&gt; `readonly` `optional` **linker?**: `object`
+> `readonly` `optional` **linker?**: `object`
 
-Defined in: [index.ts:163](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/index.ts#L163)
+Defined in: [index.ts:185](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/index.ts#L185)
 
 #### domains?
 
-&gt; `readonly` `optional` **domains?**: readonly `string`[]
+> `readonly` `optional` **domains?**: readonly `string`[]
 
 ***
 
 ### user\_id?
 
-&gt; `readonly` `optional` **user\_id?**: `string` \| `null`
+> `readonly` `optional` **user\_id?**: `string` \| `null`
 
-Defined in: [index.ts:164](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/index.ts#L164)
+Defined in: [index.ts:186](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/index.ts#L186)

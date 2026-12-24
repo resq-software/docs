@@ -1,6 +1,6 @@
 # Variable: ChurchIcon
 
-&gt; `const` **ChurchIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ChurchIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Church.d.ts:10
 

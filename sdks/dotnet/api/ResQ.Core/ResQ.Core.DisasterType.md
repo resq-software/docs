@@ -6,7 +6,7 @@ sidebarTitle: 'DisasterType'
 
 ## DisasterType Enum
 
-Defines types of disasters and emergencies the ResQ system can respond to\.
+Defines types of disasters and emergencies\.
 
 ```csharp
 public enum DisasterType

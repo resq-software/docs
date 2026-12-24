@@ -1,6 +1,6 @@
 # Variable: DeviceMobileSlashIcon
 
-&gt; `const` **DeviceMobileSlashIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **DeviceMobileSlashIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/DeviceMobileSlash.d.ts:10
 

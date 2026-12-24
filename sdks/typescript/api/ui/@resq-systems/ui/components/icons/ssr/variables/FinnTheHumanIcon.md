@@ -1,6 +1,6 @@
 # Variable: FinnTheHumanIcon
 
-&gt; `const` **FinnTheHumanIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FinnTheHumanIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FinnTheHuman.d.ts:10
 

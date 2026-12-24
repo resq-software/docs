@@ -1,6 +1,6 @@
 # Interface: Mailer\<Payload\>
 
-Defined in: [packages/email-templates/src/mailer.tsx:193](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L193)
+Defined in: [packages/email-templates/src/mailer.tsx:208](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L208)
 
 A composed set of templates: contract schema, decoder, registry, and renderer.
 
@@ -14,9 +14,9 @@ A composed set of templates: contract schema, decoder, registry, and renderer.
 
 ### names
 
-&gt; `readonly` **names**: readonly `Payload`\[`"name"`\][]
+> `readonly` **names**: readonly `Payload`\[`"name"`\][]
 
-Defined in: [packages/email-templates/src/mailer.tsx:201](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L201)
+Defined in: [packages/email-templates/src/mailer.tsx:216](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L216)
 
 Every registered template name, in def order.
 
@@ -24,9 +24,9 @@ Every registered template name, in def order.
 
 ### registry
 
-&gt; `readonly` **registry**: `Record`\<`Payload`\[`"name"`\], [`EmailRegistryEntry`](./EmailRegistryEntry)\>
+> `readonly` **registry**: `Record`\<`Payload`\[`"name"`\], [`EmailRegistryEntry`](./EmailRegistryEntry)\>
 
-Defined in: [packages/email-templates/src/mailer.tsx:199](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L199)
+Defined in: [packages/email-templates/src/mailer.tsx:214](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L214)
 
 name → &#123; subject, render &#125; for every template.
 
@@ -34,9 +34,9 @@ name → &#123; subject, render &#125; for every template.
 
 ### schema
 
-&gt; `readonly` **schema**: `Top`
+> `readonly` **schema**: `Codec`\<`Payload`, `unknown`, `never`\>
 
-Defined in: [packages/email-templates/src/mailer.tsx:197](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L197)
+Defined in: [packages/email-templates/src/mailer.tsx:212](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L212)
 
 The Effect Schema union describing every `{ name, to, data }` payload.
 
@@ -44,9 +44,9 @@ The Effect Schema union describing every `{ name, to, data }` payload.
 
 ### decode()
 
-&gt; **decode**(`input`): `Payload`
+> **decode**(`input`): `Payload`
 
-Defined in: [packages/email-templates/src/mailer.tsx:211](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L211)
+Defined in: [packages/email-templates/src/mailer.tsx:227](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L227)
 
 Validate an untrusted payload against the contract union and return the
 narrowed [Payload](#payload).
@@ -68,15 +68,16 @@ The validated, branded payload.
 #### Throws
 
 If `input` matches no template variant — bad
-  `name`, a malformed/header-injecting `to`, or `data` failing its schema.
+  `name`, a malformed/header-injecting `to`, missing marketing
+  `unsubscribeUrl`, or `data` failing its schema.
 
 ***
 
 ### renderEmail()
 
-&gt; **renderEmail**(`input`, `options?`): `Promise`\<[`RenderedEmail`](./RenderedEmail)\>
+> **renderEmail**(`input`, `options?`): `Promise`\<[`RenderedEmail`](./RenderedEmail)\>
 
-Defined in: [packages/email-templates/src/mailer.tsx:227](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L227)
+Defined in: [packages/email-templates/src/mailer.tsx:243](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L243)
 
 Validate then render a payload to `{ to, subject, html, text }`.
 

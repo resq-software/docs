@@ -188,6 +188,12 @@ Re-exports [observe](../observer/observer/functions/observe)
 
 ***
 
+### observed
+
+Re-exports [observed](../observer/observer/functions/observed)
+
+***
+
 ### ObserverCallback
 
 Re-exports [ObserverCallback](../observer/observer.types/type-aliases/ObserverCallback)

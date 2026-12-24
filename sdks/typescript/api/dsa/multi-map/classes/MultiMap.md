@@ -1,6 +1,6 @@
 # Class: MultiMap\<K, V\>
 
-Defined in: [multi-map.ts:52](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/multi-map.ts#L52)
+Defined in: [multi-map.ts:53](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/multi-map.ts#L53)
 
 A map that associates each key with an **ordered list of values** rather than
 a single value. Setting the same key repeatedly appends instead of
@@ -37,7 +37,7 @@ The value type.
 
 ### Constructor
 
-&gt; **new MultiMap**\<`K`, `V`\>(): `MultiMap`\<`K`, `V`\>
+> **new MultiMap**\<`K`, `V`\>(): `MultiMap`\<`K`, `V`\>
 
 #### Returns
 
@@ -49,9 +49,9 @@ The value type.
 
 #### Get Signature
 
-&gt; **get** **size**(): `number`
+> **get** **size**(): `number`
 
-Defined in: [multi-map.ts:104](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/multi-map.ts#L104)
+Defined in: [multi-map.ts:108](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/multi-map.ts#L108)
 
 The number of distinct keys.
 
@@ -63,9 +63,9 @@ The number of distinct keys.
 
 ### \[iterator\]()
 
-&gt; **\[iterator\]**(): `IterableIterator`\<\[`K`, `V`[]\]\>
+> **\[iterator\]**(): `IterableIterator`\<\[`K`, `V`[]\]\>
 
-Defined in: [multi-map.ts:109](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/multi-map.ts#L109)
+Defined in: [multi-map.ts:113](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/multi-map.ts#L113)
 
 Iterate `[key, values]` entries, one per distinct key.
 
@@ -77,9 +77,9 @@ Iterate `[key, values]` entries, one per distinct key.
 
 ### clear()
 
-&gt; **clear**(): `void`
+> **clear**(): `void`
 
-Defined in: [multi-map.ts:128](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/multi-map.ts#L128)
+Defined in: [multi-map.ts:132](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/multi-map.ts#L132)
 
 Remove all keys and values.
 
@@ -91,12 +91,13 @@ Remove all keys and values.
 
 ### delete()
 
-&gt; **delete**(`key`, `value`): `void`
+> **delete**(`key`, `value`): `void`
 
-Defined in: [multi-map.ts:80](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/multi-map.ts#L80)
+Defined in: [multi-map.ts:82](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/multi-map.ts#L82)
 
 Remove every occurrence of `value` from `key`'s list, keeping the remaining
-values. The key itself is dropped once its list becomes empty, so
+values. Values are compared with SameValueZero (like [hasValue](#hasvalue)), so
+`NaN` can be removed. The key itself is dropped once its list becomes empty, so
 [has](#has) reports `false` afterwards (no lingering empty lists).
 
 #### Parameters
@@ -117,9 +118,9 @@ values. The key itself is dropped once its list becomes empty, so
 
 ### deleteAll()
 
-&gt; **deleteAll**(`key`): `void`
+> **deleteAll**(`key`): `void`
 
-Defined in: [multi-map.ts:94](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/multi-map.ts#L94)
+Defined in: [multi-map.ts:98](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/multi-map.ts#L98)
 
 Remove `key` and every value stored under it.
 
@@ -137,9 +138,9 @@ Remove `key` and every value stored under it.
 
 ### get()
 
-&gt; **get**(`key`): `V`[]
+> **get**(`key`): `V`[]
 
-Defined in: [multi-map.ts:66](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/multi-map.ts#L66)
+Defined in: [multi-map.ts:67](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/multi-map.ts#L67)
 
 #### Parameters
 
@@ -157,9 +158,9 @@ The values stored under `key`, or an empty array if none.
 
 ### has()
 
-&gt; **has**(`key`): `boolean`
+> **has**(`key`): `boolean`
 
-Defined in: [multi-map.ts:71](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/multi-map.ts#L71)
+Defined in: [multi-map.ts:72](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/multi-map.ts#L72)
 
 #### Parameters
 
@@ -177,9 +178,9 @@ Defined in: [multi-map.ts:71](https://github.com/resq-software/npm/blob/a23b0e86
 
 ### hasValue()
 
-&gt; **hasValue**(`key`, `value`): `boolean`
+> **hasValue**(`key`, `value`): `boolean`
 
-Defined in: [multi-map.ts:99](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/multi-map.ts#L99)
+Defined in: [multi-map.ts:103](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/multi-map.ts#L103)
 
 #### Parameters
 
@@ -201,9 +202,9 @@ Defined in: [multi-map.ts:99](https://github.com/resq-software/npm/blob/a23b0e86
 
 ### keys()
 
-&gt; **keys**(): `IterableIterator`\<`K`\>
+> **keys**(): `IterableIterator`\<`K`\>
 
-Defined in: [multi-map.ts:114](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/multi-map.ts#L114)
+Defined in: [multi-map.ts:118](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/multi-map.ts#L118)
 
 #### Returns
 
@@ -215,9 +216,9 @@ An iterator over the distinct keys.
 
 ### set()
 
-&gt; **set**(`key`, `value`): `void`
+> **set**(`key`, `value`): `void`
 
-Defined in: [multi-map.ts:56](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/multi-map.ts#L56)
+Defined in: [multi-map.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/multi-map.ts#L57)
 
 Append `value` to the list stored under `key`.
 
@@ -239,9 +240,9 @@ Append `value` to the list stored under `key`.
 
 ### values()
 
-&gt; **values**(): `V`[]
+> **values**(): `V`[]
 
-Defined in: [multi-map.ts:119](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/multi-map.ts#L119)
+Defined in: [multi-map.ts:123](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/multi-map.ts#L123)
 
 #### Returns
 

@@ -1,6 +1,6 @@
 # Variable: MicrosoftExcelLogoIcon
 
-&gt; `const` **MicrosoftExcelLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MicrosoftExcelLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/MicrosoftExcelLogo.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: SelectionPlusIcon
 
-&gt; `const` **SelectionPlusIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SelectionPlusIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SelectionPlus.d.ts:10
 

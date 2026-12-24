@@ -1,8 +1,8 @@
 # Function: SidebarGroupContent()
 
-&gt; **SidebarGroupContent**(`__namedParameters`): `Element`
+> **SidebarGroupContent**(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/sidebar/sidebar.tsx:247](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/sidebar/sidebar.tsx#L247)
+Defined in: [packages/ui/src/components/sidebar/sidebar.tsx:248](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/sidebar/sidebar.tsx#L248)
 
 ## Parameters
 

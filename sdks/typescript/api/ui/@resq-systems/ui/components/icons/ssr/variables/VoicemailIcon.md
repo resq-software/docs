@@ -1,6 +1,6 @@
 # Variable: VoicemailIcon
 
-&gt; `const` **VoicemailIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **VoicemailIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Voicemail.d.ts:10
 

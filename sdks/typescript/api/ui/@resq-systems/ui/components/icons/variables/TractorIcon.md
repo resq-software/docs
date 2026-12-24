@@ -1,6 +1,6 @@
 # Variable: TractorIcon
 
-&gt; `const` **TractorIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TractorIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Tractor.d.ts:10
 

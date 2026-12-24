@@ -1,6 +1,6 @@
 # Variable: PaperclipHorizontalIcon
 
-&gt; `const` **PaperclipHorizontalIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PaperclipHorizontalIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PaperclipHorizontal.d.ts:10
 

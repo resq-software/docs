@@ -1,8 +1,8 @@
 # Function: getRequestId()
 
-&gt; **getRequestId**(`existingId?`): `Brand`
+> **getRequestId**(`existingId?`): [`RequestId`](../type-aliases/RequestId)
 
-Defined in: [packages/http/src/security.ts:184](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/http/src/security.ts#L184)
+Defined in: packages/http/src/security.ts:208
 
 Resolve the request ID for an inbound request — sanitizing any caller-supplied
 value via [sanitizeRequestId](./sanitizeRequestId), otherwise minting a fresh UUID v4 via
@@ -26,7 +26,7 @@ Inbound `x-request-id` (or equivalent), if any. Sanitized
 
 ## Returns
 
-`Brand`
+[`RequestId`](../type-aliases/RequestId)
 
 A branded [RequestId](../type-aliases/RequestId): the sanitized inbound value, or a freshly
   generated UUID v4.

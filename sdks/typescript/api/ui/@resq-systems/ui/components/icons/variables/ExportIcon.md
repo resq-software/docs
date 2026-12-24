@@ -1,6 +1,6 @@
 # Variable: ExportIcon
 
-&gt; `const` **ExportIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ExportIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Export.d.ts:10
 

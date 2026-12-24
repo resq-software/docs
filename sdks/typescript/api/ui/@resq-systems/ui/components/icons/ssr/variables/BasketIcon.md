@@ -1,6 +1,6 @@
 # Variable: BasketIcon
 
-&gt; `const` **BasketIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BasketIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Basket.d.ts:10
 

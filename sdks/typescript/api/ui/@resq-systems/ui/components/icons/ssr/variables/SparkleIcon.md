@@ -1,6 +1,6 @@
 # Variable: SparkleIcon
 
-&gt; `const` **SparkleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SparkleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Sparkle.d.ts:10
 

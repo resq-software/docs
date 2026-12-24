@@ -1,6 +1,6 @@
 # Variable: BrandyIcon
 
-&gt; `const` **BrandyIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BrandyIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Brandy.d.ts:10
 

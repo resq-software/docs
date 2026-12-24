@@ -1,6 +1,6 @@
 # Variable: StarHalfIcon
 
-&gt; `const` **StarHalfIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **StarHalfIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/StarHalf.d.ts:10
 

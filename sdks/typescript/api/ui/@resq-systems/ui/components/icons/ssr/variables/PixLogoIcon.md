@@ -1,6 +1,6 @@
 # Variable: PixLogoIcon
 
-&gt; `const` **PixLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PixLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PixLogo.d.ts:10
 

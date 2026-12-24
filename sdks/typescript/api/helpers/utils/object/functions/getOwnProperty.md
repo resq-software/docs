@@ -4,9 +4,9 @@
 
 ## Call Signature
 
-&gt; **getOwnProperty**\<`K`, `V`\>(`obj`, `key`): `V` \| `undefined`
+> **getOwnProperty**\<`K`, `V`\>(`obj`, `key`): `V` \| `undefined`
 
-Defined in: [packages/helpers/src/utils/object.ts:64](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/object.ts#L64)
+Defined in: [packages/helpers/src/utils/object.ts:59](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/object.ts#L59)
 
 **`Internal`**
 
@@ -54,9 +54,9 @@ const inherited = getOwnProperty(user, 'toString') // undefined (inherited)
 
 ## Call Signature
 
-&gt; **getOwnProperty**\<`O`\>(`obj`, `key`): `O`\[keyof `O`\] \| `undefined`
+> **getOwnProperty**\<`O`\>(`obj`, `key`): `O`\[keyof `O`\] \| `undefined`
 
-Defined in: [packages/helpers/src/utils/object.ts:69](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/object.ts#L69)
+Defined in: [packages/helpers/src/utils/object.ts:64](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/object.ts#L64)
 
 **`Internal`**
 
@@ -82,9 +82,9 @@ Defined in: [packages/helpers/src/utils/object.ts:69](https://github.com/resq-so
 
 ## Call Signature
 
-&gt; **getOwnProperty**(`obj`, `key`): `unknown`
+> **getOwnProperty**(`obj`, `key`): `unknown`
 
-Defined in: [packages/helpers/src/utils/object.ts:71](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/object.ts#L71)
+Defined in: [packages/helpers/src/utils/object.ts:66](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/object.ts#L66)
 
 **`Internal`**
 

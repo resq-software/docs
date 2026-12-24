@@ -1,6 +1,6 @@
 # Variable: BirdIcon
 
-&gt; `const` **BirdIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BirdIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Bird.d.ts:10
 

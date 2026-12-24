@@ -1,6 +1,6 @@
 # Variable: NutIcon
 
-&gt; `const` **NutIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **NutIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Nut.d.ts:10
 

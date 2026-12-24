@@ -1,6 +1,6 @@
 # Variable: BookmarksIcon
 
-&gt; `const` **BookmarksIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BookmarksIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Bookmarks.d.ts:10
 

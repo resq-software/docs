@@ -1,6 +1,6 @@
 # Interface: EmailRegistryEntry
 
-Defined in: [packages/email-templates/src/mailer.tsx:185](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L185)
+Defined in: [packages/email-templates/src/mailer.tsx:200](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L200)
 
 A registry entry: the subject builder and component renderer for one template.
 
@@ -13,9 +13,9 @@ already passed that template's schema (as [Mailer.renderEmail](./Mailer#renderem
 
 ### render
 
-&gt; **render**: (`data`) =&gt; `ReactElement`
+> **render**: (`data`) =&gt; `ReactElement`
 
-Defined in: [packages/email-templates/src/mailer.tsx:189](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L189)
+Defined in: [packages/email-templates/src/mailer.tsx:204](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L204)
 
 Renders the body element from validated `data` (typed `unknown` after name-erasure).
 
@@ -33,9 +33,9 @@ Renders the body element from validated `data` (typed `unknown` after name-erasu
 
 ### subject
 
-&gt; **subject**: (`data`) =&gt; `string`
+> **subject**: (`data`) =&gt; `string`
 
-Defined in: [packages/email-templates/src/mailer.tsx:187](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L187)
+Defined in: [packages/email-templates/src/mailer.tsx:202](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L202)
 
 Builds the subject from validated `data` (typed `unknown` after name-erasure).
 

@@ -1,6 +1,6 @@
 # Variable: AsteriskSimpleIcon
 
-&gt; `const` **AsteriskSimpleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **AsteriskSimpleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/AsteriskSimple.d.ts:10
 

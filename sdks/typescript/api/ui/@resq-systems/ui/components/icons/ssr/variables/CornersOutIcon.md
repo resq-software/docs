@@ -1,6 +1,6 @@
 # Variable: CornersOutIcon
 
-&gt; `const` **CornersOutIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CornersOutIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CornersOut.d.ts:10
 

@@ -1,0 +1,8 @@
+# Variable: httpRedactionLayer
+
+> `const` **httpRedactionLayer**: `Layer.Layer`\<`never`\>
+
+Defined in: packages/http/src/observability.ts:335
+
+Pre-configured Effect `Layer` applying [DEFAULT\_REDACTED\_HEADER\_NAMES](./DEFAULT_REDACTED_HEADER_NAMES)
+and [DEFAULT\_REDACTED\_QUERY\_PARAMS](./DEFAULT_REDACTED_QUERY_PARAMS) on top of Effect's built-in defaults.

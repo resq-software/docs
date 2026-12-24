@@ -1,6 +1,6 @@
 # Class: PerformanceTracker
 
-Defined in: [packages/helpers/src/utils/performance-tracker.ts:51](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/performance-tracker.ts#L51)
+Defined in: [packages/helpers/src/utils/performance-tracker.ts:52](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/performance-tracker.ts#L52)
 
 A utility class for measuring and tracking frame rate performance during operations.
 Provides visual feedback in the browser console with color-coded FPS indicators.
@@ -29,7 +29,7 @@ if (tracker.isStarted()) {
 
 ### Constructor
 
-&gt; **new PerformanceTracker**(): `PerformanceTracker`
+> **new PerformanceTracker**(): `PerformanceTracker`
 
 #### Returns
 
@@ -39,9 +39,9 @@ if (tracker.isStarted()) {
 
 ### isStarted()
 
-&gt; **isStarted**(): `boolean`
+> **isStarted**(): `boolean`
 
-Defined in: [packages/helpers/src/utils/performance-tracker.ts:150](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/performance-tracker.ts#L150)
+Defined in: [packages/helpers/src/utils/performance-tracker.ts:151](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/performance-tracker.ts#L151)
 
 Checks whether performance tracking is currently active.
 
@@ -63,9 +63,9 @@ if (!tracker.isStarted()) {
 
 ### recordFrame()
 
-&gt; **recordFrame**(): `void`
+> **recordFrame**(): `void`
 
-Defined in: [packages/helpers/src/utils/performance-tracker.ts:63](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/performance-tracker.ts#L63)
+Defined in: [packages/helpers/src/utils/performance-tracker.ts:64](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/performance-tracker.ts#L64)
 
 Records animation frames to calculate frame rate.
 Called automatically during performance tracking.
@@ -78,9 +78,9 @@ Called automatically during performance tracking.
 
 ### start()
 
-&gt; **start**(`name`): `void`
+> **start**(`name`): `void`
 
-Defined in: [packages/helpers/src/utils/performance-tracker.ts:82](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/performance-tracker.ts#L82)
+Defined in: [packages/helpers/src/utils/performance-tracker.ts:83](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/performance-tracker.ts#L83)
 
 Starts performance tracking for a named operation.
 
@@ -108,9 +108,9 @@ tracker.stop()
 
 ### stop()
 
-&gt; **stop**(): `void`
+> **stop**(): `void`
 
-Defined in: [packages/helpers/src/utils/performance-tracker.ts:115](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/performance-tracker.ts#L115)
+Defined in: [packages/helpers/src/utils/performance-tracker.ts:116](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/performance-tracker.ts#L116)
 
 Stops performance tracking and logs results to the console.
 

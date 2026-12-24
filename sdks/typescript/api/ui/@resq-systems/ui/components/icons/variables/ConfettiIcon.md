@@ -1,6 +1,6 @@
 # Variable: ConfettiIcon
 
-&gt; `const` **ConfettiIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ConfettiIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Confetti.d.ts:10
 

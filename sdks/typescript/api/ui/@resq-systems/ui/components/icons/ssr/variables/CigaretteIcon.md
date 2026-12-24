@@ -1,6 +1,6 @@
 # Variable: CigaretteIcon
 
-&gt; `const` **CigaretteIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CigaretteIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Cigarette.d.ts:10
 

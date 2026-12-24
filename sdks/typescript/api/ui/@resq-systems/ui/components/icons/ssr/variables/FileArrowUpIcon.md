@@ -1,6 +1,6 @@
 # Variable: FileArrowUpIcon
 
-&gt; `const` **FileArrowUpIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FileArrowUpIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FileArrowUp.d.ts:10
 

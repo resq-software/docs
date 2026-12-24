@@ -1,6 +1,6 @@
 # Variable: HandHeartIcon
 
-&gt; `const` **HandHeartIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HandHeartIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/HandHeart.d.ts:10
 

@@ -1,6 +1,6 @@
 # ~~Interface: ErrorResult\<E\>~~
 
-Defined in: [packages/helpers/src/utils/control.ts:72](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/control.ts#L72)
+Defined in: [packages/helpers/src/utils/control.ts:72](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/control.ts#L72)
 
 Represents a failed result containing an error.
 
@@ -33,16 +33,16 @@ discriminant is renamed `ok` → `success` when migrating. This parallel
 
 ### ~~error~~
 
-&gt; `readonly` **error**: `E`
+> `readonly` **error**: `E`
 
-Defined in: [packages/helpers/src/utils/control.ts:75](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/control.ts#L75)
+Defined in: [packages/helpers/src/utils/control.ts:75](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/control.ts#L75)
 
 ***
 
 ### ~~ok~~
 
-&gt; `readonly` **ok**: `false`
+> `readonly` **ok**: `false`
 
-Defined in: [packages/helpers/src/utils/control.ts:74](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/control.ts#L74)
+Defined in: [packages/helpers/src/utils/control.ts:74](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/control.ts#L74)
 
 Discriminant marking the failure branch; always `false`. Narrow on this to reach [error](#error).

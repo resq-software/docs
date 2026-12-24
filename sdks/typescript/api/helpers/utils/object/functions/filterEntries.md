@@ -1,8 +1,8 @@
 # Function: filterEntries()
 
-&gt; **filterEntries**\<`Key`, `Value`\>(`object`, `predicate`): `{ [K in string]: Value }`
+> **filterEntries**\<`Key`, `Value`\>(`object`, `predicate`): `{ [K in string]: Value }`
 
-Defined in: [packages/helpers/src/utils/object.ts:212](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/object.ts#L212)
+Defined in: [packages/helpers/src/utils/object.ts:223](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/object.ts#L223)
 
 **`Internal`**
 

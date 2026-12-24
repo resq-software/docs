@@ -1,6 +1,6 @@
 # Variable: GlobeStandIcon
 
-&gt; `const` **GlobeStandIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GlobeStandIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GlobeStand.d.ts:10
 

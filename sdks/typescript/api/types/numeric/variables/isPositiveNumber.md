@@ -1,8 +1,8 @@
 # Variable: isPositiveNumber
 
-&gt; `const` **isPositiveNumber**: (`n`) =&gt; `n is PositiveNumber` = `positiveNumber.is`
+> `const` **isPositiveNumber**: (`n`) =&gt; `n is PositiveNumber` = `positiveNumber.is`
 
-Defined in: [numeric.ts:133](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/numeric.ts#L133)
+Defined in: [packages/types/src/numeric.ts:134](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/numeric.ts#L134)
 
 Type guard for [PositiveNumber](../type-aliases/PositiveNumber). Pure; never throws.
 

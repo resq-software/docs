@@ -1,6 +1,6 @@
 # Variable: FilePdfIcon
 
-&gt; `const` **FilePdfIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FilePdfIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FilePdf.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: NotSubsetOfIcon
 
-&gt; `const` **NotSubsetOfIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **NotSubsetOfIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/NotSubsetOf.d.ts:10
 

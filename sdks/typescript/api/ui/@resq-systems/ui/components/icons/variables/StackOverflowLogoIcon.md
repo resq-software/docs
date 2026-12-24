@@ -1,6 +1,6 @@
 # Variable: StackOverflowLogoIcon
 
-&gt; `const` **StackOverflowLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **StackOverflowLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/StackOverflowLogo.d.ts:10
 

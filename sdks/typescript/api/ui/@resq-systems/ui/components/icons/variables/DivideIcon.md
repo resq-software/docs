@@ -1,6 +1,6 @@
 # Variable: DivideIcon
 
-&gt; `const` **DivideIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **DivideIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Divide.d.ts:10
 

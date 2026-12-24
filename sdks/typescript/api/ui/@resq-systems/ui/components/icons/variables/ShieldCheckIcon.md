@@ -1,6 +1,6 @@
 # Variable: ShieldCheckIcon
 
-&gt; `const` **ShieldCheckIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ShieldCheckIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ShieldCheck.d.ts:10
 

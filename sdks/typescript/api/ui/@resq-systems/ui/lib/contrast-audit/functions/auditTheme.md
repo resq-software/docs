@@ -1,8 +1,8 @@
 # Function: auditTheme()
 
-&gt; **auditTheme**(`mode`, `tokens`, `pairs`): [`ThemeAudit`](../interfaces/ThemeAudit)
+> **auditTheme**(`mode`, `tokens`, `pairs`): [`ThemeAudit`](../interfaces/ThemeAudit)
 
-Defined in: [packages/ui/src/lib/contrast-audit.ts:498](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/lib/contrast-audit.ts#L498)
+Defined in: [packages/ui/src/lib/contrast-audit.ts:501](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/lib/contrast-audit.ts#L501)
 
 Run every [ContrastPair](../interfaces/ContrastPair) against the theme's `tokens` and
 return a [ThemeAudit](../interfaces/ThemeAudit).

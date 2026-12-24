@@ -1,6 +1,6 @@
 # Variable: HeartBreakIcon
 
-&gt; `const` **HeartBreakIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HeartBreakIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HeartBreak.d.ts:10
 

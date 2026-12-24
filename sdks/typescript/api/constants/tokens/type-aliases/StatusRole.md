@@ -1,8 +1,8 @@
 # Type Alias: StatusRole
 
-&gt; **StatusRole** = `"info"` \| `"success"` \| `"warning"` \| `"danger"`
+> **StatusRole** = `"info"` \| `"success"` \| `"warning"` \| `"danger"`
 
-Defined in: [tokens.ts:48](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/constants/src/tokens.ts#L48)
+Defined in: [tokens.ts:48](https://github.com/resq-software/npm/blob/@resq-systems/constants@0.7.0/packages/constants/src/tokens.ts#L48)
 
 Status roles that exist only in the email-safe `hex` snapshot. `oklch` does
 not define these, so they are indexable on `colors.hex` but never on

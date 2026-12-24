@@ -1,6 +1,6 @@
 # Variable: ArrowURightDownIcon
 
-&gt; `const` **ArrowURightDownIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ArrowURightDownIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ArrowURightDown.d.ts:10
 

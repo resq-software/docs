@@ -1,6 +1,6 @@
 # Variable: CloudFogIcon
 
-&gt; `const` **CloudFogIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CloudFogIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CloudFog.d.ts:10
 

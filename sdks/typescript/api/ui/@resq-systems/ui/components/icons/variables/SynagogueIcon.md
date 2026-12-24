@@ -1,6 +1,6 @@
 # Variable: SynagogueIcon
 
-&gt; `const` **SynagogueIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SynagogueIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Synagogue.d.ts:10
 

@@ -1,8 +1,8 @@
 # Function: OrgInvitationEmail()
 
-&gt; **OrgInvitationEmail**(`__namedParameters`): `Element`
+> **OrgInvitationEmail**(`__namedParameters`): `Element`
 
-Defined in: [packages/email-templates/src/emails/org-invitation.tsx:30](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/org-invitation.tsx#L30)
+Defined in: [packages/email-templates/src/emails/org-invitation.tsx:31](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/org-invitation.tsx#L31)
 
 Invitation to join a ResQ Systems organization / team.
 
@@ -12,7 +12,7 @@ Invitation to join a ResQ Systems organization / team.
 
 #### acceptUrl
 
-`string` = `"https://app.resq.software/invitations/accept"`
+`string`
 
 #### expiresInDays?
 

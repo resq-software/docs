@@ -8,6 +8,12 @@ Re-exports [buildTailwindConfig](../emails/theme/functions/buildTailwindConfig)
 
 ***
 
+### canonicalizeEmailContract
+
+Re-exports [canonicalizeEmailContract](../email-design-contract-core/functions/canonicalizeEmailContract)
+
+***
+
 ### createMailer
 
 Re-exports [createMailer](../mailer/functions/createMailer)
@@ -50,6 +56,30 @@ Re-exports [EmailCategory](../schemas/type-aliases/EmailCategory)
 
 ***
 
+### emailDesignContract
+
+Re-exports [emailDesignContract](../email-design-contract/variables/emailDesignContract)
+
+***
+
+### EmailDesignContract
+
+Re-exports [EmailDesignContract](../email-design-contract-core/interfaces/EmailDesignContract)
+
+***
+
+### EmailDesignContractCore
+
+Re-exports [EmailDesignContractCore](../email-design-contract-core/interfaces/EmailDesignContractCore)
+
+***
+
+### emailDesignContractIntegrity
+
+Re-exports [emailDesignContractIntegrity](../email-design-contract-integrity/variables/emailDesignContractIntegrity)
+
+***
+
 ### EmailMessage
 
 Re-exports [EmailMessage](../emails/theme/interfaces/EmailMessage)
@@ -59,6 +89,12 @@ Re-exports [EmailMessage](../emails/theme/interfaces/EmailMessage)
 ### EmailMessageContext
 
 Re-exports [EmailMessageContext](../emails/theme/variables/EmailMessageContext)
+
+***
+
+### EmailModeColors
+
+Re-exports [EmailModeColors](../email-design-contract-core/interfaces/EmailModeColors)
 
 ***
 

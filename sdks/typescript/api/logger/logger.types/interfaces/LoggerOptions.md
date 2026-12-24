@@ -1,6 +1,6 @@
 # Interface: LoggerOptions
 
-Defined in: [logger.types.ts:51](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L51)
+Defined in: [logger.types.ts:52](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L52)
 
 Configuration options for a [Logger](../../logger/classes/Logger) instance.
 
@@ -13,9 +13,9 @@ is passed. Treat the formatting/file fields as reserved surface.
 
 ### colorize?
 
-&gt; `optional` **colorize?**: `boolean`
+> `optional` **colorize?**: `boolean`
 
-Defined in: [logger.types.ts:61](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L61)
+Defined in: [logger.types.ts:62](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L62)
 
 Reserved: console output is not currently colorized.
 
@@ -23,9 +23,9 @@ Reserved: console output is not currently colorized.
 
 ### filePath?
 
-&gt; `optional` **filePath?**: `string`
+> `optional` **filePath?**: `string`
 
-Defined in: [logger.types.ts:65](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L65)
+Defined in: [logger.types.ts:66](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L66)
 
 Reserved: only meaningful alongside [LoggerOptions.logToFile](#logtofile).
 
@@ -33,9 +33,9 @@ Reserved: only meaningful alongside [LoggerOptions.logToFile](#logtofile).
 
 ### includeTimestamp?
 
-&gt; `optional` **includeTimestamp?**: `boolean`
+> `optional` **includeTimestamp?**: `boolean`
 
-Defined in: [logger.types.ts:59](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L59)
+Defined in: [logger.types.ts:60](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L60)
 
 Reserved: timestamps are currently emitted unconditionally.
 
@@ -43,9 +43,9 @@ Reserved: timestamps are currently emitted unconditionally.
 
 ### logToFile?
 
-&gt; `optional` **logToFile?**: `boolean`
+> `optional` **logToFile?**: `boolean`
 
-Defined in: [logger.types.ts:63](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L63)
+Defined in: [logger.types.ts:64](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L64)
 
 Reserved: file output is not currently implemented (server-side intent).
 
@@ -53,9 +53,9 @@ Reserved: file output is not currently implemented (server-side intent).
 
 ### minLevel?
 
-&gt; `optional` **minLevel?**: [`LogLevel`](../../logger/enumerations/LogLevel)
+> `optional` **minLevel?**: [`LogLevel`](../../logger/enumerations/LogLevel)
 
-Defined in: [logger.types.ts:57](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L57)
+Defined in: [logger.types.ts:58](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L58)
 
 Minimum level a message must meet to be emitted. When omitted, the
 constructor falls back to the `LOG_LEVEL`/`BUN_LOG_LEVEL` env var, then to a

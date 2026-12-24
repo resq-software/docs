@@ -1,6 +1,6 @@
 # Variable: AlignTopSimpleIcon
 
-&gt; `const` **AlignTopSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **AlignTopSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/AlignTopSimple.d.ts:10
 

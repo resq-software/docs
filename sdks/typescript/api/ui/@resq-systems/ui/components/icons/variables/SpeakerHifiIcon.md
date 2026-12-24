@@ -1,6 +1,6 @@
 # Variable: SpeakerHifiIcon
 
-&gt; `const` **SpeakerHifiIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SpeakerHifiIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SpeakerHifi.d.ts:10
 

@@ -1,15 +1,16 @@
 # Function: delegateFn()
 
-&gt; **delegateFn**\<`D`, `A`\>(`originalMethod`, `keyResolver?`): [`AsyncMethod`](../../../types/type-aliases/AsyncMethod)\<`D`, `A`\>
+> **delegateFn**\<`D`, `A`\>(`originalMethod`, `keyResolver?`): [`AsyncMethod`](../../../types/type-aliases/AsyncMethod)\<`D`, `A`\>
 
-Defined in: [delegate/delegate.fn.ts:74](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/delegate/delegate.fn.ts#L74)
+Defined in: [delegate/delegate.fn.ts:77](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/delegate/delegate.fn.ts#L77)
 
 Wraps an async method to deduplicate concurrent calls.
 Multiple calls with the same key will share the same promise
 until the first one completes.
 
 Keeps a per-wrapper `Map` of in-flight promises keyed by `keyResolver` (or, by
-default, `JSON.stringify(args)`). The entry is removed via `.finally` once the
+default, the type-aware `defaultMemoKey(args)`, which keeps `null`,
+`undefined`, `NaN`, `Infinity` and bigints distinct). The entry is removed via `.finally` once the
 promise **settles** — resolve *or* reject — so dedup only spans overlapping
 in-flight calls; a call after settlement re-invokes the method. Concurrent
 callers sharing a key share its fate: one rejection rejects them all. Distinct
@@ -17,7 +18,7 @@ keys never dedup. There is no `AbortSignal` support and no ordering guarantee
 across keys.
 
 The key is computed **synchronously** before the method is called, so a
-throwing key generator (the default `JSON.stringify` on a circular or `BigInt`
+throwing key generator (the default key on a circular
 argument, or a custom `keyResolver` that throws) propagates as a synchronous
 exception, not a rejected promise. Failures from `originalMethod` itself are
 rejected promises.
@@ -59,7 +60,7 @@ The delegated method that shares in-flight promises by key.
 ## Throws
 
 Synchronously, when the default key generator cannot
-  `JSON.stringify` the arguments (circular reference or `BigInt`).
+  serialize the arguments (circular reference).
 
 ## Example
 

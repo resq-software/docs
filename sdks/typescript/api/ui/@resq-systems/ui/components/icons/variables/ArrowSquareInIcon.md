@@ -1,6 +1,6 @@
 # Variable: ArrowSquareInIcon
 
-&gt; `const` **ArrowSquareInIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ArrowSquareInIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ArrowSquareIn.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: GarageIcon
 
-&gt; `const` **GarageIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GarageIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Garage.d.ts:10
 

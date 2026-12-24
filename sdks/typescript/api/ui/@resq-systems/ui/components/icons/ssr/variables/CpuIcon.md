@@ -1,6 +1,6 @@
 # Variable: CpuIcon
 
-&gt; `const` **CpuIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CpuIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Cpu.d.ts:10
 

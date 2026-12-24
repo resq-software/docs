@@ -1,6 +1,6 @@
 # Variable: PaypalLogoIcon
 
-&gt; `const` **PaypalLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PaypalLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PaypalLogo.d.ts:10
 

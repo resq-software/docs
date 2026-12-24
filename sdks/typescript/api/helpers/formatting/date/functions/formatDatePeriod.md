@@ -1,8 +1,8 @@
 # Function: formatDatePeriod()
 
-&gt; **formatDatePeriod**(`startDate`, `endDate?`, `isCurrent?`): `string`
+> **formatDatePeriod**(`startDate`, `endDate?`, `isCurrent?`): `string`
 
-Defined in: [packages/helpers/src/formatting/date.ts:92](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/formatting/date.ts#L92)
+Defined in: [packages/helpers/src/formatting/date.ts:93](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/formatting/date.ts#L93)
 
 Formats a date period (start to end or start to present).
 

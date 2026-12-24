@@ -1,6 +1,6 @@
 # Variable: GavelIcon
 
-&gt; `const` **GavelIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GavelIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Gavel.d.ts:10
 

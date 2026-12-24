@@ -1,6 +1,6 @@
 # Class: WeakCache\<K, V\>
 
-Defined in: [weak-cache.ts:46](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/weak-cache.ts#L46)
+Defined in: [weak-cache.ts:47](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/weak-cache.ts#L47)
 
 A lazy, memoizing micro-cache keyed by objects and backed by a `WeakMap`.
 
@@ -39,7 +39,7 @@ The cached value type.
 
 ### Constructor
 
-&gt; **new WeakCache**\<`K`, `V`\>(): `WeakCache`\<`K`, `V`\>
+> **new WeakCache**\<`K`, `V`\>(): `WeakCache`\<`K`, `V`\>
 
 #### Returns
 
@@ -49,9 +49,9 @@ The cached value type.
 
 ### items
 
-&gt; `readonly` **items**: `WeakMap`\<`K`, `V`\>
+> `readonly` **items**: `WeakMap`\<`K`, `V`\>
 
-Defined in: [weak-cache.ts:51](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/weak-cache.ts#L51)
+Defined in: [weak-cache.ts:52](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/weak-cache.ts#L52)
 
 The backing `WeakMap`. Exposed for direct inspection; prefer [get](#get)
 for the memoizing read path.
@@ -60,9 +60,9 @@ for the memoizing read path.
 
 ### get()
 
-&gt; **get**\<`P`\>(`item`, `cb`): `V`
+> **get**\<`P`\>(`item`, `cb`): `V`
 
-Defined in: [weak-cache.ts:67](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/weak-cache.ts#L67)
+Defined in: [weak-cache.ts:77](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/weak-cache.ts#L77)
 
 Return the cached value for `item`, computing and storing it on first miss.
 
@@ -70,6 +70,15 @@ On a miss, `cb` is invoked exactly once and its result is cached; later
 calls with the same key return the stored value without calling `cb`
 again. Mutates the backing map as a side effect of caching a computed
 value.
+
+Re-entrancy: if `cb` itself calls `get` for the *same* key (a recursive
+memoizing loader) the inner call runs its own loader and stores its result;
+when the outer `cb` returns, the already-stored value is kept and returned
+instead of being overwritten, so the cache never changes value once set.
+A loader that unconditionally re-enters on the same key recurses without
+bound, so guard against that in the loader. If `cb` throws, the failing call does not cache a result of its own, but
+values already stored by completed inner (re-entrant) calls remain; there
+is no rollback.
 
 #### Type Parameters
 

@@ -1,6 +1,6 @@
 # Variable: PingPongIcon
 
-&gt; `const` **PingPongIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PingPongIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PingPong.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ParagraphIcon
 
-&gt; `const` **ParagraphIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ParagraphIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Paragraph.d.ts:10
 

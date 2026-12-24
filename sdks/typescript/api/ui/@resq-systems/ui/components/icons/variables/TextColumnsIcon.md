@@ -1,6 +1,6 @@
 # Variable: TextColumnsIcon
 
-&gt; `const` **TextColumnsIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TextColumnsIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TextColumns.d.ts:10
 

@@ -6,7 +6,7 @@ sidebarTitle: 'Detections'
 
 ## TelemetryPacket\.Detections Property
 
-List of AI detections from this telemetry packet\.
+List of detections from this telemetry packet\.
 
 ```csharp
 public System.Collections.Generic.List<ResQ.Core.Detection> Detections { get; init; }

@@ -6,7 +6,7 @@ sidebarTitle: 'EvidenceCid'
 
 ## Detection\.EvidenceCid Property
 
-IPFS CID of the evidence file, if uploaded\.
+IPFS CID of the attached file, if uploaded\.
 
 ```csharp
 public string? EvidenceCid { get; init; }

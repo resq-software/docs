@@ -1,6 +1,6 @@
 # Variable: BlueprintIcon
 
-&gt; `const` **BlueprintIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BlueprintIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Blueprint.d.ts:10
 

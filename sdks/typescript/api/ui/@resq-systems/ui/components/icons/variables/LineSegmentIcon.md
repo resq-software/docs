@@ -1,6 +1,6 @@
 # Variable: LineSegmentIcon
 
-&gt; `const` **LineSegmentIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **LineSegmentIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/LineSegment.d.ts:10
 

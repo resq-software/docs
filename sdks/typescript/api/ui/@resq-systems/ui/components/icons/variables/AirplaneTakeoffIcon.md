@@ -1,6 +1,6 @@
 # Variable: AirplaneTakeoffIcon
 
-&gt; `const` **AirplaneTakeoffIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **AirplaneTakeoffIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/AirplaneTakeoff.d.ts:10
 

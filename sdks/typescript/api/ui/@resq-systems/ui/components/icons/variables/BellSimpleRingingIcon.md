@@ -1,6 +1,6 @@
 # Variable: BellSimpleRingingIcon
 
-&gt; `const` **BellSimpleRingingIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BellSimpleRingingIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/BellSimpleRinging.d.ts:10
 

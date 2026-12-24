@@ -1,6 +1,6 @@
 # Interface: TraversalResult\<T\>
 
-Defined in: [graph.ts:90](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L90)
+Defined in: [graph.ts:92](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L92)
 
 Result of a graph traversal (BFS or DFS).
 
@@ -17,9 +17,9 @@ and are empty when the start vertex is not in the graph.
 
 ### distances
 
-&gt; **distances**: `Map`\<`T`, `number`\>
+> **distances**: `Map`\<`T`, `number`\>
 
-Defined in: [graph.ts:102](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L102)
+Defined in: [graph.ts:104](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L104)
 
 Maps each visited vertex to its distance from the start: hop count for
 [Graph.bfs](../classes/Graph#bfs), recursion depth for [Graph.dfs](../classes/Graph#dfs).
@@ -28,9 +28,9 @@ Maps each visited vertex to its distance from the start: hop count for
 
 ### parents
 
-&gt; **parents**: `Map`\<`T`, `T` \| `null`\>
+> **parents**: `Map`\<`T`, `T` \| `null`\>
 
-Defined in: [graph.ts:97](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L97)
+Defined in: [graph.ts:99](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L99)
 
 Maps each visited vertex to the vertex it was reached from; the start
 vertex maps to `null`. Follow it back to reconstruct a path.
@@ -39,8 +39,8 @@ vertex maps to `null`. Follow it back to reconstruct a path.
 
 ### vertices
 
-&gt; **vertices**: `T`[]
+> **vertices**: `T`[]
 
-Defined in: [graph.ts:92](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L92)
+Defined in: [graph.ts:94](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L94)
 
 Reachable vertices in the order they were visited.

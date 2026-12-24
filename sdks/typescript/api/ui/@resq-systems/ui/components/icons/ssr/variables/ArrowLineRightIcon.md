@@ -1,6 +1,6 @@
 # Variable: ArrowLineRightIcon
 
-&gt; `const` **ArrowLineRightIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ArrowLineRightIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ArrowLineRight.d.ts:10
 

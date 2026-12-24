@@ -1,6 +1,6 @@
 # Variable: CircleNotchIcon
 
-&gt; `const` **CircleNotchIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CircleNotchIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CircleNotch.d.ts:10
 

@@ -1,8 +1,8 @@
 # Variable: RateLimitDecisionSchema
 
-&gt; `const` **RateLimitDecisionSchema**: `Union`\<readonly \[`Struct`\<\{ `allowed`: `Literal`\<`true`\>; `limit`: `Number`; `remaining`: `Number`; `resetAt`: `Number`; \}\>, `Struct`\<\{ `allowed`: `Literal`\<`false`\>; `limit`: `Number`; `remaining`: `Literal`\<`0`\>; `resetAt`: `Number`; \}\>\]\>
+> `const` **RateLimitDecisionSchema**: `Union`\<readonly \[`Struct`\<\{ `allowed`: `Literal`\<`true`\>; `limit`: `Number`; `remaining`: `Number`; `resetAt`: `Number`; \}\>, `Struct`\<\{ `allowed`: `Literal`\<`false`\>; `limit`: `Number`; `remaining`: `Literal`\<`0`\>; `resetAt`: `Number`; \}\>\]\>
 
-Defined in: [decision.ts:45](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/decision.ts#L45)
+Defined in: [decision.ts:46](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/decision.ts#L46)
 
 Effect Schema for a [RateLimitDecision](../type-aliases/RateLimitDecision). A discriminated union keyed
 on `allowed`: a permitted request carries the requests still available,

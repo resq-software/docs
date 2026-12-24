@@ -1,6 +1,6 @@
 # Enumeration: LogLevel
 
-Defined in: [logger.ts:42](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L42)
+Defined in: [logger.ts:43](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L43)
 
 Logging levels with their priority values; higher values enable more verbose
 logging. A message is emitted only when its level is at or below the logger's
@@ -10,9 +10,9 @@ configured minimum.
 
 ### ALL
 
-&gt; **ALL**: `6`
+> **ALL**: `6`
 
-Defined in: [logger.ts:56](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L56)
+Defined in: [logger.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L57)
 
 All possible log messages
 
@@ -20,9 +20,9 @@ All possible log messages
 
 ### DEBUG
 
-&gt; **DEBUG**: `4`
+> **DEBUG**: `4`
 
-Defined in: [logger.ts:52](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L52)
+Defined in: [logger.ts:53](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L53)
 
 Errors, warnings, info, and debug messages
 
@@ -30,9 +30,9 @@ Errors, warnings, info, and debug messages
 
 ### ERROR
 
-&gt; **ERROR**: `1`
+> **ERROR**: `1`
 
-Defined in: [logger.ts:46](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L46)
+Defined in: [logger.ts:47](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L47)
 
 Only error messages
 
@@ -40,9 +40,9 @@ Only error messages
 
 ### INFO
 
-&gt; **INFO**: `3`
+> **INFO**: `3`
 
-Defined in: [logger.ts:50](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L50)
+Defined in: [logger.ts:51](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L51)
 
 Errors, warnings, and informational messages
 
@@ -50,9 +50,9 @@ Errors, warnings, and informational messages
 
 ### NONE
 
-&gt; **NONE**: `0`
+> **NONE**: `0`
 
-Defined in: [logger.ts:44](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L44)
+Defined in: [logger.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L45)
 
 No logging
 
@@ -60,9 +60,9 @@ No logging
 
 ### TRACE
 
-&gt; **TRACE**: `5`
+> **TRACE**: `5`
 
-Defined in: [logger.ts:54](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L54)
+Defined in: [logger.ts:55](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L55)
 
 Errors, warnings, info, debug, and trace messages
 
@@ -70,8 +70,8 @@ Errors, warnings, info, debug, and trace messages
 
 ### WARN
 
-&gt; **WARN**: `2`
+> **WARN**: `2`
 
-Defined in: [logger.ts:48](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.ts#L48)
+Defined in: [logger.ts:49](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.ts#L49)
 
 Errors and warnings

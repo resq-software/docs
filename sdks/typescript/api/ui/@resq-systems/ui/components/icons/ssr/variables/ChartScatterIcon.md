@@ -1,6 +1,6 @@
 # Variable: ChartScatterIcon
 
-&gt; `const` **ChartScatterIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ChartScatterIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ChartScatter.d.ts:10
 

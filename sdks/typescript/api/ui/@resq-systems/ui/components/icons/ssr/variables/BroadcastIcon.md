@@ -1,6 +1,6 @@
 # Variable: BroadcastIcon
 
-&gt; `const` **BroadcastIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BroadcastIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Broadcast.d.ts:10
 

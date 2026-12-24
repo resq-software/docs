@@ -1,6 +1,6 @@
 # Variable: TrafficSignalIcon
 
-&gt; `const` **TrafficSignalIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TrafficSignalIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TrafficSignal.d.ts:10
 

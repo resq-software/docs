@@ -1,6 +1,6 @@
 # Class: RabinKarp
 
-Defined in: [rabin-karp.ts:124](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L124)
+Defined in: [rabin-karp.ts:125](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L125)
 
 Rabin-Karp string matching algorithm implementation
 
@@ -33,9 +33,9 @@ const multiMatches = matcher.searchMultiple(
 
 ### Constructor
 
-&gt; **new RabinKarp**(`options?`): `RabinKarp`
+> **new RabinKarp**(`options?`): `RabinKarp`
 
-Defined in: [rabin-karp.ts:135](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L135)
+Defined in: [rabin-karp.ts:136](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L136)
 
 Creates a new Rabin-Karp matcher.
 
@@ -59,9 +59,9 @@ If options validation fails.
 
 ### findRepeatedPatterns()
 
-&gt; **findRepeatedPatterns**(`text`, `patternLength`, `minOccurrences?`): `Map`\<`string`, `number`\>
+> **findRepeatedPatterns**(`text`, `patternLength`, `minOccurrences?`): `Map`\<`string`, `number`\>
 
-Defined in: [rabin-karp.ts:357](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L357)
+Defined in: [rabin-karp.ts:360](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L360)
 
 Finds every fixed-length substring that repeats, useful for detecting
 duplicate phrases in a document.
@@ -96,9 +96,9 @@ A map from each repeated substring to its occurrence count.
 
 ### search()
 
-&gt; **search**(`text`, `pattern`): [`PatternMatch`](../interfaces/PatternMatch)[]
+> **search**(`text`, `pattern`): [`PatternMatch`](../interfaces/PatternMatch)[]
 
-Defined in: [rabin-karp.ts:155](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L155)
+Defined in: [rabin-karp.ts:156](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L156)
 
 Searches for a single pattern in text using the Rabin-Karp algorithm.
 
@@ -126,9 +126,9 @@ The matches found, capped at the `maxMatches` option.
 
 ### searchMultiple()
 
-&gt; **searchMultiple**(`text`, `patterns`): `Map`\<`string`, [`PatternMatch`](../interfaces/PatternMatch)[]\>
+> **searchMultiple**(`text`, `patterns`): `Map`\<`string`, [`PatternMatch`](../interfaces/PatternMatch)[]\>
 
-Defined in: [rabin-karp.ts:229](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L229)
+Defined in: [rabin-karp.ts:230](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L230)
 
 Searches for multiple patterns in a single pass, grouping them by length
 so each length shares one rolling hash.
@@ -157,9 +157,9 @@ A map from each pattern to its matches.
 
 ### searchWithStats()
 
-&gt; **searchWithStats**(`text`, `pattern`): `object`
+> **searchWithStats**(`text`, `pattern`): `object`
 
-Defined in: [rabin-karp.ts:270](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/rabin-karp.ts#L270)
+Defined in: [rabin-karp.ts:273](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/rabin-karp.ts#L273)
 
 Searches for a pattern while recording performance statistics such as
 hash collisions and elapsed time.
@@ -186,8 +186,8 @@ The matches together with the collected [SearchStats](../interfaces/SearchStats)
 
 ##### matches
 
-&gt; **matches**: [`PatternMatch`](../interfaces/PatternMatch)[]
+> **matches**: [`PatternMatch`](../interfaces/PatternMatch)[]
 
 ##### stats
 
-&gt; **stats**: [`SearchStats`](../interfaces/SearchStats)
+> **stats**: [`SearchStats`](../interfaces/SearchStats)

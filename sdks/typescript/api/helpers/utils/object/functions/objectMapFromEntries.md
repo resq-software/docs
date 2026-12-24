@@ -1,8 +1,8 @@
 # Function: objectMapFromEntries()
 
-&gt; **objectMapFromEntries**\<`Key`, `Value`\>(`entries`): `{ [K in string]: Value }`
+> **objectMapFromEntries**\<`Key`, `Value`\>(`entries`): `{ [K in string]: Value }`
 
-Defined in: [packages/helpers/src/utils/object.ts:187](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/object.ts#L187)
+Defined in: [packages/helpers/src/utils/object.ts:182](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/object.ts#L182)
 
 **`Internal`**
 
@@ -23,7 +23,7 @@ keys and values. Creates an object from key-value pairs with proper TypeScript t
 
 ### entries
 
-readonly readonly \[`Key`, `Value`\][]
+readonly (readonly \[`Key`, `Value`\])[]
 
 Array of key-value pairs to convert to an object
 

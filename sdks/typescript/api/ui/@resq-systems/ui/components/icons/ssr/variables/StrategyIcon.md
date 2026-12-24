@@ -1,6 +1,6 @@
 # Variable: StrategyIcon
 
-&gt; `const` **StrategyIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **StrategyIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Strategy.d.ts:10
 

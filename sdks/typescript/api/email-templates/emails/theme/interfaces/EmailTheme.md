@@ -1,6 +1,6 @@
 # Interface: EmailTheme
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:76](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L76)
+Defined in: [packages/email-templates/src/emails/theme.tsx:94](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L94)
 
 The full, resolved theme every template renders against.
 
@@ -8,19 +8,29 @@ The full, resolved theme every template renders against.
 
 ### colors
 
-&gt; **colors**: `Record`\<`string`, `string`\>
+> **colors**: `Record`\<`string`, `string`\>
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:78](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L78)
+Defined in: [packages/email-templates/src/emails/theme.tsx:96](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L96)
 
 Color tokens → Tailwind `theme.extend.colors` (email-safe hex).
 
 ***
 
+### darkColors
+
+> **darkColors**: [`EmailShellColors`](./EmailShellColors)
+
+Defined in: [packages/email-templates/src/emails/theme.tsx:98](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L98)
+
+Dark-mode shell colors applied through the authored media query.
+
+***
+
 ### fonts
 
-&gt; **fonts**: [`EmailThemeFonts`](./EmailThemeFonts)
+> **fonts**: [`EmailThemeFonts`](./EmailThemeFonts)
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:80](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L80)
+Defined in: [packages/email-templates/src/emails/theme.tsx:100](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L100)
 
 Font stacks → Tailwind `theme.extend.fontFamily` (pre-quoted multi-word names).
 
@@ -28,9 +38,9 @@ Font stacks → Tailwind `theme.extend.fontFamily` (pre-quoted multi-word names)
 
 ### fontsHref?
 
-&gt; `optional` **fontsHref?**: `string`
+> `optional` **fontsHref?**: `string`
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:84](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L84)
+Defined in: [packages/email-templates/src/emails/theme.tsx:104](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L104)
 
 Optional stylesheet `<link>` injected in `<Head>` for brand webfonts.
 
@@ -38,8 +48,8 @@ Optional stylesheet `<link>` injected in `<Head>` for brand webfonts.
 
 ### org
 
-&gt; **org**: [`EmailOrgIdentity`](./EmailOrgIdentity)
+> **org**: [`EmailOrgIdentity`](./EmailOrgIdentity)
 
-Defined in: [packages/email-templates/src/emails/theme.tsx:82](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/emails/theme.tsx#L82)
+Defined in: [packages/email-templates/src/emails/theme.tsx:102](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/emails/theme.tsx#L102)
 
 Organization identity for header lockup, signatures, and legal footer.

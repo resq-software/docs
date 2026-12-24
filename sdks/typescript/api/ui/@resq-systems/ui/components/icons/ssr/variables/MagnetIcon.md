@@ -1,6 +1,6 @@
 # Variable: MagnetIcon
 
-&gt; `const` **MagnetIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MagnetIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Magnet.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: FigmaLogoIcon
 
-&gt; `const` **FigmaLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FigmaLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FigmaLogo.d.ts:10
 

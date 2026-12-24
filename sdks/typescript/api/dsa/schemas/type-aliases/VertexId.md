@@ -1,7 +1,7 @@
 # Type Alias: VertexId
 
-&gt; **VertexId** = `S.Schema.Type`\<*typeof* [`VertexIdSchema`](../variables/VertexIdSchema)\>
+> **VertexId** = `S.Schema.Type`\<*typeof* [`VertexIdSchema`](../variables/VertexIdSchema)\>
 
-Defined in: [schemas.ts:151](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/schemas.ts#L151)
+Defined in: [schemas.ts:152](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/schemas.ts#L152)
 
 Inferred TS type for [VertexIdSchema](../variables/VertexIdSchema) — `string & Brand<"VertexId">`.

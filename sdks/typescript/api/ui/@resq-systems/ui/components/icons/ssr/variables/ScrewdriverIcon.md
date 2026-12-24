@@ -1,6 +1,6 @@
 # Variable: ScrewdriverIcon
 
-&gt; `const` **ScrewdriverIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ScrewdriverIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Screwdriver.d.ts:10
 

@@ -1,8 +1,8 @@
 # Function: parseCodePathDetailed()
 
-&gt; **parseCodePathDetailed**(`context`, `entity`, `options?`): `string`
+> **parseCodePathDetailed**(`context`, `entity`, `options?`): `string`
 
-Defined in: [packages/helpers/src/parse-code-path.ts:178](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/parse-code-path.ts#L178)
+Defined in: [packages/helpers/src/parse-code-path.ts:179](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/parse-code-path.ts#L179)
 
 Build a detailed code-location string with optional line number, ISO
 timestamp, and a custom prefix. Useful for enhanced debugging or audit logs.

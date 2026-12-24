@@ -1,6 +1,6 @@
 # Variable: BroomIcon
 
-&gt; `const` **BroomIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BroomIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Broom.d.ts:10
 

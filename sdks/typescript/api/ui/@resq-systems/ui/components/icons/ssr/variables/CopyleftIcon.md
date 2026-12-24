@@ -1,6 +1,6 @@
 # Variable: CopyleftIcon
 
-&gt; `const` **CopyleftIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CopyleftIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Copyleft.d.ts:10
 

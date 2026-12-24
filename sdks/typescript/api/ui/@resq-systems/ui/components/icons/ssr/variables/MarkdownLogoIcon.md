@@ -1,6 +1,6 @@
 # Variable: MarkdownLogoIcon
 
-&gt; `const` **MarkdownLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MarkdownLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/MarkdownLogo.d.ts:10
 

@@ -1,6 +1,6 @@
 # Class: EmailValidationError
 
-Defined in: [packages/email-templates/src/mailer.tsx:173](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L173)
+Defined in: [packages/email-templates/src/mailer.tsx:188](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L188)
 
 Thrown when an untrusted payload fails schema validation at the decode boundary
 ([Mailer.decode](../interfaces/Mailer#decode), and transitively [Mailer.renderEmail](../interfaces/Mailer#renderemail)).
@@ -18,7 +18,7 @@ module/realm boundaries.
 
 ### Constructor
 
-&gt; **new EmailValidationError**(`message?`): `EmailValidationError`
+> **new EmailValidationError**(`message?`): `EmailValidationError`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1080
 
@@ -38,7 +38,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1080
 
 ### Constructor
 
-&gt; **new EmailValidationError**(`message?`, `options?`): `EmailValidationError`
+> **new EmailValidationError**(`message?`, `options?`): `EmailValidationError`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1080
 
@@ -64,9 +64,19 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1080
 
 ### ~effect/ErrorReporter/attributes?
 
-&gt; `readonly` `optional` **~effect/ErrorReporter/attributes?**: `ReadonlyRecord`\<`string`, `unknown`\>
+> `readonly` `optional` **~effect/ErrorReporter/attributes?**: `ReadonlyRecord`\<`string`, `unknown`\>
 
-Defined in: node\_modules/effect/dist/ErrorReporter.d.ts:240
+Defined in: node\_modules/effect/dist/ErrorReporter.d.ts:285
+
+Attach extra key/value metadata to this error.
+
+#### Stability
+
+unstable
+
+#### Since
+
+4.0.0
 
 #### Inherited from
 
@@ -76,9 +86,19 @@ Defined in: node\_modules/effect/dist/ErrorReporter.d.ts:240
 
 ### ~effect/ErrorReporter/ignore?
 
-&gt; `readonly` `optional` **~effect/ErrorReporter/ignore?**: `boolean`
+> `readonly` `optional` **~effect/ErrorReporter/ignore?**: `boolean`
 
-Defined in: node\_modules/effect/dist/ErrorReporter.d.ts:238
+Defined in: node\_modules/effect/dist/ErrorReporter.d.ts:271
+
+Suppress reports for this error.
+
+#### Stability
+
+unstable
+
+#### Since
+
+4.0.0
 
 #### Inherited from
 
@@ -88,9 +108,19 @@ Defined in: node\_modules/effect/dist/ErrorReporter.d.ts:238
 
 ### ~effect/ErrorReporter/severity?
 
-&gt; `readonly` `optional` **~effect/ErrorReporter/severity?**: `Severity`
+> `readonly` `optional` **~effect/ErrorReporter/severity?**: `Severity`
 
-Defined in: node\_modules/effect/dist/ErrorReporter.d.ts:239
+Defined in: node\_modules/effect/dist/ErrorReporter.d.ts:278
+
+Override the severity level for this error.
+
+#### Stability
+
+unstable
+
+#### Since
+
+4.0.0
 
 #### Inherited from
 
@@ -100,9 +130,9 @@ Defined in: node\_modules/effect/dist/ErrorReporter.d.ts:239
 
 ### ~effect/Runtime/errorExitCode?
 
-&gt; `readonly` `optional` **~effect/Runtime/errorExitCode?**: `number`
+> `readonly` `optional` **~effect/Runtime/errorExitCode?**: `number`
 
-Defined in: node\_modules/effect/dist/Runtime.d.ts:193
+Defined in: node\_modules/effect/dist/Runtime.d.ts:247
 
 #### Inherited from
 
@@ -112,9 +142,9 @@ Defined in: node\_modules/effect/dist/Runtime.d.ts:193
 
 ### ~effect/Runtime/errorReported?
 
-&gt; `readonly` `optional` **~effect/Runtime/errorReported?**: `boolean`
+> `readonly` `optional` **~effect/Runtime/errorReported?**: `boolean`
 
-Defined in: node\_modules/effect/dist/Runtime.d.ts:194
+Defined in: node\_modules/effect/dist/Runtime.d.ts:248
 
 #### Inherited from
 
@@ -124,7 +154,7 @@ Defined in: node\_modules/effect/dist/Runtime.d.ts:194
 
 ### cause?
 
-&gt; `optional` **cause?**: `unknown`
+> `optional` **cause?**: `unknown`
 
 Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 
@@ -136,7 +166,7 @@ Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 
 ### message
 
-&gt; **message**: `string`
+> **message**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1075
 
@@ -148,9 +178,9 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1075
 
 ### name
 
-&gt; `readonly` **name**: `"EmailValidationError"` = `"EmailValidationError"`
+> `readonly` **name**: `"EmailValidationError"` = `"EmailValidationError"`
 
-Defined in: [packages/email-templates/src/mailer.tsx:174](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L174)
+Defined in: [packages/email-templates/src/mailer.tsx:189](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L189)
 
 #### Overrides
 
@@ -160,7 +190,7 @@ Defined in: [packages/email-templates/src/mailer.tsx:174](https://github.com/res
 
 ### stack?
 
-&gt; `optional` **stack?**: `string`
+> `optional` **stack?**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 
@@ -172,7 +202,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 
 ### stackTraceLimit
 
-&gt; `static` **stackTraceLimit**: `number`
+> `static` **stackTraceLimit**: `number`
 
 Defined in: node\_modules/@types/node/globals.d.ts:67
 
@@ -194,7 +224,7 @@ not capture any frames.
 
 ### captureStackTrace()
 
-&gt; `static` **captureStackTrace**(`targetObject`, `constructorOpt?`): `void`
+> `static` **captureStackTrace**(`targetObject`, `constructorOpt?`): `void`
 
 Defined in: node\_modules/@types/node/globals.d.ts:51
 
@@ -264,7 +294,7 @@ a();
 
 ### prepareStackTrace()
 
-&gt; `static` **prepareStackTrace**(`err`, `stackTraces`): `any`
+> `static` **prepareStackTrace**(`err`, `stackTraces`): `any`
 
 Defined in: node\_modules/@types/node/globals.d.ts:55
 

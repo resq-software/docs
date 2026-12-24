@@ -1,6 +1,6 @@
 # Interface: DistanceResult
 
-Defined in: [distance.ts:131](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/distance.ts#L131)
+Defined in: [distance.ts:132](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/distance.ts#L132)
 
 Outcome of a non-throwing distance calculation ([Distance.calculateSafe](../classes/Distance#calculatesafe)).
 
@@ -12,9 +12,9 @@ The [valid](#valid) flag governs the other fields: when `valid` is `true`,
 
 ### distance
 
-&gt; **distance**: `number`
+> **distance**: `number`
 
-Defined in: [distance.ts:133](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/distance.ts#L133)
+Defined in: [distance.ts:134](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/distance.ts#L134)
 
 The computed distance, or `NaN` when `valid` is `false`.
 
@@ -22,9 +22,9 @@ The computed distance, or `NaN` when `valid` is `false`.
 
 ### error?
 
-&gt; `optional` **error?**: `string`
+> `optional` **error?**: `string`
 
-Defined in: [distance.ts:139](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/distance.ts#L139)
+Defined in: [distance.ts:140](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/distance.ts#L140)
 
 Present only when `valid` is `false`: the validation failure message.
 
@@ -32,9 +32,9 @@ Present only when `valid` is `false`: the validation failure message.
 
 ### formula
 
-&gt; **formula**: [`DistanceFormula`](../type-aliases/DistanceFormula)
+> **formula**: [`DistanceFormula`](../type-aliases/DistanceFormula)
 
-Defined in: [distance.ts:135](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/distance.ts#L135)
+Defined in: [distance.ts:136](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/distance.ts#L136)
 
 The formula that was requested (echoed back regardless of outcome).
 
@@ -42,8 +42,8 @@ The formula that was requested (echoed back regardless of outcome).
 
 ### valid
 
-&gt; **valid**: `boolean`
+> **valid**: `boolean`
 
-Defined in: [distance.ts:137](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/distance.ts#L137)
+Defined in: [distance.ts:138](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/distance.ts#L138)
 
 `true` if the calculation succeeded; see the field constraints above.

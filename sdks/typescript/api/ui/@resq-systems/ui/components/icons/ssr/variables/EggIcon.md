@@ -1,6 +1,6 @@
 # Variable: EggIcon
 
-&gt; `const` **EggIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **EggIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Egg.d.ts:10
 

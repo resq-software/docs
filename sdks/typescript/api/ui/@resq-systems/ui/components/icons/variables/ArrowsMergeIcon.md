@@ -1,6 +1,6 @@
 # Variable: ArrowsMergeIcon
 
-&gt; `const` **ArrowsMergeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ArrowsMergeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ArrowsMerge.d.ts:10
 

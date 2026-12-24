@@ -2,9 +2,9 @@
 
 ## Call Signature
 
-&gt; **memoizeFn**\<`D`, `A`\>(`originalMethod`): [`Method`](../../../types/type-aliases/Method)\<`D`, `A`\>
+> **memoizeFn**\<`D`, `A`\>(`originalMethod`): [`Method`](../../../types/type-aliases/Method)\<`D`, `A`\>
 
-Defined in: [memoize/memoize.fn.ts:85](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize/memoize.fn.ts#L85)
+Defined in: [memoize/memoize.fn.ts:89](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize/memoize.fn.ts#L89)
 
 Wrap a method so its results are cached by argument key (function form of
 [memoize](../..)).
@@ -19,7 +19,9 @@ stored `null`/`undefined` is a genuine hit — presence is checked with the
 cache's `has`, not by inspecting the value — so falsy results are cached
 correctly. When `expirationTimeMs` is set, each written entry schedules a timer
 that deletes it after the delay (a clock/timer effect); the entry is not
-refreshed on read, so the TTL runs from insertion.
+refreshed on read, so the TTL runs from insertion. A timer only evicts the write
+it was scheduled for, so a stale timer never removes a newer entry for the same
+key. A throwing `cache.delete` does not stop other due entries from expiring.
 
 ### Type Parameters
 
@@ -51,9 +53,13 @@ The memoized method, sharing one cache across all its invocations.
 
 ### Throws
 
+When the TTL is `NaN` or infinite.
+
+### Throws
+
 When no `keyResolver` is configured and the arguments
-contain a circular reference — the default key is `JSON.stringify(args)`, which
-throws on circular input.
+contain a circular reference — the default key is a type-aware
+`JSON.stringify` of the arguments, which throws on circular input.
 
 ### Example
 
@@ -88,9 +94,9 @@ const withConfig = memoizeFn(ops.calculatePrimes.bind(ops), {
 
 ## Call Signature
 
-&gt; **memoizeFn**\<`T`, `D`, `A`\>(`originalMethod`, `config`): [`Method`](../../../types/type-aliases/Method)\<`D`, `A`\>
+> **memoizeFn**\<`T`, `D`, `A`\>(`originalMethod`, `config`): [`Method`](../../../types/type-aliases/Method)\<`D`, `A`\>
 
-Defined in: [memoize/memoize.fn.ts:88](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize/memoize.fn.ts#L88)
+Defined in: [memoize/memoize.fn.ts:92](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize/memoize.fn.ts#L92)
 
 Wrap a method so its results are cached by argument key (function form of
 [memoize](../..)).
@@ -105,7 +111,9 @@ stored `null`/`undefined` is a genuine hit — presence is checked with the
 cache's `has`, not by inspecting the value — so falsy results are cached
 correctly. When `expirationTimeMs` is set, each written entry schedules a timer
 that deletes it after the delay (a clock/timer effect); the entry is not
-refreshed on read, so the TTL runs from insertion.
+refreshed on read, so the TTL runs from insertion. A timer only evicts the write
+it was scheduled for, so a stale timer never removes a newer entry for the same
+key. A throwing `cache.delete` does not stop other due entries from expiring.
 
 ### Type Parameters
 
@@ -147,9 +155,13 @@ The memoized method, sharing one cache across all its invocations.
 
 ### Throws
 
+When the TTL is `NaN` or infinite.
+
+### Throws
+
 When no `keyResolver` is configured and the arguments
-contain a circular reference — the default key is `JSON.stringify(args)`, which
-throws on circular input.
+contain a circular reference — the default key is a type-aware
+`JSON.stringify` of the arguments, which throws on circular input.
 
 ### Example
 
@@ -184,9 +196,9 @@ const withConfig = memoizeFn(ops.calculatePrimes.bind(ops), {
 
 ## Call Signature
 
-&gt; **memoizeFn**\<`D`, `A`\>(`originalMethod`, `expirationTimeMs`): [`Method`](../../../types/type-aliases/Method)\<`D`, `A`\>
+> **memoizeFn**\<`D`, `A`\>(`originalMethod`, `expirationTimeMs`): [`Method`](../../../types/type-aliases/Method)\<`D`, `A`\>
 
-Defined in: [memoize/memoize.fn.ts:92](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize/memoize.fn.ts#L92)
+Defined in: [memoize/memoize.fn.ts:96](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize/memoize.fn.ts#L96)
 
 Wrap a method so its results are cached by argument key (function form of
 [memoize](../..)).
@@ -201,7 +213,9 @@ stored `null`/`undefined` is a genuine hit — presence is checked with the
 cache's `has`, not by inspecting the value — so falsy results are cached
 correctly. When `expirationTimeMs` is set, each written entry schedules a timer
 that deletes it after the delay (a clock/timer effect); the entry is not
-refreshed on read, so the TTL runs from insertion.
+refreshed on read, so the TTL runs from insertion. A timer only evicts the write
+it was scheduled for, so a stale timer never removes a newer entry for the same
+key. A throwing `cache.delete` does not stop other due entries from expiring.
 
 ### Type Parameters
 
@@ -237,9 +251,13 @@ The memoized method, sharing one cache across all its invocations.
 
 ### Throws
 
+When the TTL is `NaN` or infinite.
+
+### Throws
+
 When no `keyResolver` is configured and the arguments
-contain a circular reference — the default key is `JSON.stringify(args)`, which
-throws on circular input.
+contain a circular reference — the default key is a type-aware
+`JSON.stringify` of the arguments, which throws on circular input.
 
 ### Example
 

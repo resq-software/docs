@@ -1,8 +1,8 @@
 # Type Alias: Replace\<S, From, To\>
 
-&gt; **Replace**\<`S`, `From`, `To`\> = `From` *extends* `""` ? `S` : `S` *extends* `` `${infer H}${From}${infer T}` `` ? `` `${H}${To}${T}` `` : `S`
+> **Replace**\<`S`, `From`, `To`\> = `From` *extends* `""` ? `S` : `S` *extends* `` `${infer H}${From}${infer T}` `` ? `` `${H}${To}${T}` `` : `S`
 
-Defined in: [string.ts:78](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/string.ts#L78)
+Defined in: [packages/types/src/string.ts:79](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/string.ts#L79)
 
 Replace the **first** occurrence of `From` with `To` in `S`, returning `S`
 unchanged when `From` does not occur. An empty `From` is a no-op (returns `S`),

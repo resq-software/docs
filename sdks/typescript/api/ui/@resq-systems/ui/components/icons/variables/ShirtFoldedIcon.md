@@ -1,6 +1,6 @@
 # Variable: ShirtFoldedIcon
 
-&gt; `const` **ShirtFoldedIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ShirtFoldedIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ShirtFolded.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: CircleHalfIcon
 
-&gt; `const` **CircleHalfIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CircleHalfIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CircleHalf.d.ts:10
 

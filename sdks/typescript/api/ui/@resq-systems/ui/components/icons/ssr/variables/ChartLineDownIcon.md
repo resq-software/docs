@@ -1,6 +1,6 @@
 # Variable: ChartLineDownIcon
 
-&gt; `const` **ChartLineDownIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ChartLineDownIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ChartLineDown.d.ts:10
 

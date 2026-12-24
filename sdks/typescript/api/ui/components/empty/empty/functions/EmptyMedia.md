@@ -1,8 +1,8 @@
 # Function: EmptyMedia()
 
-&gt; **EmptyMedia**(`__namedParameters`): `Element`
+> **EmptyMedia**(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/empty/empty.tsx:103](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/empty/empty.tsx#L103)
+Defined in: [packages/ui/src/components/empty/empty.tsx:104](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/empty/empty.tsx#L104)
 
 Illustration/icon slot; the `variant` selects its emphasis treatment.
 

@@ -1,6 +1,6 @@
 # Variable: VirtualRealityIcon
 
-&gt; `const` **VirtualRealityIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **VirtualRealityIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/VirtualReality.d.ts:10
 

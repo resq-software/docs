@@ -1,6 +1,6 @@
 # Variable: ChartPieIcon
 
-&gt; `const` **ChartPieIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ChartPieIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ChartPie.d.ts:10
 

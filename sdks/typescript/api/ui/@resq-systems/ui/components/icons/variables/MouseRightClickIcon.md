@@ -1,6 +1,6 @@
 # Variable: MouseRightClickIcon
 
-&gt; `const` **MouseRightClickIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MouseRightClickIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/MouseRightClick.d.ts:10
 

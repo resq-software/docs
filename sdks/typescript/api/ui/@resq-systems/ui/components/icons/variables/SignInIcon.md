@@ -1,6 +1,6 @@
 # Variable: SignInIcon
 
-&gt; `const` **SignInIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SignInIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SignIn.d.ts:10
 

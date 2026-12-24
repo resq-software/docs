@@ -1,8 +1,8 @@
 # Function: ChartContainer()
 
-&gt; **ChartContainer**(`__namedParameters`): `Element`
+> **ChartContainer**(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/chart/chart.tsx:125](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/chart/chart.tsx#L125)
+Defined in: [packages/ui/src/components/chart/chart.tsx:126](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/chart/chart.tsx#L126)
 
 Wraps a Recharts `ResponsiveContainer` and emits scoped CSS variables from the
 `config` map so each series pulls its color from the design system.

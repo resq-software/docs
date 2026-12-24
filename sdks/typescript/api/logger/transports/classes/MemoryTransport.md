@@ -1,6 +1,6 @@
 # Class: MemoryTransport
 
-Defined in: [transports.ts:46](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/transports.ts#L46)
+Defined in: [transports.ts:47](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/transports.ts#L47)
 
 Buffers log entries in memory for inspection or testing.
 
@@ -25,9 +25,9 @@ off();
 
 ### Constructor
 
-&gt; **new MemoryTransport**(`options?`): `MemoryTransport`
+> **new MemoryTransport**(`options?`): `MemoryTransport`
 
-Defined in: [transports.ts:55](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/transports.ts#L55)
+Defined in: [transports.ts:56](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/transports.ts#L56)
 
 #### Parameters
 
@@ -52,9 +52,9 @@ Optional transport `name` and buffer `capacity`; a
 
 ### name
 
-&gt; `readonly` **name**: `string`
+> `readonly` **name**: `string`
 
-Defined in: [transports.ts:47](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/transports.ts#L47)
+Defined in: [transports.ts:48](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/transports.ts#L48)
 
 Transport name, used for identification and removal by name.
 
@@ -68,9 +68,9 @@ Transport name, used for identification and removal by name.
 
 #### Get Signature
 
-&gt; **get** **entries**(): readonly [`LogEntry`](../../logger.types/interfaces/LogEntry)[]
+> **get** **entries**(): readonly [`LogEntry`](../../logger.types/interfaces/LogEntry)[]
 
-Defined in: [transports.ts:76](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/transports.ts#L76)
+Defined in: [transports.ts:77](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/transports.ts#L77)
 
 A snapshot of the buffered entries, oldest first.
 
@@ -82,9 +82,9 @@ readonly [`LogEntry`](../../logger.types/interfaces/LogEntry)[]
 
 ### clear()
 
-&gt; **clear**(): `void`
+> **clear**(): `void`
 
-Defined in: [transports.ts:81](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/transports.ts#L81)
+Defined in: [transports.ts:82](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/transports.ts#L82)
 
 Discard all buffered entries.
 
@@ -96,9 +96,9 @@ Discard all buffered entries.
 
 ### write()
 
-&gt; **write**(`entry`): `void`
+> **write**(`entry`): `void`
 
-Defined in: [transports.ts:68](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/transports.ts#L68)
+Defined in: [transports.ts:69](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/transports.ts#L69)
 
 Append an entry, evicting the oldest entries once `capacity` is exceeded.
 

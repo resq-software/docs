@@ -1,6 +1,6 @@
 # Variable: ExcludeSquareIcon
 
-&gt; `const` **ExcludeSquareIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ExcludeSquareIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ExcludeSquare.d.ts:10
 

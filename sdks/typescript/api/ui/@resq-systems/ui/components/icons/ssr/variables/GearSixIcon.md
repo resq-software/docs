@@ -1,6 +1,6 @@
 # Variable: GearSixIcon
 
-&gt; `const` **GearSixIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GearSixIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/GearSix.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: CookingPotIcon
 
-&gt; `const` **CookingPotIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CookingPotIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CookingPot.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: EjectSimpleIcon
 
-&gt; `const` **EjectSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **EjectSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/EjectSimple.d.ts:10
 

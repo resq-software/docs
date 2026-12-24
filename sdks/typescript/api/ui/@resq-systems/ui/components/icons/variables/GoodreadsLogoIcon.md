@@ -1,6 +1,6 @@
 # Variable: GoodreadsLogoIcon
 
-&gt; `const` **GoodreadsLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GoodreadsLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GoodreadsLogo.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ChartDonutIcon
 
-&gt; `const` **ChartDonutIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ChartDonutIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ChartDonut.d.ts:10
 

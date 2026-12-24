@@ -1,6 +1,6 @@
 # Variable: WatchIcon
 
-&gt; `const` **WatchIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WatchIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Watch.d.ts:10
 

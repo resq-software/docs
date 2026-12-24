@@ -1,6 +1,6 @@
 # Variable: CellTowerIcon
 
-&gt; `const` **CellTowerIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CellTowerIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CellTower.d.ts:10
 

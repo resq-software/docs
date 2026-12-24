@@ -22,20 +22,20 @@ Use cases:
 
 * Network packet deduplication
 
-:::note
+<Note>
 False positive rate is configurable at construction 
 
-:::
+</Note>
 
-:::warning
+<Warning>
 Not suitable for security-critical membership tests 
 
-:::
+</Warning>
 
-:::warning
+<Warning>
 Cannot remove elements (use CountingBloomFilter instead)
 
-:::
+</Warning>
 
 ## Example:
 
@@ -67,20 +67,20 @@ Use cases:
 
 * Approximate frequency queries
 
-:::note
+<Note>
 Guarantees estimate >= true count (upper bound) 
 
-:::
+</Note>
 
-:::note
+<Note>
 Actual error is at most eps * N with probability delta 
 
-:::
+</Note>
 
-:::warning
+<Warning>
 Not suitable for exact counting
 
-:::
+</Warning>
 
 ## Example:
 
@@ -106,15 +106,15 @@ http://www.apache.org/licenses/LICENSE-2.0
 
 Provides generic graph representation with common pathfinding algorithms. Supports both unweighted and weighted edges with Dijkstra and A* search.
 
-:::note
+<Note>
 Uses adjacency list representation for memory efficiency 
 
-:::
+</Note>
 
-:::note
+<Note>
 Id type must be hashable and equality-comparable
 
-:::
+</Note>
 
 ## Example:
 
@@ -142,15 +142,15 @@ Fixed-size priority queue with bounded capacity
 
 A bounded min-heap that maintains at most N elements, automatically evicting the element with the highest distance value when full. Useful for K-nearest-neighbors, top-K selection, and beam search.
 
-:::note
+<Note>
 Uses max-heap internally (highest distance at root), but exposes the element with minimum distance value as the "best" 
 
-:::
+</Note>
 
-:::warning
+<Warning>
 The comparison function must be consistent - if f(a) &lt; f(b) and f(b) &lt; f(c), then f(a) &lt; f(c)
 
-:::
+</Warning>
 
 ## Example:
 
@@ -184,15 +184,15 @@ Provides efficient string data structures for:
 
 * Pattern matching
 
-:::note
+<Note>
 Uses case-sensitive ASCII character comparison 
 
-:::
+</Note>
 
-:::warning
+<Warning>
 Not suitable for Unicode strings without modification
 
-:::
+</Warning>
 
 ## Example:
 
@@ -244,15 +244,15 @@ Uses rolling hash for O(n + m) average-case string matching. Useful for finding 
 #### Returns
 Vector of starting positions where pattern matches
 
-:::note
+<Note>
 Uses base 31 with modulo 1,000,000,007 
 
-:::
+</Note>
 
-:::note
+<Note>
 False matches are possible due to hash collisions
 
-:::
+</Note>
 
 ## Example:
 

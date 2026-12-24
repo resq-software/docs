@@ -1,6 +1,6 @@
 # Variable: TextHOneIcon
 
-&gt; `const` **TextHOneIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TextHOneIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TextHOne.d.ts:10
 

@@ -1,8 +1,8 @@
 # Function: escapeRegExp()
 
-&gt; **escapeRegExp**(`s`): `string`
+> **escapeRegExp**(`s`): `string`
 
-Defined in: [packages/helpers/src/utils/string-utils.ts:101](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/string-utils.ts#L101)
+Defined in: [packages/helpers/src/utils/string-utils.ts:102](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/string-utils.ts#L102)
 
 Escape a string so it can be used literally inside a `RegExp`.
 

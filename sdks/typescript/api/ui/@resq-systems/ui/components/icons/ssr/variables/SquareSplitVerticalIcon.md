@@ -1,6 +1,6 @@
 # Variable: SquareSplitVerticalIcon
 
-&gt; `const` **SquareSplitVerticalIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SquareSplitVerticalIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SquareSplitVertical.d.ts:10
 

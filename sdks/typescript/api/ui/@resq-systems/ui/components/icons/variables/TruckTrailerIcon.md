@@ -1,6 +1,6 @@
 # Variable: TruckTrailerIcon
 
-&gt; `const` **TruckTrailerIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TruckTrailerIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TruckTrailer.d.ts:10
 

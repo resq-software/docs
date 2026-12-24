@@ -1,6 +1,6 @@
 # Variable: ThreadsLogoIcon
 
-&gt; `const` **ThreadsLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ThreadsLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ThreadsLogo.d.ts:10
 

@@ -1,6 +1,6 @@
 # Interface: LogMethodOptions
 
-Defined in: [logger.types.ts:154](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L154)
+Defined in: [logger.types.ts:155](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L155)
 
 Options for the `@Log` decorator.
 
@@ -8,9 +8,9 @@ Options for the `@Log` decorator.
 
 ### level?
 
-&gt; `optional` **level?**: [`SimpleLogLevel`](../type-aliases/SimpleLogLevel)
+> `optional` **level?**: [`SimpleLogLevel`](../type-aliases/SimpleLogLevel)
 
-Defined in: [logger.types.ts:162](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L162)
+Defined in: [logger.types.ts:163](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L163)
 
 Log level to use (default: `"debug"`); `"error"` is excluded — see [SimpleLogLevel](../type-aliases/SimpleLogLevel).
 
@@ -18,9 +18,9 @@ Log level to use (default: `"debug"`); `"error"` is excluded — see [SimpleLogL
 
 ### logArgs?
 
-&gt; `optional` **logArgs?**: `boolean`
+> `optional` **logArgs?**: `boolean`
 
-Defined in: [logger.types.ts:156](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L156)
+Defined in: [logger.types.ts:157](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L157)
 
 Whether to log method arguments (default: `true`).
 
@@ -28,9 +28,9 @@ Whether to log method arguments (default: `true`).
 
 ### logResult?
 
-&gt; `optional` **logResult?**: `boolean`
+> `optional` **logResult?**: `boolean`
 
-Defined in: [logger.types.ts:158](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L158)
+Defined in: [logger.types.ts:159](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L159)
 
 Whether to log the return value (default: `false`).
 
@@ -38,8 +38,8 @@ Whether to log the return value (default: `false`).
 
 ### message?
 
-&gt; `optional` **message?**: `string`
+> `optional` **message?**: `string`
 
-Defined in: [logger.types.ts:160](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.types.ts#L160)
+Defined in: [logger.types.ts:161](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.types.ts#L161)
 
 Custom message prefix.

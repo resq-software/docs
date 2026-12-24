@@ -1,8 +1,8 @@
 # Function: redactPII()
 
-&gt; **redactPII**(`text`, `options?`): `string`
+> **redactPII**(`text`, `options?`): `string`
 
-Defined in: [sanitize.ts:735](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L735)
+Defined in: [sanitize.ts:882](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L882)
 
 Redacts common PII patterns in a string for safe logging.
 Detects and masks SSNs, credit cards, emails, phone numbers, etc.
@@ -35,10 +35,6 @@ The text with PII patterns replaced with redaction markers, or `""`
 
 If any `customPatterns` entry uses a non-global RegExp —
   `String.prototype.replaceAll` rejects non-global patterns.
-
-## Compliance
-
-NIST 800-53 AU-3 (Content of Audit Records)
 
 ## Example
 

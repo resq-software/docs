@@ -1,8 +1,8 @@
 # Function: getHashForString()
 
-&gt; **getHashForString**(`string`): `string`
+> **getHashForString**(`string`): `string`
 
-Defined in: [hash.ts:41](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/hash.ts#L41)
+Defined in: [hash.ts:42](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/hash.ts#L42)
 
 Compute a deterministic non-cryptographic 32-bit hash of a string.
 

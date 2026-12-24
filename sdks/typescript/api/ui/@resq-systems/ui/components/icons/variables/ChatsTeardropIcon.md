@@ -1,6 +1,6 @@
 # Variable: ChatsTeardropIcon
 
-&gt; `const` **ChatsTeardropIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ChatsTeardropIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ChatsTeardrop.d.ts:10
 

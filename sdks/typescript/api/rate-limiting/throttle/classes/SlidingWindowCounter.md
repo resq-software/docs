@@ -1,6 +1,6 @@
 # Class: SlidingWindowCounter
 
-Defined in: [throttle.ts:917](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L917)
+Defined in: [throttle.ts:1044](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L1044)
 
 Sliding-window counter for per-key rate limiting.
 
@@ -9,13 +9,16 @@ estimates the *weighted* request rate over the trailing
 `windowMs` ms by interpolating between the two windows. This
 provides smoother enforcement than a fixed-window counter (which
 lets twice the limit through across a window boundary) without the
-memory cost of a true sliding-window log.
+memory cost of a true sliding-window log. Being an approximation, a burst
+straddling a window boundary can still admit up to roughly `2 * maxRequests`
+within one true `windowMs`; use a strict sliding log if that is unacceptable.
 
 Calls a periodic `cleanup` every `windowMs` ms to drop stale
-entries — note that this means **the limiter holds a Node timer
-for its entire lifetime**. Long-lived processes are fine; for
-short-lived workers, manage instances explicitly or you'll keep
-the event loop alive.
+entries. The timer is `unref()`'d, so it never keeps the process alive on
+its own, but it (and the counters map) stays reachable until you call
+[SlidingWindowCounter.dispose](#dispose). Call `dispose()` when discarding a
+limiter (tests, short-lived workers, per-request instances) to release the
+timer; `check()` keeps working afterwards, only the periodic sweep stops.
 
 ## Example
 
@@ -33,9 +36,9 @@ if (!decision.allowed) return new Response("Too many requests", { status: 429 })
 
 ### Constructor
 
-&gt; **new SlidingWindowCounter**(`windowMs`, `maxRequests`): `SlidingWindowCounter`
+> **new SlidingWindowCounter**(`windowMs`, `maxRequests`): `SlidingWindowCounter`
 
-Defined in: [throttle.ts:929](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L929)
+Defined in: [throttle.ts:1057](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L1057)
 
 #### Parameters
 
@@ -62,9 +65,9 @@ Maximum allowed weighted count per window
 
 ### check()
 
-&gt; **check**(`key`): `ReadonlySide`\<\{ `allowed`: `Literal`\<`true`\>; `limit`: `Number`; `remaining`: `Number`; `resetAt`: `Number`; \}, `"Type"`\> \| `ReadonlySide`\<\{ `allowed`: `Literal`\<`false`\>; `limit`: `Number`; `remaining`: `Literal`\<`0`\>; `resetAt`: `Number`; \}, `"Type"`\>
+> **check**(`key`): \{ `allowed`: `true`; `limit`: `number`; `remaining`: `number`; `resetAt`: `number`; \} \| \{ `allowed`: `false`; `limit`: `number`; `remaining`: `0`; `resetAt`: `number`; \}
 
-Defined in: [throttle.ts:951](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L951)
+Defined in: [throttle.ts:1095](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L1095)
 
 Atomically increment the counter for `key` and decide whether
 to allow the request based on the trailing weighted count.
@@ -77,8 +80,6 @@ to allow the request based on the trailing weighted count.
 
 #### Returns
 
-`ReadonlySide`\<\{ `allowed`: `Literal`\<`true`\>; `limit`: `Number`; `remaining`: `Number`; `resetAt`: `Number`; \}, `"Type"`\> \| `ReadonlySide`\<\{ `allowed`: `Literal`\<`false`\>; `limit`: `Number`; `remaining`: `Literal`\<`0`\>; `resetAt`: `Number`; \}, `"Type"`\>
-
 A [RateLimitDecision](../../decision/type-aliases/RateLimitDecision) — the same discriminated union the
   store layer returns — where:
   - `allowed` — `true` if under the limit; `false` if rejected
@@ -89,26 +90,108 @@ A [RateLimitDecision](../../decision/type-aliases/RateLimitDecision) — the sam
   - `resetAt` — Unix epoch ms when the current fixed window
     boundary rolls over.
 
+##### Type Literal
+
+\{ `allowed`: `true`; `limit`: `number`; `remaining`: `number`; `resetAt`: `number`; \}
+
+###### allowed
+
+> `readonly` **allowed**: `true`
+
+Discriminant: the request is permitted.
+
+###### limit
+
+> `readonly` **limit**: `number` = `S.Number`
+
+Configured `maxRequests` for the window (echoed for header generation).
+
+###### remaining
+
+> `readonly` **remaining**: `number` = `S.Number`
+
+Requests remaining in the current window (clamped at `0`).
+
+###### resetAt
+
+> `readonly` **resetAt**: `number` = `S.Number`
+
+Unix epoch ms when the current window resets and counters drop.
+
+***
+
+##### Type Literal
+
+\{ `allowed`: `false`; `limit`: `number`; `remaining`: `0`; `resetAt`: `number`; \}
+
+###### allowed
+
+> `readonly` **allowed**: `false`
+
+Discriminant: the request is rejected.
+
+###### limit
+
+> `readonly` **limit**: `number` = `S.Number`
+
+Configured `maxRequests` for the window (echoed for header generation).
+
+###### remaining
+
+> `readonly` **remaining**: `0`
+
+Always `0` — a rejected request has nothing left in the window.
+
+###### resetAt
+
+> `readonly` **resetAt**: `number` = `S.Number`
+
+Unix epoch ms when the current window resets and counters drop.
+
 #### Implementation of
 
 [`KeyedRateLimiter`](../interfaces/KeyedRateLimiter).[`check`](../interfaces/KeyedRateLimiter#check)
 
 ***
 
+### dispose()
+
+> **dispose**(): `void`
+
+Defined in: [throttle.ts:1074](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L1074)
+
+Stop the periodic cleanup sweep and release its timer. Idempotent. The
+limiter remains usable afterwards; stale keys are simply no longer swept
+automatically.
+
+#### Returns
+
+`void`
+
+***
+
 ### getStats()
 
-&gt; **getStats**(): [`KeyedStats`](../type-aliases/KeyedStats)
+> **getStats**(): `object`
 
-Defined in: [throttle.ts:1026](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L1026)
+Defined in: [throttle.ts:1170](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L1170)
 
 Snapshot of currently-tracked keys.
 
 #### Returns
 
-[`KeyedStats`](../type-aliases/KeyedStats)
+`object`
 
 `{ activeKeys, keys }`. The `keys` array is a one-shot
   copy and not kept in sync with future mutations.
+
+##### activeKeys
+
+> `readonly` **activeKeys**: `number` = `S.Number`
+
+##### keys
+
+> `readonly` **keys**: readonly `string`[]
 
 #### Implementation of
 
@@ -118,9 +201,9 @@ Snapshot of currently-tracked keys.
 
 ### reset()
 
-&gt; **reset**(`key`): `void`
+> **reset**(`key`): `void`
 
-Defined in: [throttle.ts:1001](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L1001)
+Defined in: [throttle.ts:1145](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L1145)
 
 Forget all state for `key`. The next `check(key)` starts fresh.
 

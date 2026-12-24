@@ -1,6 +1,6 @@
 # Variable: CircuitryIcon
 
-&gt; `const` **CircuitryIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CircuitryIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Circuitry.d.ts:10
 

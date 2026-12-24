@@ -1,6 +1,6 @@
 # Variable: FastForwardCircleIcon
 
-&gt; `const` **FastForwardCircleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FastForwardCircleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FastForwardCircle.d.ts:10
 

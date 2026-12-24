@@ -1,8 +1,8 @@
 # ~~Type Alias: RateLimitCheckResult~~
 
-&gt; **RateLimitCheckResult** = [`RateLimitDecision`](./RateLimitDecision)
+> **RateLimitCheckResult** = [`RateLimitDecision`](./RateLimitDecision)
 
-Defined in: [decision.ts:97](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/decision.ts#L97)
+Defined in: [decision.ts:98](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/decision.ts#L98)
 
 ## Deprecated
 

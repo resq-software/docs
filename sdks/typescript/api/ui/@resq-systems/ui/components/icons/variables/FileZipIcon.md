@@ -1,6 +1,6 @@
 # Variable: FileZipIcon
 
-&gt; `const` **FileZipIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FileZipIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FileZip.d.ts:10
 

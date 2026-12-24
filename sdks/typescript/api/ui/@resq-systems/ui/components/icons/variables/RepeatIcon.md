@@ -1,6 +1,6 @@
 # Variable: RepeatIcon
 
-&gt; `const` **RepeatIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **RepeatIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Repeat.d.ts:10
 

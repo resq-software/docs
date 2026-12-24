@@ -1,6 +1,6 @@
 # Variable: ScalesIcon
 
-&gt; `const` **ScalesIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ScalesIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Scales.d.ts:10
 

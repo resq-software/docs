@@ -1,6 +1,6 @@
 # Variable: MonitorIcon
 
-&gt; `const` **MonitorIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MonitorIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Monitor.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: BrainIcon
 
-&gt; `const` **BrainIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BrainIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Brain.d.ts:10
 

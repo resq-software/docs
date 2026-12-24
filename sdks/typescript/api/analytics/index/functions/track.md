@@ -1,8 +1,8 @@
 # Function: track()
 
-&gt; **track**\<`E`\>(`event`, ...`args`): `void`
+> **track**\<`E`\>(`event`, ...`args`): `void`
 
-Defined in: [index.ts:461](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/index.ts#L461)
+Defined in: [index.ts:961](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/index.ts#L961)
 
 Emit an event through the shared [analytics](../variables/analytics) singleton. Convenience
 wrapper over [Analytics.track](../classes/Analytics#track).

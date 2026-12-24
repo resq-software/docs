@@ -1,6 +1,6 @@
 # Variable: GaugeIcon
 
-&gt; `const` **GaugeIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GaugeIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Gauge.d.ts:10
 

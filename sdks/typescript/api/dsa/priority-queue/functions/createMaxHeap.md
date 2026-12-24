@@ -1,8 +1,8 @@
 # Function: createMaxHeap()
 
-&gt; **createMaxHeap**\<`T`\>(...`args`): [`PriorityQueue`](../classes/PriorityQueue)\<`T`\>
+> **createMaxHeap**\<`T`\>(...`args`): [`PriorityQueue`](../classes/PriorityQueue)\<`T`\>
 
-Defined in: [priority-queue.ts:514](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/priority-queue.ts#L514)
+Defined in: [priority-queue.ts:515](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/priority-queue.ts#L515)
 
 Creates a max-heap priority queue (highest value = highest priority).
 

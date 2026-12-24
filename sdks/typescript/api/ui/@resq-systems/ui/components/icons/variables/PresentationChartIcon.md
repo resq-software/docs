@@ -1,6 +1,6 @@
 # Variable: PresentationChartIcon
 
-&gt; `const` **PresentationChartIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PresentationChartIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PresentationChart.d.ts:10
 

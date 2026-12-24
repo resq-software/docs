@@ -1,6 +1,6 @@
 # Variable: NyTimesLogoIcon
 
-&gt; `const` **NyTimesLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **NyTimesLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/NyTimesLogo.d.ts:10
 

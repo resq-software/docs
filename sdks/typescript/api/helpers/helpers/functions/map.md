@@ -1,8 +1,8 @@
 # Function: map()
 
-&gt; **map**\<`T`, `U`, `E`\>(`fn`): (`result`) =&gt; `Result`\<`U`, `E`\>
+> **map**\<`T`, `U`, `E`\>(`fn`): (`result`) =&gt; `Result`\<`U`, `E`\>
 
-Defined in: [packages/helpers/src/helpers.ts:234](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/helpers.ts#L234)
+Defined in: [packages/helpers/src/helpers.ts:235](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/helpers.ts#L235)
 
 Curried `Result` mapper. Apply a function to the value of a `Success`,
 pass `Failure` through unchanged.

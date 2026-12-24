@@ -1,6 +1,6 @@
 # Variable: GasCanIcon
 
-&gt; `const` **GasCanIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **GasCanIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/GasCan.d.ts:10
 

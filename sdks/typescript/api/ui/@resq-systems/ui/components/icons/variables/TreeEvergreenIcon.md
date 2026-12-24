@@ -1,6 +1,6 @@
 # Variable: TreeEvergreenIcon
 
-&gt; `const` **TreeEvergreenIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TreeEvergreenIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TreeEvergreen.d.ts:10
 

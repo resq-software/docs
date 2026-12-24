@@ -1,6 +1,6 @@
 # Variable: UserCircleCheckIcon
 
-&gt; `const` **UserCircleCheckIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **UserCircleCheckIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/UserCircleCheck.d.ts:10
 

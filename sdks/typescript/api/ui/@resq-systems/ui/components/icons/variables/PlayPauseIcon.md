@@ -1,6 +1,6 @@
 # Variable: PlayPauseIcon
 
-&gt; `const` **PlayPauseIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PlayPauseIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PlayPause.d.ts:10
 

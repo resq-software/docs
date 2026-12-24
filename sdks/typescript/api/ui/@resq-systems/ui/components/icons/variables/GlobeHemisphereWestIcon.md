@@ -1,6 +1,6 @@
 # Variable: GlobeHemisphereWestIcon
 
-&gt; `const` **GlobeHemisphereWestIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GlobeHemisphereWestIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GlobeHemisphereWest.d.ts:10
 

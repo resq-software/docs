@@ -1,8 +1,8 @@
 # Function: toCookieDomain()
 
-&gt; **toCookieDomain**(`host`): `any`
+> **toCookieDomain**(`host`): [`CookieDomain`](../type-aliases/CookieDomain) \| `null`
 
-Defined in: [resq.ts:177](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/analytics/src/resq.ts#L177)
+Defined in: [resq.ts:177](https://github.com/resq-software/npm/blob/@resq-systems/analytics@3.2.0/packages/analytics/src/resq.ts#L177)
 
 Smart constructor for [CookieDomain](../type-aliases/CookieDomain). Normalizes, then validates:
 
@@ -27,7 +27,7 @@ A host or cookie domain, with or without a leading dot
 
 ## Returns
 
-`any`
+[`CookieDomain`](../type-aliases/CookieDomain) \| `null`
 
 The branded, normalized [CookieDomain](../type-aliases/CookieDomain), or the `null` sentinel
   when the input is not a valid multi-label host.

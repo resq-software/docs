@@ -1,6 +1,6 @@
 # Variable: SlidersHorizontalIcon
 
-&gt; `const` **SlidersHorizontalIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SlidersHorizontalIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SlidersHorizontal.d.ts:10
 

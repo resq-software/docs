@@ -1,6 +1,6 @@
 # Variable: FileCloudIcon
 
-&gt; `const` **FileCloudIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FileCloudIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FileCloud.d.ts:10
 

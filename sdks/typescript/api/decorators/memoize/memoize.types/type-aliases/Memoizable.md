@@ -1,8 +1,8 @@
 # ~~Type Alias: Memoizable\<T, D\>~~
 
-&gt; **Memoizable**\<`T`, `D`\> = (`target`, `propertyName`, `descriptor`) =&gt; `TypedPropertyDescriptor`\<[`Method`](../../../types/type-aliases/Method)\<`D`\>\>
+> **Memoizable**\<`T`, `D`\> = (`target`, `propertyName`, `descriptor`) =&gt; `TypedPropertyDescriptor`\<[`Method`](../../../types/type-aliases/Method)\<`D`\>\>
 
-Defined in: [memoize/memoize.types.ts:127](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize/memoize.types.ts#L127)
+Defined in: [memoize/memoize.types.ts:129](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize/memoize.types.ts#L129)
 
 Type for the `@memoize` decorator function.
 

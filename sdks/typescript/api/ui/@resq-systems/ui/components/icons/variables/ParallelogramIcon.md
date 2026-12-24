@@ -1,6 +1,6 @@
 # Variable: ParallelogramIcon
 
-&gt; `const` **ParallelogramIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ParallelogramIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Parallelogram.d.ts:10
 

@@ -5,14 +5,14 @@
 # diff exists; reports up-to-date when not.
 #
 # Mapping is hard-coded (one entry per language) because there are
-# only three SDKs and each has its own repo + default-branch quirk.
+# only five SDKs and each has its own repo + default-branch quirk.
 #
 # Requirements:
 #   - gh CLI authenticated with repo:write on each target repo
 #   - git, mktemp
 #
 # Usage:
-#   automation/sync-templates.sh                  # sync all 3
+#   automation/sync-templates.sh                  # sync all 5
 #   automation/sync-templates.sh dotnet           # sync just dotnet
 #   automation/sync-templates.sh dotnet python    # sync subset
 #

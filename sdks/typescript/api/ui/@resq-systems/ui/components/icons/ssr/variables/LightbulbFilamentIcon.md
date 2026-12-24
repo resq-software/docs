@@ -1,6 +1,6 @@
 # Variable: LightbulbFilamentIcon
 
-&gt; `const` **LightbulbFilamentIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LightbulbFilamentIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/LightbulbFilament.d.ts:10
 

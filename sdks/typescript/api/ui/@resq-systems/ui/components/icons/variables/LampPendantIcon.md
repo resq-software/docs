@@ -1,6 +1,6 @@
 # Variable: LampPendantIcon
 
-&gt; `const` **LampPendantIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **LampPendantIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/LampPendant.d.ts:10
 

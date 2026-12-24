@@ -1,6 +1,6 @@
 # Variable: HeadCircuitIcon
 
-&gt; `const` **HeadCircuitIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HeadCircuitIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HeadCircuit.d.ts:10
 

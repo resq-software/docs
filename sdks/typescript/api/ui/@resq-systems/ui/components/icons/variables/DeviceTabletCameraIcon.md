@@ -1,6 +1,6 @@
 # Variable: DeviceTabletCameraIcon
 
-&gt; `const` **DeviceTabletCameraIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **DeviceTabletCameraIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/DeviceTabletCamera.d.ts:10
 

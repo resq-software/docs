@@ -1,6 +1,6 @@
 # Variable: PauseIcon
 
-&gt; `const` **PauseIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PauseIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Pause.d.ts:10
 

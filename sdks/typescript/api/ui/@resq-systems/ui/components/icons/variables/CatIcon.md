@@ -1,6 +1,6 @@
 # Variable: CatIcon
 
-&gt; `const` **CatIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CatIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Cat.d.ts:10
 

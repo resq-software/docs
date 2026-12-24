@@ -2,9 +2,9 @@
 
 ## Call Signature
 
-&gt; **memoizeAsync**\<`T`\>(): [`AsyncDecorator`](../../../types/type-aliases/AsyncDecorator)\<`T`\>
+> **memoizeAsync**\<`T`\>(): [`AsyncDecorator`](../../../types/type-aliases/AsyncDecorator)\<`T`\>
 
-Defined in: [memoize-async/memoize-async.ts:88](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize-async/memoize-async.ts#L88)
+Defined in: [memoize-async/memoize-async.ts:89](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize-async/memoize-async.ts#L89)
 
 Cache a promise-returning method's results by their arguments and deduplicate
 concurrent calls: identical calls share one promise until the first resolves.
@@ -82,9 +82,9 @@ const [product1, product2] = await Promise.all([
 
 ## Call Signature
 
-&gt; **memoizeAsync**\<`T`, `D`\>(`config`): [`AsyncDecorator`](../../../types/type-aliases/AsyncDecorator)\<`T`\>
+> **memoizeAsync**\<`T`, `D`\>(`config`): [`AsyncDecorator`](../../../types/type-aliases/AsyncDecorator)\<`T`\>
 
-Defined in: [memoize-async/memoize-async.ts:89](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize-async/memoize-async.ts#L89)
+Defined in: [memoize-async/memoize-async.ts:90](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize-async/memoize-async.ts#L90)
 
 Cache a promise-returning method's results by their arguments and deduplicate
 concurrent calls: identical calls share one promise until the first resolves.
@@ -174,9 +174,9 @@ const [product1, product2] = await Promise.all([
 
 ## Call Signature
 
-&gt; **memoizeAsync**\<`T`\>(`expirationTimeMs`): [`AsyncDecorator`](../../../types/type-aliases/AsyncDecorator)\<`T`\>
+> **memoizeAsync**\<`T`\>(`expirationTimeMs`): [`AsyncDecorator`](../../../types/type-aliases/AsyncDecorator)\<`T`\>
 
-Defined in: [memoize-async/memoize-async.ts:92](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize-async/memoize-async.ts#L92)
+Defined in: [memoize-async/memoize-async.ts:93](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize-async/memoize-async.ts#L93)
 
 Cache a promise-returning method's results by their arguments and deduplicate
 concurrent calls: identical calls share one promise until the first resolves.

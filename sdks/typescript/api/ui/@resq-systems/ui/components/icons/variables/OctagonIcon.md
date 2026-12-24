@@ -1,6 +1,6 @@
 # Variable: OctagonIcon
 
-&gt; `const` **OctagonIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **OctagonIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Octagon.d.ts:10
 

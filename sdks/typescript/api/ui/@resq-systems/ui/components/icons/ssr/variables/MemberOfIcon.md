@@ -1,6 +1,6 @@
 # Variable: MemberOfIcon
 
-&gt; `const` **MemberOfIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MemberOfIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/MemberOf.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: CaretLineLeftIcon
 
-&gt; `const` **CaretLineLeftIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CaretLineLeftIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CaretLineLeft.d.ts:10
 

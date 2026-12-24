@@ -1,8 +1,8 @@
 # Variable: toPositiveInt
 
-&gt; `const` **toPositiveInt**: (`n`) =&gt; [`PositiveInt`](../type-aliases/PositiveInt) = `positiveInt.from`
+> `const` **toPositiveInt**: (`n`) =&gt; [`PositiveInt`](../type-aliases/PositiveInt) = `positiveInt.from`
 
-Defined in: [numeric.ts:106](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/numeric.ts#L106)
+Defined in: [packages/types/src/numeric.ts:107](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/numeric.ts#L107)
 
 Assert `n` is a [PositiveInt](../type-aliases/PositiveInt) and return it branded.
 

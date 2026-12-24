@@ -1,6 +1,6 @@
 # Variable: MessengerLogoIcon
 
-&gt; `const` **MessengerLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MessengerLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/MessengerLogo.d.ts:10
 

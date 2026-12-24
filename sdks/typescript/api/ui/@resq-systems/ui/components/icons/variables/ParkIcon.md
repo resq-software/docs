@@ -1,6 +1,6 @@
 # Variable: ParkIcon
 
-&gt; `const` **ParkIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ParkIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Park.d.ts:10
 

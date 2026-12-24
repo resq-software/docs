@@ -1,6 +1,6 @@
 # Variable: RadioIcon
 
-&gt; `const` **RadioIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **RadioIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Radio.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: HourglassSimpleIcon
 
-&gt; `const` **HourglassSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HourglassSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HourglassSimple.d.ts:10
 

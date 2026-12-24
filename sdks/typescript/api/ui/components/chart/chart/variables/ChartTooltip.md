@@ -1,8 +1,8 @@
 # Variable: ChartTooltip
 
-&gt; `const` **ChartTooltip**: (`outsideProps`) =&gt; `Element` \| `null` = `RechartsPrimitive.Tooltip`
+> `const` **ChartTooltip**: (`outsideProps`) =&gt; `Element` \| `null` = `RechartsPrimitive.Tooltip`
 
-Defined in: [packages/ui/src/components/chart/chart.tsx:204](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/chart/chart.tsx#L204)
+Defined in: [packages/ui/src/components/chart/chart.tsx:205](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/chart/chart.tsx#L205)
 
 Recharts `Tooltip` re-export; render [ChartTooltipContent](../functions/ChartTooltipContent) as its content.
 

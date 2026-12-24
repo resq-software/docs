@@ -1,6 +1,6 @@
 # Class: SortError
 
-Defined in: [packages/math/src/error.ts:59](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L59)
+Defined in: [packages/math/src/error.ts:60](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L60)
 
 Thrown when a value's sort does not match what an operator expects.
 
@@ -18,9 +18,9 @@ asNum(bool(true)); // throws SortError("num", "bool")
 
 ### Constructor
 
-&gt; **new SortError**(`expected`, `actual`, `context?`): `SortError`
+> **new SortError**(`expected`, `actual`, `context?`): `SortError`
 
-Defined in: [packages/math/src/error.ts:70](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L70)
+Defined in: [packages/math/src/error.ts:71](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L71)
 
 #### Parameters
 
@@ -54,9 +54,9 @@ Optional location hint (e.g. operator name) for the message.
 
 ### actualSort
 
-&gt; `readonly` **actualSort**: `string`
+> `readonly` **actualSort**: `string`
 
-Defined in: [packages/math/src/error.ts:63](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L63)
+Defined in: [packages/math/src/error.ts:64](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L64)
 
 The sort actually supplied.
 
@@ -64,7 +64,7 @@ The sort actually supplied.
 
 ### cause?
 
-&gt; `optional` **cause?**: `unknown`
+> `optional` **cause?**: `unknown`
 
 Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 
@@ -76,9 +76,9 @@ Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 
 ### code
 
-&gt; `readonly` **code**: `string`
+> `readonly` **code**: `string`
 
-Defined in: [packages/math/src/error.ts:38](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L38)
+Defined in: [packages/math/src/error.ts:39](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L39)
 
 Stable machine-readable error code (e.g. `"SORT_ERROR"`); constant per subclass.
 
@@ -90,9 +90,9 @@ Stable machine-readable error code (e.g. `"SORT_ERROR"`); constant per subclass.
 
 ### expectedSort
 
-&gt; `readonly` **expectedSort**: `string`
+> `readonly` **expectedSort**: `string`
 
-Defined in: [packages/math/src/error.ts:61](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L61)
+Defined in: [packages/math/src/error.ts:62](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L62)
 
 The sort the operator required.
 
@@ -100,7 +100,7 @@ The sort the operator required.
 
 ### message
 
-&gt; **message**: `string`
+> **message**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1075
 
@@ -112,7 +112,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1075
 
 ### name
 
-&gt; **name**: `string`
+> **name**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1074
 
@@ -124,7 +124,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1074
 
 ### stack?
 
-&gt; `optional` **stack?**: `string`
+> `optional` **stack?**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 

@@ -1,6 +1,6 @@
 # Variable: HurricaneIcon
 
-&gt; `const` **HurricaneIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **HurricaneIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Hurricane.d.ts:10
 

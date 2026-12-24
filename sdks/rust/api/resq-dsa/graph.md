@@ -56,11 +56,11 @@ assert_eq!(cost, 175);
 
 **Methods:**
 
-- `fn dijkstra(self: &Self, start: &Id, end: &Id) -> Option<(Vec<Id>, u64)>` - Finds the shortest path using Dijkstra's algorithm.
-- `fn astar<H>(self: &Self, start: &Id, end: &Id, h: H) -> Option<(Vec<Id>, u64)>` - Finds the shortest path using A* algorithm.
 - `fn new() -> Self` - Creates a new empty directed graph.
 - `fn add_edge(self: & mut Self, from: Id, to: Id, weight: u64)` - Adds a directed edge from `from` to `to` with the given weight.
 - `fn bfs(self: &Self, start: &Id) -> Vec<Id>` - Performs breadth-first search starting from `start`.
+- `fn dijkstra(self: &Self, start: &Id, end: &Id) -> Option<(Vec<Id>, u64)>` - Finds the shortest path using Dijkstra's algorithm.
+- `fn astar<H>(self: &Self, start: &Id, end: &Id, h: H) -> Option<(Vec<Id>, u64)>` - Finds the shortest path using A* algorithm.
 
 **Trait Implementations:**
 

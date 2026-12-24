@@ -38,5 +38,5 @@ Brand tokens, typography, and component conventions are codified in [`custom.css
 
 This is the public-facing docs site. Keep content focused on the platform:
 
-- **Yes:** API integration, concepts, architecture, authentication, examples for ResQ Tactical OS.
+- **Yes:** SDK installation and usage, examples, and release notes for ResQ's open-source packages.
 - **No:** Mintlify component reference, tutorials about MDX, AI-tooling setup for the docs repo. That belongs in this file or `README.md`, not as a published page.

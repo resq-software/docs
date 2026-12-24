@@ -1,6 +1,6 @@
 # Variable: PlayIcon
 
-&gt; `const` **PlayIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PlayIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Play.d.ts:10
 

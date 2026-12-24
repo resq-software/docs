@@ -1,6 +1,6 @@
 # Variable: AngleIcon
 
-&gt; `const` **AngleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **AngleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Angle.d.ts:10
 

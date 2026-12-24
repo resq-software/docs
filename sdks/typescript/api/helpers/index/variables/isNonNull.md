@@ -1,0 +1,57 @@
+# Variable: isNonNull
+
+> `const` **isNonNull**: \<`T`\>(`value`) =&gt; `value is Exclude<T, null>`
+
+Defined in: packages/types/lib/guards.d.ts:594
+
+Narrow away `null`, **keeping `undefined`**.
+
+**When to use**
+
+Use when `null` is your "absent" sentinel and `undefined` is a legitimate value
+— the mirror image of [isDefined](./isDefined).
+
+**Details**
+
+Migrated verbatim from `@resq-systems/helpers`.
+
+**Example** (Filtering out only the nulls)
+
+```ts doctest
+import { isNonNull } from "@resq-systems/types/guards";
+
+const xs: (string | null | undefined)[] = ["a", null, undefined];
+
+xs.filter(isNonNull); // => ["a", undefined]
+```
+
+## Type Parameters
+
+### T
+
+`T`
+
+The input type.
+
+## Parameters
+
+### value
+
+`T`
+
+The value to test.
+
+## Returns
+
+`value is Exclude<T, null>`
+
+`true` when `value` is not `null`.
+
+## See
+
+ - [isDefined](./isDefined)
+ - [isNonNullish](./isNonNullish)
+
+## Since
+
+0.2.0

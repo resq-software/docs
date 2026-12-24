@@ -1,6 +1,6 @@
 # Variable: ArrowCircleRightIcon
 
-&gt; `const` **ArrowCircleRightIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ArrowCircleRightIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ArrowCircleRight.d.ts:10
 

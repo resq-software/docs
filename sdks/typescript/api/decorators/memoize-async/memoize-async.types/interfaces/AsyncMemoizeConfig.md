@@ -1,6 +1,6 @@
 # Interface: AsyncMemoizeConfig\<T, D\>
 
-Defined in: [memoize-async/memoize-async.types.ts:93](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize-async/memoize-async.types.ts#L93)
+Defined in: [memoize-async/memoize-async.types.ts:94](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize-async/memoize-async.types.ts#L94)
 
 Configuration for the `@memoizeAsync` decorator and memoizeAsyncFn. The
 cache may be synchronous or asynchronous.
@@ -33,9 +33,9 @@ The resolved type of the async method.
 
 ### cache?
 
-&gt; `optional` **cache?**: [`Cache`](../../../memoize/memoize.types/interfaces/Cache)\<`D`\> \| [`AsyncCache`](./AsyncCache)\<`D`\>
+> `optional` **cache?**: [`Cache`](../../../memoize/memoize.types/interfaces/Cache)\<`D`\> \| [`AsyncCache`](./AsyncCache)\<`D`\>
 
-Defined in: [memoize-async/memoize-async.types.ts:98](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize-async/memoize-async.types.ts#L98)
+Defined in: [memoize-async/memoize-async.types.ts:99](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize-async/memoize-async.types.ts#L99)
 
 Custom cache, synchronous ([Cache](../../../memoize/memoize.types/interfaces/Cache)) or asynchronous ([AsyncCache](./AsyncCache));
 when omitted, a fresh `Map` is used.
@@ -44,9 +44,9 @@ when omitted, a fresh `Map` is used.
 
 ### expirationTimeMs?
 
-&gt; `optional` **expirationTimeMs?**: `number`
+> `optional` **expirationTimeMs?**: `number`
 
-Defined in: [memoize-async/memoize-async.types.ts:109](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize-async/memoize-async.types.ts#L109)
+Defined in: [memoize-async/memoize-async.types.ts:111](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize-async/memoize-async.types.ts#L111)
 
 Per-entry time-to-live in milliseconds, measured from insertion. When omitted,
 entries never expire.
@@ -55,10 +55,11 @@ entries never expire.
 
 ### keyResolver?
 
-&gt; `optional` **keyResolver?**: [`KeyResolver`](../../../memoize/memoize.types/type-aliases/KeyResolver) \| keyof `T`
+> `optional` **keyResolver?**: [`KeyResolver`](../../../memoize/memoize.types/type-aliases/KeyResolver) \| keyof `T`
 
-Defined in: [memoize-async/memoize-async.types.ts:104](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/memoize-async/memoize-async.types.ts#L104)
+Defined in: [memoize-async/memoize-async.types.ts:106](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/memoize-async/memoize-async.types.ts#L106)
 
 How cache keys are derived. A [KeyResolver](../../../memoize/memoize.types/type-aliases/KeyResolver) is called with the
 arguments; a `keyof T` names an instance method resolved and bound to `this`
-at call time. When omitted, the key is `JSON.stringify` of the arguments.
+at call time. When omitted, the key is a type-aware `JSON.stringify` of the
+arguments (`null`, `undefined`, `NaN`, `±Infinity` and bigints stay distinct).

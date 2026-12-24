@@ -1,6 +1,6 @@
 # Variable: TerminalWindowIcon
 
-&gt; `const` **TerminalWindowIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TerminalWindowIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/TerminalWindow.d.ts:10
 

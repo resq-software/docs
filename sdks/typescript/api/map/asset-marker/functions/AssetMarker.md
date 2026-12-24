@@ -1,8 +1,8 @@
 # Function: AssetMarker()
 
-&gt; **AssetMarker**(`__namedParameters`): `Element`
+> **AssetMarker**(`__namedParameters`): `Element`
 
-Defined in: [asset-marker.tsx:83](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/map/src/asset-marker.tsx#L83)
+Defined in: [asset-marker.tsx:106](https://github.com/resq-software/npm/blob/@resq-systems/map@4.0.1/packages/map/src/asset-marker.tsx#L106)
 
 Place an asset on the map.
 

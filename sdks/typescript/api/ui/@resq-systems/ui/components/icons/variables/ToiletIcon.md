@@ -1,6 +1,6 @@
 # Variable: ToiletIcon
 
-&gt; `const` **ToiletIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ToiletIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Toilet.d.ts:10
 

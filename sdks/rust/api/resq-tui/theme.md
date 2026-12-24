@@ -48,7 +48,7 @@ Mirrors `lipgloss.AdaptiveColor` from the Charmbracelet ecosystem.
 **Trait Implementations:**
 
 - **Clone**
-  - `fn clone(self: &Self) -> AdaptiveColor`
+  - `fn clone(self: &Self) -> Self`
 - **Debug**
   - `fn fmt(self: &Self, f: & mut $crate::fmt::Formatter) -> $crate::fmt::Result`
 

@@ -1,6 +1,6 @@
 # Variable: TerminalIcon
 
-&gt; `const` **TerminalIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TerminalIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Terminal.d.ts:10
 

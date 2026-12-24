@@ -1,6 +1,6 @@
 # Variable: FlagCheckeredIcon
 
-&gt; `const` **FlagCheckeredIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FlagCheckeredIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FlagCheckered.d.ts:10
 

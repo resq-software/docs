@@ -1,6 +1,6 @@
 # Interface: Edge\<T, M\>
 
-Defined in: [graph.ts:43](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L43)
+Defined in: [graph.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L45)
 
 Edge in the graph.
 
@@ -24,9 +24,9 @@ Shape of the optional structured metadata. Defaults to
 
 ### metadata?
 
-&gt; `optional` **metadata?**: `M`
+> `optional` **metadata?**: `M`
 
-Defined in: [graph.ts:49](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L49)
+Defined in: [graph.ts:51](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L51)
 
 Optional metadata, typed as `M`.
 
@@ -34,9 +34,9 @@ Optional metadata, typed as `M`.
 
 ### target
 
-&gt; **target**: `T`
+> **target**: `T`
 
-Defined in: [graph.ts:45](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L45)
+Defined in: [graph.ts:47](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L47)
 
 Target vertex
 
@@ -44,8 +44,8 @@ Target vertex
 
 ### weight
 
-&gt; **weight**: `number`
+> **weight**: `number`
 
-Defined in: [graph.ts:47](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/graph.ts#L47)
+Defined in: [graph.ts:49](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/graph.ts#L49)
 
 Edge weight (default: 1)

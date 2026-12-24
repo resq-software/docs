@@ -1,6 +1,6 @@
 # Variable: FileSqlIcon
 
-&gt; `const` **FileSqlIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FileSqlIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FileSql.d.ts:10
 

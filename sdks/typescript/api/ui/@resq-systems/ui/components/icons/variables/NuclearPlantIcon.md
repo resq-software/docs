@@ -1,6 +1,6 @@
 # Variable: NuclearPlantIcon
 
-&gt; `const` **NuclearPlantIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **NuclearPlantIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/NuclearPlant.d.ts:10
 

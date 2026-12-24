@@ -1,8 +1,8 @@
 # Function: assertNever()
 
-&gt; **assertNever**(`value`): `never`
+> **assertNever**(`value`): `never`
 
-Defined in: [\_assert.ts:35](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/_assert.ts#L35)
+Defined in: [\_assert.ts:36](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/_assert.ts#L36)
 
 Compile-time exhaustiveness guard. Placing a call in the `default` arm of a
 `switch` over a finite union makes TypeScript error if a case is ever left

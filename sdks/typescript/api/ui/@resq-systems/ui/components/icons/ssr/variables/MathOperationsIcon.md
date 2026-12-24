@@ -1,6 +1,6 @@
 # Variable: MathOperationsIcon
 
-&gt; `const` **MathOperationsIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MathOperationsIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/MathOperations.d.ts:10
 

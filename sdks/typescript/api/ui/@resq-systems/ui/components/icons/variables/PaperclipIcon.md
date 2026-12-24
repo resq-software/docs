@@ -1,6 +1,6 @@
 # Variable: PaperclipIcon
 
-&gt; `const` **PaperclipIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PaperclipIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Paperclip.d.ts:10
 

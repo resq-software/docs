@@ -1,6 +1,6 @@
 # Variable: CaretRightIcon
 
-&gt; `const` **CaretRightIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CaretRightIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CaretRight.d.ts:10
 

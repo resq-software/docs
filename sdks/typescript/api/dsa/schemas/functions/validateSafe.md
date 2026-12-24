@@ -1,8 +1,8 @@
 # Function: validateSafe()
 
-&gt; **validateSafe**\<`T`\>(`schema`, `input`): `ValidationResult`\<`T`\[`"Type"`\]\>
+> **validateSafe**\<`T`\>(`schema`, `input`): `ValidationResult`\<`T`\[`"Type"`\]\>
 
-Defined in: [schemas.ts:199](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/schemas.ts#L199)
+Defined in: [schemas.ts:200](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/schemas.ts#L200)
 
 Decode `input` against `schema` and return a discriminated result
 instead of throwing. Mirrors the `Result<T, E>` shape used

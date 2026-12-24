@@ -1,8 +1,8 @@
 # ~~Type Alias: RateLimitable\<T, D\>~~
 
-&gt; **RateLimitable**\<`T`, `D`\> = (`target`, `propertyName`, `descriptor`) =&gt; `TypedPropertyDescriptor`\<[`Method`](../../../types/type-aliases/Method)\<`D`\>\>
+> **RateLimitable**\<`T`, `D`\> = (`target`, `propertyName`, `descriptor`) =&gt; `TypedPropertyDescriptor`\<[`Method`](../../../types/type-aliases/Method)\<`D`\>\>
 
-Defined in: [rate-limit/rate-limit.types.ts:162](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/rate-limit/rate-limit.types.ts#L162)
+Defined in: [rate-limit/rate-limit.types.ts:163](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/rate-limit/rate-limit.types.ts#L163)
 
 Type for the `@rateLimit` decorator function.
 

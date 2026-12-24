@@ -1,6 +1,6 @@
 # Variable: SpadeIcon
 
-&gt; `const` **SpadeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SpadeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Spade.d.ts:10
 

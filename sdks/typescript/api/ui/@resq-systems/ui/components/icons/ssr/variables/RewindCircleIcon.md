@@ -1,6 +1,6 @@
 # Variable: RewindCircleIcon
 
-&gt; `const` **RewindCircleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **RewindCircleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/RewindCircle.d.ts:10
 

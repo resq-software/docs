@@ -1,6 +1,6 @@
 # Variable: UnionIcon
 
-&gt; `const` **UnionIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **UnionIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Union.d.ts:10
 

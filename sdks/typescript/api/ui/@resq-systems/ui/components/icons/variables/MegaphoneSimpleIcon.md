@@ -1,6 +1,6 @@
 # Variable: MegaphoneSimpleIcon
 
-&gt; `const` **MegaphoneSimpleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MegaphoneSimpleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/MegaphoneSimple.d.ts:10
 

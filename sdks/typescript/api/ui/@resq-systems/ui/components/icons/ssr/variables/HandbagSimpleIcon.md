@@ -1,6 +1,6 @@
 # Variable: HandbagSimpleIcon
 
-&gt; `const` **HandbagSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HandbagSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HandbagSimple.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: ChalkboardSimpleIcon
 
-&gt; `const` **ChalkboardSimpleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ChalkboardSimpleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ChalkboardSimple.d.ts:10
 

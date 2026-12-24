@@ -1,6 +1,6 @@
 # Variable: ApplePodcastsLogoIcon
 
-&gt; `const` **ApplePodcastsLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ApplePodcastsLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ApplePodcastsLogo.d.ts:10
 

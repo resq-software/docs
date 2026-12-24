@@ -1,7 +1,17 @@
 # Variable: unsafeCiphertext
 
-&gt; `const` **unsafeCiphertext**: `any` = `CiphertextBrand.unsafe`
+> `const` **unsafeCiphertext**: (`value`) =&gt; `Brand`\<`string`, `"Ciphertext"`\> = `CiphertextBrand.unsafe`
 
-Defined in: [crypto.ts:119](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/crypto.ts#L119)
+Defined in: [crypto.ts:120](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/crypto.ts#L120)
 
 Brand `value` as a [Ciphertext](../type-aliases/Ciphertext) without checking.
+
+## Parameters
+
+### value
+
+`string`
+
+## Returns
+
+`Brand`\<`string`, `"Ciphertext"`\>

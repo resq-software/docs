@@ -1,6 +1,6 @@
 # Variable: StackMinusIcon
 
-&gt; `const` **StackMinusIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **StackMinusIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/StackMinus.d.ts:10
 

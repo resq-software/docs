@@ -1,14 +1,14 @@
 # Interface: SpeedBand
 
-Defined in: [packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx:162](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx#L162)
+Defined in: [packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx:164](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx#L164)
 
 ## Properties
 
 ### from
 
-&gt; **from**: `number`
+> **from**: `number`
 
-Defined in: [packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx:164](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx#L164)
+Defined in: [packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx:166](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx#L166)
 
 Range start, in scale units.
 
@@ -16,9 +16,9 @@ Range start, in scale units.
 
 ### to
 
-&gt; **to**: `number`
+> **to**: `number`
 
-Defined in: [packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx:166](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx#L166)
+Defined in: [packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx:168](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx#L168)
 
 Range end, in scale units.
 
@@ -26,8 +26,8 @@ Range end, in scale units.
 
 ### tone
 
-&gt; **tone**: [`SpeedBandTone`](../type-aliases/SpeedBandTone)
+> **tone**: [`SpeedBandTone`](../type-aliases/SpeedBandTone)
 
-Defined in: [packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx:168](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx#L168)
+Defined in: [packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx:170](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/airspeed-indicator/airspeed-indicator.tsx#L170)
 
 Semantic tone → green / amber / red arc.

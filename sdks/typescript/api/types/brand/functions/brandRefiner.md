@@ -1,8 +1,8 @@
 # Function: brandRefiner()
 
-&gt; **brandRefiner**\<`T`, `B`\>(`predicate`, `label?`): [`BrandRefiner`](../interfaces/BrandRefiner)\<`T`, `B`\>
+> **brandRefiner**\<`T`, `B`\>(`predicate`, `label?`): [`BrandRefiner`](../interfaces/BrandRefiner)\<`T`, `B`\>
 
-Defined in: [brand.ts:181](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/brand.ts#L181)
+Defined in: [packages/types/src/brand.ts:350](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/brand.ts#L350)
 
 Build a [BrandRefiner](../interfaces/BrandRefiner) — a `{ is, from, coerce, unsafe }` bundle — from
 a single predicate. This is the ergonomic way to mint a validated nominal

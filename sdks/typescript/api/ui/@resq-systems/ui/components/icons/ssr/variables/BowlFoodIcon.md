@@ -1,6 +1,6 @@
 # Variable: BowlFoodIcon
 
-&gt; `const` **BowlFoodIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BowlFoodIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/BowlFood.d.ts:10
 

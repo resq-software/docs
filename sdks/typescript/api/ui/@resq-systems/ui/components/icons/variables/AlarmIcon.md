@@ -1,6 +1,6 @@
 # Variable: AlarmIcon
 
-&gt; `const` **AlarmIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **AlarmIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Alarm.d.ts:10
 

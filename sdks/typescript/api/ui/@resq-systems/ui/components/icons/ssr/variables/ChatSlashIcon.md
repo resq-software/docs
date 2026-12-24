@@ -1,6 +1,6 @@
 # Variable: ChatSlashIcon
 
-&gt; `const` **ChatSlashIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ChatSlashIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ChatSlash.d.ts:10
 

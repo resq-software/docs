@@ -1,6 +1,6 @@
 # Class: CountMinSketch
 
-Defined in: [count-min.ts:46](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/count-min.ts#L46)
+Defined in: [count-min.ts:50](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/count-min.ts#L50)
 
 Sub-linear-memory frequency estimator.
 
@@ -25,9 +25,9 @@ sketch.estimate("203.0.113.7"); // approximate count
 
 ### Constructor
 
-&gt; **new CountMinSketch**(`epsilon`, `delta`): `CountMinSketch`
+> **new CountMinSketch**(`epsilon`, `delta`): `CountMinSketch`
 
-Defined in: [count-min.ts:61](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/count-min.ts#L61)
+Defined in: [count-min.ts:65](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/count-min.ts#L65)
 
 #### Parameters
 
@@ -59,9 +59,9 @@ If either parameter is outside `(0, 1)`.
 
 ### estimate()
 
-&gt; **estimate**(`key`): `number`
+> **estimate**(`key`): `number`
 
-Defined in: [count-min.ts:105](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/count-min.ts#L105)
+Defined in: [count-min.ts:123](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/count-min.ts#L123)
 
 #### Parameters
 
@@ -74,20 +74,27 @@ Defined in: [count-min.ts:105](https://github.com/resq-software/npm/blob/a23b0e8
 `number`
 
 An over-estimate of the number of times `key` has been
-  incremented. Never returns less than the true count.
+  incremented, capped at `2³² − 1`. Never returns less than the true count
+  while the true count is at most `2³² − 1` and only non-negative
+  increments were used; above that ceiling (saturation) or after negative
+  counts the guarantee does not hold.
 
 ***
 
 ### increment()
 
-&gt; **increment**(`key`, `count?`): `void`
+> **increment**(`key`, `count?`): `void`
 
-Defined in: [count-min.ts:93](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/count-min.ts#L93)
+Defined in: [count-min.ts:105](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/count-min.ts#L105)
 
 Add `count` to the running tally for `key`. Mutates the sketch in place.
 
-Counters live in unsigned 32-bit lanes, so a tally that passes
-`2³² − 1` wraps around rather than saturating.
+Counters live in unsigned 32-bit lanes and are clamped to
+`[0, 2³² − 1]` rather than wrapping: an increment **saturates** at the
+ceiling (so `estimate` never wraps to a small value, it simply stops
+growing) and a decrement **floors** at `0`. Once a counter has saturated,
+the `estimate ≥ trueCount` guarantee no longer holds for keys whose true
+count exceeds `2³² − 1`: the estimate is capped at that ceiling.
 
 #### Parameters
 
@@ -101,10 +108,17 @@ The item being counted.
 
 `number` = `1`
 
-Increment amount; defaults to `1`. Negative counts are
-  permitted but break the upper-bound guarantee (and can wrap a lane to a
-  large value).
+Increment amount; defaults to `1`. Must be a finite
+  integer (`0` is a no-op); a fractional or non-finite value would
+  otherwise be silently truncated. Negative counts are permitted but break
+  the `estimate ≥ trueCount` guarantee (a shared lane can be decremented
+  below another key's true count).
 
 #### Returns
 
 `void`
+
+#### Throws
+
+If `count` is not a finite integer. The sketch is
+  left unchanged.

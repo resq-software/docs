@@ -1,8 +1,8 @@
 # Function: asFunc()
 
-&gt; **asFunc**(`v`, `context?`): `object`
+> **asFunc**(`v`, `context?`): `object`
 
-Defined in: [packages/math/src/value.ts:164](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/value.ts#L164)
+Defined in: [packages/math/src/value.ts:165](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/value.ts#L165)
 
 Extract the closure parts from a `func` value, or throw [SortError](../../error/classes/SortError).
 
@@ -28,11 +28,11 @@ The compiled body and captured closure.
 
 ### body
 
-&gt; `readonly` **body**: [`CompiledExpr`](../../ast/type-aliases/CompiledExpr)
+> `readonly` **body**: [`CompiledExpr`](../../ast/type-aliases/CompiledExpr)
 
 ### closure
 
-&gt; `readonly` **closure**: readonly [`Value`](../type-aliases/Value)[]
+> `readonly` **closure**: readonly [`Value`](../type-aliases/Value)[]
 
 ## Throws
 

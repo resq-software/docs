@@ -1,6 +1,6 @@
 # Interface: DistanceOptions
 
-Defined in: [distance.ts:112](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/distance.ts#L112)
+Defined in: [distance.ts:113](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/distance.ts#L113)
 
 Options for distance calculations.
 
@@ -8,9 +8,9 @@ Options for distance calculations.
 
 ### p?
 
-&gt; `optional` **p?**: `number`
+> `optional` **p?**: `number`
 
-Defined in: [distance.ts:120](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/distance.ts#L120)
+Defined in: [distance.ts:121](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/distance.ts#L121)
 
 Minkowski norm order. Must be strictly positive (`> 0`); `Infinity` is
 accepted and yields Chebyshev distance. Defaults to `2` when omitted.

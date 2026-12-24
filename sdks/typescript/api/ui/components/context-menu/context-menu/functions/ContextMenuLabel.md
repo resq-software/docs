@@ -1,8 +1,8 @@
 # Function: ContextMenuLabel()
 
-&gt; **ContextMenuLabel**(`__namedParameters`): `Element`
+> **ContextMenuLabel**(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/context-menu/context-menu.tsx:131](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/context-menu/context-menu.tsx#L131)
+Defined in: [packages/ui/src/components/context-menu/context-menu.tsx:132](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/context-menu/context-menu.tsx#L132)
 
 Non-interactive section label within the menu.
 

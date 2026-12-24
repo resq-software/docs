@@ -1,6 +1,6 @@
 # Variable: ReadCvLogoIcon
 
-&gt; `const` **ReadCvLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ReadCvLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ReadCvLogo.d.ts:10
 

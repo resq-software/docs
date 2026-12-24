@@ -1,6 +1,6 @@
 # Variable: MastodonLogoIcon
 
-&gt; `const` **MastodonLogoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **MastodonLogoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/MastodonLogo.d.ts:10
 

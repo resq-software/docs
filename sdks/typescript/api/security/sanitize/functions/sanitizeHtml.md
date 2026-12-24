@@ -1,8 +1,8 @@
 # Function: sanitizeHtml()
 
-&gt; **sanitizeHtml**(`html`, `options?`): `string`
+> **sanitizeHtml**(`html`, `options?`): `string`
 
-Defined in: [sanitize.ts:364](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/sanitize.ts#L364)
+Defined in: [sanitize.ts:447](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/sanitize.ts#L447)
 
 Sanitizes HTML to prevent XSS attacks.
 Uses DOMPurify under the hood. If DOM is not available (e.g. server-side without JSDOM),

@@ -1,6 +1,6 @@
 # Variable: SealIcon
 
-&gt; `const` **SealIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SealIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Seal.d.ts:10
 

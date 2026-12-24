@@ -1,6 +1,6 @@
 # Variable: StopCircleIcon
 
-&gt; `const` **StopCircleIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **StopCircleIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/StopCircle.d.ts:10
 

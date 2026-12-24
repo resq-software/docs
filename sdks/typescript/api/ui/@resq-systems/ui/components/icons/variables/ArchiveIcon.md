@@ -1,6 +1,6 @@
 # Variable: ArchiveIcon
 
-&gt; `const` **ArchiveIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ArchiveIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Archive.d.ts:10
 

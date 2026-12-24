@@ -1,6 +1,6 @@
 # Class: LRUCache\<K, V\>
 
-Defined in: [lru-cache.ts:106](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L106)
+Defined in: [lru-cache.ts:107](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L107)
 
 Least-recently-used cache with constant-time `get`, `set`, `has`, and
 `delete`.
@@ -60,9 +60,9 @@ Value type. The cache stores references — it does not
 
 ### Constructor
 
-&gt; **new LRUCache**\<`K`, `V`\>(`options`): `LRUCache`\<`K`, `V`\>
+> **new LRUCache**\<`K`, `V`\>(`options`): `LRUCache`\<`K`, `V`\>
 
-Defined in: [lru-cache.ts:117](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L117)
+Defined in: [lru-cache.ts:118](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L118)
 
 #### Parameters
 
@@ -82,9 +82,9 @@ See [LRUCacheOptions](../interfaces/LRUCacheOptions). `maxSize` is required.
 
 #### Get Signature
 
-&gt; **get** **size**(): `number`
+> **get** **size**(): `number`
 
-Defined in: [lru-cache.ts:244](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L244)
+Defined in: [lru-cache.ts:256](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L256)
 
 Current number of entries (including not-yet-evicted expired entries).
 
@@ -96,9 +96,9 @@ Current number of entries (including not-yet-evicted expired entries).
 
 ### \[iterator\]()
 
-&gt; **\[iterator\]**(): `Generator`\<\[`K`, `V`\]\>
+> **\[iterator\]**(): `Generator`\<\[`K`, `V`\]\>
 
-Defined in: [lru-cache.ts:397](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L397)
+Defined in: [lru-cache.ts:411](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L411)
 
 Default iterator returning entries.
 
@@ -110,9 +110,9 @@ Default iterator returning entries.
 
 ### clear()
 
-&gt; **clear**(): `void`
+> **clear**(): `void`
 
-Defined in: [lru-cache.ts:237](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L237)
+Defined in: [lru-cache.ts:249](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L249)
 
 Drop every entry. `onEvict` is **not** called for any entry.
 
@@ -124,9 +124,9 @@ Drop every entry. `onEvict` is **not** called for any entry.
 
 ### delete()
 
-&gt; **delete**(`key`): `boolean`
+> **delete**(`key`): `boolean`
 
-Defined in: [lru-cache.ts:225](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L225)
+Defined in: [lru-cache.ts:237](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L237)
 
 Remove an entry by key.
 
@@ -152,9 +152,9 @@ Time complexity: `O(1)`.
 
 ### entries()
 
-&gt; **entries**(): `Generator`\<\[`K`, `V`\]\>
+> **entries**(): `Generator`\<\[`K`, `V`\]\>
 
-Defined in: [lru-cache.ts:383](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L383)
+Defined in: [lru-cache.ts:397](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L397)
 
 Iterate `[key, value]` pairs from most-recently-used to
 least-recently-used. Skips (but does not evict) expired entries and leaves
@@ -168,9 +168,9 @@ LRU order untouched.
 
 ### get()
 
-&gt; **get**(`key`): `V` \| `undefined`
+> **get**(`key`): `V` \| `undefined`
 
-Defined in: [lru-cache.ts:133](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L133)
+Defined in: [lru-cache.ts:134](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L134)
 
 Look up a value and mark its entry as most-recently-used.
 
@@ -195,9 +195,9 @@ Time complexity: `O(1)`.
 
 ### getOrCompute()
 
-&gt; **getOrCompute**(`key`, `compute`, `ttl?`): `Promise`\<`V`\>
+> **getOrCompute**(`key`, `compute`, `ttl?`): `Promise`\<`V`\>
 
-Defined in: [lru-cache.ts:271](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L271)
+Defined in: [lru-cache.ts:283](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L283)
 
 Read-through helper: return the cached value, or call `compute` to
 load it on miss and cache the result.
@@ -235,9 +235,9 @@ Optional TTL applied to the freshly computed value.
 
 ### getOrComputeSync()
 
-&gt; **getOrComputeSync**(`key`, `compute`, `ttl?`): `V`
+> **getOrComputeSync**(`key`, `compute`, `ttl?`): `V`
 
-Defined in: [lru-cache.ts:287](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L287)
+Defined in: [lru-cache.ts:299](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L299)
 
 Synchronous variant of [getOrCompute](#getorcompute).
 
@@ -269,9 +269,9 @@ Optional TTL applied to the freshly computed value.
 
 ### getStats()
 
-&gt; **getStats**(): `object`
+> **getStats**(): `object`
 
-Defined in: [lru-cache.ts:254](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L254)
+Defined in: [lru-cache.ts:266](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L266)
 
 Snapshot of cache statistics.
 
@@ -284,23 +284,23 @@ Snapshot of cache statistics.
 
 ##### hitRate
 
-&gt; **hitRate**: `number`
+> **hitRate**: `number`
 
 ##### maxSize
 
-&gt; **maxSize**: `number`
+> **maxSize**: `number`
 
 ##### size
 
-&gt; **size**: `number`
+> **size**: `number`
 
 ***
 
 ### has()
 
-&gt; **has**(`key`): `boolean`
+> **has**(`key`): `boolean`
 
-Defined in: [lru-cache.ts:202](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L202)
+Defined in: [lru-cache.ts:214](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L214)
 
 Membership test. Does **not** affect LRU order.
 
@@ -323,9 +323,9 @@ Time complexity: `O(1)`.
 
 ### keys()
 
-&gt; **keys**(): `Generator`\<`K`\>
+> **keys**(): `Generator`\<`K`\>
 
-Defined in: [lru-cache.ts:352](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L352)
+Defined in: [lru-cache.ts:366](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L366)
 
 Iterate the keys from most-recently-used to least-recently-used.
 
@@ -341,14 +341,23 @@ removes them. Iterating does not change LRU order.
 
 ### set()
 
-&gt; **set**(`key`, `value`, `ttl?`): `void`
+> **set**(`key`, `value`, `ttl?`): `void`
 
-Defined in: [lru-cache.ts:160](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L160)
+Defined in: [lru-cache.ts:170](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L170)
 
 Insert or replace an entry. Becomes the most-recently-used entry.
 
 If inserting causes `size` to exceed `maxSize`, the least-recently-used
-entry is evicted and [onEvict](../interfaces/LRUCacheOptions#onevict) fires.
+entry is evicted and [onEvict](../interfaces/LRUCacheOptions#onevict) fires. The
+victim is removed *before* `onEvict` runs, so `size` never exceeds
+`maxSize` even if the callback throws (the error propagates to the caller).
+
+`onEvict` may safely call back into the cache (`get`, `set`, `delete`):
+the list and map are already consistent when it runs, and the outermost
+`set` keeps evicting until `size <= maxSize`. A re-entrant `set` inside the
+callback can itself evict (including the entry just inserted), and an
+`onEvict` that unconditionally re-inserts on every eviction recurses
+without bound, so guard against that in the callback.
 
 #### Parameters
 
@@ -382,9 +391,9 @@ Time complexity: `O(1)`.
 
 ### values()
 
-&gt; **values**(): `Generator`\<`V`\>
+> **values**(): `Generator`\<`V`\>
 
-Defined in: [lru-cache.ts:367](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/lru-cache.ts#L367)
+Defined in: [lru-cache.ts:381](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/lru-cache.ts#L381)
 
 Iterate the values from most-recently-used to least-recently-used.
 Skips (but does not evict) expired entries and leaves LRU order untouched.

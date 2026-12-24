@@ -1,6 +1,6 @@
 # Variable: VaultIcon
 
-&gt; `const` **VaultIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **VaultIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Vault.d.ts:10
 

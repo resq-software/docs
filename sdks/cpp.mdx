@@ -1,48 +1,127 @@
 ---
 title: "C++ SDK"
-description: "Install ResQ C++ libraries via vcpkg or build them from source for high-performance integration paths."
+description: "Add the header-only resq-common C++ library with CMake FetchContent."
 ---
 
-The ResQ C++ libraries at
-[`resq-software/vcpkg`](https://github.com/resq-software/vcpkg) ship as
-header-only and static-library packages installable through the
-[vcpkg](https://vcpkg.io) package manager. They are intended for
-performance-sensitive components that integrate with the ResQ platform
-from native code.
+[`resq-software/vcpkg`](https://github.com/resq-software/vcpkg) contains
+`resq-common`, a header-only C++ library.
 
-| Package | Role |
-|---------|------|
-| `resq-common` | Shared utilities: `Result<T>`, string/file/env helpers, common DSA |
+| Header | What you get |
+|--------|--------------|
+| `resq/result.hpp` | `resq::Result<T>` for error handling with return values |
+| `resq/dsa/` | Bloom filter, count-min sketch, graph, bounded heap, and trie in `resq::dsa` |
+| `resq/string_utils.hpp` | `resq::StringUtils`: split, trim, join, and case conversion |
+| `resq/common/geo.hpp` | `GeoPoint` and haversine distance in `resq::common::geo` |
 
-<Note>
-  Each package's headers live under `packages/<pkg>/include/resq/`.
-  Detailed type and function reference is regenerated from the headers'
-  Doxygen comments and lives under Generated Package References → C++.
-</Note>
+The library has more file, environment, array, and time helpers. For types and
+functions, see **Generated Package References**, then **C++**.
 
-## Install via vcpkg
+## Requirements
 
-```bash
-vcpkg install resq-common
-```
+- A C++17 compiler or newer
+- CMake 3.16 or newer
+- Git, so CMake can fetch the source
 
-Then in your `CMakeLists.txt`:
+## Add with CMake FetchContent
+
+Create `CMakeLists.txt`:
 
 ```cmake
-find_package(resq-common CONFIG REQUIRED)
-target_link_libraries(your_target PRIVATE resq::common)
+cmake_minimum_required(VERSION 3.16)
+project(demo LANGUAGES CXX)
+
+add_executable(demo main.cpp)
+
+include(FetchContent)
+FetchContent_Declare(
+  resq-common
+  GIT_REPOSITORY https://github.com/resq-software/vcpkg
+  GIT_TAG        resq-common@v0.1.0
+)
+set(RESQ_COMMON_BUILD_TESTS OFF)
+FetchContent_MakeAvailable(resq-common)
+target_link_libraries(demo PRIVATE resq::common)
 ```
 
-## Build from source
+The `resq::common` target adds the include path and requires C++17.
+
+<Note>
+  Keep the `set(RESQ_COMMON_BUILD_TESTS OFF)` line. The option is on by default,
+  and then your build also compiles the library's own test programs.
+</Note>
+
+## Use Result and a graph
+
+`Result<T>` holds a value, or an error code and message. `T` must be default
+constructible. Create `main.cpp`:
+
+```cpp
+#include <iostream>
+#include <string>
+
+#include <resq/dsa/graph.hpp>
+#include <resq/result.hpp>
+
+resq::Result<double> route_cost(const resq::dsa::Graph<std::string>& graph,
+                                const std::string& from, const std::string& to) {
+    const auto route = graph.dijkstra(from, to);
+    if (!route) {
+        return resq::Result<double>::Err(404, "no route from " + from + " to " + to);
+    }
+    return resq::Result<double>::Ok(route->cost);
+}
+
+int main() {
+    resq::dsa::Graph<std::string> graph;  // edges are one-way
+    graph.add_edge("A", "B", 1.0);
+    graph.add_edge("B", "C", 2.0);
+    graph.add_edge("A", "C", 5.0);
+
+    for (const auto& result : {route_cost(graph, "A", "C"), route_cost(graph, "C", "A")}) {
+        if (result) {
+            std::cout << "cost: " << result.unwrap() << '\n';
+        } else {
+            std::cout << result.code() << ": " << result.error() << '\n';
+        }
+    }
+}
+```
+
+Build and run:
 
 ```bash
-git clone https://github.com/resq-software/vcpkg
+cmake -S . -B build
+cmake --build build
+./build/demo
+```
+
+```text
+cost: 3
+404: no route from C to A
+```
+
+GCC can warn about a `nodiscard` attribute in `result.hpp`. The build still
+succeeds.
+
+## Build and test the library
+
+```bash
+git clone --branch resq-common@v0.1.0 https://github.com/resq-software/vcpkg
 cd vcpkg
 cmake -S . -B build
 cmake --build build
+ctest --test-dir build/packages/resq-common
 ```
 
-The build emits static libraries; headers are in
-`packages/<pkg>/include/`. See the
-[README](https://github.com/resq-software/vcpkg#readme) for the
-authoritative integration guide.
+`ctest --test-dir` needs CMake 3.20 or newer.
+
+## Next
+
+<CardGroup cols={2}>
+  <Card title="Other SDKs" icon="rocket" href="/sdks">
+    TypeScript, Python, Rust, and more.
+  </Card>
+  <Card title="SDK changelog" icon="list" href="/changelog">
+    Released versions, newest first.
+  </Card>
+</CardGroup>

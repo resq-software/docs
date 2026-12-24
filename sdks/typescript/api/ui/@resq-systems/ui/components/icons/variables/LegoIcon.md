@@ -1,6 +1,6 @@
 # Variable: LegoIcon
 
-&gt; `const` **LegoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **LegoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Lego.d.ts:10
 

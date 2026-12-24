@@ -1,6 +1,6 @@
 # Variable: FilmScriptIcon
 
-&gt; `const` **FilmScriptIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FilmScriptIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FilmScript.d.ts:10
 

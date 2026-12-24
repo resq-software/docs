@@ -1,6 +1,6 @@
 # Variable: InfinityIcon
 
-&gt; `const` **InfinityIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **InfinityIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Infinity.d.ts:10
 

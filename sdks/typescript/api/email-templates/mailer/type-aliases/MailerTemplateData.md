@@ -1,8 +1,8 @@
 # Type Alias: MailerTemplateData\<Defs, Name\>
 
-&gt; **MailerTemplateData**\<`Defs`, `Name`\> = `Extract`\<[`MailerPayload`](./MailerPayload)\<`Defs`\>, \{ `name`: `Name`; \}\>\[`"data"`\]
+> **MailerTemplateData**\<`Defs`, `Name`\> = `Extract`\<[`MailerPayload`](./MailerPayload)\<`Defs`\>, \{ `name`: `Name`; \}\>\[`"data"`\]
 
-Defined in: [packages/email-templates/src/mailer.tsx:137](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/mailer.tsx#L137)
+Defined in: [packages/email-templates/src/mailer.tsx:152](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/mailer.tsx#L152)
 
 The `data` type for a given template name within a set of defs — the `data`
 field of the [MailerPayload](./MailerPayload) variant whose discriminant equals `Name`.

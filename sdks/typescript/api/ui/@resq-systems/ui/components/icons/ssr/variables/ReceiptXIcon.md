@@ -1,6 +1,6 @@
 # Variable: ReceiptXIcon
 
-&gt; `const` **ReceiptXIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ReceiptXIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ReceiptX.d.ts:10
 

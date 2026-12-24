@@ -1,6 +1,6 @@
 # Variable: TrainIcon
 
-&gt; `const` **TrainIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **TrainIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Train.d.ts:10
 

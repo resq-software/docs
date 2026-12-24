@@ -1,8 +1,8 @@
 # Type Alias: IsUnion\<T, U\>
 
-&gt; **IsUnion**\<`T`, `U`\> = \[`T`\] *extends* \[`never`\] ? `false` : `T` *extends* `unknown` ? \[`U`\] *extends* \[`T`\] ? `false` : `true` : `never`
+> **IsUnion**\<`T`, `U`\> = \[`T`\] *extends* \[`never`\] ? `false` : `T` *extends* `unknown` ? \[`U`\] *extends* \[`T`\] ? `false` : `true` : `never`
 
-Defined in: [collection.ts:102](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/collection.ts#L102)
+Defined in: [packages/types/src/collection.ts:103](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/collection.ts#L103)
 
 `true` when `T` is a union of two or more distinct members. `boolean` counts —
 it is `true | false` internally, so `IsUnion<boolean>` is `true`. `never` is

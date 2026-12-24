@@ -4,14 +4,14 @@ sidebarTitle: 'ResQ Flame'
 
 # resq-flame
 
-> **Version:** `v0.1.18` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-flame) · **API docs:** [docs.rs](https://docs.rs/resq-flame/0.1.18)
+> **Version:** `v0.1.28` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-flame) · **API docs:** [docs.rs](https://docs.rs/resq-flame/0.1.28)
 
 SVG CPU flame graph profiler for ResQ services
 
 ## Overview
 
 [![Crates.io](https://img.shields.io/crates/v/resq-flame.svg)](https://crates.io/crates/resq-flame)
-[![License](https://img.shields.io/crates/l/resq-flame.svg)](https://github.com/resq-software/crates/blob/master/LICENSE)
+[![License](https://img.shields.io/crates/l/resq-flame.svg)](https://github.com/resq-software/crates/blob/resq-cli-v0.5.7/LICENSE)
 
 Interactive CPU profiler and SVG flame graph generator for ResQ services. Provides a TUI for selecting profiling targets and a subcommand interface for scripted profiling, piping output through `inferno-flamegraph`.
 
@@ -31,9 +31,9 @@ flowchart LR
     D --> E
 
     E --> F{Engine}
-    F -->|HCE| G[V8 CPU Profile via HTTP]
+    F -->|Node.js| G[V8 CPU Profile via HTTP]
     F -->|API| H[Rust pprof]
-    F -->|PDIE| I[py-spy]
+    F -->|Python| I[py-spy]
     F -->|Perf| J[Linux perf record]
 
     G --> K[Parse to Folded Stacks]
@@ -63,7 +63,7 @@ target/release/resq-flame
 | Tool | Required For | Install |
 |------|-------------|---------|
 | `inferno` | All SVG generation | `cargo install inferno` |
-| `py-spy` | Python (PDIE) profiling | `pip install py-spy` |
+| `py-spy` | Python profiling | `pip install py-spy` |
 | `perf` | Linux kernel profiling | `sudo apt install linux-perf` or `sudo pacman -S perf` |
 
 ## CLI Arguments
@@ -77,11 +77,11 @@ target/release/resq-flame
 
 ### Subcommand: `hce`
 
-Fetch a V8 CPU profile from the Coordination HCE server.
+Fetch a V8 CPU profile from a Node.js server.
 
 | Flag | Short | Default | Description |
 |------|-------|---------|-------------|
-| `--url <url>` | `-u` | `http://localhost:5000` | HCE server URL |
+| `--url <url>` | `-u` | `http://localhost:5000` | Server URL |
 | `--duration <ms>` | `-d` | `5000` | Profile duration in milliseconds |
 
 ## Usage Examples
@@ -98,7 +98,7 @@ Use arrow keys or `j`/`k` to navigate, `Enter` to start profiling the selected t
 ### Subcommand Mode
 
 ```bash
-# Profile the HCE service for 5 seconds
+# Profile a Node.js service for 5 seconds
 resq-flame hce
 
 # Profile with custom URL and duration, output to custom path
@@ -112,9 +112,9 @@ resq-flame --open hce --duration 3000
 
 | Target | Engine | Description |
 |--------|--------|-------------|
-| Coordination HCE | `hce` | Node.js/Bun service via HTTP metrics |
-| Infrastructure API | `api` | Rust backend via pprof |
-| Intelligence PDIE | `python` | Python AI engine via py-spy |
+| Node.js service | `hce` | Node.js/Bun service via HTTP metrics |
+| Rust service | `api` | Rust backend via pprof |
+| Python service | `python` | Python service via py-spy |
 | Linux Perf | `perf` | System-wide profiling via `perf record` |
 
 ## TUI Keybindings
@@ -130,8 +130,8 @@ resq-flame --open hce --duration 3000
 
 | Variable | Description |
 |----------|-------------|
-| `RESQ_TOKEN` | Bearer token for HCE authentication |
-| `RESQ_API_KEY` | API key for infrastructure-api and PDIE |
+| `RESQ_TOKEN` | Bearer token for the `hce` target |
+| `RESQ_API_KEY` | API key for the `api` and `python` targets |
 
 ## Output Format
 
@@ -160,17 +160,17 @@ The tool generates interactive SVG flame graphs using the `inferno` crate:
 - Profiling is **read-only** -- it does not modify the target service.
 - External profiler binaries (`py-spy`, `perf`) are invoked as subprocesses; the tool handles missing binaries gracefully.
 - Use reasonable durations when profiling production environments to minimize overhead.
-- The HCE subcommand connects via HTTP and does not require kernel-level access.
+- The `hce` subcommand connects via HTTP and does not require kernel-level access.
 - `perf` mode requires appropriate Linux capabilities (`CAP_SYS_ADMIN` or `perf_event_paranoid` settings).
 
 ## Typical Workflow
 
 ```bash
 # 1. Start the target service
-cargo run --manifest-path services/infrastructure-api/Cargo.toml
+cargo run --manifest-path path/to/service/Cargo.toml
 
 # 2. Generate load
-cd services/simulation-harness && dotnet run
+# (run your own load generator here)
 
 # 3. Profile while load is running
 resq-flame --output before.svg hce --duration 30000
@@ -183,5 +183,5 @@ resq-flame --output after.svg hce --duration 30000
 
 ## License
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/master/LICENSE) for details.
+Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/resq-cli-v0.5.7/LICENSE) for details.
 

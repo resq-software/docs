@@ -1,8 +1,8 @@
 # Function: formatPercent()
 
-&gt; **formatPercent**(`value`): `string`
+> **formatPercent**(`value`): `string`
 
-Defined in: [packages/helpers/src/formatting/number.ts:107](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/formatting/number.ts#L107)
+Defined in: [packages/helpers/src/formatting/number.ts:117](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/formatting/number.ts#L117)
 
 Format a fractional value (0–1 range) as a percentage with one
 decimal place.

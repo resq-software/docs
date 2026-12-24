@@ -1,7 +1,7 @@
 # Type Alias: TrieSearch
 
-&gt; **TrieSearch** = `S.Schema.Type`\<*typeof* [`TrieSearchSchema`](../variables/TrieSearchSchema)\>
+> **TrieSearch** = `S.Schema.Type`\<*typeof* [`TrieSearchSchema`](../variables/TrieSearchSchema)\>
 
-Defined in: [schemas.ts:56](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/schemas.ts#L56)
+Defined in: [schemas.ts:57](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/schemas.ts#L57)
 
 Inferred TS type for [TrieSearchSchema](../variables/TrieSearchSchema).

@@ -1,6 +1,6 @@
 # Variable: TextAUnderlineIcon
 
-&gt; `const` **TextAUnderlineIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TextAUnderlineIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/TextAUnderline.d.ts:10
 

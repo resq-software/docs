@@ -1,6 +1,6 @@
 # Variable: FrameCornersIcon
 
-&gt; `const` **FrameCornersIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **FrameCornersIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/FrameCorners.d.ts:10
 

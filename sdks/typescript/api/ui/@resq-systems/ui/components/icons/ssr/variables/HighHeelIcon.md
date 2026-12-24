@@ -1,6 +1,6 @@
 # Variable: HighHeelIcon
 
-&gt; `const` **HighHeelIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HighHeelIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HighHeel.d.ts:10
 

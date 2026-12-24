@@ -1,8 +1,8 @@
 # Function: beforeFn()
 
-&gt; **beforeFn**\<`T`, `D`, `A`\>(`originalMethod`, `config`): [`Method`](../../../types/type-aliases/Method)\<`Promise`\<`D`\>, `A`\>
+> **beforeFn**\<`T`, `D`, `A`\>(`originalMethod`, `config`): [`Method`](../../../types/type-aliases/Method)\<`Promise`\<`D`\>, `A`\>
 
-Defined in: [before/before.fn.ts:69](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/before/before.fn.ts#L69)
+Defined in: [before/before.fn.ts:70](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/before/before.fn.ts#L70)
 
 Wraps a method to execute a before-hook function before the method runs.
 

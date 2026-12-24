@@ -1,6 +1,6 @@
 # Variable: BoundingBoxIcon
 
-&gt; `const` **BoundingBoxIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BoundingBoxIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/BoundingBox.d.ts:10
 

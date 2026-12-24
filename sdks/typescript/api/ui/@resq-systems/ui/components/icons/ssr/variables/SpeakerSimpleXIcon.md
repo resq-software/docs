@@ -1,6 +1,6 @@
 # Variable: SpeakerSimpleXIcon
 
-&gt; `const` **SpeakerSimpleXIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SpeakerSimpleXIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SpeakerSimpleX.d.ts:10
 

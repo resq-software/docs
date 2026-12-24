@@ -1,6 +1,6 @@
 # Variable: HandEyeIcon
 
-&gt; `const` **HandEyeIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HandEyeIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HandEye.d.ts:10
 

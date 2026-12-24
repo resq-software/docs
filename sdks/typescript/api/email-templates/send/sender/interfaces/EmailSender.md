@@ -1,6 +1,6 @@
 # Interface: EmailSender
 
-Defined in: [packages/email-templates/src/send/sender.ts:67](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/sender.ts#L67)
+Defined in: [packages/email-templates/src/send/sender.ts:68](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/sender.ts#L68)
 
 Port for an email transport. Implement this to plug in any provider (Resend,
 SES, Postmark, SMTP); the rest of the package depends only on this interface.
@@ -9,9 +9,9 @@ SES, Postmark, SMTP); the rest of the package depends only on this interface.
 
 ### send()
 
-&gt; **send**(`input`): `Promise`\<[`SendResult`](../type-aliases/SendResult)\>
+> **send**(`input`): `Promise`\<[`SendResult`](../type-aliases/SendResult)\>
 
-Defined in: [packages/email-templates/src/send/sender.ts:74](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/sender.ts#L74)
+Defined in: [packages/email-templates/src/send/sender.ts:75](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/sender.ts#L75)
 
 Send one email. Implementations SHOULD normalize transport/API failures into
 a `{ ok: false, error }` result rather than throwing (the bundled Resend

@@ -1,8 +1,8 @@
 # Function: LogClass()
 
-&gt; **LogClass**(`options?`): \<`T`\>(`target`) =&gt; `T`
+> **LogClass**(`options?`): \<`T`\>(`target`) =&gt; `T`
 
-Defined in: [logger.decorators.ts:273](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/logger/src/logger.decorators.ts#L273)
+Defined in: [logger.decorators.ts:274](https://github.com/resq-software/npm/blob/@resq-systems/logger@0.3.1/packages/logger/src/logger.decorators.ts#L274)
 
 Class decorator that wraps every own prototype method with call (and optional
 timing) logging, skipping the constructor and any names in

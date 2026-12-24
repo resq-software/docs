@@ -1,6 +1,6 @@
 # Variable: ChartLineUpIcon
 
-&gt; `const` **ChartLineUpIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ChartLineUpIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ChartLineUp.d.ts:10
 

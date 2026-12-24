@@ -1,6 +1,6 @@
 # Variable: UserSoundIcon
 
-&gt; `const` **UserSoundIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **UserSoundIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/UserSound.d.ts:10
 

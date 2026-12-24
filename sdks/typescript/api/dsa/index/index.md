@@ -26,6 +26,18 @@ Re-exports [CompareFn](../priority-queue/type-aliases/CompareFn)
 
 ***
 
+### Coordinates2D
+
+Re-exports [Coordinates2D](../distance/interfaces/Coordinates2D)
+
+***
+
+### Coordinates3D
+
+Re-exports [Coordinates3D](../distance/interfaces/Coordinates3D)
+
+***
+
 ### CountMinSketch
 
 Re-exports [CountMinSketch](../count-min/classes/CountMinSketch)
@@ -209,6 +221,12 @@ Re-exports [PathResult](../graph/interfaces/PathResult)
 ### PatternMatch
 
 Re-exports [PatternMatch](../rabin-karp/interfaces/PatternMatch)
+
+***
+
+### PointFor
+
+Re-exports [PointFor](../distance/type-aliases/PointFor)
 
 ***
 

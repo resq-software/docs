@@ -1,6 +1,6 @@
 # Variable: GreaterThanOrEqualIcon
 
-&gt; `const` **GreaterThanOrEqualIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **GreaterThanOrEqualIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/GreaterThanOrEqual.d.ts:10
 

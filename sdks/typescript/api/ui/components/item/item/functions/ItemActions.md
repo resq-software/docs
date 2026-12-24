@@ -1,8 +1,8 @@
 # Function: ItemActions()
 
-&gt; **ItemActions**(`__namedParameters`): `Element`
+> **ItemActions**(`__namedParameters`): `Element`
 
-Defined in: [packages/ui/src/components/item/item.tsx:138](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/item/item.tsx#L138)
+Defined in: [packages/ui/src/components/item/item.tsx:150](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/item/item.tsx#L150)
 
 Trailing controls slot (e.g. buttons or a menu) for an `Item`.
 

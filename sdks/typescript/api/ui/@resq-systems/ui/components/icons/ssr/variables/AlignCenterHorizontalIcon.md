@@ -1,6 +1,6 @@
 # Variable: AlignCenterHorizontalIcon
 
-&gt; `const` **AlignCenterHorizontalIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **AlignCenterHorizontalIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/AlignCenterHorizontal.d.ts:10
 

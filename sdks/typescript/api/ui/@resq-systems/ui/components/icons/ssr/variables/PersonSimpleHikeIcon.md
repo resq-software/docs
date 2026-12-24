@@ -1,6 +1,6 @@
 # Variable: PersonSimpleHikeIcon
 
-&gt; `const` **PersonSimpleHikeIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PersonSimpleHikeIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/PersonSimpleHike.d.ts:10
 

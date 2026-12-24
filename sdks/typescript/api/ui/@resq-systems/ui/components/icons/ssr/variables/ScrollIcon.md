@@ -1,6 +1,6 @@
 # Variable: ScrollIcon
 
-&gt; `const` **ScrollIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ScrollIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Scroll.d.ts:10
 

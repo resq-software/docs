@@ -1,18 +1,10 @@
-# Function: sanitizeForDisplay()
+# ~~Function: sanitizeForDisplay()~~
 
-&gt; **sanitizeForDisplay**(`input`): `string`
+> **sanitizeForDisplay**(`input`): `string`
 
-Defined in: [validators.ts:531](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L531)
+Defined in: [validators.ts:442](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L442)
 
-HTML-entity escape `&`, `<`, `>`, `"`, `'`, and `/` for safe
-insertion into HTML text and attribute contexts.
-
-**Limited scope.** This is appropriate for plain text destined for
-`textContent` or attribute values, not for unfiltered HTML
-rendering. For rich-text use a vetted sanitizer (DOMPurify on the
-client, sanitize-html or similar on the server).
-
-Returns `""` for non-string or empty input.
+HTML-entity-escape a value for display.
 
 ## Parameters
 
@@ -26,4 +18,11 @@ Untrusted string.
 
 `string`
 
-Entity-escaped output safe to interpolate into HTML.
+Entity-escaped output.
+
+## Deprecated
+
+Renamed to [escapeHtmlText](./escapeHtmlText), which says what it actually does. The
+  old name suggested a general-purpose "make this safe to display" operation, and
+  callers reasonably read it as attribute-safe — which entity escaping alone is not,
+  for *unquoted* attributes. Behaviour is unchanged; only the name is.

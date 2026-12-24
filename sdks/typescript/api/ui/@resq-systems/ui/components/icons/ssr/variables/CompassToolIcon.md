@@ -1,6 +1,6 @@
 # Variable: CompassToolIcon
 
-&gt; `const` **CompassToolIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CompassToolIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CompassTool.d.ts:10
 

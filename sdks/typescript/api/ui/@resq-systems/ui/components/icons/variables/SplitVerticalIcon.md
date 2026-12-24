@@ -1,6 +1,6 @@
 # Variable: SplitVerticalIcon
 
-&gt; `const` **SplitVerticalIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SplitVerticalIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SplitVertical.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: CloudCheckIcon
 
-&gt; `const` **CloudCheckIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CloudCheckIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CloudCheck.d.ts:10
 

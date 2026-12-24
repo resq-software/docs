@@ -1,6 +1,6 @@
 # Variable: PeaceIcon
 
-&gt; `const` **PeaceIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **PeaceIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Peace.d.ts:10
 

@@ -1,8 +1,8 @@
 # Variable: ChartStyle
 
-&gt; `const` **ChartStyle**: `MemoExoticComponent`\<(`__namedParameters`) =&gt; `Element` \| `null`\>
+> `const` **ChartStyle**: `MemoExoticComponent`\<(`__namedParameters`) =&gt; `Element` \| `null`\>
 
-Defined in: [packages/ui/src/components/chart/chart.tsx:177](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/ui/src/components/chart/chart.tsx#L177)
+Defined in: [packages/ui/src/components/chart/chart.tsx:178](https://github.com/resq-software/npm/blob/@resq-systems/ui@0.43.1/packages/ui/src/components/chart/chart.tsx#L178)
 
 Injects a scoped `<style>` tag defining each series' color CSS variables;
 auto-rendered by [ChartContainer](../functions/ChartContainer).

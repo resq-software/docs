@@ -1,6 +1,6 @@
 # Variable: SimCardIcon
 
-&gt; `const` **SimCardIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SimCardIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SimCard.d.ts:10
 

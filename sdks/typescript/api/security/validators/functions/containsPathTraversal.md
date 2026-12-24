@@ -1,13 +1,16 @@
 # Function: containsPathTraversal()
 
-&gt; **containsPathTraversal**(`input`): [`ThreatFinding`](../interfaces/ThreatFinding)[]
+> **containsPathTraversal**(`input`): [`ThreatFinding`](../../threats/types/interfaces/ThreatFinding)[]
 
-Defined in: [validators.ts:357](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L357)
+Defined in: [validators.ts:221](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L221)
 
-Detect path-traversal payloads — `../`, encoded dots, raw absolute
-paths trying to escape a base directory. Pair with `path.resolve()`
-+ a `startsWith()` containment check on the canonicalised path
-before reading or writing the file.
+Detect path-traversal payloads — `../`, its percent-encoded and double-encoded
+forms, NUL truncation, and references to sensitive system paths.
+
+**Not the control.** Use `resolveContainedPath` from
+`@resq-systems/security/paths`, which resolves the candidate against a base
+directory and verifies containment — a check that also catches absolute paths and
+separator tricks no signature enumerates.
 
 ## Parameters
 
@@ -19,6 +22,6 @@ String to scan.
 
 ## Returns
 
-[`ThreatFinding`](../interfaces/ThreatFinding)[]
+[`ThreatFinding`](../../threats/types/interfaces/ThreatFinding)[]
 
 Empty array, or one finding of type `"path_traversal"`.

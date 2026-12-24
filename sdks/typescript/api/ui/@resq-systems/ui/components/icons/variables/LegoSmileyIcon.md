@@ -1,6 +1,6 @@
 # Variable: LegoSmileyIcon
 
-&gt; `const` **LegoSmileyIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **LegoSmileyIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/LegoSmiley.d.ts:10
 

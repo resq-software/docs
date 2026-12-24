@@ -1,6 +1,6 @@
 # Variable: WifiSlashIcon
 
-&gt; `const` **WifiSlashIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WifiSlashIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/WifiSlash.d.ts:10
 

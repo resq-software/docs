@@ -1,6 +1,6 @@
 # Variable: ChartBarIcon
 
-&gt; `const` **ChartBarIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ChartBarIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ChartBar.d.ts:10
 

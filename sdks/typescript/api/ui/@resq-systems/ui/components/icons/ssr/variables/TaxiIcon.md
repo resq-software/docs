@@ -1,6 +1,6 @@
 # Variable: TaxiIcon
 
-&gt; `const` **TaxiIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **TaxiIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Taxi.d.ts:10
 

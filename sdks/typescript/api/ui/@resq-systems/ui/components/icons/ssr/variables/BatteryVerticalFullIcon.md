@@ -1,6 +1,6 @@
 # Variable: BatteryVerticalFullIcon
 
-&gt; `const` **BatteryVerticalFullIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BatteryVerticalFullIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/BatteryVerticalFull.d.ts:10
 

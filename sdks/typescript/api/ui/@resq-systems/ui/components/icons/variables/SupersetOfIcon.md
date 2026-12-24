@@ -1,6 +1,6 @@
 # Variable: SupersetOfIcon
 
-&gt; `const` **SupersetOfIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **SupersetOfIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/SupersetOf.d.ts:10
 

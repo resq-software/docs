@@ -1,8 +1,8 @@
 # Function: measureCbDuration()
 
-&gt; **measureCbDuration**\<`T`\>(`name`, `cb`): `T`
+> **measureCbDuration**\<`T`\>(`name`, `cb`): `T`
 
-Defined in: [packages/helpers/src/utils/perf.ts:71](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/perf.ts#L71)
+Defined in: [packages/helpers/src/utils/perf.ts:72](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/perf.ts#L72)
 
 **`Internal`**
 

@@ -1,6 +1,6 @@
 # Variable: WallIcon
 
-&gt; `const` **WallIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WallIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Wall.d.ts:10
 

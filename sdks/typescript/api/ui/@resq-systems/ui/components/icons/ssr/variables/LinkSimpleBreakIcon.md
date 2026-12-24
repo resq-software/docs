@@ -1,6 +1,6 @@
 # Variable: LinkSimpleBreakIcon
 
-&gt; `const` **LinkSimpleBreakIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LinkSimpleBreakIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/LinkSimpleBreak.d.ts:10
 

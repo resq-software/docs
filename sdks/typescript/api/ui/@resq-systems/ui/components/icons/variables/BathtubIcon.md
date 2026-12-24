@@ -1,6 +1,6 @@
 # Variable: BathtubIcon
 
-&gt; `const` **BathtubIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BathtubIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Bathtub.d.ts:10
 

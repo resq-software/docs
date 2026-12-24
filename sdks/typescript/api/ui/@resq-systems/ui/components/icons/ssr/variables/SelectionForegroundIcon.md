@@ -1,6 +1,6 @@
 # Variable: SelectionForegroundIcon
 
-&gt; `const` **SelectionForegroundIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SelectionForegroundIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SelectionForeground.d.ts:10
 

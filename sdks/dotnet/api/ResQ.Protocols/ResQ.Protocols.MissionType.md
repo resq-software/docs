@@ -47,7 +47,7 @@ Assessment mission \- damage and situation evaluation\.
 
 `ReturnToBase` 5
 
-Return to base mission \- autonomous return to home\.
+Return to base mission \- automatic return to home\.
 
 ### Example
 
@@ -72,7 +72,3 @@ switch (mission.Type)
 }
 ```
 
-### Remarks
-These mission types categorize the various operations that drones can perform
-in the ResQ system\. Each mission type has specific objectives, flight patterns,
-and sensor requirements\.

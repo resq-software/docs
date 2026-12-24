@@ -1,6 +1,6 @@
 # Variable: ShootingStarIcon
 
-&gt; `const` **ShootingStarIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ShootingStarIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ShootingStar.d.ts:10
 

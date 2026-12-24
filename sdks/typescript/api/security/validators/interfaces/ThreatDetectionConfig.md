@@ -1,70 +1,75 @@
-# Interface: ThreatDetectionConfig
+# ~~Interface: ThreatDetectionConfig~~
 
-Defined in: [validators.ts:419](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L419)
+Defined in: [validators.ts:88](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L88)
 
 Per-detector toggles for [detectThreatPatterns](../functions/detectThreatPatterns).
 
-Defaults: XSS, SQL, NoSQL, path-traversal, and homoglyph detectors
-are **on**; command injection is **off** (false-positive prone).
-Pass `false` to disable a detector or `true` to force-enable
-`checkCommandInjection`.
+## Deprecated
+
+Prefer [scanForThreats](../../threats/engine/functions/scanForThreats) with an explicit `contexts` list. These
+  booleans conflate "which weakness am I looking for" with "where is this value
+  going", and the second question is the one that decides whether a signature is
+  evidence or noise. Each flag maps onto a context: `checkXSS` → `html`,
+  `checkSQLInjection` → `sql`, `checkNoSQLInjection` → `nosql`,
+  `checkCommandInjection` → `shell`, `checkPathTraversal` → `filesystem`;
+  `checkHomoglyphs` runs UTS #39 identifier analysis.
 
 ## Properties
 
-### checkCommandInjection?
+### ~~checkCommandInjection?~~
 
-&gt; `optional` **checkCommandInjection?**: `boolean`
+> `optional` **checkCommandInjection?**: `boolean`
 
-Defined in: [validators.ts:427](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L427)
+Defined in: [validators.ts:96](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L96)
 
-Default `false` — opt in only when input reaches a shell.
-
-***
-
-### checkHomoglyphs?
-
-&gt; `optional` **checkHomoglyphs?**: `boolean`
-
-Defined in: [validators.ts:431](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L431)
-
-Default `true`.
+Default `false` — opt in only when input reaches a shell. Maps to `shell`.
 
 ***
 
-### checkNoSQLInjection?
+### ~~checkHomoglyphs?~~
 
-&gt; `optional` **checkNoSQLInjection?**: `boolean`
+> `optional` **checkHomoglyphs?**: `boolean`
 
-Defined in: [validators.ts:425](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L425)
+Defined in: [validators.ts:100](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L100)
 
-Default `true`.
-
-***
-
-### checkPathTraversal?
-
-&gt; `optional` **checkPathTraversal?**: `boolean`
-
-Defined in: [validators.ts:429](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L429)
-
-Default `true`.
+Default `true`. Runs UTS #39 identifier analysis rather than a pattern list.
 
 ***
 
-### checkSQLInjection?
+### ~~checkNoSQLInjection?~~
 
-&gt; `optional` **checkSQLInjection?**: `boolean`
+> `optional` **checkNoSQLInjection?**: `boolean`
 
-Defined in: [validators.ts:423](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L423)
+Defined in: [validators.ts:94](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L94)
 
-Default `true`.
+Default `true`. Maps to the `nosql` context.
 
 ***
 
-### checkXSS?
+### ~~checkPathTraversal?~~
 
-&gt; `optional` **checkXSS?**: `boolean`
+> `optional` **checkPathTraversal?**: `boolean`
 
-Defined in: [validators.ts:421](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/security/src/validators.ts#L421)
+Defined in: [validators.ts:98](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L98)
 
-Default `true`.
+Default `true`. Maps to the `filesystem` context.
+
+***
+
+### ~~checkSQLInjection?~~
+
+> `optional` **checkSQLInjection?**: `boolean`
+
+Defined in: [validators.ts:92](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L92)
+
+Default `true`. Maps to the `sql` context.
+
+***
+
+### ~~checkXSS?~~
+
+> `optional` **checkXSS?**: `boolean`
+
+Defined in: [validators.ts:90](https://github.com/resq-software/npm/blob/@resq-systems/security@3.0.4/packages/security/src/validators.ts#L90)
+
+Default `true`. Maps to the `html` context.

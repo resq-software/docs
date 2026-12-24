@@ -1,6 +1,6 @@
 # Variable: LighthouseIcon
 
-&gt; `const` **LighthouseIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **LighthouseIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Lighthouse.d.ts:10
 

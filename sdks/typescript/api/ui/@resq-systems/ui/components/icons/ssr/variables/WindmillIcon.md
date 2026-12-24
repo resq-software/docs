@@ -1,6 +1,6 @@
 # Variable: WindmillIcon
 
-&gt; `const` **WindmillIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WindmillIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Windmill.d.ts:10
 

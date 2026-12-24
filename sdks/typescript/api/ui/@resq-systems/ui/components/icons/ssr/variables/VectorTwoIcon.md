@@ -1,6 +1,6 @@
 # Variable: VectorTwoIcon
 
-&gt; `const` **VectorTwoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **VectorTwoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/VectorTwo.d.ts:10
 

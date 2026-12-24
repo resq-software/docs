@@ -1,6 +1,6 @@
 # Variable: CurrencyInrIcon
 
-&gt; `const` **CurrencyInrIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CurrencyInrIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CurrencyInr.d.ts:10
 

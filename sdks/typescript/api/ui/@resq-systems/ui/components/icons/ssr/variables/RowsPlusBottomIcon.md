@@ -1,6 +1,6 @@
 # Variable: RowsPlusBottomIcon
 
-&gt; `const` **RowsPlusBottomIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **RowsPlusBottomIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/RowsPlusBottom.d.ts:10
 

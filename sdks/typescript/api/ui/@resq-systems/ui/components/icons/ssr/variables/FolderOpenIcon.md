@@ -1,6 +1,6 @@
 # Variable: FolderOpenIcon
 
-&gt; `const` **FolderOpenIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FolderOpenIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FolderOpen.d.ts:10
 

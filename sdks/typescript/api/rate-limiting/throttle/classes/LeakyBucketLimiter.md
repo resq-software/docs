@@ -1,6 +1,6 @@
 # Class: LeakyBucketLimiter
 
-Defined in: [throttle.ts:767](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L767)
+Defined in: [throttle.ts:879](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L879)
 
 Leaky-bucket rate limiter.
 
@@ -30,9 +30,9 @@ await downstreamCall();
 
 ### Constructor
 
-&gt; **new LeakyBucketLimiter**(`capacity`, `requestsPerSecond`): `LeakyBucketLimiter`
+> **new LeakyBucketLimiter**(`capacity`, `requestsPerSecond`): `LeakyBucketLimiter`
 
-Defined in: [throttle.ts:783](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L783)
+Defined in: [throttle.ts:898](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L898)
 
 #### Parameters
 
@@ -62,18 +62,23 @@ Steady-state drain rate. Internally
 
 ### acquire()
 
-&gt; **acquire**(): `Promise`\<`void`\>
+> **acquire**(): `Promise`\<`void`\>
 
-Defined in: [throttle.ts:802](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L802)
+Defined in: [throttle.ts:922](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L922)
 
 Enqueue and await release.
+
+Releases are spaced at least `1000 / requestsPerSecond` ms apart: a call
+that arrives while the previous release is still inside that interval
+waits in the queue for its slot; only a call arriving after a full
+interval is released immediately.
 
 Because it is `async`, the overflow failure surfaces as a **rejected**
 `Promise` (await/`.catch`), not a synchronous throw. Not cancellable:
 no `AbortSignal` hook, and a waiter that made it into the queue resolves
 on its scheduled leak — or never, if [reset](#reset) runs first (see
-[reset](#reset)). Reads the wall clock and arms a `setTimeout` between
-leaks.
+[reset](#reset)). Reads the wall clock and keeps at most one `setTimeout`
+armed between leaks.
 
 #### Returns
 
@@ -93,18 +98,30 @@ With message `"Rate limit exceeded: queue full"` when
 
 ### getStats()
 
-&gt; **getStats**(): [`RateLimiterStats`](../type-aliases/RateLimiterStats)
+> **getStats**(): `object`
 
-Defined in: [throttle.ts:869](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L869)
+Defined in: [throttle.ts:985](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L985)
 
 Snapshot of bucket state.
 
 #### Returns
 
-[`RateLimiterStats`](../type-aliases/RateLimiterStats)
+`object`
 
 `{ availableTokens, queueSize, capacity }` where
   `availableTokens = capacity − queueSize` (free queue slots).
+
+##### availableTokens
+
+> `readonly` **availableTokens**: `number` = `S.Number`
+
+##### capacity
+
+> `readonly` **capacity**: `number` = `S.Number`
+
+##### queueSize
+
+> `readonly` **queueSize**: `number` = `S.Number`
 
 #### Implementation of
 
@@ -114,11 +131,13 @@ Snapshot of bucket state.
 
 ### reset()
 
-&gt; **reset**(): `void`
+> **reset**(): `void`
 
-Defined in: [throttle.ts:884](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L884)
+Defined in: [throttle.ts:1002](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L1002)
 
-Drop every queued waiter and stop processing.
+Drop every queued waiter and stop processing. The spacing since the
+last release is kept, so a release right after `reset()` still honours
+the leak interval.
 
 Note: pending promises returned by [acquire](#acquire) will **never
 resolve** after a `reset()`. Plumb an `AbortSignal` through call
@@ -136,9 +155,9 @@ sites if cancellable waits are required.
 
 ### tryAcquire()
 
-&gt; **tryAcquire**(): `boolean`
+> **tryAcquire**(): `boolean`
 
-Defined in: [throttle.ts:822](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/rate-limiting/src/throttle.ts#L822)
+Defined in: [throttle.ts:943](https://github.com/resq-software/npm/blob/@resq-systems/rate-limiting@1.1.0/packages/rate-limiting/src/throttle.ts#L943)
 
 Non-blocking probe.
 
@@ -146,11 +165,12 @@ Non-blocking probe.
 
 `boolean`
 
-`true` only when the queue is empty **and** no drain
-  timer is currently armed — i.e. the caller could fire
-  immediately. Returns `false` even when there is room in the
-  queue but a previous call is still mid-leak; in that case
-  [acquire](#acquire) would still succeed but with a wait.
+`true` only when the queue is empty **and** a full leak
+  interval has passed since the last release — i.e. the caller could
+  fire immediately. Returns `false` even when there is room in the
+  queue but a previous release is still inside its interval; in that
+  case [acquire](#acquire) would still succeed but with a wait. The probe
+  does not consume a slot.
 
 #### Implementation of
 

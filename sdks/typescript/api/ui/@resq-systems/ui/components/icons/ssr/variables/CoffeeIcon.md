@@ -1,6 +1,6 @@
 # Variable: CoffeeIcon
 
-&gt; `const` **CoffeeIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CoffeeIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Coffee.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: CloudSunIcon
 
-&gt; `const` **CloudSunIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **CloudSunIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/CloudSun.d.ts:10
 

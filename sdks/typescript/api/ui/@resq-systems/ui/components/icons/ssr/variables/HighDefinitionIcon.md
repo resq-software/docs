@@ -1,6 +1,6 @@
 # Variable: HighDefinitionIcon
 
-&gt; `const` **HighDefinitionIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **HighDefinitionIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/HighDefinition.d.ts:10
 

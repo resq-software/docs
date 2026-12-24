@@ -1,6 +1,6 @@
 # Variable: WifiLowIcon
 
-&gt; `const` **WifiLowIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **WifiLowIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/WifiLow.d.ts:10
 

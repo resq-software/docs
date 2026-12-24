@@ -1,6 +1,6 @@
 # Variable: EngineIcon
 
-&gt; `const` **EngineIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **EngineIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Engine.d.ts:10
 

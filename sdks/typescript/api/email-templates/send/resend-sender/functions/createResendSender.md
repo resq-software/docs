@@ -1,8 +1,8 @@
 # Function: createResendSender()
 
-&gt; **createResendSender**(`apiKey?`): [`EmailSender`](../../sender/interfaces/EmailSender)
+> **createResendSender**(`apiKey?`): [`EmailSender`](../../sender/interfaces/EmailSender)
 
-Defined in: [packages/email-templates/src/send/resend-sender.ts:46](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/email-templates/src/send/resend-sender.ts#L46)
+Defined in: [packages/email-templates/src/send/resend-sender.ts:47](https://github.com/resq-software/npm/blob/@resq-systems/email-templates@2.0.1/packages/email-templates/src/send/resend-sender.ts#L47)
 
 Create an [EmailSender](../../sender/interfaces/EmailSender) backed by Resend.
 
@@ -22,7 +22,7 @@ or `"transport_error"`). It does not honour an `AbortSignal`.
 
 ### apiKey?
 
-`string` \| `undefined`
+`string` \| `undefined` = `process.env.RESEND_API_KEY`
 
 Resend API key; defaults to `process.env.RESEND_API_KEY`.
 

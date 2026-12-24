@@ -1,6 +1,6 @@
 # Variable: BreadIcon
 
-&gt; `const` **BreadIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BreadIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Bread.d.ts:10
 

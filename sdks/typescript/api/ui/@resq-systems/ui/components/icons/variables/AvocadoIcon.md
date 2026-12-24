@@ -1,6 +1,6 @@
 # Variable: AvocadoIcon
 
-&gt; `const` **AvocadoIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **AvocadoIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Avocado.d.ts:10
 

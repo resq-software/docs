@@ -1,6 +1,6 @@
 # Variable: AlignLeftIcon
 
-&gt; `const` **AlignLeftIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **AlignLeftIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/AlignLeft.d.ts:10
 

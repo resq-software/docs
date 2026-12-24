@@ -1,6 +1,6 @@
 # Variable: BluetoothXIcon
 
-&gt; `const` **BluetoothXIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **BluetoothXIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/BluetoothX.d.ts:10
 

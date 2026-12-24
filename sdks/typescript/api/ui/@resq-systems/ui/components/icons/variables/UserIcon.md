@@ -1,6 +1,6 @@
 # Variable: UserIcon
 
-&gt; `const` **UserIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **UserIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/User.d.ts:10
 

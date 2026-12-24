@@ -1,6 +1,6 @@
 # Class: FpsScheduler
 
-Defined in: [packages/helpers/src/utils/throttle.ts:51](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/throttle.ts#L51)
+Defined in: [packages/helpers/src/utils/throttle.ts:52](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/throttle.ts#L52)
 
 A scheduler class that manages a queue of functions to be executed at a target frame rate.
 Each instance maintains its own queue and state, allowing for separate throttling contexts
@@ -17,9 +17,9 @@ before a flush runs only once.
 
 ### Constructor
 
-&gt; **new FpsScheduler**(`targetFps?`): `FpsScheduler`
+> **new FpsScheduler**(`targetFps?`): `FpsScheduler`
 
-Defined in: [packages/helpers/src/utils/throttle.ts:59](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/throttle.ts#L59)
+Defined in: [packages/helpers/src/utils/throttle.ts:60](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/throttle.ts#L60)
 
 #### Parameters
 
@@ -35,9 +35,9 @@ Defined in: [packages/helpers/src/utils/throttle.ts:59](https://github.com/resq-
 
 ### fpsThrottle()
 
-&gt; **fpsThrottle**(`fn`): \{(): `void`; `cancel?`: `void`; \}
+> **fpsThrottle**(`fn`): \{(): `void`; `cancel?`(): `void`; \}
 
-Defined in: [packages/helpers/src/utils/throttle.ts:127](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/throttle.ts#L127)
+Defined in: [packages/helpers/src/utils/throttle.ts:128](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/throttle.ts#L128)
 
 Creates a throttled version of a function that executes at most once per frame.
 The default target frame rate is set by the FpsScheduler instance.
@@ -52,21 +52,23 @@ scheduler frames.
 
 ##### fn
 
-\{(): `void`; `cancel?`: `void`; \}
+\{(): `void`; `cancel?`(): `void`; \}
 
 The function to throttle, optionally with a cancel method
 
 ###### cancel?
 
+() =&gt; `void`
+
 #### Returns
 
 A throttled function with an optional cancel method to remove pending calls
 
-\{(): `void`; `cancel?`: `void`; \}
+\{(): `void`; `cancel?`(): `void`; \}
 
 ##### cancel()?
 
-&gt; `optional` **cancel**(): `void`
+> `optional` **cancel**(): `void`
 
 ###### Returns
 
@@ -76,9 +78,9 @@ A throttled function with an optional cancel method to remove pending calls
 
 ### throttleToNextFrame()
 
-&gt; **throttleToNextFrame**(`fn`): () =&gt; `void`
+> **throttleToNextFrame**(`fn`): () =&gt; `void`
 
-Defined in: [packages/helpers/src/utils/throttle.ts:174](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/throttle.ts#L174)
+Defined in: [packages/helpers/src/utils/throttle.ts:175](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/throttle.ts#L175)
 
 Schedules a function to execute on the next animation frame.
 If the same function is passed multiple times before the frame executes,
@@ -105,9 +107,9 @@ A cancel function that can prevent execution if called before the next frame
 
 ### updateTargetFps()
 
-&gt; **updateTargetFps**(`targetFps`): `void`
+> **updateTargetFps**(`targetFps`): `void`
 
-Defined in: [packages/helpers/src/utils/throttle.ts:65](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/helpers/src/utils/throttle.ts#L65)
+Defined in: [packages/helpers/src/utils/throttle.ts:66](https://github.com/resq-software/npm/blob/@resq-systems/helpers@0.6.2/packages/helpers/src/utils/throttle.ts#L66)
 
 #### Parameters
 

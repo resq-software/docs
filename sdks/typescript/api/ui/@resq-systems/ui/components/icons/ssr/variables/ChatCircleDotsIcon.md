@@ -1,6 +1,6 @@
 # Variable: ChatCircleDotsIcon
 
-&gt; `const` **ChatCircleDotsIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **ChatCircleDotsIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/ChatCircleDots.d.ts:10
 

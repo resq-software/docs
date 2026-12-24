@@ -1,6 +1,6 @@
 # Variable: RecordIcon
 
-&gt; `const` **RecordIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **RecordIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Record.d.ts:10
 

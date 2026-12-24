@@ -1,6 +1,6 @@
 # Variable: CalendarDotsIcon
 
-&gt; `const` **CalendarDotsIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CalendarDotsIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/CalendarDots.d.ts:10
 

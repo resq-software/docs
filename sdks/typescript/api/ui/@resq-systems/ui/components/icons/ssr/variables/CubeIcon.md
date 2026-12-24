@@ -1,6 +1,6 @@
 # Variable: CubeIcon
 
-&gt; `const` **CubeIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **CubeIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/Cube.d.ts:10
 

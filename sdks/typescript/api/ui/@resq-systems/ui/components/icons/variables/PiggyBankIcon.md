@@ -1,6 +1,6 @@
 # Variable: PiggyBankIcon
 
-&gt; `const` **PiggyBankIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PiggyBankIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/PiggyBank.d.ts:10
 

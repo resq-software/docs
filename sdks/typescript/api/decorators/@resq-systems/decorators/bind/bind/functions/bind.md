@@ -1,8 +1,8 @@
 # Function: bind()
 
-&gt; **bind**\<`F`\>(`_target`, `propertyKey`, `descriptor`): `TypedPropertyDescriptor`\<`F`\>
+> **bind**\<`F`\>(`target`, `propertyKey`, `descriptor`): `TypedPropertyDescriptor`\<`F`\>
 
-Defined in: [bind/bind.ts:91](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/decorators/src/bind/bind.ts#L91)
+Defined in: [bind/bind.ts:107](https://github.com/resq-software/npm/blob/@resq-systems/decorators@0.5.2/packages/decorators/src/bind/bind.ts#L107)
 
 Decorator that automatically binds a method to its class instance.
 This ensures `this` always refers to the class instance, even when
@@ -13,9 +13,11 @@ Uses lazy binding on first access for better performance.
 Returns a **new** descriptor whose getter, on first read per instance, binds
 the method and redefines the property as a plain own value on that instance —
 so it mutates the instance the first time it is accessed, then serves the
-cached bound function (idempotent thereafter). The replacement property is
-non-enumerable but writable and configurable. The original prototype method is
-left intact.
+cached bound function (idempotent thereafter). Reading the member on a class
+prototype (e.g. `Foo.prototype.method`) returns a stable function bound to that
+prototype but never replaces the accessor, so later instances still bind to
+themselves. The replacement property is non-enumerable but writable and
+configurable. The original prototype method is left intact.
 
 ## Type Parameters
 
@@ -27,11 +29,11 @@ The decorated method's function type, preserved end-to-end.
 
 ## Parameters
 
-### \_target
+### target
 
 `unknown`
 
-The class prototype (unused).
+The class prototype; reads made directly on it are never cached.
 
 ### propertyKey
 

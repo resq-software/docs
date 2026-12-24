@@ -1,8 +1,8 @@
 # Function: getIndicesBelow()
 
-&gt; **getIndicesBelow**(`above`, `n`): [`IndexKey`](../type-aliases/IndexKey)[]
+> **getIndicesBelow**(`above`, `n`): [`IndexKey`](../type-aliases/IndexKey)[]
 
-Defined in: [reordering.ts:124](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/dsa/src/reordering.ts#L124)
+Defined in: [reordering.ts:125](https://github.com/resq-software/npm/blob/@resq-systems/dsa@3.0.2/packages/dsa/src/reordering.ts#L125)
 
 Generate `n` keys that all sort before `above`, evenly spaced.
 

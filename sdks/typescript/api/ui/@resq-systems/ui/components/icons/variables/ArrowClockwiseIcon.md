@@ -1,6 +1,6 @@
 # Variable: ArrowClockwiseIcon
 
-&gt; `const` **ArrowClockwiseIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **ArrowClockwiseIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/ArrowClockwise.d.ts:10
 

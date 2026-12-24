@@ -1,6 +1,6 @@
 # Class: RecursionLimitError
 
-Defined in: [packages/math/src/error.ts:202](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L202)
+Defined in: [packages/math/src/error.ts:203](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L203)
 
 Thrown when recursion depth exceeds the configured limit during parsing or evaluation.
 
@@ -12,9 +12,9 @@ Thrown when recursion depth exceeds the configured limit during parsing or evalu
 
 ### Constructor
 
-&gt; **new RecursionLimitError**(`limit`): `RecursionLimitError`
+> **new RecursionLimitError**(`limit`): `RecursionLimitError`
 
-Defined in: [packages/math/src/error.ts:209](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L209)
+Defined in: [packages/math/src/error.ts:210](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L210)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ The configured maximum recursion depth.
 
 ### cause?
 
-&gt; `optional` **cause?**: `unknown`
+> `optional` **cause?**: `unknown`
 
 Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 
@@ -48,9 +48,9 @@ Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 
 ### code
 
-&gt; `readonly` **code**: `string`
+> `readonly` **code**: `string`
 
-Defined in: [packages/math/src/error.ts:38](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L38)
+Defined in: [packages/math/src/error.ts:39](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L39)
 
 Stable machine-readable error code (e.g. `"SORT_ERROR"`); constant per subclass.
 
@@ -62,9 +62,9 @@ Stable machine-readable error code (e.g. `"SORT_ERROR"`); constant per subclass.
 
 ### limit
 
-&gt; `readonly` **limit**: `number`
+> `readonly` **limit**: `number`
 
-Defined in: [packages/math/src/error.ts:204](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/math/src/error.ts#L204)
+Defined in: [packages/math/src/error.ts:205](https://github.com/resq-software/npm/blob/@resq-systems/math@0.2.2/packages/math/src/error.ts#L205)
 
 The configured maximum recursion depth.
 
@@ -72,7 +72,7 @@ The configured maximum recursion depth.
 
 ### message
 
-&gt; **message**: `string`
+> **message**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1075
 
@@ -84,7 +84,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1075
 
 ### name
 
-&gt; **name**: `string`
+> **name**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1074
 
@@ -96,7 +96,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1074
 
 ### stack?
 
-&gt; `optional` **stack?**: `string`
+> `optional` **stack?**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 

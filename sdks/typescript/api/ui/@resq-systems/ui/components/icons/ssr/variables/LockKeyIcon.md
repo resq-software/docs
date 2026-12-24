@@ -1,6 +1,6 @@
 # Variable: LockKeyIcon
 
-&gt; `const` **LockKeyIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **LockKeyIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/LockKey.d.ts:10
 

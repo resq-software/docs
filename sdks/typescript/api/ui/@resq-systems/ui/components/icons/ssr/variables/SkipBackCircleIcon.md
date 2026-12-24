@@ -1,6 +1,6 @@
 # Variable: SkipBackCircleIcon
 
-&gt; `const` **SkipBackCircleIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **SkipBackCircleIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/SkipBackCircle.d.ts:10
 

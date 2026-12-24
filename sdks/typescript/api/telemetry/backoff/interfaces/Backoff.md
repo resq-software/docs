@@ -1,14 +1,14 @@
 # Interface: Backoff
 
-Defined in: [backoff.ts:44](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/backoff.ts#L44)
+Defined in: [backoff.ts:45](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/backoff.ts#L45)
 
 ## Methods
 
 ### attempts()
 
-&gt; **attempts**(): `number`
+> **attempts**(): `number`
 
-Defined in: [backoff.ts:50](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/backoff.ts#L50)
+Defined in: [backoff.ts:51](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/backoff.ts#L51)
 
 Number of delays handed out since the last reset.
 
@@ -20,9 +20,9 @@ Number of delays handed out since the last reset.
 
 ### nextDelayMs()
 
-&gt; **nextDelayMs**(): `number`
+> **nextDelayMs**(): `number`
 
-Defined in: [backoff.ts:46](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/backoff.ts#L46)
+Defined in: [backoff.ts:47](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/backoff.ts#L47)
 
 Delay for the next attempt, advancing the schedule.
 
@@ -34,9 +34,9 @@ Delay for the next attempt, advancing the schedule.
 
 ### peekDelayMs()
 
-&gt; **peekDelayMs**(): `number`
+> **peekDelayMs**(): `number`
 
-Defined in: [backoff.ts:48](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/backoff.ts#L48)
+Defined in: [backoff.ts:49](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/backoff.ts#L49)
 
 The delay the next `nextDelayMs()` will return, without advancing.
 
@@ -48,9 +48,9 @@ The delay the next `nextDelayMs()` will return, without advancing.
 
 ### reset()
 
-&gt; **reset**(): `void`
+> **reset**(): `void`
 
-Defined in: [backoff.ts:52](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/telemetry/src/backoff.ts#L52)
+Defined in: [backoff.ts:53](https://github.com/resq-software/npm/blob/@resq-systems/telemetry@0.5.0/packages/telemetry/src/backoff.ts#L53)
 
 Return to the initial delay — call after a successful connect.
 

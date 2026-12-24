@@ -1,6 +1,6 @@
 # Variable: MicrosoftWordLogoIcon
 
-&gt; `const` **MicrosoftWordLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **MicrosoftWordLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/MicrosoftWordLogo.d.ts:10
 

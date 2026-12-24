@@ -1,6 +1,6 @@
 # Variable: DropboxLogoIcon
 
-&gt; `const` **DropboxLogoIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **DropboxLogoIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/DropboxLogo.d.ts:10
 

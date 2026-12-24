@@ -1,9 +1,13 @@
 # Interface: BrandRefiner\<T, B\>
 
-Defined in: [brand.ts:131](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/brand.ts#L131)
+Defined in: [packages/types/src/brand.ts:300](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/brand.ts#L300)
 
 A smart-constructor bundle for a single brand, built from one runtime
 predicate. Returned by [brandRefiner](../functions/brandRefiner).
+
+## Extended by
+
+- [`BrandParser`](../../brand-parse/interfaces/BrandParser)
 
 ## Type Parameters
 
@@ -23,9 +27,9 @@ The brand name.
 
 ### coerce
 
-&gt; `readonly` **coerce**: (`value`) =&gt; [`Brand`](../type-aliases/Brand)\<`T`, `B`\> \| `null`
+> `readonly` **coerce**: (`value`) =&gt; [`Brand`](../type-aliases/Brand)\<`T`, `B`\> \| `null`
 
-Defined in: [brand.ts:146](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/brand.ts#L146)
+Defined in: [packages/types/src/brand.ts:315](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/brand.ts#L315)
 
 Return the branded value if valid, or `null` — the total, throw-free
 counterpart of [from](#from). Compose with `?.` / `??`.
@@ -44,9 +48,9 @@ counterpart of [from](#from). Compose with `?.` / `??`.
 
 ### from
 
-&gt; `readonly` **from**: (`value`) =&gt; [`Brand`](../type-aliases/Brand)\<`T`, `B`\>
+> `readonly` **from**: (`value`) =&gt; [`Brand`](../type-aliases/Brand)\<`T`, `B`\>
 
-Defined in: [brand.ts:141](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/brand.ts#L141)
+Defined in: [packages/types/src/brand.ts:310](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/brand.ts#L310)
 
 Assert the value is valid and return it branded, throwing a `TypeError`
 otherwise. Use at trust boundaries where an invalid value is a bug.
@@ -65,9 +69,9 @@ otherwise. Use at trust boundaries where an invalid value is a bug.
 
 ### is
 
-&gt; `readonly` **is**: (`value`) =&gt; `value is Brand<T, B>`
+> `readonly` **is**: (`value`) =&gt; `value is Brand<T, B>`
 
-Defined in: [brand.ts:136](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/brand.ts#L136)
+Defined in: [packages/types/src/brand.ts:305](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/brand.ts#L305)
 
 Type guard: narrows `value` to the branded type when the predicate holds.
 Use in `if`/`filter` so downstream code sees the brand.
@@ -86,9 +90,9 @@ Use in `if`/`filter` so downstream code sees the brand.
 
 ### unsafe
 
-&gt; `readonly` **unsafe**: (`value`) =&gt; [`Brand`](../type-aliases/Brand)\<`T`, `B`\>
+> `readonly` **unsafe**: (`value`) =&gt; [`Brand`](../type-aliases/Brand)\<`T`, `B`\>
 
-Defined in: [brand.ts:151](https://github.com/resq-software/npm/blob/a23b0e86db5c4539fd4e521f64c284c116e1324a/packages/types/src/brand.ts#L151)
+Defined in: [packages/types/src/brand.ts:320](https://github.com/resq-software/npm/blob/@resq-systems/types@0.2.1/packages/types/src/brand.ts#L320)
 
 Brand without checking. Identical to [unsafeBrand](../functions/unsafeBrand) but pinned to this
 refiner's `T` and `B`, so it reads as an intentional, named bypass.

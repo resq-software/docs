@@ -1,6 +1,6 @@
 # Variable: PipeIcon
 
-&gt; `const` **PipeIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **PipeIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Pipe.d.ts:10
 

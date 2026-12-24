@@ -1,6 +1,6 @@
 # Variable: FadersHorizontalIcon
 
-&gt; `const` **FadersHorizontalIcon**: [`Icon`](../../type-aliases/Icon)
+> `const` **FadersHorizontalIcon**: [`Icon`](../../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/ssr/FadersHorizontal.d.ts:10
 

@@ -1,6 +1,6 @@
 # Variable: BuildingIcon
 
-&gt; `const` **BuildingIcon**: [`Icon`](../type-aliases/Icon)
+> `const` **BuildingIcon**: [`Icon`](../type-aliases/Icon)
 
 Defined in: node\_modules/@phosphor-icons/react/dist/csr/Building.d.ts:10
 
