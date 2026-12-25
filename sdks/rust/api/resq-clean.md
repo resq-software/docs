@@ -4,16 +4,16 @@ sidebarTitle: 'ResQ Clean'
 
 # resq-clean
 
-> **Version:** `v0.1.28` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-clean) · **API docs:** [docs.rs](https://docs.rs/resq-clean/0.1.28)
+> **Version:** `v0.2.0` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-clean) · **API docs:** [docs.rs](https://docs.rs/resq-clean/0.2.0)
 
-.gitignore-aware workspace cleaner for ResQ development
+.gitignore-aware workspace cleaner for the terminal
 
 ## Overview
 
 [![Crates.io](https://img.shields.io/crates/v/resq-clean.svg)](https://crates.io/crates/resq-clean)
-[![License](https://img.shields.io/crates/l/resq-clean.svg)](https://github.com/resq-software/crates/blob/resq-cli-v0.5.7/LICENSE)
+[![License](https://img.shields.io/crates/l/resq-clean.svg)](LICENSE)
 
-Interactive, `.gitignore`-aware workspace cleaner for ResQ development. Provides a TUI that scans for build artifacts and gitignored files, lets you select what to remove, and reclaims disk space safely.
+Interactive, `.gitignore`-aware workspace cleaner from ResQ Systems. Provides a TUI that scans for build artifacts and gitignored files, lets you select what to remove, and reclaims disk space safely.
 
 ## Overview
 
@@ -92,7 +92,7 @@ In dry-run mode, pressing `Enter` exits the TUI without performing any deletions
 
 ```bash
 # Run from a specific subdirectory
-cd path/to/project && resq-clean
+cd services/my-service && resq-clean
 ```
 
 The scanner uses the current working directory as its root, so you can scope cleanup to a single service or library.
@@ -166,11 +166,11 @@ For ecosystem-specific cleanup without the TUI:
 
 ```bash
 cargo clean                                              # Rust only
-rm -rf path/to/project/node_modules            # Node only
+rm -rf services/my-service/node_modules                  # Node only
 find . -type d -name __pycache__ -exec rm -rf {} +       # Python only
 ```
 
 ## License
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/resq-cli-v0.5.7/LICENSE) for details.
+Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/resq-bin-v0.2.0/LICENSE) for details.
 
