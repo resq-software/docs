@@ -1,9 +1,9 @@
 # resq-bin
 
-> **Version:** `v0.2.0` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-bin) · **API docs:** [docs.rs](https://docs.rs/resq-bin/0.2.0)
+> **Version:** `v0.2.1` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-bin) · **API docs:** [docs.rs](https://docs.rs/resq-bin/0.2.1)
 
 [![Crates.io](https://img.shields.io/crates/v/resq-bin.svg)](https://crates.io/crates/resq-bin)
-[![License](https://img.shields.io/crates/l/resq-bin.svg)](https://github.com/resq-software/crates/blob/resq-cli-v0.6.0/LICENSE)
+[![License](https://img.shields.io/crates/l/resq-bin.svg)](https://github.com/resq-software/crates/blob/resq-perf-v0.2.1/LICENSE)
 
 Binary and machine-code analyzer from ResQ Systems. Provides deep inspection of ELF, Mach-O, and PE object files with interactive TUI exploration, Capstone-powered disassembly with objdump fallback, symbol and section analysis, and a persistent CRC32-based cache for fast repeated analysis of large binaries.
 
@@ -70,7 +70,7 @@ cargo build --release -p resq-bin
 # target/release/resq-bin
 
 # Or install directly
-cargo install --path resq-bin
+cargo install --path crates/resq-bin
 ```
 
 ### System Requirements
@@ -98,7 +98,7 @@ cargo install --path resq-bin
 | `--plain` | `false` | Emit a human-readable non-interactive report. Mutually exclusive with `--json` and `--tui`. |
 | `--json` | `false` | Emit a structured JSON report. Mutually exclusive with `--plain` and `--tui`. |
 
-When none of `--tui`, `--plain`, or `--json` is specified, the output mode is determined automatically: TUI if stdout is a terminal, plain text otherwise.
+When none of `--tui`, `--plain`, or `--json` is specified, `output` from the configuration file is used. If that is not set either, the output is the TUI if stdout is a terminal and plain text otherwise.
 
 ## Usage Examples
 
@@ -250,7 +250,7 @@ resq-bin reads an optional TOML configuration file. By default it looks for `.re
 ### Format
 
 ```toml
-# All fields are optional. CLI flags override config values.
+# All fields are optional. See below for how CLI flags combine with them.
 
 # Recurse into subdirectories in --dir mode
 recursive = true
@@ -277,7 +277,9 @@ rebuild_cache = false
 cache_dir = "/tmp/resq-cache"
 ```
 
-CLI flags always take precedence over configuration file values.
+`--ext`, `--max-functions`, `--json`, `--plain` and `--tui` take precedence over the configuration file, with one exception: `output = "json"` always produces JSON, even with `--plain` or `--tui`.
+
+`--recursive`, `--no-disasm`, `--no-cache` and `--rebuild-cache` can only turn an option on. No flag turns off an option that the file sets to `true`.
 
 ## JSON Output Format
 

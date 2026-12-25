@@ -57,7 +57,8 @@ connection pooling.
 
 # Errors
 
-Returns an error on network failure, auth failure, or empty response.
+Returns an error on network failure, auth failure, or empty response, and
+before sending anything if the API key belongs to another provider.
 
 ```rust
 fn complete(config: &super::AiConfig, system: &str, user: &str) -> anyhow::Result<String>

@@ -4,14 +4,14 @@ sidebarTitle: 'ResQ Flame'
 
 # resq-flame
 
-> **Version:** `v0.2.0` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-flame) · **API docs:** [docs.rs](https://docs.rs/resq-flame/0.2.0)
+> **Version:** `v0.2.1` · **License:** `Apache-2.0` · **Crate:** [crates.io](https://crates.io/crates/resq-flame) · **API docs:** [docs.rs](https://docs.rs/resq-flame/0.2.1)
 
 SVG CPU flame graphs for Node.js and Bun services that expose a .cpuprofile endpoint
 
 ## Overview
 
 [![Crates.io](https://img.shields.io/crates/v/resq-flame.svg)](https://crates.io/crates/resq-flame)
-[![License](https://img.shields.io/crates/l/resq-flame.svg)](https://github.com/resq-software/crates/blob/resq-cli-v0.6.0/LICENSE)
+[![License](https://img.shields.io/crates/l/resq-flame.svg)](https://github.com/resq-software/crates/blob/resq-perf-v0.2.1/LICENSE)
 
 Interactive CPU profiler and SVG flame graph generator from ResQ Systems. Provides a TUI for selecting profiling targets and a subcommand interface for scripted profiling, and renders the output with the `inferno` library.
 
@@ -37,9 +37,9 @@ flowchart LR
     F -->|Perf| J[Linux perf, not available yet]
 
     G --> K[Parse to Folded Stacks]
-    H --> K
-    I --> K
-    J --> K
+    H --> X[Exit with an error, no SVG]
+    I --> X
+    J --> X
 
     K --> L[inferno-flamegraph]
     L --> M[Output SVG]
@@ -175,5 +175,5 @@ resq-flame --output after.svg node --duration 30000
 
 ## License
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/resq-cli-v0.6.0/LICENSE) for details.
+Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/resq-software/crates/blob/resq-perf-v0.2.1/LICENSE) for details.
 
