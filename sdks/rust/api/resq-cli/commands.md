@@ -6,7 +6,7 @@
 
 **Modules**
 
-- [`audit`](#audit) - Security and quality audit.
+- [`audit`](#audit) - Dependency and supply-chain audit.
 - [`commit`](#commit) - AI-powered commit message generation.
 - [`completions`](#completions) - Shell-completion emitter (`resq completions <shell>`).
 - [`copyright`](#copyright) - Copyright header management.
@@ -24,7 +24,10 @@
 
 ## Module: audit
 
-Security and quality audit.
+Dependency and supply-chain audit.
+Dependency and code-quality audit command.
+
+Runs Google OSV Scanner, npm audit-ci and React Doctor over the project.
 
 
 
