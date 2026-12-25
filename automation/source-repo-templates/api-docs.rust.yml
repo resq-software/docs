@@ -434,133 +434,15 @@ jobs:
           RULES = [
               # (file, pattern, replacement)
               (
-                  "resq-cli/commands.md",
-                  r"(?m)^(- \[`audit`\]\(#audit\) - ).*$",
-                  r"\g<1>Security and quality audit.",
-              ),
-              (
-                  "resq-cli/commands.md",
-                  r"(?ms)^(## Module: audit\n\n).*?(?=\n{4}## Module: )",
-                  r"\g<1>Security and quality audit.",
-              ),
-              (
-                  "resq-flame.md",
-                  r"(?m)^\|[^|\n]*\| `python` \|.*$",
-                  "| Python service | `python` | Python service via py-spy |",
-              ),
-              (
                   "resq-dsa/index.md",
                   r"(?m)^[A-Z][a-z]+-grade data structures",
                   "Data structures",
-              ),
-              (
-                  # Points at a guide that is not in the repository.
-                  "resq-perf.md",
-                  r"(?m)^For comprehensive profiling workflows see `[^`\n]+`\.\n\n",
-                  "",
               ),
               (
                   # A doc comment links a directory that does not exist.
                   "resq-cli/commands.md",
                   r"(github\.com/resq-software/dev)/tree/main/scripts/git-hooks",
                   r"\g<1>",
-              ),
-              # Describe a service by role. Subcommands and flags stay as
-              # they are.
-              (
-                  "resq-flame.md",
-                  r"(?m)^( *F -->\|)[^|]+(\| G\[V8)",
-                  r"\g<1>Node.js\2",
-              ),
-              (
-                  "resq-flame.md",
-                  r"(?m)^( *F -->\|)[^|]+(\| I\[py-spy)",
-                  r"\g<1>Python\2",
-              ),
-              (
-                  "resq-flame.md",
-                  r"Python \([A-Z]+\) profiling",
-                  r"Python profiling",
-              ),
-              (
-                  "resq-flame.md",
-                  r"(?m)^(Fetch a V8 CPU profile from) .*$",
-                  r"\g<1> a Node.js server.",
-              ),
-              (
-                  "resq-flame.md",
-                  r"\| [A-Z]+ server URL \|",
-                  r"| Server URL |",
-              ),
-              (
-                  "resq-flame.md",
-                  r"(?m)^# Profile the \w+ service for",
-                  r"# Profile a Node.js service for",
-              ),
-              (
-                  "resq-flame.md",
-                  r"(?m)^\|[^|\n]*(\| `hce` \|)",
-                  r"| Node.js service \1",
-              ),
-              (
-                  "resq-flame.md",
-                  r"(?m)^\|[^|\n]*(\| `api` \|)",
-                  r"| Rust service \1",
-              ),
-              (
-                  "resq-flame.md",
-                  r"(?m)^(\| `RESQ_TOKEN` \|).*$",
-                  r"\g<1> Bearer token for the `hce` target |",
-              ),
-              (
-                  "resq-flame.md",
-                  r"(?m)^(\| `RESQ_API_KEY` \|).*$",
-                  r"\g<1> API key for the `api` and `python` targets |",
-              ),
-              (
-                  "resq-flame.md",
-                  r"(?m)^- The [A-Z]+ subcommand",
-                  r"- The `hce` subcommand",
-              ),
-              (
-                  "resq-flame.md",
-                  r"services/[\w-]+/Cargo\.toml",
-                  r"path/to/service/Cargo.toml",
-              ),
-              (
-                  "resq-flame.md",
-                  r"(?m)^cd services/[\w-]+ && dotnet run$",
-                  r"# (run your own load generator here)",
-              ),
-              (
-                  "resq-perf.md",
-                  r"(?m)^# Monitor default \w+ service",
-                  r"# Monitor the default URL",
-              ),
-              (
-                  "resq-perf.md",
-                  r"(matching this structure) \(compatible with [^)]*\)",
-                  r"\1",
-              ),
-              (
-                  "resq-clean.md",
-                  r"cd services/[\w-]+ &&",
-                  r"cd path/to/project &&",
-              ),
-              (
-                  "resq-clean.md",
-                  r"services/[\w-]+/node_modules",
-                  r"path/to/project/node_modules",
-              ),
-              (
-                  "resq-cli/index.md",
-                  r"--root services/[\w-]+",
-                  r"--root path/to/project",
-              ),
-              (
-                  "resq-cli/index.md",
-                  r"(?m)^(Exports and publishes OpenAPI specifications) from .*$",
-                  r"\g<1> from the services in a workspace.",
               ),
           ]
 
