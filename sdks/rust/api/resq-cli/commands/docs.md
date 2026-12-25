@@ -10,7 +10,7 @@
 
 **Functions**
 
-- [`run`](#run) - Run the documentation export and publication process.
+- [`run`](#run) - Export the specs listed in the config file, and upload them if asked to.
 
 ---
 
@@ -21,9 +21,10 @@
 Arguments for the `docs` command.
 
 **Fields:**
-- `export_only: bool` - Only export the specifications locally without publishing
-- `publish: bool` - Publish the specifications to the documentation repository
-- `dry_run: bool` - Dry run: show what would be done without executing
+- `config: Option<std::path::PathBuf>` - Config file that lists the specs [default: .resq/docs.toml at the top of the git repository]
+- `export_only: bool` - Only export the specs, even when --publish is given
+- `publish: bool` - Upload the exported specs to the GitHub repository in `publish_to`
+- `dry_run: bool` - Show what would be run and uploaded, without doing it
 
 **Trait Implementations:**
 
@@ -43,11 +44,11 @@ Arguments for the `docs` command.
 
 *Function*
 
-Run the documentation export and publication process.
+Export the specs listed in the config file, and upload them if asked to.
 
 # Errors
-Returns an error if any of the export or publication steps fail,
-or if there are issues accessing the file system or GitHub API.
+Returns an error if the config file is missing or invalid, or if an export
+or an upload fails. Nothing is uploaded unless every export succeeded.
 
 ```rust
 fn run(args: DocsArgs) -> anyhow::Result<()>
