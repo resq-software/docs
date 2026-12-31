@@ -1,6 +1,6 @@
 # @resq-systems/http
 
-> **Version:** `v3.8.0` · **Ref:** `@resq-systems/http@3.8.0` · **Source:** [`@resq-systems/http@3.8.0`](https://github.com/@resq-systems/http@3.8.0)
+> **Version:** `v3.8.0` · **Ref:** `@resq-systems/http@3.8.0` · **Source:** [`resq-software/npm`](https://github.com/resq-software/npm)
 
 ## Modules
 

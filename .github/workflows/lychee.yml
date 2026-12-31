@@ -49,6 +49,15 @@ jobs:
         # `eval lychee ... ${ARGS}`, so an unquoted \. is eaten by the shell
         # and lychee would receive ^https://x.com/ with . as a wildcard.
         #
+        # --exclude '^https://www\.npmjs\.com/package/' : npmjs.com answers
+        # 403 to non-browser clients the same way (registry.npmjs.org serves
+        # the same package fine), so every generated "npm" link failed.
+        #
+        # --exclude '^https://(api|gateway)\.pinata\.cloud/?$' : the .NET SDK
+        # reference quotes Pinata's default API and gateway BASE URLs; they
+        # are endpoints, not pages, and answer 404/401 to a bare GET.
+        # Anchored to the bare host so real Pinata doc pages stay checked.
+        #
         # --max-concurrency / --max-retries: 2118 of the ~2984 external
         # links point at github.com, and lychee's default concurrency (128)
         # provokes 504s from it. Those are throttling, not broken links --
@@ -72,6 +81,8 @@ jobs:
             --scheme http
             --scheme https
             --exclude '^https://x\.com/'
+            --exclude '^https://www\.npmjs\.com/package/'
+            --exclude '^https://(api|gateway)\.pinata\.cloud/?$'
             --accept 200,204,206,429
             --max-concurrency 24
             --max-retries 4
