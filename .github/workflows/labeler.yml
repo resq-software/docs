@@ -2,13 +2,13 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 # Auto-label PRs by changed paths. Rules live in .github/labeler.yml.
-# Uses `pull_request_target` so forks get labeled too — this is safe
-# because the action only reads file paths, never executes PR code.
+# Uses `pull_request` and skips fork PRs: a fork's token is read-only, so it
+# cannot label. Same-repo PRs are labeled with a write-capable token.
 
 name: labeler
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
 
 permissions:
@@ -22,6 +22,15 @@ concurrency:
 jobs:
   label:
     name: label
+    # A fork PR gets a read-only token under `pull_request`, so it could
+    # not apply a label; skip it explicitly rather than fail on it.
+    # Dependabot's pull requests come from branches in THIS repository, so
+    # the same-repo test above passes -- but a `pull_request` run raised by
+    # Dependabot gets a read-only GITHUB_TOKEN whatever `permissions:` asks
+    # for, so the label call would 403. Skip it rather than fail it.
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository
+      && github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/labeler@v7
